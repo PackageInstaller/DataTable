@@ -122,64 +122,64 @@ public sealed class TaiWuXiShuaiHelper
 	{
 	}
 
-	public bool _0024PJc(TaiWuXiShuaiCricketInfo _1, out TaiWuXiShuaiBattleCricketRuntimeInfo _1, out int _1)
+	public bool _0024DKc(TaiWuXiShuaiCricketInfo p1, out TaiWuXiShuaiBattleCricketRuntimeInfo p2, out int p3)
 	{
-		return _0024sJc(_1, 0, out _1, out _1);
+		return _0024gKc(p1, 0, out p2, out p3);
 	}
 
-	public bool _0024qJc(TaiWuXSBattleCricketInfo _1, out TaiWuXiShuaiBattleCricketRuntimeInfo _1, out int _1)
+	public bool _0024eKc(TaiWuXSBattleCricketInfo p1, out TaiWuXiShuaiBattleCricketRuntimeInfo p2, out int p3)
 	{
-		return _0024SJc(_1, 0, out _1, out _1);
+		return _0024GKc(p1, 0, out p2, out p3);
 	}
 
-	public bool _0024QJc(IReadOnlyList<TaiWuXiShuaiCricketInfo> _1, ConfigDataTaiWuXiShuaiMasterNodeInfo _1, int _1, out TaiWuXiShuaiBattleCalcResult _1, out int _1)
+	public bool _0024EKc(IReadOnlyList<TaiWuXiShuaiCricketInfo> p1, ConfigDataTaiWuXiShuaiMasterNodeInfo p2, int p3, out TaiWuXiShuaiBattleCalcResult p4, out int p5)
 	{
-		_1 = null;
-		if (_1 == null)
+		p4 = null;
+		if (p2 == null)
 		{
-			_1 = 16173;
+			p5 = 16173;
 			return false;
 		}
-		ConfigDataTaiWuXiShuaiBattleConstInfo configDataTaiWuXiShuaiBattleConstInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiBattleConstInfo(_1.ConstId);
+		ConfigDataTaiWuXiShuaiBattleConstInfo configDataTaiWuXiShuaiBattleConstInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiBattleConstInfo(p2.ConstId);
 		if (configDataTaiWuXiShuaiBattleConstInfo == null)
 		{
-			_1 = 16185;
+			p5 = 16185;
 			return false;
 		}
 		int num = Math.Max(1, configDataTaiWuXiShuaiBattleConstInfo.MatchCount);
 		int num2 = Math.Max(1, configDataTaiWuXiShuaiBattleConstInfo.WinCountToFinish);
-		if (!_0024rJc(_1, num, out var _2, out _1))
+		if (!_0024fKc(p1, num, out var p6, out p5))
 		{
 			return false;
 		}
-		if (!_0024RJc(_1.BattleCrickets, num, out var _3, out _1))
+		if (!_0024FKc(p2.BattleCrickets, num, out var p7, out p5))
 		{
 			return false;
 		}
-		_1 = new TaiWuXiShuaiBattleCalcResult();
-		_1.ReplayResult.RandomSeed = _1;
-		foreach (TaiWuXiShuaiBattleCricketRuntimeInfo item in _2)
+		p4 = new TaiWuXiShuaiBattleCalcResult();
+		p4.ReplayResult.RandomSeed = p3;
+		foreach (TaiWuXiShuaiBattleCricketRuntimeInfo item in p6)
 		{
-			_1.ReplayResult.SelfCrickets.Add(_0024WJc(item));
+			p4.ReplayResult.SelfCrickets.Add(_0024KKc(item));
 		}
-		foreach (TaiWuXiShuaiBattleCricketRuntimeInfo item2 in _3)
+		foreach (TaiWuXiShuaiBattleCricketRuntimeInfo item2 in p7)
 		{
-			_1.ReplayResult.EnemyCrickets.Add(_0024WJc(item2));
+			p4.ReplayResult.EnemyCrickets.Add(_0024KKc(item2));
 		}
-		Random random = new Random(_1);
+		Random random = new Random(p3);
 		for (int i = 0; i < num; i++)
 		{
-			TaiWuXiShuaiBattleMatchContext taiWuXiShuaiBattleMatchContext = new TaiWuXiShuaiBattleMatchContext
+			TaiWuXiShuaiBattleMatchContext p8 = new TaiWuXiShuaiBattleMatchContext
 			{
 				ConstCfg = configDataTaiWuXiShuaiBattleConstInfo,
 				Random = random,
-				Result = _1,
+				Result = p4,
 				MatchIndex = i + 1,
 				EnemyCricketIndex = i + 1
 			};
-			TaiWuXiShuaiBattleReplayMatchResult taiWuXiShuaiBattleReplayMatchResult = _0024xJc(taiWuXiShuaiBattleMatchContext, _0024wJc(_2.get_Item(i)), _0024wJc(_3.get_Item(i)));
-			_1.ReplayResult.MatchResults.Add(taiWuXiShuaiBattleReplayMatchResult);
-			_1.SettlementResult.MatchInfos.Add(new TaiWuXiShuaiBattleSettlementMatchInfo
+			TaiWuXiShuaiBattleReplayMatchResult taiWuXiShuaiBattleReplayMatchResult = _0024lKc(p8, _0024kKc(p6.get_Item(i)), _0024kKc(p7.get_Item(i)));
+			p4.ReplayResult.MatchResults.Add(taiWuXiShuaiBattleReplayMatchResult);
+			p4.SettlementResult.MatchInfos.Add(new TaiWuXiShuaiBattleSettlementMatchInfo
 			{
 				MatchIndex = taiWuXiShuaiBattleReplayMatchResult.MatchIndex,
 				SelfCricketUid = taiWuXiShuaiBattleReplayMatchResult.SelfCricketUid,
@@ -187,144 +187,144 @@ public sealed class TaiWuXiShuaiHelper
 				IsSelfWin = taiWuXiShuaiBattleReplayMatchResult.IsSelfWin,
 				EndReason = taiWuXiShuaiBattleReplayMatchResult.EndReason
 			});
-			_1.SettlementResult.CompletedMatchCount++;
+			p4.SettlementResult.CompletedMatchCount++;
 			if (taiWuXiShuaiBattleReplayMatchResult.IsSelfWin)
 			{
-				_1.SettlementResult.SelfWinCount++;
+				p4.SettlementResult.SelfWinCount++;
 			}
 			else
 			{
-				_1.SettlementResult.EnemyWinCount++;
+				p4.SettlementResult.EnemyWinCount++;
 			}
-			if (_1.SettlementResult.SelfWinCount >= num2 || _1.SettlementResult.EnemyWinCount >= num2)
+			if (p4.SettlementResult.SelfWinCount >= num2 || p4.SettlementResult.EnemyWinCount >= num2)
 			{
 				break;
 			}
 		}
-		_1.SettlementResult.IsWin = _1.SettlementResult.SelfWinCount >= num2;
-		_1 = 0;
+		p4.SettlementResult.IsWin = p4.SettlementResult.SelfWinCount >= num2;
+		p5 = 0;
 		return true;
 	}
 
-	private bool _0024rJc(IReadOnlyList<TaiWuXiShuaiCricketInfo> _1, int _1, out List<TaiWuXiShuaiBattleCricketRuntimeInfo> _1, out int _1)
+	private bool _0024fKc(IReadOnlyList<TaiWuXiShuaiCricketInfo> p1, int p2, out List<TaiWuXiShuaiBattleCricketRuntimeInfo> p3, out int p4)
 	{
-		_1 = null;
-		if (_1 == null || _1.Count != _1)
+		p3 = null;
+		if (p1 == null || p1.Count != p2)
 		{
-			_1 = 16183;
+			p4 = 16183;
 			return false;
 		}
 		HashSet<long> hashSet = new HashSet<long>();
-		_1 = new List<TaiWuXiShuaiBattleCricketRuntimeInfo>();
-		for (int i = 0; i < _1.Count; i++)
+		p3 = new List<TaiWuXiShuaiBattleCricketRuntimeInfo>();
+		for (int i = 0; i < p1.Count; i++)
 		{
-			TaiWuXiShuaiCricketInfo taiWuXiShuaiCricketInfo = _1.get_Item(i);
+			TaiWuXiShuaiCricketInfo taiWuXiShuaiCricketInfo = p1.get_Item(i);
 			if (taiWuXiShuaiCricketInfo == null || taiWuXiShuaiCricketInfo.CricketUid <= 0 || !hashSet.Add(taiWuXiShuaiCricketInfo.CricketUid))
 			{
-				_1 = 16183;
+				p4 = 16183;
 				return false;
 			}
-			if (!_0024sJc(taiWuXiShuaiCricketInfo, i + 1, out var _2, out _1))
+			if (!_0024gKc(taiWuXiShuaiCricketInfo, i + 1, out var p5, out p4))
 			{
 				return false;
 			}
-			_1.Add(_2);
+			p3.Add(p5);
 		}
-		_1 = 0;
+		p4 = 0;
 		return true;
 	}
 
-	private bool _0024RJc(IReadOnlyList<TaiWuXSBattleCricketInfo> _1, int _1, out List<TaiWuXiShuaiBattleCricketRuntimeInfo> _1, out int _1)
+	private bool _0024FKc(IReadOnlyList<TaiWuXSBattleCricketInfo> p1, int p2, out List<TaiWuXiShuaiBattleCricketRuntimeInfo> p3, out int p4)
 	{
-		_1 = null;
-		if (_1 == null || _1.Count != _1)
+		p3 = null;
+		if (p1 == null || p1.Count != p2)
 		{
-			_1 = 16184;
+			p4 = 16184;
 			return false;
 		}
-		_1 = new List<TaiWuXiShuaiBattleCricketRuntimeInfo>();
-		for (int i = 0; i < _1.Count; i++)
+		p3 = new List<TaiWuXiShuaiBattleCricketRuntimeInfo>();
+		for (int i = 0; i < p1.Count; i++)
 		{
-			if (!_0024SJc(_1.get_Item(i), 1000 + i + 1, out var _2, out _1))
+			if (!_0024GKc(p1.get_Item(i), 1000 + i + 1, out var p5, out p4))
 			{
 				return false;
 			}
-			_1.Add(_2);
+			p3.Add(p5);
 		}
-		_1 = 0;
+		p4 = 0;
 		return true;
 	}
 
-	private bool _0024sJc(TaiWuXiShuaiCricketInfo _1, int _1, out TaiWuXiShuaiBattleCricketRuntimeInfo _1, out int _1)
+	private bool _0024gKc(TaiWuXiShuaiCricketInfo p1, int p2, out TaiWuXiShuaiBattleCricketRuntimeInfo p3, out int p4)
 	{
-		_1 = null;
-		if (_1 == null)
+		p3 = null;
+		if (p1 == null)
 		{
-			_1 = 16183;
+			p4 = 16183;
 			return false;
 		}
-		if (_1.CricketType == TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_Normal)
+		if (p1.CricketType == TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_Normal)
 		{
-			ConfigDataTaiWuXiShuaiCricketNormalColorInfo configDataTaiWuXiShuaiCricketNormalColorInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiCricketNormalColorInfo(_1.ColorId);
-			ConfigDataTaiWuXiShuaiCricketPartInfo configDataTaiWuXiShuaiCricketPartInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiCricketPartInfo(_1.PartId);
+			ConfigDataTaiWuXiShuaiCricketNormalColorInfo configDataTaiWuXiShuaiCricketNormalColorInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiCricketNormalColorInfo(p1.ColorId);
+			ConfigDataTaiWuXiShuaiCricketPartInfo configDataTaiWuXiShuaiCricketPartInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiCricketPartInfo(p1.PartId);
 			if (configDataTaiWuXiShuaiCricketNormalColorInfo == null || configDataTaiWuXiShuaiCricketPartInfo == null)
 			{
-				_1 = 16183;
+				p4 = 16183;
 				return false;
 			}
-			return _0024TJc(_1, _1.CricketUid, configDataTaiWuXiShuaiCricketNormalColorInfo, configDataTaiWuXiShuaiCricketPartInfo, out _1, out _1);
+			return _0024HKc(p2, p1.CricketUid, configDataTaiWuXiShuaiCricketNormalColorInfo, configDataTaiWuXiShuaiCricketPartInfo, out p3, out p4);
 		}
-		if (_1.CricketType == TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_TrueColor)
+		if (p1.CricketType == TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_TrueColor)
 		{
-			ConfigDataTaiWuXiShuaiTrueColorCricketInfo configDataTaiWuXiShuaiTrueColorCricketInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiTrueColorCricketInfo(_1.SpecialId);
-			return _0024uJc(_1, _1.CricketUid, _1.CricketType, _1.SpecialId, configDataTaiWuXiShuaiTrueColorCricketInfo?.Grade ?? 0, configDataTaiWuXiShuaiTrueColorCricketInfo?.BattleProp ?? 0, configDataTaiWuXiShuaiTrueColorCricketInfo?.IsTrash ?? false, out _1, out _1);
+			ConfigDataTaiWuXiShuaiTrueColorCricketInfo configDataTaiWuXiShuaiTrueColorCricketInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiTrueColorCricketInfo(p1.SpecialId);
+			return _0024iKc(p2, p1.CricketUid, p1.CricketType, p1.SpecialId, configDataTaiWuXiShuaiTrueColorCricketInfo?.Grade ?? 0, configDataTaiWuXiShuaiTrueColorCricketInfo?.BattleProp ?? 0, configDataTaiWuXiShuaiTrueColorCricketInfo?.IsTrash ?? false, out p3, out p4);
 		}
-		ConfigDataTaiWuXiShuaiRareCricketInfo configDataTaiWuXiShuaiRareCricketInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiRareCricketInfo(_1.SpecialId);
-		return _0024uJc(_1, _1.CricketUid, _1.CricketType, _1.SpecialId, configDataTaiWuXiShuaiRareCricketInfo?.Grade ?? 0, configDataTaiWuXiShuaiRareCricketInfo?.BattleProp ?? 0, configDataTaiWuXiShuaiRareCricketInfo?.IsTrash ?? false, out _1, out _1);
+		ConfigDataTaiWuXiShuaiRareCricketInfo configDataTaiWuXiShuaiRareCricketInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiRareCricketInfo(p1.SpecialId);
+		return _0024iKc(p2, p1.CricketUid, p1.CricketType, p1.SpecialId, configDataTaiWuXiShuaiRareCricketInfo?.Grade ?? 0, configDataTaiWuXiShuaiRareCricketInfo?.BattleProp ?? 0, configDataTaiWuXiShuaiRareCricketInfo?.IsTrash ?? false, out p3, out p4);
 	}
 
-	private bool _0024SJc(TaiWuXSBattleCricketInfo _1, int _1, out TaiWuXiShuaiBattleCricketRuntimeInfo _1, out int _1)
+	private bool _0024GKc(TaiWuXSBattleCricketInfo p1, int p2, out TaiWuXiShuaiBattleCricketRuntimeInfo p3, out int p4)
 	{
-		_1 = null;
-		if (_1 == null || _0024tJc(_1) != 1)
+		p3 = null;
+		if (p1 == null || _0024hKc(p1) != 1)
 		{
-			_1 = 16184;
+			p4 = 16184;
 			return false;
 		}
-		if (_1.RareCricketId > 0)
+		if (p1.RareCricketId > 0)
 		{
-			ConfigDataTaiWuXiShuaiRareCricketInfo configDataTaiWuXiShuaiRareCricketInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiRareCricketInfo(_1.RareCricketId);
-			return _0024uJc(_1, 0L, TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_Rare, _1.RareCricketId, configDataTaiWuXiShuaiRareCricketInfo?.Grade ?? 0, configDataTaiWuXiShuaiRareCricketInfo?.BattleProp ?? 0, configDataTaiWuXiShuaiRareCricketInfo?.IsTrash ?? false, out _1, out _1);
+			ConfigDataTaiWuXiShuaiRareCricketInfo configDataTaiWuXiShuaiRareCricketInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiRareCricketInfo(p1.RareCricketId);
+			return _0024iKc(p2, 0L, TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_Rare, p1.RareCricketId, configDataTaiWuXiShuaiRareCricketInfo?.Grade ?? 0, configDataTaiWuXiShuaiRareCricketInfo?.BattleProp ?? 0, configDataTaiWuXiShuaiRareCricketInfo?.IsTrash ?? false, out p3, out p4);
 		}
-		if (_1.TrueColorId > 0)
+		if (p1.TrueColorId > 0)
 		{
-			ConfigDataTaiWuXiShuaiTrueColorCricketInfo configDataTaiWuXiShuaiTrueColorCricketInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiTrueColorCricketInfo(_1.TrueColorId);
-			return _0024uJc(_1, 0L, TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_TrueColor, _1.TrueColorId, configDataTaiWuXiShuaiTrueColorCricketInfo?.Grade ?? 0, configDataTaiWuXiShuaiTrueColorCricketInfo?.BattleProp ?? 0, configDataTaiWuXiShuaiTrueColorCricketInfo?.IsTrash ?? false, out _1, out _1);
+			ConfigDataTaiWuXiShuaiTrueColorCricketInfo configDataTaiWuXiShuaiTrueColorCricketInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiTrueColorCricketInfo(p1.TrueColorId);
+			return _0024iKc(p2, 0L, TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_TrueColor, p1.TrueColorId, configDataTaiWuXiShuaiTrueColorCricketInfo?.Grade ?? 0, configDataTaiWuXiShuaiTrueColorCricketInfo?.BattleProp ?? 0, configDataTaiWuXiShuaiTrueColorCricketInfo?.IsTrash ?? false, out p3, out p4);
 		}
-		ConfigDataTaiWuXiShuaiCricketNormalColorInfo configDataTaiWuXiShuaiCricketNormalColorInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiCricketNormalColorInfo(_1.NormalColorId);
-		ConfigDataTaiWuXiShuaiCricketPartInfo configDataTaiWuXiShuaiCricketPartInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiCricketPartInfo(_1.NormalPartId);
+		ConfigDataTaiWuXiShuaiCricketNormalColorInfo configDataTaiWuXiShuaiCricketNormalColorInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiCricketNormalColorInfo(p1.NormalColorId);
+		ConfigDataTaiWuXiShuaiCricketPartInfo configDataTaiWuXiShuaiCricketPartInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiCricketPartInfo(p1.NormalPartId);
 		if (configDataTaiWuXiShuaiCricketNormalColorInfo == null || configDataTaiWuXiShuaiCricketPartInfo == null)
 		{
-			_1 = 16184;
+			p4 = 16184;
 			return false;
 		}
-		return _0024TJc(_1, 0L, configDataTaiWuXiShuaiCricketNormalColorInfo, configDataTaiWuXiShuaiCricketPartInfo, out _1, out _1);
+		return _0024HKc(p2, 0L, configDataTaiWuXiShuaiCricketNormalColorInfo, configDataTaiWuXiShuaiCricketPartInfo, out p3, out p4);
 	}
 
-	private int _0024tJc(TaiWuXSBattleCricketInfo _1)
+	private int _0024hKc(TaiWuXSBattleCricketInfo p1)
 	{
 		int num = 0;
-		if (_1.RareCricketId > 0)
+		if (p1.RareCricketId > 0)
 		{
 			num++;
 		}
-		if (_1.TrueColorId > 0)
+		if (p1.TrueColorId > 0)
 		{
 			num++;
 		}
-		if (_1.NormalColorId > 0 || _1.NormalPartId > 0)
+		if (p1.NormalColorId > 0 || p1.NormalPartId > 0)
 		{
-			if (_1.NormalColorId <= 0 || _1.NormalPartId <= 0)
+			if (p1.NormalColorId <= 0 || p1.NormalPartId <= 0)
 			{
 				return 2;
 			}
@@ -333,280 +333,280 @@ public sealed class TaiWuXiShuaiHelper
 		return num;
 	}
 
-	private bool _0024TJc(int _1, long _1, ConfigDataTaiWuXiShuaiCricketNormalColorInfo _1, ConfigDataTaiWuXiShuaiCricketPartInfo _1, out TaiWuXiShuaiBattleCricketRuntimeInfo _1, out int _1)
+	private bool _0024HKc(int p1, long p2, ConfigDataTaiWuXiShuaiCricketNormalColorInfo p3, ConfigDataTaiWuXiShuaiCricketPartInfo p4, out TaiWuXiShuaiBattleCricketRuntimeInfo p5, out int p6)
 	{
-		_1 = null;
-		ConfigDataTaiWuXiShuaiBattleInfo configDataTaiWuXiShuaiBattleInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiBattleInfo(_1.BattleProp);
-		ConfigDataTaiWuXiShuaiBattleInfo configDataTaiWuXiShuaiBattleInfo2 = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiBattleInfo(_1.BattleProp);
+		p5 = null;
+		ConfigDataTaiWuXiShuaiBattleInfo configDataTaiWuXiShuaiBattleInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiBattleInfo(p3.BattleProp);
+		ConfigDataTaiWuXiShuaiBattleInfo configDataTaiWuXiShuaiBattleInfo2 = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiBattleInfo(p4.BattleProp);
 		if (configDataTaiWuXiShuaiBattleInfo == null || configDataTaiWuXiShuaiBattleInfo2 == null)
 		{
-			_1 = 16186;
+			p6 = 16186;
 			return false;
 		}
-		TaiWuXiShuaiBattleCore taiWuXiShuaiBattleCore = _0024VJc(_0024vJc(configDataTaiWuXiShuaiBattleInfo), _0024vJc(configDataTaiWuXiShuaiBattleInfo2));
-		taiWuXiShuaiBattleCore.Grade = Math.Max(_1.Grade, _1.Grade);
+		TaiWuXiShuaiBattleCore p7 = _0024JKc(_0024jKc(configDataTaiWuXiShuaiBattleInfo), _0024jKc(configDataTaiWuXiShuaiBattleInfo2));
+		p7.Grade = Math.Max(p3.Grade, p4.Grade);
 		int num = Math.Max(1, configDataTaiWuXiShuaiBattleInfo.Durability + configDataTaiWuXiShuaiBattleInfo2.Durability);
-		int num2 = Math.Max(num, configDataTaiWuXiShuaiBattleInfo.MaxDurability + configDataTaiWuXiShuaiBattleInfo2.MaxDurability);
-		_1 = _0024UJc(_1, _1, TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_Normal, _1.ID, _1.ID, 0, _1.IsTrash, taiWuXiShuaiBattleCore, configDataTaiWuXiShuaiBattleInfo2.SkillType, num, num2);
-		_1 = 0;
+		int p8 = Math.Max(num, configDataTaiWuXiShuaiBattleInfo.MaxDurability + configDataTaiWuXiShuaiBattleInfo2.MaxDurability);
+		p5 = _0024IKc(p1, p2, TaiWuXiShuaiCricketType.TaiWuXiShuaiCricketType_Normal, p3.ID, p4.ID, 0, p3.IsTrash, p7, configDataTaiWuXiShuaiBattleInfo2.SkillType, num, p8);
+		p6 = 0;
 		return true;
 	}
 
-	private bool _0024uJc(int _1, long _1, TaiWuXiShuaiCricketType _1, int _1, int _1, int _1, bool _1, out TaiWuXiShuaiBattleCricketRuntimeInfo _1, out int _1)
+	private bool _0024iKc(int p1, long p2, TaiWuXiShuaiCricketType p3, int p4, int p5, int p6, bool p7, out TaiWuXiShuaiBattleCricketRuntimeInfo p8, out int p9)
 	{
-		_1 = null;
-		if (_1 <= 0)
+		p8 = null;
+		if (p6 <= 0)
 		{
-			_1 = 16186;
+			p9 = 16186;
 			return false;
 		}
-		ConfigDataTaiWuXiShuaiBattleInfo configDataTaiWuXiShuaiBattleInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiBattleInfo(_1);
+		ConfigDataTaiWuXiShuaiBattleInfo configDataTaiWuXiShuaiBattleInfo = ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiBattleInfo(p6);
 		if (configDataTaiWuXiShuaiBattleInfo == null)
 		{
-			_1 = 16186;
+			p9 = 16186;
 			return false;
 		}
-		TaiWuXiShuaiBattleCore taiWuXiShuaiBattleCore = _0024vJc(configDataTaiWuXiShuaiBattleInfo);
-		taiWuXiShuaiBattleCore.Grade = _1;
-		_1 = _0024UJc(_1, _1, _1, 0, 0, _1, _1, taiWuXiShuaiBattleCore, configDataTaiWuXiShuaiBattleInfo.SkillType, Math.Max(1, configDataTaiWuXiShuaiBattleInfo.Durability), Math.Max(1, configDataTaiWuXiShuaiBattleInfo.MaxDurability));
-		_1 = 0;
+		TaiWuXiShuaiBattleCore p10 = _0024jKc(configDataTaiWuXiShuaiBattleInfo);
+		p10.Grade = p5;
+		p8 = _0024IKc(p1, p2, p3, 0, 0, p4, p7, p10, configDataTaiWuXiShuaiBattleInfo.SkillType, Math.Max(1, configDataTaiWuXiShuaiBattleInfo.Durability), Math.Max(1, configDataTaiWuXiShuaiBattleInfo.MaxDurability));
+		p9 = 0;
 		return true;
 	}
 
-	private TaiWuXiShuaiBattleCricketRuntimeInfo _0024UJc(int _1, long _1, TaiWuXiShuaiCricketType _1, int _1, int _1, int _1, bool _1, TaiWuXiShuaiBattleCore _1, TaiWuXiShuaiBattleSkillType _1, int _1, int _1)
+	private TaiWuXiShuaiBattleCricketRuntimeInfo _0024IKc(int p1, long p2, TaiWuXiShuaiCricketType p3, int p4, int p5, int p6, bool p7, TaiWuXiShuaiBattleCore p8, TaiWuXiShuaiBattleSkillType p9, int p10, int p11)
 	{
-		_1.Hp = Math.Max(1, _1.Hp);
-		_1.Sp = Math.Max(1, _1.Sp);
-		int num = Math.Max(1, _1);
-		int num2 = Math.Max(num, _1);
+		p8.Hp = Math.Max(1, p8.Hp);
+		p8.Sp = Math.Max(1, p8.Sp);
+		int num = Math.Max(1, p10);
+		int num2 = Math.Max(num, p11);
 		return new TaiWuXiShuaiBattleCricketRuntimeInfo
 		{
-			RuntimeId = _1,
-			CricketUid = _1,
-			CricketType = _1,
-			ColorId = _1,
-			PartId = _1,
-			SpecialId = _1,
-			IsTrash = _1,
-			Core = _1,
-			SkillType = _1,
-			Hp = _1.Hp,
-			Sp = _1.Sp,
+			RuntimeId = p1,
+			CricketUid = p2,
+			CricketType = p3,
+			ColorId = p4,
+			PartId = p5,
+			SpecialId = p6,
+			IsTrash = p7,
+			Core = p8,
+			SkillType = p9,
+			Hp = p8.Hp,
+			Sp = p8.Sp,
 			Durability = num,
 			MaxDurability = num,
 			DurabilityInjury = num2 - num
 		};
 	}
 
-	private TaiWuXiShuaiBattleCore _0024vJc(ConfigDataTaiWuXiShuaiBattleInfo _1)
+	private TaiWuXiShuaiBattleCore _0024jKc(ConfigDataTaiWuXiShuaiBattleInfo p1)
 	{
 		return new TaiWuXiShuaiBattleCore
 		{
-			Hp = _1.Hp,
-			Sp = _1.Sp,
-			Vigor = _1.Vigor,
-			Strength = _1.Strength,
-			Bite = _1.Bite,
-			Deadliness = _1.Deadliness,
-			Damage = _1.Damage,
-			Cripple = _1.Cripple,
-			Defense = _1.Defense,
-			DamageReduce = _1.DamageReduce,
-			Counter = _1.Counter
+			Hp = p1.Hp,
+			Sp = p1.Sp,
+			Vigor = p1.Vigor,
+			Strength = p1.Strength,
+			Bite = p1.Bite,
+			Deadliness = p1.Deadliness,
+			Damage = p1.Damage,
+			Cripple = p1.Cripple,
+			Defense = p1.Defense,
+			DamageReduce = p1.DamageReduce,
+			Counter = p1.Counter
 		};
 	}
 
-	private TaiWuXiShuaiBattleCore _0024VJc(TaiWuXiShuaiBattleCore _1, TaiWuXiShuaiBattleCore _1)
+	private TaiWuXiShuaiBattleCore _0024JKc(TaiWuXiShuaiBattleCore p1, TaiWuXiShuaiBattleCore p2)
 	{
 		return new TaiWuXiShuaiBattleCore
 		{
-			Hp = _1.Hp + _1.Hp,
-			Sp = _1.Sp + _1.Sp,
-			Vigor = _1.Vigor + _1.Vigor,
-			Strength = _1.Strength + _1.Strength,
-			Bite = _1.Bite + _1.Bite,
-			Deadliness = _1.Deadliness + _1.Deadliness,
-			Damage = _1.Damage + _1.Damage,
-			Cripple = _1.Cripple + _1.Cripple,
-			Defense = _1.Defense + _1.Defense,
-			DamageReduce = _1.DamageReduce + _1.DamageReduce,
-			Counter = _1.Counter + _1.Counter
+			Hp = p1.Hp + p2.Hp,
+			Sp = p1.Sp + p2.Sp,
+			Vigor = p1.Vigor + p2.Vigor,
+			Strength = p1.Strength + p2.Strength,
+			Bite = p1.Bite + p2.Bite,
+			Deadliness = p1.Deadliness + p2.Deadliness,
+			Damage = p1.Damage + p2.Damage,
+			Cripple = p1.Cripple + p2.Cripple,
+			Defense = p1.Defense + p2.Defense,
+			DamageReduce = p1.DamageReduce + p2.DamageReduce,
+			Counter = p1.Counter + p2.Counter
 		};
 	}
 
-	private TaiWuXiShuaiBattleCricketRuntimeInfo _0024wJc(TaiWuXiShuaiBattleCricketRuntimeInfo _1)
+	private TaiWuXiShuaiBattleCricketRuntimeInfo _0024kKc(TaiWuXiShuaiBattleCricketRuntimeInfo p1)
 	{
 		return new TaiWuXiShuaiBattleCricketRuntimeInfo
 		{
-			RuntimeId = _1.RuntimeId,
-			CricketUid = _1.CricketUid,
-			CricketType = _1.CricketType,
-			ColorId = _1.ColorId,
-			PartId = _1.PartId,
-			SpecialId = _1.SpecialId,
-			IsTrash = _1.IsTrash,
-			Core = _1.Core,
-			Injury = _1.Injury,
-			SkillType = _1.SkillType,
-			Hp = _1.Hp,
-			Sp = _1.Sp,
-			Durability = _1.Durability,
-			MaxDurability = _1.MaxDurability,
-			DurabilityInjury = _1.DurabilityInjury,
-			PropertyModifies = ((_1.PropertyModifies == null) ? new List<TaiWuXiShuaiBattlePropertyModify>() : new List<TaiWuXiShuaiBattlePropertyModify>(_1.PropertyModifies))
+			RuntimeId = p1.RuntimeId,
+			CricketUid = p1.CricketUid,
+			CricketType = p1.CricketType,
+			ColorId = p1.ColorId,
+			PartId = p1.PartId,
+			SpecialId = p1.SpecialId,
+			IsTrash = p1.IsTrash,
+			Core = p1.Core,
+			Injury = p1.Injury,
+			SkillType = p1.SkillType,
+			Hp = p1.Hp,
+			Sp = p1.Sp,
+			Durability = p1.Durability,
+			MaxDurability = p1.MaxDurability,
+			DurabilityInjury = p1.DurabilityInjury,
+			PropertyModifies = ((p1.PropertyModifies == null) ? new List<TaiWuXiShuaiBattlePropertyModify>() : new List<TaiWuXiShuaiBattlePropertyModify>(p1.PropertyModifies))
 		};
 	}
 
-	private TaiWuXiShuaiBattleCricketSnapshot _0024WJc(TaiWuXiShuaiBattleCricketRuntimeInfo _1)
+	private TaiWuXiShuaiBattleCricketSnapshot _0024KKc(TaiWuXiShuaiBattleCricketRuntimeInfo p1)
 	{
 		return new TaiWuXiShuaiBattleCricketSnapshot
 		{
-			RuntimeId = _1.RuntimeId,
-			CricketUid = _1.CricketUid,
-			CricketType = _1.CricketType,
-			ColorId = _1.ColorId,
-			PartId = _1.PartId,
-			SpecialId = _1.SpecialId,
-			Grade = _1.Core.Grade,
-			SkillType = _1.SkillType,
-			IsTrash = _1.IsTrash,
-			Core = _1.Core,
-			Injury = _1.Injury,
-			MaxHp = _1.Core.Hp,
-			MaxSp = _1.Core.Sp,
-			InitialHp = _1.Hp,
-			InitialSp = _1.Sp,
-			InitialDurability = _1.Durability,
-			MaxDurability = _1.MaxDurability,
-			DurabilityInjury = _1.DurabilityInjury,
+			RuntimeId = p1.RuntimeId,
+			CricketUid = p1.CricketUid,
+			CricketType = p1.CricketType,
+			ColorId = p1.ColorId,
+			PartId = p1.PartId,
+			SpecialId = p1.SpecialId,
+			Grade = p1.Core.Grade,
+			SkillType = p1.SkillType,
+			IsTrash = p1.IsTrash,
+			Core = p1.Core,
+			Injury = p1.Injury,
+			MaxHp = p1.Core.Hp,
+			MaxSp = p1.Core.Sp,
+			InitialHp = p1.Hp,
+			InitialSp = p1.Sp,
+			InitialDurability = p1.Durability,
+			MaxDurability = p1.MaxDurability,
+			DurabilityInjury = p1.DurabilityInjury,
 			Name = string.Empty,
 			Icon = string.Empty
 		};
 	}
 
-	private TaiWuXiShuaiBattleReplayMatchResult _0024xJc(TaiWuXiShuaiBattleMatchContext _1, TaiWuXiShuaiBattleCricketRuntimeInfo _1, TaiWuXiShuaiBattleCricketRuntimeInfo _1)
+	private TaiWuXiShuaiBattleReplayMatchResult _0024lKc(TaiWuXiShuaiBattleMatchContext p1, TaiWuXiShuaiBattleCricketRuntimeInfo p2, TaiWuXiShuaiBattleCricketRuntimeInfo p3)
 	{
-		int count = _1.Result.ReplayResult.Logs.Count;
-		_1.Self = new TaiWuXiShuaiBattleFighter
+		int count = p1.Result.ReplayResult.Logs.Count;
+		p1.Self = new TaiWuXiShuaiBattleFighter
 		{
-			Runtime = _1
+			Runtime = p2
 		};
-		_1.Enemy = new TaiWuXiShuaiBattleFighter
+		p1.Enemy = new TaiWuXiShuaiBattleFighter
 		{
-			Runtime = _1
+			Runtime = p3
 		};
-		_0024Mkc(_1, TaiWuXiShuaiBattleLogType.CombatStart, 0, null, null, null);
-		TaiWuXiShuaiBattleWithoutFightType withoutFightType = _0024YJc(_1, _1.Self, _1.Enemy);
-		_0024Mkc(_1, TaiWuXiShuaiBattleLogType.CheckWithoutFight, 0, null, null, (TaiWuXiShuaiBattleLogInfo taiWuXiShuaiBattleLogInfo) =>
+		_0024Alc(p1, TaiWuXiShuaiBattleLogType.CombatStart, 0, null, null, null);
+		TaiWuXiShuaiBattleWithoutFightType withoutFightType = _0024MKc(p1, p1.Self, p1.Enemy);
+		_0024Alc(p1, TaiWuXiShuaiBattleLogType.CheckWithoutFight, 0, null, null, (TaiWuXiShuaiBattleLogInfo taiWuXiShuaiBattleLogInfo) =>
 		{
 			taiWuXiShuaiBattleLogInfo.WithoutFightType = withoutFightType;
 		});
 		if (withoutFightType != TaiWuXiShuaiBattleWithoutFightType.None)
 		{
-			bool flag = withoutFightType == TaiWuXiShuaiBattleWithoutFightType.SelfWin;
-			_0024yJc(_1, flag);
-			return _0024mkc(_1, flag, TaiWuXiShuaiBattleEndReason.WithoutFight, count);
+			bool p4 = withoutFightType == TaiWuXiShuaiBattleWithoutFightType.SelfWin;
+			_0024mKc(p1, p4);
+			return _0024alc(p1, p4, TaiWuXiShuaiBattleEndReason.WithoutFight, count);
 		}
-		_0024Skc(_1, TaiWuXiShuaiBattleSkillEvent.CombatStart, null);
-		while (!_0024jkc(_1) && _1.ForceEndReason == TaiWuXiShuaiBattleEndReason.None)
+		_0024Glc(p1, TaiWuXiShuaiBattleSkillEvent.CombatStart, null);
+		while (!_0024xKc(p1) && p1.ForceEndReason == TaiWuXiShuaiBattleEndReason.None)
 		{
-			if (_1.ConstCfg.MaxRound > 0 && _1.Round > _1.ConstCfg.MaxRound)
+			if (p1.ConstCfg.MaxRound > 0 && p1.Round > p1.ConstCfg.MaxRound)
 			{
-				_1.ForceEndReason = TaiWuXiShuaiBattleEndReason.MaxRound;
+				p1.ForceEndReason = TaiWuXiShuaiBattleEndReason.MaxRound;
 				break;
 			}
-			_0024XJc(_1);
+			_0024LKc(p1);
 		}
-		TaiWuXiShuaiBattleEndReason taiWuXiShuaiBattleEndReason;
-		bool flag2;
-		if (_1.ForceEndReason != TaiWuXiShuaiBattleEndReason.None)
+		TaiWuXiShuaiBattleEndReason p5;
+		bool p6;
+		if (p1.ForceEndReason != TaiWuXiShuaiBattleEndReason.None)
 		{
-			taiWuXiShuaiBattleEndReason = _1.ForceEndReason;
-			flag2 = _0024okc(_1.Self, _1.Enemy);
+			p5 = p1.ForceEndReason;
+			p6 = _0024clc(p1.Self, p1.Enemy);
 		}
 		else
 		{
-			flag2 = _0024Jkc(_1.Enemy);
-			taiWuXiShuaiBattleEndReason = _0024Nkc(_1.Self, _1.Enemy);
+			p6 = _0024XKc(p1.Enemy);
+			p5 = _0024Blc(p1.Self, p1.Enemy);
 		}
-		_0024yJc(_1, flag2);
-		return _0024mkc(_1, flag2, taiWuXiShuaiBattleEndReason, count);
+		_0024mKc(p1, p6);
+		return _0024alc(p1, p6, p5, count);
 	}
 
-	private void _0024XJc(TaiWuXiShuaiBattleMatchContext _1)
+	private void _0024LKc(TaiWuXiShuaiBattleMatchContext p1)
 	{
-		_0024Mkc(_1, TaiWuXiShuaiBattleLogType.RoundStart, _1.Round, null, null, null);
-		_0024Skc(_1, TaiWuXiShuaiBattleSkillEvent.RoundStart, null);
-		if (_0024jkc(_1) || _0024Okc(_1))
+		_0024Alc(p1, TaiWuXiShuaiBattleLogType.RoundStart, p1.Round, null, null, null);
+		_0024Glc(p1, TaiWuXiShuaiBattleSkillEvent.RoundStart, null);
+		if (_0024xKc(p1) || _0024Clc(p1))
 		{
 			return;
 		}
-		_0024ZJc(_1);
-		if (_0024jkc(_1) || _0024Okc(_1))
+		_0024NKc(p1);
+		if (_0024xKc(p1) || _0024Clc(p1))
 		{
 			return;
 		}
-		bool selfFirst = _0024zJc(_1);
-		TaiWuXiShuaiBattleFighter taiWuXiShuaiBattleFighter = (selfFirst ? _1.Self : _1.Enemy);
-		TaiWuXiShuaiBattleFighter taiWuXiShuaiBattleFighter2 = (selfFirst ? _1.Enemy : _1.Self);
-		_0024akc(_1, taiWuXiShuaiBattleFighter, taiWuXiShuaiBattleFighter2);
-		if (_0024jkc(_1) || _0024Okc(_1))
+		bool selfFirst = _0024nKc(p1);
+		TaiWuXiShuaiBattleFighter taiWuXiShuaiBattleFighter = (selfFirst ? p1.Self : p1.Enemy);
+		TaiWuXiShuaiBattleFighter taiWuXiShuaiBattleFighter2 = (selfFirst ? p1.Enemy : p1.Self);
+		_0024oKc(p1, taiWuXiShuaiBattleFighter, taiWuXiShuaiBattleFighter2);
+		if (_0024xKc(p1) || _0024Clc(p1))
 		{
 			return;
 		}
-		_0024Mkc(_1, TaiWuXiShuaiBattleLogType.Interlude, _1.Round, null, null, (TaiWuXiShuaiBattleLogInfo taiWuXiShuaiBattleLogInfo) =>
+		_0024Alc(p1, TaiWuXiShuaiBattleLogType.Interlude, p1.Round, null, null, (TaiWuXiShuaiBattleLogInfo taiWuXiShuaiBattleLogInfo) =>
 		{
 			taiWuXiShuaiBattleLogInfo.SelfFirst = selfFirst;
 		});
-		_0024akc(_1, taiWuXiShuaiBattleFighter2, taiWuXiShuaiBattleFighter);
-		if (!_0024jkc(_1) && !_0024Okc(_1))
+		_0024oKc(p1, taiWuXiShuaiBattleFighter2, taiWuXiShuaiBattleFighter);
+		if (!_0024xKc(p1) && !_0024Clc(p1))
 		{
-			_0024Skc(_1, TaiWuXiShuaiBattleSkillEvent.RoundEnd, null);
-			_0024hKc(_1.Self);
-			_0024hKc(_1.Enemy);
-			_0024Mkc(_1, TaiWuXiShuaiBattleLogType.RoundEnd, _1.Round, null, null, (TaiWuXiShuaiBattleLogInfo taiWuXiShuaiBattleLogInfo) =>
+			_0024Glc(p1, TaiWuXiShuaiBattleSkillEvent.RoundEnd, null);
+			_0024vlc(p1.Self);
+			_0024vlc(p1.Enemy);
+			_0024Alc(p1, TaiWuXiShuaiBattleLogType.RoundEnd, p1.Round, null, null, (TaiWuXiShuaiBattleLogInfo taiWuXiShuaiBattleLogInfo) =>
 			{
 				taiWuXiShuaiBattleLogInfo.SelfFirst = selfFirst;
 			});
-			_1.Round++;
+			p1.Round++;
 		}
 	}
 
-	private void _0024yJc(TaiWuXiShuaiBattleMatchContext _1, bool _1)
+	private void _0024mKc(TaiWuXiShuaiBattleMatchContext p1, bool p2)
 	{
-		TaiWuXiShuaiBattleSkillEventContext taiWuXiShuaiBattleSkillEventContext = new TaiWuXiShuaiBattleSkillEventContext
+		TaiWuXiShuaiBattleSkillEventContext p3 = new TaiWuXiShuaiBattleSkillEventContext
 		{
-			Winner = (_1 ? _1.Self : _1.Enemy)
+			Winner = (p2 ? p1.Self : p1.Enemy)
 		};
-		_0024Skc(_1, TaiWuXiShuaiBattleSkillEvent.CombatEnd, taiWuXiShuaiBattleSkillEventContext);
-		_0024Mkc(_1, TaiWuXiShuaiBattleLogType.CombatEnd, 0, null, null, (TaiWuXiShuaiBattleLogInfo taiWuXiShuaiBattleLogInfo) =>
+		_0024Glc(p1, TaiWuXiShuaiBattleSkillEvent.CombatEnd, p3);
+		_0024Alc(p1, TaiWuXiShuaiBattleLogType.CombatEnd, 0, null, null, (TaiWuXiShuaiBattleLogInfo taiWuXiShuaiBattleLogInfo) =>
 		{
-			taiWuXiShuaiBattleLogInfo.IsSelfWin = _1;
+			taiWuXiShuaiBattleLogInfo.IsSelfWin = p2;
 		});
 	}
 
-	private TaiWuXiShuaiBattleWithoutFightType _0024YJc(TaiWuXiShuaiBattleMatchContext _1, TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleFighter _1)
+	private TaiWuXiShuaiBattleWithoutFightType _0024MKc(TaiWuXiShuaiBattleMatchContext p1, TaiWuXiShuaiBattleFighter p2, TaiWuXiShuaiBattleFighter p3)
 	{
-		if (_1.Runtime.IsTrash && _1.Runtime.IsTrash)
+		if (p2.Runtime.IsTrash && p3.Runtime.IsTrash)
 		{
-			if (!_0024Pkc(_1, _1.ConstCfg.BothTrashWinPercent))
+			if (!_0024Dlc(p1, p1.ConstCfg.BothTrashWinPercent))
 			{
 				return TaiWuXiShuaiBattleWithoutFightType.EnemyWin;
 			}
 			return TaiWuXiShuaiBattleWithoutFightType.SelfWin;
 		}
-		if (_1.Runtime.IsTrash != _1.Runtime.IsTrash)
+		if (p2.Runtime.IsTrash != p3.Runtime.IsTrash)
 		{
-			if (!_1.Runtime.IsTrash)
+			if (!p2.Runtime.IsTrash)
 			{
 				return TaiWuXiShuaiBattleWithoutFightType.SelfWin;
 			}
 			return TaiWuXiShuaiBattleWithoutFightType.EnemyWin;
 		}
-		int num = Math.Abs(_1.Runtime.Core.Grade - _1.Runtime.Core.Grade);
-		if (num >= _1.ConstCfg.GradeGapWithoutFightThreshold && _0024Pkc(_1, num * _1.ConstCfg.GradeGapWithoutFightPercentPerGrade))
+		int num = Math.Abs(p2.Runtime.Core.Grade - p3.Runtime.Core.Grade);
+		if (num >= p1.ConstCfg.GradeGapWithoutFightThreshold && _0024Dlc(p1, num * p1.ConstCfg.GradeGapWithoutFightPercentPerGrade))
 		{
-			if (_1.Runtime.Core.Grade <= _1.Runtime.Core.Grade)
+			if (p2.Runtime.Core.Grade <= p3.Runtime.Core.Grade)
 			{
 				return TaiWuXiShuaiBattleWithoutFightType.EnemyWin;
 			}
@@ -615,46 +615,46 @@ public sealed class TaiWuXiShuaiHelper
 		return TaiWuXiShuaiBattleWithoutFightType.None;
 	}
 
-	private bool _0024zJc(TaiWuXiShuaiBattleMatchContext _1)
+	private bool _0024nKc(TaiWuXiShuaiBattleMatchContext p1)
 	{
-		int num = _0024Hkc(_1.Self, TaiWuXiShuaiBattlePropertyType.Vigor);
-		int num2 = _0024Hkc(_1.Enemy, TaiWuXiShuaiBattlePropertyType.Vigor);
+		int num = _0024VKc(p1.Self, TaiWuXiShuaiBattlePropertyType.Vigor);
+		int num2 = _0024VKc(p1.Enemy, TaiWuXiShuaiBattlePropertyType.Vigor);
 		if (num == num2)
 		{
-			return _0024Pkc(_1, _1.ConstCfg.EqualVigorFirstPercent);
+			return _0024Dlc(p1, p1.ConstCfg.EqualVigorFirstPercent);
 		}
-		int num3 = ((num > num2) ? _1.ConstCfg.HighVigorFirstPercent : (100 - _1.ConstCfg.HighVigorFirstPercent));
-		return _0024Pkc(_1, num3);
+		int p2 = ((num > num2) ? p1.ConstCfg.HighVigorFirstPercent : (100 - p1.ConstCfg.HighVigorFirstPercent));
+		return _0024Dlc(p1, p2);
 	}
 
-	private void _0024ZJc(TaiWuXiShuaiBattleMatchContext _1)
+	private void _0024NKc(TaiWuXiShuaiBattleMatchContext p1)
 	{
-		int num = _0024Hkc(_1.Self, TaiWuXiShuaiBattlePropertyType.Vigor);
-		int num2 = _0024Hkc(_1.Enemy, TaiWuXiShuaiBattlePropertyType.Vigor);
+		int num = _0024VKc(p1.Self, TaiWuXiShuaiBattlePropertyType.Vigor);
+		int num2 = _0024VKc(p1.Enemy, TaiWuXiShuaiBattlePropertyType.Vigor);
 		if (num != num2)
 		{
-			TaiWuXiShuaiBattleFighter taiWuXiShuaiBattleFighter = ((num > num2) ? _1.Self : _1.Enemy);
-			TaiWuXiShuaiBattleFighter taiWuXiShuaiBattleFighter2 = ((num > num2) ? _1.Enemy : _1.Self);
-			_0024Akc(_1, taiWuXiShuaiBattleFighter, taiWuXiShuaiBattleFighter2, TaiWuXiShuaiBattleDamageType.Vigor);
+			TaiWuXiShuaiBattleFighter p2 = ((num > num2) ? p1.Self : p1.Enemy);
+			TaiWuXiShuaiBattleFighter p3 = ((num > num2) ? p1.Enemy : p1.Self);
+			_0024OKc(p1, p2, p3, TaiWuXiShuaiBattleDamageType.Vigor);
 		}
 	}
 
-	private void _0024akc(TaiWuXiShuaiBattleMatchContext _1, TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleFighter _1)
+	private void _0024oKc(TaiWuXiShuaiBattleMatchContext p1, TaiWuXiShuaiBattleFighter p2, TaiWuXiShuaiBattleFighter p3)
 	{
 		int num = 0;
-		while (!_0024jkc(_1) && !_0024Okc(_1))
+		while (!_0024xKc(p1) && !_0024Clc(p1))
 		{
-			TaiWuXiShuaiBattleDamageType taiWuXiShuaiBattleDamageType = ((num % 2 != 0) ? TaiWuXiShuaiBattleDamageType.Strength : TaiWuXiShuaiBattleDamageType.Bite);
-			_0024Akc(_1, _1, _1, taiWuXiShuaiBattleDamageType, num);
-			if (_0024jkc(_1) || _0024Okc(_1))
+			TaiWuXiShuaiBattleDamageType p4 = ((num % 2 != 0) ? TaiWuXiShuaiBattleDamageType.Strength : TaiWuXiShuaiBattleDamageType.Bite);
+			_0024OKc(p1, p2, p3, p4, num);
+			if (_0024xKc(p1) || _0024Clc(p1))
 			{
 				break;
 			}
-			TaiWuXiShuaiBattleFighter taiWuXiShuaiBattleFighter = _1;
-			_1 = _1;
-			_1 = taiWuXiShuaiBattleFighter;
-			int num2 = _0024Hkc(_1, TaiWuXiShuaiBattlePropertyType.Counter) - num * _1.ConstCfg.CounterPercentDecayPerTimes;
-			if (!_0024Pkc(_1, num2))
+			TaiWuXiShuaiBattleFighter taiWuXiShuaiBattleFighter = p3;
+			p3 = p2;
+			p2 = taiWuXiShuaiBattleFighter;
+			int p5 = _0024VKc(p2, TaiWuXiShuaiBattlePropertyType.Counter) - num * p1.ConstCfg.CounterPercentDecayPerTimes;
+			if (!_0024Dlc(p1, p5))
 			{
 				break;
 			}
@@ -662,168 +662,168 @@ public sealed class TaiWuXiShuaiHelper
 		}
 	}
 
-	private void _0024Akc(TaiWuXiShuaiBattleMatchContext _1, TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleDamageType _1, int _1 = 0)
+	private void _0024OKc(TaiWuXiShuaiBattleMatchContext p1, TaiWuXiShuaiBattleFighter p2, TaiWuXiShuaiBattleFighter p3, TaiWuXiShuaiBattleDamageType p4, int p5 = 0)
 	{
-		int num = _0024hkc(_1, _1);
-		TaiWuXiShuaiBattleAttackStatus taiWuXiShuaiBattleAttackStatus = _0024bkc(_1, _1, _1, _1);
-		num = _0024ckc(_1, _1, taiWuXiShuaiBattleAttackStatus, num);
-		if (_1 > 0)
+		int p6 = _0024vKc(p2, p4);
+		TaiWuXiShuaiBattleAttackStatus taiWuXiShuaiBattleAttackStatus = _0024pKc(p1, p2, p3, p4);
+		p6 = _0024qKc(p2, p3, taiWuXiShuaiBattleAttackStatus, p6);
+		if (p5 > 0)
 		{
 			taiWuXiShuaiBattleAttackStatus |= TaiWuXiShuaiBattleAttackStatus.Counter;
 		}
 		TaiWuXiShuaiBattleSkillEventContext taiWuXiShuaiBattleSkillEventContext = new TaiWuXiShuaiBattleSkillEventContext
 		{
-			Attacker = _1,
-			Defender = _1,
-			DamageType = _1,
+			Attacker = p2,
+			Defender = p3,
+			DamageType = p4,
 			AttackStatus = taiWuXiShuaiBattleAttackStatus,
-			CheckResult = (_0024pkc(taiWuXiShuaiBattleAttackStatus, TaiWuXiShuaiBattleAttackStatus.Critical) || _1 > 0)
+			CheckResult = (_0024dlc(taiWuXiShuaiBattleAttackStatus, TaiWuXiShuaiBattleAttackStatus.Critical) || p5 > 0)
 		};
-		_0024Skc(_1, TaiWuXiShuaiBattleSkillEvent.ExtraVigor, taiWuXiShuaiBattleSkillEventContext);
-		TaiWuXiShuaiBattleDamage taiWuXiShuaiBattleDamage = _0024Ckc(_1, num);
+		_0024Glc(p1, TaiWuXiShuaiBattleSkillEvent.ExtraVigor, taiWuXiShuaiBattleSkillEventContext);
+		TaiWuXiShuaiBattleDamage p7 = _0024QKc(p4, p6);
 		if (taiWuXiShuaiBattleSkillEventContext.CheckResult)
 		{
-			taiWuXiShuaiBattleDamage.Sp += _0024Hkc(_1, TaiWuXiShuaiBattlePropertyType.Vigor);
+			p7.Sp += _0024VKc(p2, TaiWuXiShuaiBattlePropertyType.Vigor);
 		}
-		if (_0024pkc(taiWuXiShuaiBattleAttackStatus, TaiWuXiShuaiBattleAttackStatus.Critical) && !_0024pkc(taiWuXiShuaiBattleAttackStatus, TaiWuXiShuaiBattleAttackStatus.Parry))
+		if (_0024dlc(taiWuXiShuaiBattleAttackStatus, TaiWuXiShuaiBattleAttackStatus.Critical) && !_0024dlc(taiWuXiShuaiBattleAttackStatus, TaiWuXiShuaiBattleAttackStatus.Parry))
 		{
-			taiWuXiShuaiBattleDamage.Durability++;
-			taiWuXiShuaiBattleDamage.Injury = _0024Fkc(_1, _1);
+			p7.Durability++;
+			p7.Injury = _0024TKc(p1, p2);
 		}
-		_0024dkc(_1, _1, _1, _1, taiWuXiShuaiBattleDamage, taiWuXiShuaiBattleAttackStatus);
+		_0024rKc(p1, p2, p3, p4, p7, taiWuXiShuaiBattleAttackStatus);
 	}
 
-	private TaiWuXiShuaiBattleAttackStatus _0024bkc(TaiWuXiShuaiBattleMatchContext _1, TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleDamageType _1)
+	private TaiWuXiShuaiBattleAttackStatus _0024pKc(TaiWuXiShuaiBattleMatchContext p1, TaiWuXiShuaiBattleFighter p2, TaiWuXiShuaiBattleFighter p3, TaiWuXiShuaiBattleDamageType p4)
 	{
-		if (_1 != TaiWuXiShuaiBattleDamageType.Strength && _1 != TaiWuXiShuaiBattleDamageType.Bite)
+		if (p4 != TaiWuXiShuaiBattleDamageType.Strength && p4 != TaiWuXiShuaiBattleDamageType.Bite)
 		{
 			return TaiWuXiShuaiBattleAttackStatus.None;
 		}
 		TaiWuXiShuaiBattleAttackStatus taiWuXiShuaiBattleAttackStatus = TaiWuXiShuaiBattleAttackStatus.None;
-		if (_0024Bkc(_1, _1, _1, TaiWuXiShuaiBattleSkillEvent.CheckCritical))
+		if (_0024PKc(p1, p2, p3, TaiWuXiShuaiBattleSkillEvent.CheckCritical))
 		{
 			taiWuXiShuaiBattleAttackStatus |= TaiWuXiShuaiBattleAttackStatus.Critical;
 		}
-		if (_0024Bkc(_1, _1, _1, TaiWuXiShuaiBattleSkillEvent.CheckParry))
+		if (_0024PKc(p1, p2, p3, TaiWuXiShuaiBattleSkillEvent.CheckParry))
 		{
 			taiWuXiShuaiBattleAttackStatus |= TaiWuXiShuaiBattleAttackStatus.Parry;
 		}
 		return taiWuXiShuaiBattleAttackStatus;
 	}
 
-	private bool _0024Bkc(TaiWuXiShuaiBattleMatchContext _1, TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleSkillEvent _1)
+	private bool _0024PKc(TaiWuXiShuaiBattleMatchContext p1, TaiWuXiShuaiBattleFighter p2, TaiWuXiShuaiBattleFighter p3, TaiWuXiShuaiBattleSkillEvent p4)
 	{
-		int num = ((_1 == TaiWuXiShuaiBattleSkillEvent.CheckCritical) ? _0024Hkc(_1, TaiWuXiShuaiBattlePropertyType.Deadliness) : _0024Hkc(_1, TaiWuXiShuaiBattlePropertyType.Defense));
+		int p5 = ((p4 == TaiWuXiShuaiBattleSkillEvent.CheckCritical) ? _0024VKc(p2, TaiWuXiShuaiBattlePropertyType.Deadliness) : _0024VKc(p3, TaiWuXiShuaiBattlePropertyType.Defense));
 		TaiWuXiShuaiBattleSkillEventContext taiWuXiShuaiBattleSkillEventContext = new TaiWuXiShuaiBattleSkillEventContext
 		{
-			Attacker = _1,
-			Defender = _1,
-			CheckResult = _0024Pkc(_1, num)
+			Attacker = p2,
+			Defender = p3,
+			CheckResult = _0024Dlc(p1, p5)
 		};
-		_0024Skc(_1, _1, taiWuXiShuaiBattleSkillEventContext);
+		_0024Glc(p1, p4, taiWuXiShuaiBattleSkillEventContext);
 		return taiWuXiShuaiBattleSkillEventContext.CheckResult;
 	}
 
-	private int _0024ckc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleAttackStatus _1, int _1)
+	private int _0024qKc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattleFighter p2, TaiWuXiShuaiBattleAttackStatus p3, int p4)
 	{
-		if (_0024pkc(_1, TaiWuXiShuaiBattleAttackStatus.Critical))
+		if (_0024dlc(p3, TaiWuXiShuaiBattleAttackStatus.Critical))
 		{
-			_1 += _0024Hkc(_1, TaiWuXiShuaiBattlePropertyType.Damage);
+			p4 += _0024VKc(p1, TaiWuXiShuaiBattlePropertyType.Damage);
 		}
-		if (_0024pkc(_1, TaiWuXiShuaiBattleAttackStatus.Parry))
+		if (_0024dlc(p3, TaiWuXiShuaiBattleAttackStatus.Parry))
 		{
-			_1 -= _0024Hkc(_1, TaiWuXiShuaiBattlePropertyType.DamageReduce);
+			p4 -= _0024VKc(p2, TaiWuXiShuaiBattlePropertyType.DamageReduce);
 		}
-		return Math.Max(0, _1);
+		return Math.Max(0, p4);
 	}
 
-	private TaiWuXiShuaiBattleDamage _0024Ckc(TaiWuXiShuaiBattleDamageType _1, int _1 = 0)
+	private TaiWuXiShuaiBattleDamage _0024QKc(TaiWuXiShuaiBattleDamageType p1, int p2 = 0)
 	{
 		TaiWuXiShuaiBattleDamage result = default;
-		switch (_1)
+		switch (p1)
 		{
 		case TaiWuXiShuaiBattleDamageType.Vigor:
-			result.Sp = _1;
+			result.Sp = p2;
 			break;
 		case TaiWuXiShuaiBattleDamageType.Strength:
 		case TaiWuXiShuaiBattleDamageType.Bite:
-			result.Hp = _1;
+			result.Hp = p2;
 			break;
 		}
 		return result;
 	}
 
-	private void _0024dkc(TaiWuXiShuaiBattleMatchContext _1, TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleDamageType _1, TaiWuXiShuaiBattleDamage _1, TaiWuXiShuaiBattleAttackStatus _1 = TaiWuXiShuaiBattleAttackStatus.None)
+	private void _0024rKc(TaiWuXiShuaiBattleMatchContext p1, TaiWuXiShuaiBattleFighter p2, TaiWuXiShuaiBattleFighter p3, TaiWuXiShuaiBattleDamageType p4, TaiWuXiShuaiBattleDamage p5, TaiWuXiShuaiBattleAttackStatus p6 = TaiWuXiShuaiBattleAttackStatus.None)
 	{
-		if (_0024Okc(_1))
+		if (_0024Clc(p1))
 		{
 			return;
 		}
-		if (_1.ConstCfg.MaxStepCount > 0 && _1.StepCount >= _1.ConstCfg.MaxStepCount)
+		if (p1.ConstCfg.MaxStepCount > 0 && p1.StepCount >= p1.ConstCfg.MaxStepCount)
 		{
-			_1.ForceEndReason = TaiWuXiShuaiBattleEndReason.MaxStepCount;
+			p1.ForceEndReason = TaiWuXiShuaiBattleEndReason.MaxStepCount;
 			return;
 		}
-		_1.StepCount++;
-		_1 = _0024gkc(_1, _1.ConstCfg.DamageMultiplier);
+		p1.StepCount++;
+		p5 = _0024uKc(p5, p1.ConstCfg.DamageMultiplier);
 		TaiWuXiShuaiBattleSkillEventContext taiWuXiShuaiBattleSkillEventContext = new TaiWuXiShuaiBattleSkillEventContext
 		{
-			Attacker = _1,
-			Defender = _1,
-			DamageType = _1,
-			AttackStatus = _1,
-			Damage = _1
+			Attacker = p2,
+			Defender = p3,
+			DamageType = p4,
+			AttackStatus = p6,
+			Damage = p5
 		};
-		_0024Skc(_1, TaiWuXiShuaiBattleSkillEvent.CheckDamage, taiWuXiShuaiBattleSkillEventContext);
-		_1 = (taiWuXiShuaiBattleSkillEventContext.Damage.HasValue ? taiWuXiShuaiBattleSkillEventContext.Damage.Value : _1);
-		_0024Dkc(_1, _1);
-		_0024Mkc(_1, TaiWuXiShuaiBattleLogType.Damage, _1.Round, _1, _1, (TaiWuXiShuaiBattleLogInfo taiWuXiShuaiBattleLogInfo) =>
+		_0024Glc(p1, TaiWuXiShuaiBattleSkillEvent.CheckDamage, taiWuXiShuaiBattleSkillEventContext);
+		p5 = (taiWuXiShuaiBattleSkillEventContext.Damage.HasValue ? taiWuXiShuaiBattleSkillEventContext.Damage.Value : p5);
+		_0024RKc(p3, p5);
+		_0024Alc(p1, TaiWuXiShuaiBattleLogType.Damage, p1.Round, p2, p3, (TaiWuXiShuaiBattleLogInfo taiWuXiShuaiBattleLogInfo) =>
 		{
-			taiWuXiShuaiBattleLogInfo.DamageType = _1;
-			taiWuXiShuaiBattleLogInfo.AttackStatus = _1;
-			taiWuXiShuaiBattleLogInfo.Damage = _1;
+			taiWuXiShuaiBattleLogInfo.DamageType = p4;
+			taiWuXiShuaiBattleLogInfo.AttackStatus = p6;
+			taiWuXiShuaiBattleLogInfo.Damage = p5;
 		});
-		if (!_0024jkc(_1) && !_0024Okc(_1))
+		if (!_0024xKc(p1) && !_0024Clc(p1))
 		{
-			_0024Skc(_1, TaiWuXiShuaiBattleSkillEvent.DoDamage, taiWuXiShuaiBattleSkillEventContext);
+			_0024Glc(p1, TaiWuXiShuaiBattleSkillEvent.DoDamage, taiWuXiShuaiBattleSkillEventContext);
 		}
 	}
 
-	private void _0024Dkc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleDamage _1)
+	private void _0024RKc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattleDamage p2)
 	{
-		_1.Runtime.Injury = _0024Gkc(_1.Runtime.Injury, _1.Injury);
-		_0024ekc(_1, -_1.Hp);
-		_0024Ekc(_1, -_1.Sp);
-		_0024fkc(_1, -_1.Durability);
+		p1.Runtime.Injury = _0024UKc(p1.Runtime.Injury, p2.Injury);
+		_0024sKc(p1, -p2.Hp);
+		_0024SKc(p1, -p2.Sp);
+		_0024tKc(p1, -p2.Durability);
 	}
 
-	private void _0024ekc(TaiWuXiShuaiBattleFighter _1, int _1)
+	private void _0024sKc(TaiWuXiShuaiBattleFighter p1, int p2)
 	{
-		_1.Runtime.Hp = _0024skc(_1.Runtime.Hp + _1, 0, _0024Hkc(_1, TaiWuXiShuaiBattlePropertyType.Hp));
+		p1.Runtime.Hp = _0024glc(p1.Runtime.Hp + p2, 0, _0024VKc(p1, TaiWuXiShuaiBattlePropertyType.Hp));
 	}
 
-	private void _0024Ekc(TaiWuXiShuaiBattleFighter _1, int _1)
+	private void _0024SKc(TaiWuXiShuaiBattleFighter p1, int p2)
 	{
-		_1.Runtime.Sp = _0024skc(_1.Runtime.Sp + _1, 0, _0024Hkc(_1, TaiWuXiShuaiBattlePropertyType.Sp));
+		p1.Runtime.Sp = _0024glc(p1.Runtime.Sp + p2, 0, _0024VKc(p1, TaiWuXiShuaiBattlePropertyType.Sp));
 	}
 
-	private void _0024fkc(TaiWuXiShuaiBattleFighter _1, int _1)
+	private void _0024tKc(TaiWuXiShuaiBattleFighter p1, int p2)
 	{
-		_1.Runtime.Durability = _0024skc(_1.Runtime.Durability + _1, 0, _1.Runtime.MaxDurability);
+		p1.Runtime.Durability = _0024glc(p1.Runtime.Durability + p2, 0, p1.Runtime.MaxDurability);
 	}
 
-	private TaiWuXiShuaiBattleInjury _0024Fkc(TaiWuXiShuaiBattleMatchContext _1, TaiWuXiShuaiBattleFighter _1)
+	private TaiWuXiShuaiBattleInjury _0024TKc(TaiWuXiShuaiBattleMatchContext p1, TaiWuXiShuaiBattleFighter p2)
 	{
 		TaiWuXiShuaiBattleInjury result = default;
-		int num = _0024Hkc(_1, TaiWuXiShuaiBattlePropertyType.Deadliness) + _0024Hkc(_1, TaiWuXiShuaiBattlePropertyType.Cripple);
-		if (!_0024Pkc(_1, num))
+		int p3 = _0024VKc(p2, TaiWuXiShuaiBattlePropertyType.Deadliness) + _0024VKc(p2, TaiWuXiShuaiBattlePropertyType.Cripple);
+		if (!_0024Dlc(p1, p3))
 		{
 			return result;
 		}
-		if (_0024Pkc(_1, _1.ConstCfg.InjuryPropertyPercent))
+		if (_0024Dlc(p1, p1.ConstCfg.InjuryPropertyPercent))
 		{
-			int injuryPropertyValue = _1.ConstCfg.InjuryPropertyValue;
-			switch (_1.Random.Next(0, 3))
+			int injuryPropertyValue = p1.ConstCfg.InjuryPropertyValue;
+			switch (p1.Random.Next(0, 3))
 			{
 			case 0:
 				result.Vigor += injuryPropertyValue;
@@ -836,61 +836,61 @@ public sealed class TaiWuXiShuaiHelper
 				break;
 			}
 		}
-		else if (_1.Random.Next(0, 2) == 0)
+		else if (p1.Random.Next(0, 2) == 0)
 		{
-			result.Hp += _1.ConstCfg.InjuryHpSpValue;
+			result.Hp += p1.ConstCfg.InjuryHpSpValue;
 		}
 		else
 		{
-			result.Sp += _1.ConstCfg.InjuryHpSpValue;
+			result.Sp += p1.ConstCfg.InjuryHpSpValue;
 		}
 		return result;
 	}
 
-	private TaiWuXiShuaiBattleDamage _0024gkc(TaiWuXiShuaiBattleDamage _1, int _1)
+	private TaiWuXiShuaiBattleDamage _0024uKc(TaiWuXiShuaiBattleDamage p1, int p2)
 	{
-		_1.Hp *= _1;
-		_1.Sp *= _1;
-		_1.Durability *= _1;
-		_1.Injury.Hp *= _1;
-		_1.Injury.Sp *= _1;
-		_1.Injury.Vigor *= _1;
-		_1.Injury.Strength *= _1;
-		_1.Injury.Bite *= _1;
-		return _1;
+		p1.Hp *= p2;
+		p1.Sp *= p2;
+		p1.Durability *= p2;
+		p1.Injury.Hp *= p2;
+		p1.Injury.Sp *= p2;
+		p1.Injury.Vigor *= p2;
+		p1.Injury.Strength *= p2;
+		p1.Injury.Bite *= p2;
+		return p1;
 	}
 
-	private TaiWuXiShuaiBattleInjury _0024Gkc(TaiWuXiShuaiBattleInjury _1, TaiWuXiShuaiBattleInjury _1)
+	private TaiWuXiShuaiBattleInjury _0024UKc(TaiWuXiShuaiBattleInjury p1, TaiWuXiShuaiBattleInjury p2)
 	{
-		_1.Hp += _1.Hp;
-		_1.Sp += _1.Sp;
-		_1.Vigor += _1.Vigor;
-		_1.Strength += _1.Strength;
-		_1.Bite += _1.Bite;
-		return _1;
+		p1.Hp += p2.Hp;
+		p1.Sp += p2.Sp;
+		p1.Vigor += p2.Vigor;
+		p1.Strength += p2.Strength;
+		p1.Bite += p2.Bite;
+		return p1;
 	}
 
-	private int _0024hkc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleDamageType _1)
+	private int _0024vKc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattleDamageType p2)
 	{
-		return _1 switch
+		return p2 switch
 		{
-			TaiWuXiShuaiBattleDamageType.Vigor => _0024Hkc(_1, TaiWuXiShuaiBattlePropertyType.Vigor), 
-			TaiWuXiShuaiBattleDamageType.Strength => _0024Hkc(_1, TaiWuXiShuaiBattlePropertyType.Strength), 
-			TaiWuXiShuaiBattleDamageType.Bite => _0024Hkc(_1, TaiWuXiShuaiBattlePropertyType.Bite), 
+			TaiWuXiShuaiBattleDamageType.Vigor => _0024VKc(p1, TaiWuXiShuaiBattlePropertyType.Vigor), 
+			TaiWuXiShuaiBattleDamageType.Strength => _0024VKc(p1, TaiWuXiShuaiBattlePropertyType.Strength), 
+			TaiWuXiShuaiBattleDamageType.Bite => _0024VKc(p1, TaiWuXiShuaiBattlePropertyType.Bite), 
 			_ => 0, 
 		};
 	}
 
-	private int _0024Hkc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattlePropertyType _1)
+	private int _0024VKc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattlePropertyType p2)
 	{
-		long num = _0024ikc(_1.Runtime.Core, _1) - _0024Ikc(_1.Runtime.Injury, _1);
+		long num = _0024wKc(p1.Runtime.Core, p2) - _0024WKc(p1.Runtime.Injury, p2);
 		int num2 = 0;
 		int num3 = 0;
-		if (_1.Runtime.PropertyModifies != null)
+		if (p1.Runtime.PropertyModifies != null)
 		{
-			foreach (TaiWuXiShuaiBattlePropertyModify propertyModify in _1.Runtime.PropertyModifies)
+			foreach (TaiWuXiShuaiBattlePropertyModify propertyModify in p1.Runtime.PropertyModifies)
 			{
-				if (propertyModify.PropertyType == _1)
+				if (propertyModify.PropertyType == p2)
 				{
 					if (propertyModify.ModifyType == TaiWuXiShuaiBattlePropertyModifyType.Add)
 					{
@@ -920,249 +920,249 @@ public sealed class TaiWuXiShuaiHelper
 		return int.MaxValue;
 	}
 
-	private int _0024ikc(TaiWuXiShuaiBattleCore _1, TaiWuXiShuaiBattlePropertyType _1)
+	private int _0024wKc(TaiWuXiShuaiBattleCore p1, TaiWuXiShuaiBattlePropertyType p2)
 	{
-		return _1 switch
+		return p2 switch
 		{
-			TaiWuXiShuaiBattlePropertyType.Hp => _1.Hp, 
-			TaiWuXiShuaiBattlePropertyType.Sp => _1.Sp, 
-			TaiWuXiShuaiBattlePropertyType.Vigor => _1.Vigor, 
-			TaiWuXiShuaiBattlePropertyType.Strength => _1.Strength, 
-			TaiWuXiShuaiBattlePropertyType.Bite => _1.Bite, 
-			TaiWuXiShuaiBattlePropertyType.Deadliness => _1.Deadliness, 
-			TaiWuXiShuaiBattlePropertyType.Damage => _1.Damage, 
-			TaiWuXiShuaiBattlePropertyType.Cripple => _1.Cripple, 
-			TaiWuXiShuaiBattlePropertyType.Defense => _1.Defense, 
-			TaiWuXiShuaiBattlePropertyType.DamageReduce => _1.DamageReduce, 
-			TaiWuXiShuaiBattlePropertyType.Counter => _1.Counter, 
+			TaiWuXiShuaiBattlePropertyType.Hp => p1.Hp, 
+			TaiWuXiShuaiBattlePropertyType.Sp => p1.Sp, 
+			TaiWuXiShuaiBattlePropertyType.Vigor => p1.Vigor, 
+			TaiWuXiShuaiBattlePropertyType.Strength => p1.Strength, 
+			TaiWuXiShuaiBattlePropertyType.Bite => p1.Bite, 
+			TaiWuXiShuaiBattlePropertyType.Deadliness => p1.Deadliness, 
+			TaiWuXiShuaiBattlePropertyType.Damage => p1.Damage, 
+			TaiWuXiShuaiBattlePropertyType.Cripple => p1.Cripple, 
+			TaiWuXiShuaiBattlePropertyType.Defense => p1.Defense, 
+			TaiWuXiShuaiBattlePropertyType.DamageReduce => p1.DamageReduce, 
+			TaiWuXiShuaiBattlePropertyType.Counter => p1.Counter, 
 			_ => 0, 
 		};
 	}
 
-	private int _0024Ikc(TaiWuXiShuaiBattleInjury _1, TaiWuXiShuaiBattlePropertyType _1)
+	private int _0024WKc(TaiWuXiShuaiBattleInjury p1, TaiWuXiShuaiBattlePropertyType p2)
 	{
-		return _1 switch
+		return p2 switch
 		{
-			TaiWuXiShuaiBattlePropertyType.Hp => _1.Hp, 
-			TaiWuXiShuaiBattlePropertyType.Sp => _1.Sp, 
-			TaiWuXiShuaiBattlePropertyType.Vigor => _1.Vigor, 
-			TaiWuXiShuaiBattlePropertyType.Strength => _1.Strength, 
-			TaiWuXiShuaiBattlePropertyType.Bite => _1.Bite, 
+			TaiWuXiShuaiBattlePropertyType.Hp => p1.Hp, 
+			TaiWuXiShuaiBattlePropertyType.Sp => p1.Sp, 
+			TaiWuXiShuaiBattlePropertyType.Vigor => p1.Vigor, 
+			TaiWuXiShuaiBattlePropertyType.Strength => p1.Strength, 
+			TaiWuXiShuaiBattlePropertyType.Bite => p1.Bite, 
 			_ => 0, 
 		};
 	}
 
-	private bool _0024jkc(TaiWuXiShuaiBattleMatchContext _1)
+	private bool _0024xKc(TaiWuXiShuaiBattleMatchContext p1)
 	{
-		if (!_0024Jkc(_1.Self))
+		if (!_0024XKc(p1.Self))
 		{
-			return _0024Jkc(_1.Enemy);
+			return _0024XKc(p1.Enemy);
 		}
 		return true;
 	}
 
-	private bool _0024Jkc(TaiWuXiShuaiBattleFighter _1)
+	private bool _0024XKc(TaiWuXiShuaiBattleFighter p1)
 	{
-		if (_1.Runtime.Hp > 0 && _1.Runtime.Sp > 0)
+		if (p1.Runtime.Hp > 0 && p1.Runtime.Sp > 0)
 		{
-			return _1.Runtime.Durability <= 0;
+			return p1.Runtime.Durability <= 0;
 		}
 		return true;
 	}
 
-	private bool _0024kkc(TaiWuXiShuaiBattleFighter _1)
+	private bool _0024yKc(TaiWuXiShuaiBattleFighter p1)
 	{
-		if (!_0024Kkc(_1) && !_0024lkc(_1))
+		if (!_0024YKc(p1) && !_0024zKc(p1))
 		{
-			return _0024Lkc(_1);
+			return _0024ZKc(p1);
 		}
 		return true;
 	}
 
-	private bool _0024Kkc(TaiWuXiShuaiBattleFighter _1)
+	private bool _0024YKc(TaiWuXiShuaiBattleFighter p1)
 	{
-		return _0024qkc(_1.Runtime.Hp, _0024Hkc(_1, TaiWuXiShuaiBattlePropertyType.Hp)) <= 50;
+		return _0024elc(p1.Runtime.Hp, _0024VKc(p1, TaiWuXiShuaiBattlePropertyType.Hp)) <= 50;
 	}
 
-	private bool _0024lkc(TaiWuXiShuaiBattleFighter _1)
+	private bool _0024zKc(TaiWuXiShuaiBattleFighter p1)
 	{
-		return _0024qkc(_1.Runtime.Sp, _0024Hkc(_1, TaiWuXiShuaiBattlePropertyType.Sp)) <= 50;
+		return _0024elc(p1.Runtime.Sp, _0024VKc(p1, TaiWuXiShuaiBattlePropertyType.Sp)) <= 50;
 	}
 
-	private bool _0024Lkc(TaiWuXiShuaiBattleFighter _1)
+	private bool _0024ZKc(TaiWuXiShuaiBattleFighter p1)
 	{
-		return _0024qkc(_1.Runtime.Durability, _1.Runtime.MaxDurability) <= 50;
+		return _0024elc(p1.Runtime.Durability, p1.Runtime.MaxDurability) <= 50;
 	}
 
-	private TaiWuXiShuaiBattleReplayMatchResult _0024mkc(TaiWuXiShuaiBattleMatchContext _1, bool _1, TaiWuXiShuaiBattleEndReason _1, int _1)
+	private TaiWuXiShuaiBattleReplayMatchResult _0024alc(TaiWuXiShuaiBattleMatchContext p1, bool p2, TaiWuXiShuaiBattleEndReason p3, int p4)
 	{
 		return new TaiWuXiShuaiBattleReplayMatchResult
 		{
-			MatchIndex = _1.MatchIndex,
-			SelfRuntimeId = _1.Self.Runtime.RuntimeId,
-			EnemyRuntimeId = _1.Enemy.Runtime.RuntimeId,
-			SelfCricketUid = _1.Self.Runtime.CricketUid,
-			EnemyCricketIndex = _1.EnemyCricketIndex,
-			IsSelfWin = _1,
-			EndReason = _1,
-			SelfFinalState = _0024nkc(_1.Self),
-			EnemyFinalState = _0024nkc(_1.Enemy),
-			LogStartIndex = _1,
-			LogCount = _1.Result.ReplayResult.Logs.Count - _1
+			MatchIndex = p1.MatchIndex,
+			SelfRuntimeId = p1.Self.Runtime.RuntimeId,
+			EnemyRuntimeId = p1.Enemy.Runtime.RuntimeId,
+			SelfCricketUid = p1.Self.Runtime.CricketUid,
+			EnemyCricketIndex = p1.EnemyCricketIndex,
+			IsSelfWin = p2,
+			EndReason = p3,
+			SelfFinalState = _0024blc(p1.Self),
+			EnemyFinalState = _0024blc(p1.Enemy),
+			LogStartIndex = p4,
+			LogCount = p1.Result.ReplayResult.Logs.Count - p4
 		};
 	}
 
-	private void _0024Mkc(TaiWuXiShuaiBattleMatchContext _1, TaiWuXiShuaiBattleLogType _1, int _1, TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleFighter _1, Action<TaiWuXiShuaiBattleLogInfo> _1)
+	private void _0024Alc(TaiWuXiShuaiBattleMatchContext p1, TaiWuXiShuaiBattleLogType p2, int p3, TaiWuXiShuaiBattleFighter p4, TaiWuXiShuaiBattleFighter p5, Action<TaiWuXiShuaiBattleLogInfo> p6)
 	{
 		TaiWuXiShuaiBattleLogInfo taiWuXiShuaiBattleLogInfo = new TaiWuXiShuaiBattleLogInfo
 		{
-			LogType = _1,
-			MatchIndex = _1.MatchIndex,
-			Round = _1,
-			AttackerRuntimeId = (_1?.Runtime.RuntimeId ?? 0),
-			DefenderRuntimeId = (_1?.Runtime.RuntimeId ?? 0)
+			LogType = p2,
+			MatchIndex = p1.MatchIndex,
+			Round = p3,
+			AttackerRuntimeId = (p4?.Runtime.RuntimeId ?? 0),
+			DefenderRuntimeId = (p5?.Runtime.RuntimeId ?? 0)
 		};
-		_1?.Invoke(taiWuXiShuaiBattleLogInfo);
-		_1.Result.ReplayResult.Logs.Add(taiWuXiShuaiBattleLogInfo);
+		p6?.Invoke(taiWuXiShuaiBattleLogInfo);
+		p1.Result.ReplayResult.Logs.Add(taiWuXiShuaiBattleLogInfo);
 	}
 
-	private TaiWuXiShuaiBattleCricketState _0024nkc(TaiWuXiShuaiBattleFighter _1)
+	private TaiWuXiShuaiBattleCricketState _0024blc(TaiWuXiShuaiBattleFighter p1)
 	{
 		return new TaiWuXiShuaiBattleCricketState
 		{
-			RuntimeId = _1.Runtime.RuntimeId,
-			Hp = _1.Runtime.Hp,
-			Sp = _1.Runtime.Sp,
-			Durability = _1.Runtime.Durability,
-			Injury = _1.Runtime.Injury
+			RuntimeId = p1.Runtime.RuntimeId,
+			Hp = p1.Runtime.Hp,
+			Sp = p1.Runtime.Sp,
+			Durability = p1.Runtime.Durability,
+			Injury = p1.Runtime.Injury
 		};
 	}
 
-	private TaiWuXiShuaiBattleEndReason _0024Nkc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleFighter _1)
+	private TaiWuXiShuaiBattleEndReason _0024Blc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattleFighter p2)
 	{
-		if (_1.Runtime.Hp <= 0)
+		if (p2.Runtime.Hp <= 0)
 		{
 			return TaiWuXiShuaiBattleEndReason.EnemyHpZero;
 		}
-		if (_1.Runtime.Sp <= 0)
+		if (p2.Runtime.Sp <= 0)
 		{
 			return TaiWuXiShuaiBattleEndReason.EnemySpZero;
 		}
-		if (_1.Runtime.Durability <= 0)
+		if (p2.Runtime.Durability <= 0)
 		{
 			return TaiWuXiShuaiBattleEndReason.EnemyDurabilityZero;
 		}
-		if (_1.Runtime.Hp <= 0)
+		if (p1.Runtime.Hp <= 0)
 		{
 			return TaiWuXiShuaiBattleEndReason.SelfHpZero;
 		}
-		if (_1.Runtime.Sp <= 0)
+		if (p1.Runtime.Sp <= 0)
 		{
 			return TaiWuXiShuaiBattleEndReason.SelfSpZero;
 		}
-		if (_1.Runtime.Durability <= 0)
+		if (p1.Runtime.Durability <= 0)
 		{
 			return TaiWuXiShuaiBattleEndReason.SelfDurabilityZero;
 		}
 		return TaiWuXiShuaiBattleEndReason.None;
 	}
 
-	private bool _0024okc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleFighter _1)
+	private bool _0024clc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattleFighter p2)
 	{
-		if (_0024Jkc(_1))
+		if (_0024XKc(p2))
 		{
 			return true;
 		}
-		if (_0024Jkc(_1))
+		if (_0024XKc(p1))
 		{
 			return false;
 		}
-		long num = (long)_1.Runtime.Hp + (long)_1.Runtime.Sp + _1.Runtime.Durability;
-		long num2 = (long)_1.Runtime.Hp + (long)_1.Runtime.Sp + _1.Runtime.Durability;
+		long num = (long)p1.Runtime.Hp + (long)p1.Runtime.Sp + p1.Runtime.Durability;
+		long num2 = (long)p2.Runtime.Hp + (long)p2.Runtime.Sp + p2.Runtime.Durability;
 		if (num != num2)
 		{
 			return num > num2;
 		}
-		return _1.Runtime.Core.Grade >= _1.Runtime.Core.Grade;
+		return p1.Runtime.Core.Grade >= p2.Runtime.Core.Grade;
 	}
 
-	private bool _0024Okc(TaiWuXiShuaiBattleMatchContext _1)
+	private bool _0024Clc(TaiWuXiShuaiBattleMatchContext p1)
 	{
-		return _1.ForceEndReason != TaiWuXiShuaiBattleEndReason.None;
+		return p1.ForceEndReason != TaiWuXiShuaiBattleEndReason.None;
 	}
 
-	private bool _0024pkc(TaiWuXiShuaiBattleAttackStatus _1, TaiWuXiShuaiBattleAttackStatus _1)
+	private bool _0024dlc(TaiWuXiShuaiBattleAttackStatus p1, TaiWuXiShuaiBattleAttackStatus p2)
 	{
-		return (_1 & _1) == _1;
+		return (p1 & p2) == p2;
 	}
 
-	private bool _0024Pkc(TaiWuXiShuaiBattleMatchContext _1, int _1)
+	private bool _0024Dlc(TaiWuXiShuaiBattleMatchContext p1, int p2)
 	{
-		_1 = _0024skc(_1, 0, 100);
-		if (_1 > 0)
+		p2 = _0024glc(p2, 0, 100);
+		if (p2 > 0)
 		{
-			return _1.Random.Next(0, 100) < _1;
+			return p1.Random.Next(0, 100) < p2;
 		}
 		return false;
 	}
 
-	private int _0024qkc(int _1, int _1)
+	private int _0024elc(int p1, int p2)
 	{
-		if (_1 <= 0)
+		if (p2 <= 0)
 		{
-			if (_1 <= 0)
+			if (p1 <= 0)
 			{
 				return 0;
 			}
 			return 100;
 		}
-		long num = (long)_1 * 100L / _1;
-		return _0024skc((int)num, 0, 100);
+		long num = (long)p1 * 100L / p2;
+		return _0024glc((int)num, 0, 100);
 	}
 
-	private int _0024Qkc(int _1, int _1)
+	private int _0024Elc(int p1, int p2)
 	{
-		return (int)((long)_1 * (long)_1 / 100);
+		return (int)((long)p1 * (long)p2 / 100);
 	}
 
-	private int _0024rkc(int _1, int _1)
+	private int _0024flc(int p1, int p2)
 	{
-		return (int)(_1 * (100L + (long)_1) / 100);
+		return (int)(p1 * (100L + (long)p2) / 100);
 	}
 
-	private int _0024Rkc(int _1, int _1, int _1)
+	private int _0024Flc(int p1, int p2, int p3)
 	{
-		if (_1 <= 0 || _1 <= 0 || _1 <= 0)
+		if (p3 <= 0 || p1 <= 0 || p2 <= 0)
 		{
 			return 0;
 		}
-		return (int)(((long)_1 * (long)_1 + _1 - 1) / _1);
+		return (int)(((long)p1 * (long)p2 + p3 - 1) / p3);
 	}
 
-	private int _0024skc(int _1, int _1, int _1)
+	private int _0024glc(int p1, int p2, int p3)
 	{
-		if (_1 < _1)
+		if (p1 < p2)
 		{
-			return _1;
+			return p2;
 		}
-		if (_1 > _1)
+		if (p1 > p3)
 		{
-			return _1;
+			return p3;
 		}
-		return _1;
+		return p1;
 	}
 
-	private void _0024Skc(TaiWuXiShuaiBattleMatchContext _1, TaiWuXiShuaiBattleSkillEvent _1, TaiWuXiShuaiBattleSkillEventContext _1)
+	private void _0024Glc(TaiWuXiShuaiBattleMatchContext p1, TaiWuXiShuaiBattleSkillEvent p2, TaiWuXiShuaiBattleSkillEventContext p3)
 	{
-		if (_1 == null)
+		if (p3 == null)
 		{
-			_1 = new TaiWuXiShuaiBattleSkillEventContext();
+			p3 = new TaiWuXiShuaiBattleSkillEventContext();
 		}
-		_1.TopContext = _1;
-		TaiWuXiShuaiBattleFighter taiWuXiShuaiBattleFighter = (_0024tkc(_1.Self) ? _1.Self : null);
-		TaiWuXiShuaiBattleFighter taiWuXiShuaiBattleFighter2 = (_0024tkc(_1.Enemy) ? _1.Enemy : null);
-		TaiWuXiShuaiBattleSkillPriority num = ((taiWuXiShuaiBattleFighter == null) ? TaiWuXiShuaiBattleSkillPriority.Normal : _0024Tkc(taiWuXiShuaiBattleFighter.Runtime.SkillType, _1));
-		TaiWuXiShuaiBattleSkillPriority taiWuXiShuaiBattleSkillPriority = ((taiWuXiShuaiBattleFighter2 == null) ? TaiWuXiShuaiBattleSkillPriority.Normal : _0024Tkc(taiWuXiShuaiBattleFighter2.Runtime.SkillType, _1));
+		p3.TopContext = p1;
+		TaiWuXiShuaiBattleFighter taiWuXiShuaiBattleFighter = (_0024hlc(p1.Self) ? p1.Self : null);
+		TaiWuXiShuaiBattleFighter taiWuXiShuaiBattleFighter2 = (_0024hlc(p1.Enemy) ? p1.Enemy : null);
+		TaiWuXiShuaiBattleSkillPriority num = ((taiWuXiShuaiBattleFighter == null) ? TaiWuXiShuaiBattleSkillPriority.Normal : _0024Hlc(taiWuXiShuaiBattleFighter.Runtime.SkillType, p2));
+		TaiWuXiShuaiBattleSkillPriority taiWuXiShuaiBattleSkillPriority = ((taiWuXiShuaiBattleFighter2 == null) ? TaiWuXiShuaiBattleSkillPriority.Normal : _0024Hlc(taiWuXiShuaiBattleFighter2.Runtime.SkillType, p2));
 		TaiWuXiShuaiBattleFighter taiWuXiShuaiBattleFighter3;
 		TaiWuXiShuaiBattleFighter taiWuXiShuaiBattleFighter4;
 		if (num > taiWuXiShuaiBattleSkillPriority)
@@ -1175,45 +1175,45 @@ public sealed class TaiWuXiShuaiHelper
 			taiWuXiShuaiBattleFighter3 = taiWuXiShuaiBattleFighter;
 			taiWuXiShuaiBattleFighter4 = taiWuXiShuaiBattleFighter2;
 		}
-		_1.FirstSkillOwner = taiWuXiShuaiBattleFighter3;
-		_1.SecondSkillPrechecked = taiWuXiShuaiBattleFighter4 != null && _0024ukc(taiWuXiShuaiBattleFighter4, _1, _1);
-		if (taiWuXiShuaiBattleFighter3 != null && _0024ukc(taiWuXiShuaiBattleFighter3, _1, _1))
+		p3.FirstSkillOwner = taiWuXiShuaiBattleFighter3;
+		p3.SecondSkillPrechecked = taiWuXiShuaiBattleFighter4 != null && _0024ilc(taiWuXiShuaiBattleFighter4, p2, p3);
+		if (taiWuXiShuaiBattleFighter3 != null && _0024ilc(taiWuXiShuaiBattleFighter3, p2, p3))
 		{
-			_0024Ukc(taiWuXiShuaiBattleFighter3, _1, _1);
+			_0024Ilc(taiWuXiShuaiBattleFighter3, p2, p3);
 		}
-		if (_1.SecondSkillPrechecked && taiWuXiShuaiBattleFighter4 != null)
+		if (p3.SecondSkillPrechecked && taiWuXiShuaiBattleFighter4 != null)
 		{
-			_0024Ukc(taiWuXiShuaiBattleFighter4, _1, _1);
+			_0024Ilc(taiWuXiShuaiBattleFighter4, p2, p3);
 		}
 	}
 
-	private bool _0024tkc(TaiWuXiShuaiBattleFighter _1)
+	private bool _0024hlc(TaiWuXiShuaiBattleFighter p1)
 	{
-		if (_1 == null || _1.Runtime.SkillType == TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_None)
+		if (p1 == null || p1.Runtime.SkillType == TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_None)
 		{
 			return false;
 		}
-		return _0024HKc(_1.Runtime.SkillType)?.Enabled ?? false;
+		return _0024Vlc(p1.Runtime.SkillType)?.Enabled ?? false;
 	}
 
-	private TaiWuXiShuaiBattleSkillPriority _0024Tkc(TaiWuXiShuaiBattleSkillType _1, TaiWuXiShuaiBattleSkillEvent _1)
+	private TaiWuXiShuaiBattleSkillPriority _0024Hlc(TaiWuXiShuaiBattleSkillType p1, TaiWuXiShuaiBattleSkillEvent p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_ExtraWager:
 			return TaiWuXiShuaiBattleSkillPriority.ExtraWager;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_HalfFallenCritical:
-			if (_1 == TaiWuXiShuaiBattleSkillEvent.CheckCritical)
+			if (p2 == TaiWuXiShuaiBattleSkillEvent.CheckCritical)
 			{
 				return TaiWuXiShuaiBattleSkillPriority.HalfFallenCriticalCheckCritical;
 			}
 			break;
 		}
-		if (_1 == TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_LoopCriticalParry && (_1 == TaiWuXiShuaiBattleSkillEvent.CheckCritical || _1 == TaiWuXiShuaiBattleSkillEvent.CheckParry))
+		if (p1 == TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_LoopCriticalParry && (p2 == TaiWuXiShuaiBattleSkillEvent.CheckCritical || p2 == TaiWuXiShuaiBattleSkillEvent.CheckParry))
 		{
 			return TaiWuXiShuaiBattleSkillPriority.LoopCriticalParryCheckCriticalOrParry;
 		}
-		return _1 switch
+		return p1 switch
 		{
 			TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_PreventSkill => TaiWuXiShuaiBattleSkillPriority.PreventSkill, 
 			TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_CriticalRecover => TaiWuXiShuaiBattleSkillPriority.CriticalRecover, 
@@ -1224,492 +1224,492 @@ public sealed class TaiWuXiShuaiHelper
 		};
 	}
 
-	private bool _0024ukc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleSkillEvent _1, TaiWuXiShuaiBattleSkillEventContext _1)
+	private bool _0024ilc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattleSkillEvent p2, TaiWuXiShuaiBattleSkillEventContext p3)
 	{
-		TaiWuXiShuaiBattleSkillType skillType = _1.Runtime.SkillType;
+		TaiWuXiShuaiBattleSkillType skillType = p1.Runtime.SkillType;
 		bool flag;
 		switch (skillType)
 		{
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_ExtraWager:
-			if (_1 == TaiWuXiShuaiBattleSkillEvent.CombatEnd)
+			if (p2 == TaiWuXiShuaiBattleSkillEvent.CombatEnd)
 			{
-				return _1.Winner != _1;
+				return p3.Winner != p1;
 			}
 			return false;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_HalfFallenCritical:
-			return _0024vkc(_1, _1, _1);
+			return _0024jlc(p1, p2, p3);
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_AdvanceParry:
-			flag = _0024wkc(_1, _1, _1);
+			flag = _0024klc(p1, p2, p3);
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_NormalAttackAlwaysVigor:
-			flag = _1 == TaiWuXiShuaiBattleSkillEvent.ExtraVigor && _1.DamageType == TaiWuXiShuaiBattleDamageType.Bite && !_1.CheckResult && _1.Attacker == _1;
+			flag = p2 == TaiWuXiShuaiBattleSkillEvent.ExtraVigor && p3.DamageType == TaiWuXiShuaiBattleDamageType.Bite && !p3.CheckResult && p3.Attacker == p1;
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_AvoidCriticalParry:
-			flag = _0024xkc(_1, _1, _1);
+			flag = _0024llc(p1, p2, p3);
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_AddCriticalDamage:
-			flag = _1 == TaiWuXiShuaiBattleSkillEvent.CheckCritical && !_1.CheckResult && _1.Attacker == _1 && _0024Pkc(_1.TopContext, _0024iKc(skillType, 1, 50));
+			flag = p2 == TaiWuXiShuaiBattleSkillEvent.CheckCritical && !p3.CheckResult && p3.Attacker == p1 && _0024Dlc(p3.TopContext, _0024wlc(skillType, 1, 50));
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_RoundStartMakeDamage:
-			flag = _1 == TaiWuXiShuaiBattleSkillEvent.RoundStart;
+			flag = p2 == TaiWuXiShuaiBattleSkillEvent.RoundStart;
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_CounterDoubleDamage:
-			flag = _1 == TaiWuXiShuaiBattleSkillEvent.CheckDamage && _1.DamageType == TaiWuXiShuaiBattleDamageType.Strength && _1.Attacker == _1 && _1.Damage.HasValue && _0024jKc(_1.Damage.Value) && _0024Pkc(_1.TopContext, _0024iKc(skillType, 1, 50));
+			flag = p2 == TaiWuXiShuaiBattleSkillEvent.CheckDamage && p3.DamageType == TaiWuXiShuaiBattleDamageType.Strength && p3.Attacker == p1 && p3.Damage.HasValue && _0024xlc(p3.Damage.Value) && _0024Dlc(p3.TopContext, _0024wlc(skillType, 1, 50));
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_CombatStartMakeDamage:
-			flag = _1 == TaiWuXiShuaiBattleSkillEvent.CombatStart;
+			flag = p2 == TaiWuXiShuaiBattleSkillEvent.CombatStart;
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_AcceptDamageRecover:
-			flag = _0024Xkc(_1, _1, _1);
+			flag = _0024Llc(p1, p2, p3);
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_CounterAddStrength:
-			flag = _1 == TaiWuXiShuaiBattleSkillEvent.DoDamage && _1.DamageType == TaiWuXiShuaiBattleDamageType.Strength;
+			flag = p2 == TaiWuXiShuaiBattleSkillEvent.DoDamage && p3.DamageType == TaiWuXiShuaiBattleDamageType.Strength;
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_MutualDamage:
-			flag = _0024Ykc(_1, _1, _1);
+			flag = _0024Mlc(p1, p2, p3);
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_AttackAddBite:
-			flag = _1 == TaiWuXiShuaiBattleSkillEvent.DoDamage && _1.DamageType == TaiWuXiShuaiBattleDamageType.Bite;
+			flag = p2 == TaiWuXiShuaiBattleSkillEvent.DoDamage && p3.DamageType == TaiWuXiShuaiBattleDamageType.Bite;
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_ParryMakeDamage:
-			flag = _1 == TaiWuXiShuaiBattleSkillEvent.DoDamage && _1.Defender == _1 && _1.AttackStatus.HasValue && _0024pkc(_1.AttackStatus.Value, TaiWuXiShuaiBattleAttackStatus.Parry) && _0024Pkc(_1.TopContext, _0024iKc(skillType, 1, 50));
+			flag = p2 == TaiWuXiShuaiBattleSkillEvent.DoDamage && p3.Defender == p1 && p3.AttackStatus.HasValue && _0024dlc(p3.AttackStatus.Value, TaiWuXiShuaiBattleAttackStatus.Parry) && _0024Dlc(p3.TopContext, _0024wlc(skillType, 1, 50));
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_HalfFallenAddProperty:
-			flag = _1 == TaiWuXiShuaiBattleSkillEvent.DoDamage && !_1.SkillState.HalfFallenAddPropertyInvoked && _0024kkc(_1);
+			flag = p2 == TaiWuXiShuaiBattleSkillEvent.DoDamage && !p1.SkillState.HalfFallenAddPropertyInvoked && _0024yKc(p1);
 			if (flag)
 			{
-				_1.SkillState.HalfFallenAddPropertyInvoked = true;
+				p1.SkillState.HalfFallenAddPropertyInvoked = true;
 			}
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_RoundStartAddProperty:
-			flag = _1 == TaiWuXiShuaiBattleSkillEvent.RoundStart && _0024Pkc(_1.TopContext, _0024iKc(skillType, 1, 66));
+			flag = p2 == TaiWuXiShuaiBattleSkillEvent.RoundStart && _0024Dlc(p3.TopContext, _0024wlc(skillType, 1, 66));
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_CriticalRecover:
-			flag = _0024AKc(_1, _1, _1);
+			flag = _0024Olc(p1, p2, p3);
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_VigorAddVigor:
-			flag = _1 == TaiWuXiShuaiBattleSkillEvent.DoDamage && _1.DamageType == TaiWuXiShuaiBattleDamageType.Vigor;
+			flag = p2 == TaiWuXiShuaiBattleSkillEvent.DoDamage && p3.DamageType == TaiWuXiShuaiBattleDamageType.Vigor;
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_PreventSkill:
-			if (_1.FirstSkillOwner == _1 && _1.SecondSkillPrechecked)
+			if (p3.FirstSkillOwner == p1 && p3.SecondSkillPrechecked)
 			{
-				return _0024Pkc(_1.TopContext, _0024iKc(skillType, 1, 50));
+				return _0024Dlc(p3.TopContext, _0024wlc(skillType, 1, 50));
 			}
 			return false;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_RoundStartReduceProperty:
-			flag = _0024BKc(_1, _1, _1);
+			flag = _0024Plc(p1, p2, p3);
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_LoopCriticalParry:
-			return _0024cKc(_1, _1, _1);
+			return _0024qlc(p1, p2, p3);
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_BeHitAddProperty:
-			flag = _1 == TaiWuXiShuaiBattleSkillEvent.DoDamage && _1.Defender == _1 && _0024JKc(_1.DamageType) && _0024Pkc(_1.TopContext, _0024iKc(skillType, 1, 66));
+			flag = p2 == TaiWuXiShuaiBattleSkillEvent.DoDamage && p3.Defender == p1 && _0024Xlc(p3.DamageType) && _0024Dlc(p3.TopContext, _0024wlc(skillType, 1, 66));
 			break;
 		default:
 			return false;
 		}
 		if (flag)
 		{
-			_0024GKc(_1.TopContext, _1);
+			_0024Ulc(p3.TopContext, p1);
 		}
 		return flag;
 	}
 
-	private void _0024Ukc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleSkillEvent _1, TaiWuXiShuaiBattleSkillEventContext _1)
+	private void _0024Ilc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattleSkillEvent p2, TaiWuXiShuaiBattleSkillEventContext p3)
 	{
-		TaiWuXiShuaiBattleSkillType skillType = _1.Runtime.SkillType;
+		TaiWuXiShuaiBattleSkillType skillType = p1.Runtime.SkillType;
 		switch (skillType)
 		{
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_ExtraWager:
-			_1.SkillState.ExtraWagerInvoked = true;
-			_0024GKc(_1.TopContext, _1);
+			p1.SkillState.ExtraWagerInvoked = true;
+			_0024Ulc(p3.TopContext, p1);
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_HalfFallenCritical:
-			_0024Vkc(_1, _1, _1);
+			_0024Jlc(p1, p2, p3);
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_AdvanceParry:
-			_0024Wkc(_1, _1);
+			_0024Klc(p1, p3);
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_NormalAttackAlwaysVigor:
-			_1.CheckResult = true;
+			p3.CheckResult = true;
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_AvoidCriticalParry:
-			_1.CheckResult = false;
+			p3.CheckResult = false;
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_AddCriticalDamage:
-			_0024gKc(_1.TopContext, _1, _1, TaiWuXiShuaiBattlePropertyModifyLifeCycle.Combat, TaiWuXiShuaiBattlePropertyType.Damage, TaiWuXiShuaiBattlePropertyModifyType.Add, _0024iKc(skillType, 2, 10));
+			_0024ulc(p3.TopContext, p1, p1, TaiWuXiShuaiBattlePropertyModifyLifeCycle.Combat, TaiWuXiShuaiBattlePropertyType.Damage, TaiWuXiShuaiBattlePropertyModifyType.Add, _0024wlc(skillType, 2, 10));
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_RoundStartMakeDamage:
-			_0024DKc(_1, _1);
+			_0024Rlc(p1, p3);
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_CounterDoubleDamage:
-			if (_1.Damage.HasValue)
+			if (p3.Damage.HasValue)
 			{
-				TaiWuXiShuaiBattleDamage value = _1.Damage.Value;
+				TaiWuXiShuaiBattleDamage value = p3.Damage.Value;
 				value.Hp *= 2;
 				value.Sp *= 2;
 				value.Durability *= 2;
-				_1.Damage = value;
+				p3.Damage = value;
 			}
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_CombatStartMakeDamage:
-			_0024dKc(_1, _1);
+			_0024rlc(p1, p3);
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_AcceptDamageRecover:
-			_0024ykc(_1, _1);
+			_0024mlc(p1, p3);
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_CounterAddStrength:
-			_0024gKc(_1.TopContext, _1, _1, TaiWuXiShuaiBattlePropertyModifyLifeCycle.Combat, TaiWuXiShuaiBattlePropertyType.Strength, TaiWuXiShuaiBattlePropertyModifyType.Add, _0024iKc(skillType, 1, 6));
+			_0024ulc(p3.TopContext, p1, p1, TaiWuXiShuaiBattlePropertyModifyLifeCycle.Combat, TaiWuXiShuaiBattlePropertyType.Strength, TaiWuXiShuaiBattlePropertyModifyType.Add, _0024wlc(skillType, 1, 6));
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_MutualDamage:
-			_0024zkc(_1, _1);
+			_0024nlc(p1, p3);
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_AttackAddBite:
-			_0024gKc(_1.TopContext, _1, _1, TaiWuXiShuaiBattlePropertyModifyLifeCycle.Combat, TaiWuXiShuaiBattlePropertyType.Bite, TaiWuXiShuaiBattlePropertyModifyType.Add, _0024iKc(skillType, 1, 6));
+			_0024ulc(p3.TopContext, p1, p1, TaiWuXiShuaiBattlePropertyModifyLifeCycle.Combat, TaiWuXiShuaiBattlePropertyType.Bite, TaiWuXiShuaiBattlePropertyModifyType.Add, _0024wlc(skillType, 1, 6));
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_ParryMakeDamage:
-			_0024eKc(_1, _1);
+			_0024slc(p1, p3);
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_HalfFallenAddProperty:
-			_0024EKc(_1, _1);
+			_0024Slc(p1, p3);
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_RoundStartAddProperty:
-			_0024fKc(_1, _1);
+			_0024tlc(p1, p3);
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_CriticalRecover:
-			_0024bKc(_1, _1);
+			_0024plc(p1, p3);
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_VigorAddVigor:
-			_0024gKc(_1.TopContext, _1, _1, TaiWuXiShuaiBattlePropertyModifyLifeCycle.Combat, TaiWuXiShuaiBattlePropertyType.Vigor, TaiWuXiShuaiBattlePropertyModifyType.Add, _0024iKc(skillType, 1, 6));
+			_0024ulc(p3.TopContext, p1, p1, TaiWuXiShuaiBattlePropertyModifyLifeCycle.Combat, TaiWuXiShuaiBattlePropertyType.Vigor, TaiWuXiShuaiBattlePropertyModifyType.Add, _0024wlc(skillType, 1, 6));
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_PreventSkill:
-			_1.SecondSkillPrechecked = false;
-			_0024GKc(_1.TopContext, _1);
+			p3.SecondSkillPrechecked = false;
+			_0024Ulc(p3.TopContext, p1);
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_RoundStartReduceProperty:
-			_0024FKc(_1, _1);
+			_0024Tlc(p1, p3);
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_LoopCriticalParry:
-			_0024CKc(_1, _1, _1);
+			_0024Qlc(p1, p2, p3);
 			break;
 		case TaiWuXiShuaiBattleSkillType.TaiWuXiShuaiBattleSkillType_BeHitAddProperty:
-			_0024gKc(_1.TopContext, _1, _1, TaiWuXiShuaiBattlePropertyModifyLifeCycle.Combat, _0024kKc(_1.DamageType), TaiWuXiShuaiBattlePropertyModifyType.Add, _0024iKc(skillType, 2, 1));
+			_0024ulc(p3.TopContext, p1, p1, TaiWuXiShuaiBattlePropertyModifyLifeCycle.Combat, _0024ylc(p3.DamageType), TaiWuXiShuaiBattlePropertyModifyType.Add, _0024wlc(skillType, 2, 1));
 			break;
 		}
 	}
 
-	private bool _0024vkc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleSkillEvent _1, TaiWuXiShuaiBattleSkillEventContext _1)
+	private bool _0024jlc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattleSkillEvent p2, TaiWuXiShuaiBattleSkillEventContext p3)
 	{
-		switch (_1)
+		switch (p2)
 		{
 		case TaiWuXiShuaiBattleSkillEvent.CheckCritical:
-			if (_1.Attacker == _1)
+			if (p3.Attacker == p1)
 			{
-				return _1.SkillState.HalfFallenCriticalAttacking;
+				return p1.SkillState.HalfFallenCriticalAttacking;
 			}
 			return false;
 		default:
 			return false;
 		case TaiWuXiShuaiBattleSkillEvent.DoDamage:
 		{
-			bool flag = _0024Kkc(_1);
-			bool flag2 = _0024lkc(_1);
-			bool flag3 = _0024Lkc(_1);
-			bool num = (!_1.SkillState.HalfFallenHpInvoked & flag) || (!_1.SkillState.HalfFallenSpInvoked & flag2) || (!_1.SkillState.HalfFallenDurabilityInvoked & flag3);
-			_1.SkillState.HalfFallenHpInvoked |= flag;
-			_1.SkillState.HalfFallenSpInvoked |= flag2;
-			_1.SkillState.HalfFallenDurabilityInvoked |= flag3;
+			bool flag = _0024YKc(p1);
+			bool flag2 = _0024zKc(p1);
+			bool flag3 = _0024ZKc(p1);
+			bool num = (!p1.SkillState.HalfFallenHpInvoked & flag) || (!p1.SkillState.HalfFallenSpInvoked & flag2) || (!p1.SkillState.HalfFallenDurabilityInvoked & flag3);
+			p1.SkillState.HalfFallenHpInvoked |= flag;
+			p1.SkillState.HalfFallenSpInvoked |= flag2;
+			p1.SkillState.HalfFallenDurabilityInvoked |= flag3;
 			if (num)
 			{
-				_0024GKc(_1.TopContext, _1);
+				_0024Ulc(p3.TopContext, p1);
 			}
 			return num;
 		}
 		}
 	}
 
-	private void _0024Vkc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleSkillEvent _1, TaiWuXiShuaiBattleSkillEventContext _1)
+	private void _0024Jlc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattleSkillEvent p2, TaiWuXiShuaiBattleSkillEventContext p3)
 	{
-		switch (_1)
+		switch (p2)
 		{
 		case TaiWuXiShuaiBattleSkillEvent.CheckCritical:
-			_1.CheckResult = true;
+			p3.CheckResult = true;
 			break;
 		case TaiWuXiShuaiBattleSkillEvent.DoDamage:
-			_1.SkillState.HalfFallenCriticalAttacking = true;
+			p1.SkillState.HalfFallenCriticalAttacking = true;
 			try
 			{
-				_0024Akc(_1.TopContext, _1, _0024IKc(_1.TopContext, _1), TaiWuXiShuaiBattleDamageType.Bite);
+				_0024OKc(p3.TopContext, p1, _0024Wlc(p3.TopContext, p1), TaiWuXiShuaiBattleDamageType.Bite);
 				break;
 			}
 			finally
 			{
-				_1.SkillState.HalfFallenCriticalAttacking = false;
+				p1.SkillState.HalfFallenCriticalAttacking = false;
 			}
 		}
 	}
 
-	private bool _0024wkc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleSkillEvent _1, TaiWuXiShuaiBattleSkillEventContext _1)
+	private bool _0024klc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattleSkillEvent p2, TaiWuXiShuaiBattleSkillEventContext p3)
 	{
-		if (_1 != TaiWuXiShuaiBattleSkillEvent.CheckDamage || _1.Defender != _1 || !_1.Damage.HasValue)
+		if (p2 != TaiWuXiShuaiBattleSkillEvent.CheckDamage || p3.Defender != p1 || !p3.Damage.HasValue)
 		{
 			return false;
 		}
-		TaiWuXiShuaiBattleDamage value = _1.Damage.Value;
-		int num = _0024iKc(_1.Runtime.SkillType, 1, 33);
+		TaiWuXiShuaiBattleDamage value = p3.Damage.Value;
+		int p4 = _0024wlc(p1.Runtime.SkillType, 1, 33);
 		if (value.Hp > 0)
 		{
-			_1.SkillState.AdvanceAffectHp = _0024Pkc(_1.TopContext, num);
+			p1.SkillState.AdvanceAffectHp = _0024Dlc(p3.TopContext, p4);
 		}
 		if (value.Sp > 0)
 		{
-			_1.SkillState.AdvanceAffectSp = _0024Pkc(_1.TopContext, num);
+			p1.SkillState.AdvanceAffectSp = _0024Dlc(p3.TopContext, p4);
 		}
-		if (!_1.SkillState.AdvanceAffectHp)
+		if (!p1.SkillState.AdvanceAffectHp)
 		{
-			return _1.SkillState.AdvanceAffectSp;
+			return p1.SkillState.AdvanceAffectSp;
 		}
 		return true;
 	}
 
-	private void _0024Wkc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleSkillEventContext _1)
+	private void _0024Klc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattleSkillEventContext p2)
 	{
-		if (_1.Damage.HasValue)
+		if (p2.Damage.HasValue)
 		{
-			TaiWuXiShuaiBattleDamage value = _1.Damage.Value;
-			if (_1.SkillState.AdvanceAffectHp)
+			TaiWuXiShuaiBattleDamage value = p2.Damage.Value;
+			if (p1.SkillState.AdvanceAffectHp)
 			{
 				value.Hp = 0;
 			}
-			if (_1.SkillState.AdvanceAffectSp)
+			if (p1.SkillState.AdvanceAffectSp)
 			{
 				value.Sp = 0;
 			}
-			_1.Damage = value;
+			p2.Damage = value;
 		}
 	}
 
-	private bool _0024xkc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleSkillEvent _1, TaiWuXiShuaiBattleSkillEventContext _1)
+	private bool _0024llc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattleSkillEvent p2, TaiWuXiShuaiBattleSkillEventContext p3)
 	{
 		bool num;
-		if (_1 != TaiWuXiShuaiBattleSkillEvent.CheckCritical)
+		if (p2 != TaiWuXiShuaiBattleSkillEvent.CheckCritical)
 		{
-			if (_1 != TaiWuXiShuaiBattleSkillEvent.CheckParry)
+			if (p2 != TaiWuXiShuaiBattleSkillEvent.CheckParry)
 			{
 				goto IL_004a;
 			}
-			num = _1.Attacker == _1;
+			num = p3.Attacker == p1;
 		}
 		else
 		{
-			num = _1.Defender == _1;
+			num = p3.Defender == p1;
 		}
-		if (num && _1.CheckResult)
+		if (num && p3.CheckResult)
 		{
-			return _0024Pkc(_1.TopContext, _0024iKc(_1.Runtime.SkillType, 1, 66));
+			return _0024Dlc(p3.TopContext, _0024wlc(p1.Runtime.SkillType, 1, 66));
 		}
 		goto IL_004a;
 		IL_004a:
 		return false;
 	}
 
-	private bool _0024Xkc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleSkillEvent _1, TaiWuXiShuaiBattleSkillEventContext _1)
+	private bool _0024Llc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattleSkillEvent p2, TaiWuXiShuaiBattleSkillEventContext p3)
 	{
-		if (_1 != TaiWuXiShuaiBattleSkillEvent.CheckDamage || _1.Defender != _1 || !_1.Damage.HasValue)
+		if (p2 != TaiWuXiShuaiBattleSkillEvent.CheckDamage || p3.Defender != p1 || !p3.Damage.HasValue)
 		{
 			return false;
 		}
-		int num = _0024iKc(_1.Runtime.SkillType, 2, 50);
-		TaiWuXiShuaiBattleDamage value = _1.Damage.Value;
-		if (_0024Qkc(value.Hp, num) > 0 || _0024Qkc(value.Sp, num) > 0)
+		int p4 = _0024wlc(p1.Runtime.SkillType, 2, 50);
+		TaiWuXiShuaiBattleDamage value = p3.Damage.Value;
+		if (_0024Elc(value.Hp, p4) > 0 || _0024Elc(value.Sp, p4) > 0)
 		{
-			return _0024Pkc(_1.TopContext, _0024iKc(_1.Runtime.SkillType, 1, 66));
+			return _0024Dlc(p3.TopContext, _0024wlc(p1.Runtime.SkillType, 1, 66));
 		}
 		return false;
 	}
 
-	private void _0024ykc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleSkillEventContext _1)
+	private void _0024mlc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattleSkillEventContext p2)
 	{
-		if (_1.Damage.HasValue)
+		if (p2.Damage.HasValue)
 		{
-			int num = _0024iKc(_1.Runtime.SkillType, 2, 50);
-			TaiWuXiShuaiBattleDamage value = _1.Damage.Value;
-			int num2 = ((value.Sp > 0) ? _0024Qkc(value.Sp, num) : 0);
-			int num3 = ((value.Hp > 0) ? _0024Qkc(value.Hp, num) : 0);
-			value.Hp -= num2;
-			value.Sp -= num3;
-			_1.Damage = value;
+			int p3 = _0024wlc(p1.Runtime.SkillType, 2, 50);
+			TaiWuXiShuaiBattleDamage value = p2.Damage.Value;
+			int num = ((value.Sp > 0) ? _0024Elc(value.Sp, p3) : 0);
+			int num2 = ((value.Hp > 0) ? _0024Elc(value.Hp, p3) : 0);
+			value.Hp -= num;
+			value.Sp -= num2;
+			p2.Damage = value;
 		}
 	}
 
-	private bool _0024Ykc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleSkillEvent _1, TaiWuXiShuaiBattleSkillEventContext _1)
+	private bool _0024Mlc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattleSkillEvent p2, TaiWuXiShuaiBattleSkillEventContext p3)
 	{
-		if (_1 != TaiWuXiShuaiBattleSkillEvent.CheckDamage || _1.Attacker != _1 || !_1.Damage.HasValue)
+		if (p2 != TaiWuXiShuaiBattleSkillEvent.CheckDamage || p3.Attacker != p1 || !p3.Damage.HasValue)
 		{
 			return false;
 		}
-		_1.SkillState.MutualHpInvoked = false;
-		_1.SkillState.MutualSpInvoked = false;
-		TaiWuXiShuaiBattleDamage value = _1.Damage.Value;
-		int num = _0024aKc(_1, TaiWuXiShuaiBattlePropertyType.Hp);
-		int num2 = _0024aKc(_1, TaiWuXiShuaiBattlePropertyType.Sp);
-		if (value.Hp > 0 && _0024Pkc(_1.TopContext, num))
+		p1.SkillState.MutualHpInvoked = false;
+		p1.SkillState.MutualSpInvoked = false;
+		TaiWuXiShuaiBattleDamage value = p3.Damage.Value;
+		int p4 = _0024olc(p1, TaiWuXiShuaiBattlePropertyType.Hp);
+		int p5 = _0024olc(p1, TaiWuXiShuaiBattlePropertyType.Sp);
+		if (value.Hp > 0 && _0024Dlc(p3.TopContext, p4))
 		{
-			_1.SkillState.MutualHpInvoked = true;
+			p1.SkillState.MutualHpInvoked = true;
 		}
-		if (value.Sp > 0 && _0024Pkc(_1.TopContext, num2))
+		if (value.Sp > 0 && _0024Dlc(p3.TopContext, p5))
 		{
-			_1.SkillState.MutualSpInvoked = true;
+			p1.SkillState.MutualSpInvoked = true;
 		}
-		if (!_1.SkillState.MutualHpInvoked)
+		if (!p1.SkillState.MutualHpInvoked)
 		{
-			return _1.SkillState.MutualSpInvoked;
+			return p1.SkillState.MutualSpInvoked;
 		}
 		return true;
 	}
 
-	private void _0024zkc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleSkillEventContext _1)
+	private void _0024nlc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattleSkillEventContext p2)
 	{
-		if (_1.Damage.HasValue)
+		if (p2.Damage.HasValue)
 		{
-			TaiWuXiShuaiBattleSkillType skillType = _1.Runtime.SkillType;
-			TaiWuXiShuaiBattleDamage value = _1.Damage.Value;
-			int num = _0024aKc(_1, TaiWuXiShuaiBattlePropertyType.Hp);
-			int num2 = _0024aKc(_1, TaiWuXiShuaiBattlePropertyType.Sp);
-			if (_1.SkillState.MutualHpInvoked)
+			TaiWuXiShuaiBattleSkillType skillType = p1.Runtime.SkillType;
+			TaiWuXiShuaiBattleDamage value = p2.Damage.Value;
+			int p3 = _0024olc(p1, TaiWuXiShuaiBattlePropertyType.Hp);
+			int p4 = _0024olc(p1, TaiWuXiShuaiBattlePropertyType.Sp);
+			if (p1.SkillState.MutualHpInvoked)
 			{
-				value.Hp = _0024rkc(value.Hp, _0024Zkc(skillType, num));
+				value.Hp = _0024flc(value.Hp, _0024Nlc(skillType, p3));
 			}
-			if (_1.SkillState.MutualSpInvoked)
+			if (p1.SkillState.MutualSpInvoked)
 			{
-				value.Sp = _0024rkc(value.Sp, _0024Zkc(skillType, num2));
+				value.Sp = _0024flc(value.Sp, _0024Nlc(skillType, p4));
 			}
-			_1.Damage = value;
-			int num3 = _0024iKc(skillType, 1, 10);
-			int num4 = (_1.SkillState.MutualHpInvoked ? _0024Qkc(_1.Runtime.Hp, num3) : 0);
-			int num5 = (_1.SkillState.MutualSpInvoked ? _0024Qkc(_1.Runtime.Sp, num3) : 0);
-			if (num4 != 0 || num5 != 0)
+			p2.Damage = value;
+			int p5 = _0024wlc(skillType, 1, 10);
+			int num = (p1.SkillState.MutualHpInvoked ? _0024Elc(p1.Runtime.Hp, p5) : 0);
+			int num2 = (p1.SkillState.MutualSpInvoked ? _0024Elc(p1.Runtime.Sp, p5) : 0);
+			if (num != 0 || num2 != 0)
 			{
-				TaiWuXiShuaiBattleDamage taiWuXiShuaiBattleDamage = _0024Ckc(TaiWuXiShuaiBattleDamageType.Skill);
-				taiWuXiShuaiBattleDamage.Hp = num4;
-				taiWuXiShuaiBattleDamage.Sp = num5;
-				_0024dkc(_1.TopContext, _1, _1, TaiWuXiShuaiBattleDamageType.Skill, taiWuXiShuaiBattleDamage);
+				TaiWuXiShuaiBattleDamage p6 = _0024QKc(TaiWuXiShuaiBattleDamageType.Skill);
+				p6.Hp = num;
+				p6.Sp = num2;
+				_0024rKc(p2.TopContext, p1, p1, TaiWuXiShuaiBattleDamageType.Skill, p6);
 			}
 		}
 	}
 
-	private int _0024Zkc(TaiWuXiShuaiBattleSkillType _1, int _1)
+	private int _0024Nlc(TaiWuXiShuaiBattleSkillType p1, int p2)
 	{
-		int num = _0024iKc(_1, 4, 2);
+		int num = _0024wlc(p1, 4, 2);
 		if (num <= 0)
 		{
-			return _0024iKc(_1, 2, 20);
+			return _0024wlc(p1, 2, 20);
 		}
-		return _0024iKc(_1, 2, 20) + _1 * _0024iKc(_1, 3, 5) / num;
+		return _0024wlc(p1, 2, 20) + p2 * _0024wlc(p1, 3, 5) / num;
 	}
 
-	private int _0024aKc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattlePropertyType _1)
+	private int _0024olc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattlePropertyType p2)
 	{
-		int num = _0024Hkc(_1, _1);
-		int num2 = ((_1 == TaiWuXiShuaiBattlePropertyType.Hp) ? _1.Runtime.Hp : _1.Runtime.Sp);
-		return _0024qkc(num - num2, num);
+		int num = _0024VKc(p1, p2);
+		int num2 = ((p2 == TaiWuXiShuaiBattlePropertyType.Hp) ? p1.Runtime.Hp : p1.Runtime.Sp);
+		return _0024elc(num - num2, num);
 	}
 
-	private bool _0024AKc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleSkillEvent _1, TaiWuXiShuaiBattleSkillEventContext _1)
+	private bool _0024Olc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattleSkillEvent p2, TaiWuXiShuaiBattleSkillEventContext p3)
 	{
-		if (_1 != TaiWuXiShuaiBattleSkillEvent.CheckDamage || _1.Attacker != _1 || !_1.Damage.HasValue || !_1.AttackStatus.HasValue)
+		if (p2 != TaiWuXiShuaiBattleSkillEvent.CheckDamage || p3.Attacker != p1 || !p3.Damage.HasValue || !p3.AttackStatus.HasValue)
 		{
 			return false;
 		}
-		TaiWuXiShuaiBattleDamage value = _1.Damage.Value;
+		TaiWuXiShuaiBattleDamage value = p3.Damage.Value;
 		if (value.Hp > 0 || value.Sp > 0)
 		{
-			return _0024pkc(_1.AttackStatus.Value, TaiWuXiShuaiBattleAttackStatus.Critical);
+			return _0024dlc(p3.AttackStatus.Value, TaiWuXiShuaiBattleAttackStatus.Critical);
 		}
 		return false;
 	}
 
-	private void _0024bKc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleSkillEventContext _1)
+	private void _0024plc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattleSkillEventContext p2)
 	{
-		if (_1.Damage.HasValue)
+		if (p2.Damage.HasValue)
 		{
-			TaiWuXiShuaiBattleDamage value = _1.Damage.Value;
-			TaiWuXiShuaiBattleDamage taiWuXiShuaiBattleDamage = _0024Ckc(TaiWuXiShuaiBattleDamageType.Skill);
+			TaiWuXiShuaiBattleDamage value = p2.Damage.Value;
+			TaiWuXiShuaiBattleDamage p3 = _0024QKc(TaiWuXiShuaiBattleDamageType.Skill);
 			if (value.Hp > 0)
 			{
-				taiWuXiShuaiBattleDamage.Hp = -value.Hp;
+				p3.Hp = -value.Hp;
 			}
 			if (value.Sp > 0)
 			{
-				taiWuXiShuaiBattleDamage.Sp = -value.Sp;
+				p3.Sp = -value.Sp;
 			}
-			_0024dkc(_1.TopContext, _1, _1, TaiWuXiShuaiBattleDamageType.Skill, taiWuXiShuaiBattleDamage);
+			_0024rKc(p2.TopContext, p1, p1, TaiWuXiShuaiBattleDamageType.Skill, p3);
 		}
 	}
 
-	private bool _0024BKc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleSkillEvent _1, TaiWuXiShuaiBattleSkillEventContext _1)
+	private bool _0024Plc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattleSkillEvent p2, TaiWuXiShuaiBattleSkillEventContext p3)
 	{
-		if (_1 != TaiWuXiShuaiBattleSkillEvent.RoundStart)
+		if (p2 != TaiWuXiShuaiBattleSkillEvent.RoundStart)
 		{
 			return false;
 		}
-		TaiWuXiShuaiBattleFighter taiWuXiShuaiBattleFighter = _0024IKc(_1.TopContext, _1);
+		TaiWuXiShuaiBattleFighter p4 = _0024Wlc(p3.TopContext, p1);
 		int num = 0;
-		int num2 = _0024iKc(_1.Runtime.SkillType, 1, 20);
-		if (_0024Hkc(taiWuXiShuaiBattleFighter, TaiWuXiShuaiBattlePropertyType.Vigor) < _0024Hkc(_1, TaiWuXiShuaiBattlePropertyType.Vigor))
+		int num2 = _0024wlc(p1.Runtime.SkillType, 1, 20);
+		if (_0024VKc(p4, TaiWuXiShuaiBattlePropertyType.Vigor) < _0024VKc(p1, TaiWuXiShuaiBattlePropertyType.Vigor))
 		{
 			num += num2;
 		}
-		if (_0024Hkc(taiWuXiShuaiBattleFighter, TaiWuXiShuaiBattlePropertyType.Strength) < _0024Hkc(_1, TaiWuXiShuaiBattlePropertyType.Strength))
+		if (_0024VKc(p4, TaiWuXiShuaiBattlePropertyType.Strength) < _0024VKc(p1, TaiWuXiShuaiBattlePropertyType.Strength))
 		{
 			num += num2;
 		}
-		if (_0024Hkc(taiWuXiShuaiBattleFighter, TaiWuXiShuaiBattlePropertyType.Bite) < _0024Hkc(_1, TaiWuXiShuaiBattlePropertyType.Bite))
+		if (_0024VKc(p4, TaiWuXiShuaiBattlePropertyType.Bite) < _0024VKc(p1, TaiWuXiShuaiBattlePropertyType.Bite))
 		{
 			num += num2;
 		}
-		return _0024Pkc(_1.TopContext, num);
+		return _0024Dlc(p3.TopContext, num);
 	}
 
-	private bool _0024cKc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleSkillEvent _1, TaiWuXiShuaiBattleSkillEventContext _1)
+	private bool _0024qlc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattleSkillEvent p2, TaiWuXiShuaiBattleSkillEventContext p3)
 	{
-		TaiWuXiShuaiBattleSkillState skillState = _1.SkillState;
-		switch (_1)
+		TaiWuXiShuaiBattleSkillState skillState = p1.SkillState;
+		switch (p2)
 		{
 		case TaiWuXiShuaiBattleSkillEvent.CheckCritical:
 			if (skillState.LoopNextCritical)
 			{
-				return _1.Attacker == _1;
+				return p3.Attacker == p1;
 			}
 			return false;
 		case TaiWuXiShuaiBattleSkillEvent.CheckParry:
 			if (skillState.LoopNextParry)
 			{
-				return _1.Defender == _1;
+				return p3.Defender == p1;
 			}
 			return false;
 		case TaiWuXiShuaiBattleSkillEvent.CheckDamage:
-			if (_1.AttackStatus.HasValue)
+			if (p3.AttackStatus.HasValue)
 			{
 				bool flag = false;
-				if (skillState.LoopIsNextCritical && _1.Attacker == _1)
+				if (skillState.LoopIsNextCritical && p3.Attacker == p1)
 				{
 					skillState.LoopIsNextCritical = false;
 				}
-				else if (skillState.LoopIsNextParry && _1.Defender == _1)
+				else if (skillState.LoopIsNextParry && p3.Defender == p1)
 				{
 					skillState.LoopIsNextParry = false;
 				}
-				else if (_0024pkc(_1.AttackStatus.Value, TaiWuXiShuaiBattleAttackStatus.Critical) && _1.Attacker == _1)
+				else if (_0024dlc(p3.AttackStatus.Value, TaiWuXiShuaiBattleAttackStatus.Critical) && p3.Attacker == p1)
 				{
 					flag = true;
 				}
-				else if (_0024pkc(_1.AttackStatus.Value, TaiWuXiShuaiBattleAttackStatus.Parry) && _1.Defender == _1)
+				else if (_0024dlc(p3.AttackStatus.Value, TaiWuXiShuaiBattleAttackStatus.Parry) && p3.Defender == p1)
 				{
 					flag = true;
 				}
 				if (flag)
 				{
-					_0024GKc(_1.TopContext, _1);
+					_0024Ulc(p3.TopContext, p1);
 				}
 				return flag;
 			}
@@ -1719,29 +1719,29 @@ public sealed class TaiWuXiShuaiHelper
 		}
 	}
 
-	private void _0024CKc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleSkillEvent _1, TaiWuXiShuaiBattleSkillEventContext _1)
+	private void _0024Qlc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattleSkillEvent p2, TaiWuXiShuaiBattleSkillEventContext p3)
 	{
-		TaiWuXiShuaiBattleSkillState skillState = _1.SkillState;
-		switch (_1)
+		TaiWuXiShuaiBattleSkillState skillState = p1.SkillState;
+		switch (p2)
 		{
 		case TaiWuXiShuaiBattleSkillEvent.CheckCritical:
-			_1.CheckResult = true;
+			p3.CheckResult = true;
 			skillState.LoopNextCritical = false;
 			skillState.LoopIsNextCritical = true;
 			break;
 		case TaiWuXiShuaiBattleSkillEvent.CheckParry:
-			_1.CheckResult = true;
+			p3.CheckResult = true;
 			skillState.LoopNextParry = false;
 			skillState.LoopIsNextParry = true;
 			break;
 		case TaiWuXiShuaiBattleSkillEvent.CheckDamage:
-			if (_1.AttackStatus.HasValue)
+			if (p3.AttackStatus.HasValue)
 			{
-				if (_0024pkc(_1.AttackStatus.Value, TaiWuXiShuaiBattleAttackStatus.Critical) && _1.Attacker == _1)
+				if (_0024dlc(p3.AttackStatus.Value, TaiWuXiShuaiBattleAttackStatus.Critical) && p3.Attacker == p1)
 				{
 					skillState.LoopNextParry = true;
 				}
-				else if (_0024pkc(_1.AttackStatus.Value, TaiWuXiShuaiBattleAttackStatus.Parry) && _1.Defender == _1)
+				else if (_0024dlc(p3.AttackStatus.Value, TaiWuXiShuaiBattleAttackStatus.Parry) && p3.Defender == p1)
 				{
 					skillState.LoopNextCritical = true;
 				}
@@ -1750,39 +1750,39 @@ public sealed class TaiWuXiShuaiHelper
 		}
 	}
 
-	private void _0024dKc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleSkillEventContext _1)
+	private void _0024rlc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattleSkillEventContext p2)
 	{
-		TaiWuXiShuaiBattleSkillType skillType = _1.Runtime.SkillType;
-		TaiWuXiShuaiBattleFighter taiWuXiShuaiBattleFighter = _0024IKc(_1.TopContext, _1);
-		int num = _0024iKc(skillType, 1, 1);
-		int num2 = _0024iKc(skillType, 2, 3);
-		TaiWuXiShuaiBattleDamage taiWuXiShuaiBattleDamage = _0024Ckc(TaiWuXiShuaiBattleDamageType.Skill);
-		taiWuXiShuaiBattleDamage.Hp = _0024Rkc(_0024Hkc(taiWuXiShuaiBattleFighter, TaiWuXiShuaiBattlePropertyType.Hp), num, num2);
-		taiWuXiShuaiBattleDamage.Sp = _0024Rkc(_0024Hkc(taiWuXiShuaiBattleFighter, TaiWuXiShuaiBattlePropertyType.Sp), num, num2);
-		_0024dkc(_1.TopContext, _1, taiWuXiShuaiBattleFighter, TaiWuXiShuaiBattleDamageType.Skill, taiWuXiShuaiBattleDamage);
+		TaiWuXiShuaiBattleSkillType skillType = p1.Runtime.SkillType;
+		TaiWuXiShuaiBattleFighter taiWuXiShuaiBattleFighter = _0024Wlc(p2.TopContext, p1);
+		int p3 = _0024wlc(skillType, 1, 1);
+		int p4 = _0024wlc(skillType, 2, 3);
+		TaiWuXiShuaiBattleDamage p5 = _0024QKc(TaiWuXiShuaiBattleDamageType.Skill);
+		p5.Hp = _0024Flc(_0024VKc(taiWuXiShuaiBattleFighter, TaiWuXiShuaiBattlePropertyType.Hp), p3, p4);
+		p5.Sp = _0024Flc(_0024VKc(taiWuXiShuaiBattleFighter, TaiWuXiShuaiBattlePropertyType.Sp), p3, p4);
+		_0024rKc(p2.TopContext, p1, taiWuXiShuaiBattleFighter, TaiWuXiShuaiBattleDamageType.Skill, p5);
 	}
 
-	private void _0024DKc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleSkillEventContext _1)
+	private void _0024Rlc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattleSkillEventContext p2)
 	{
-		TaiWuXiShuaiBattleSkillType skillType = _1.Runtime.SkillType;
-		int num = _0024Rkc(_1.TopContext.Round, _0024iKc(skillType, 1, 150), _0024iKc(skillType, 2, 100));
-		TaiWuXiShuaiBattleDamage taiWuXiShuaiBattleDamage = _0024Ckc(TaiWuXiShuaiBattleDamageType.Skill);
-		taiWuXiShuaiBattleDamage.Hp = num;
-		taiWuXiShuaiBattleDamage.Sp = num;
-		TaiWuXiShuaiBattleFighter taiWuXiShuaiBattleFighter = _0024IKc(_1.TopContext, _1);
-		_0024dkc(_1.TopContext, _1, taiWuXiShuaiBattleFighter, TaiWuXiShuaiBattleDamageType.Skill, taiWuXiShuaiBattleDamage);
+		TaiWuXiShuaiBattleSkillType skillType = p1.Runtime.SkillType;
+		int num = _0024Flc(p2.TopContext.Round, _0024wlc(skillType, 1, 150), _0024wlc(skillType, 2, 100));
+		TaiWuXiShuaiBattleDamage p3 = _0024QKc(TaiWuXiShuaiBattleDamageType.Skill);
+		p3.Hp = num;
+		p3.Sp = num;
+		TaiWuXiShuaiBattleFighter p4 = _0024Wlc(p2.TopContext, p1);
+		_0024rKc(p2.TopContext, p1, p4, TaiWuXiShuaiBattleDamageType.Skill, p3);
 	}
 
-	private void _0024eKc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleSkillEventContext _1)
+	private void _0024slc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattleSkillEventContext p2)
 	{
-		TaiWuXiShuaiBattleDamage taiWuXiShuaiBattleDamage = _0024Ckc(TaiWuXiShuaiBattleDamageType.Skill);
-		taiWuXiShuaiBattleDamage.Hp = _0024Hkc(_1, TaiWuXiShuaiBattlePropertyType.Bite);
-		taiWuXiShuaiBattleDamage.Sp = _0024Hkc(_1, TaiWuXiShuaiBattlePropertyType.Vigor);
-		TaiWuXiShuaiBattleFighter taiWuXiShuaiBattleFighter = _0024IKc(_1.TopContext, _1);
-		_0024dkc(_1.TopContext, _1, taiWuXiShuaiBattleFighter, TaiWuXiShuaiBattleDamageType.Skill, taiWuXiShuaiBattleDamage);
+		TaiWuXiShuaiBattleDamage p3 = _0024QKc(TaiWuXiShuaiBattleDamageType.Skill);
+		p3.Hp = _0024VKc(p1, TaiWuXiShuaiBattlePropertyType.Bite);
+		p3.Sp = _0024VKc(p1, TaiWuXiShuaiBattlePropertyType.Vigor);
+		TaiWuXiShuaiBattleFighter p4 = _0024Wlc(p2.TopContext, p1);
+		_0024rKc(p2.TopContext, p1, p4, TaiWuXiShuaiBattleDamageType.Skill, p3);
 	}
 
-	private void _0024EKc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleSkillEventContext _1)
+	private void _0024Slc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattleSkillEventContext p2)
 	{
 		TaiWuXiShuaiBattlePropertyType[] array = new TaiWuXiShuaiBattlePropertyType[9]
 		{
@@ -1796,24 +1796,24 @@ public sealed class TaiWuXiShuaiHelper
 			TaiWuXiShuaiBattlePropertyType.DamageReduce,
 			TaiWuXiShuaiBattlePropertyType.Counter
 		};
-		int num = _0024iKc(_1.Runtime.SkillType, 1, 50);
+		int p3 = _0024wlc(p1.Runtime.SkillType, 1, 50);
 		TaiWuXiShuaiBattlePropertyType[] array2 = array;
-		foreach (TaiWuXiShuaiBattlePropertyType taiWuXiShuaiBattlePropertyType in array2)
+		foreach (TaiWuXiShuaiBattlePropertyType p4 in array2)
 		{
-			_0024gKc(_1.TopContext, _1, _1, TaiWuXiShuaiBattlePropertyModifyLifeCycle.Combat, taiWuXiShuaiBattlePropertyType, TaiWuXiShuaiBattlePropertyModifyType.AddPercent, num);
+			_0024ulc(p2.TopContext, p1, p1, TaiWuXiShuaiBattlePropertyModifyLifeCycle.Combat, p4, TaiWuXiShuaiBattlePropertyModifyType.AddPercent, p3);
 		}
 	}
 
-	private void _0024fKc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleSkillEventContext _1)
+	private void _0024tlc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattleSkillEventContext p2)
 	{
-		TaiWuXiShuaiBattlePropertyType taiWuXiShuaiBattlePropertyType = _0024KKc(_1.TopContext);
-		_0024gKc(_1.TopContext, _1, _1, TaiWuXiShuaiBattlePropertyModifyLifeCycle.Round, taiWuXiShuaiBattlePropertyType, TaiWuXiShuaiBattlePropertyModifyType.AddPercent, _0024iKc(_1.Runtime.SkillType, 2, 100));
+		TaiWuXiShuaiBattlePropertyType p3 = _0024Ylc(p2.TopContext);
+		_0024ulc(p2.TopContext, p1, p1, TaiWuXiShuaiBattlePropertyModifyLifeCycle.Round, p3, TaiWuXiShuaiBattlePropertyModifyType.AddPercent, _0024wlc(p1.Runtime.SkillType, 2, 100));
 	}
 
-	private void _0024FKc(TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleSkillEventContext _1)
+	private void _0024Tlc(TaiWuXiShuaiBattleFighter p1, TaiWuXiShuaiBattleSkillEventContext p2)
 	{
-		int num = _1.TopContext.Random.Next(0, 3);
-		_0024gKc(_1.TopContext, _1, _0024IKc(_1.TopContext, _1), TaiWuXiShuaiBattlePropertyModifyLifeCycle.Round, num switch
+		int num = p2.TopContext.Random.Next(0, 3);
+		_0024ulc(p2.TopContext, p1, _0024Wlc(p2.TopContext, p1), TaiWuXiShuaiBattlePropertyModifyLifeCycle.Round, num switch
 		{
 			0 => TaiWuXiShuaiBattlePropertyType.Deadliness, 
 			1 => TaiWuXiShuaiBattlePropertyType.Defense, 
@@ -1821,114 +1821,114 @@ public sealed class TaiWuXiShuaiHelper
 		}, TaiWuXiShuaiBattlePropertyModifyType.TotalPercent, -100);
 	}
 
-	private void _0024gKc(TaiWuXiShuaiBattleMatchContext _1, TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattleFighter _1, TaiWuXiShuaiBattlePropertyModifyLifeCycle _1, TaiWuXiShuaiBattlePropertyType _1, TaiWuXiShuaiBattlePropertyModifyType _1, int _1)
+	private void _0024ulc(TaiWuXiShuaiBattleMatchContext p1, TaiWuXiShuaiBattleFighter p2, TaiWuXiShuaiBattleFighter p3, TaiWuXiShuaiBattlePropertyModifyLifeCycle p4, TaiWuXiShuaiBattlePropertyType p5, TaiWuXiShuaiBattlePropertyModifyType p6, int p7)
 	{
 		TaiWuXiShuaiBattlePropertyModify item = new TaiWuXiShuaiBattlePropertyModify
 		{
-			LifeCycle = _1,
-			PropertyType = _1,
-			ModifyType = _1,
-			ModifyValue = _1
+			LifeCycle = p4,
+			PropertyType = p5,
+			ModifyType = p6,
+			ModifyValue = p7
 		};
-		_1.Runtime.PropertyModifies.Add(item);
-		_0024Mkc(_1, TaiWuXiShuaiBattleLogType.SkillPropertyModify, _1.Round, _1, _1, (TaiWuXiShuaiBattleLogInfo taiWuXiShuaiBattleLogInfo) =>
+		p3.Runtime.PropertyModifies.Add(item);
+		_0024Alc(p1, TaiWuXiShuaiBattleLogType.SkillPropertyModify, p1.Round, p2, p3, (TaiWuXiShuaiBattleLogInfo taiWuXiShuaiBattleLogInfo) =>
 		{
-			taiWuXiShuaiBattleLogInfo.SkillType = _1.Runtime.SkillType;
-			taiWuXiShuaiBattleLogInfo.PropertyType = _1;
-			taiWuXiShuaiBattleLogInfo.PropertyModifyType = _1;
-			taiWuXiShuaiBattleLogInfo.PropertyModifyValue = _1;
-			taiWuXiShuaiBattleLogInfo.PropertyModifyLifeCycle = _1;
+			taiWuXiShuaiBattleLogInfo.SkillType = p2.Runtime.SkillType;
+			taiWuXiShuaiBattleLogInfo.PropertyType = p5;
+			taiWuXiShuaiBattleLogInfo.PropertyModifyType = p6;
+			taiWuXiShuaiBattleLogInfo.PropertyModifyValue = p7;
+			taiWuXiShuaiBattleLogInfo.PropertyModifyLifeCycle = p4;
 		});
 	}
 
-	private void _0024GKc(TaiWuXiShuaiBattleMatchContext _1, TaiWuXiShuaiBattleFighter _1)
+	private void _0024Ulc(TaiWuXiShuaiBattleMatchContext p1, TaiWuXiShuaiBattleFighter p2)
 	{
-		_0024Mkc(_1, TaiWuXiShuaiBattleLogType.Skill, _1.Round, _1, null, (TaiWuXiShuaiBattleLogInfo taiWuXiShuaiBattleLogInfo) =>
+		_0024Alc(p1, TaiWuXiShuaiBattleLogType.Skill, p1.Round, p2, null, (TaiWuXiShuaiBattleLogInfo taiWuXiShuaiBattleLogInfo) =>
 		{
-			taiWuXiShuaiBattleLogInfo.SkillType = _1.Runtime.SkillType;
+			taiWuXiShuaiBattleLogInfo.SkillType = p2.Runtime.SkillType;
 		});
 	}
 
-	private void _0024hKc(TaiWuXiShuaiBattleFighter _1)
+	private void _0024vlc(TaiWuXiShuaiBattleFighter p1)
 	{
-		for (int num = _1.Runtime.PropertyModifies.Count - 1; num >= 0; num--)
+		for (int num = p1.Runtime.PropertyModifies.Count - 1; num >= 0; num--)
 		{
-			if (_1.Runtime.PropertyModifies.get_Item(num).LifeCycle == TaiWuXiShuaiBattlePropertyModifyLifeCycle.Round)
+			if (p1.Runtime.PropertyModifies.get_Item(num).LifeCycle == TaiWuXiShuaiBattlePropertyModifyLifeCycle.Round)
 			{
-				_1.Runtime.PropertyModifies.RemoveAt(num);
+				p1.Runtime.PropertyModifies.RemoveAt(num);
 			}
 		}
 	}
 
-	private ConfigDataTaiWuXiShuaiBattleSkillInfo _0024HKc(TaiWuXiShuaiBattleSkillType _1)
+	private ConfigDataTaiWuXiShuaiBattleSkillInfo _0024Vlc(TaiWuXiShuaiBattleSkillType p1)
 	{
-		return ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiBattleSkillInfo((int)_1);
+		return ConfigDataLoader.Instance.GetConfigDataTaiWuXiShuaiBattleSkillInfo((int)p1);
 	}
 
-	private int _0024iKc(TaiWuXiShuaiBattleSkillType _1, int _1, int _1)
+	private int _0024wlc(TaiWuXiShuaiBattleSkillType p1, int p2, int p3)
 	{
-		ConfigDataTaiWuXiShuaiBattleSkillInfo configDataTaiWuXiShuaiBattleSkillInfo = _0024HKc(_1);
+		ConfigDataTaiWuXiShuaiBattleSkillInfo configDataTaiWuXiShuaiBattleSkillInfo = _0024Vlc(p1);
 		if (configDataTaiWuXiShuaiBattleSkillInfo == null)
 		{
-			return _1;
+			return p3;
 		}
-		return _1 switch
+		return p2 switch
 		{
 			1 => configDataTaiWuXiShuaiBattleSkillInfo.Param1, 
 			2 => configDataTaiWuXiShuaiBattleSkillInfo.Param2, 
 			3 => configDataTaiWuXiShuaiBattleSkillInfo.Param3, 
 			4 => configDataTaiWuXiShuaiBattleSkillInfo.Param4, 
-			_ => _1, 
+			_ => p3, 
 		};
 	}
 
-	private TaiWuXiShuaiBattleFighter _0024IKc(TaiWuXiShuaiBattleMatchContext _1, TaiWuXiShuaiBattleFighter _1)
+	private TaiWuXiShuaiBattleFighter _0024Wlc(TaiWuXiShuaiBattleMatchContext p1, TaiWuXiShuaiBattleFighter p2)
 	{
-		if (_1 != _1.Self)
+		if (p2 != p1.Self)
 		{
-			return _1.Self;
+			return p1.Self;
 		}
-		return _1.Enemy;
+		return p1.Enemy;
 	}
 
-	private bool _0024jKc(TaiWuXiShuaiBattleDamage _1)
+	private bool _0024xlc(TaiWuXiShuaiBattleDamage p1)
 	{
-		if (_1.Hp == 0 && _1.Sp == 0)
+		if (p1.Hp == 0 && p1.Sp == 0)
 		{
-			return _1.Durability != 0;
-		}
-		return true;
-	}
-
-	private bool _0024JKc(TaiWuXiShuaiBattleDamageType? _1)
-	{
-		if (_1 != TaiWuXiShuaiBattleDamageType.Vigor && _1 != TaiWuXiShuaiBattleDamageType.Strength)
-		{
-			return _1 == TaiWuXiShuaiBattleDamageType.Bite;
+			return p1.Durability != 0;
 		}
 		return true;
 	}
 
-	private TaiWuXiShuaiBattlePropertyType _0024kKc(TaiWuXiShuaiBattleDamageType? _1)
+	private bool _0024Xlc(TaiWuXiShuaiBattleDamageType? p1)
 	{
-		if (_1 == TaiWuXiShuaiBattleDamageType.Vigor)
+		if (p1 != TaiWuXiShuaiBattleDamageType.Vigor && p1 != TaiWuXiShuaiBattleDamageType.Strength)
+		{
+			return p1 == TaiWuXiShuaiBattleDamageType.Bite;
+		}
+		return true;
+	}
+
+	private TaiWuXiShuaiBattlePropertyType _0024ylc(TaiWuXiShuaiBattleDamageType? p1)
+	{
+		if (p1 == TaiWuXiShuaiBattleDamageType.Vigor)
 		{
 			return TaiWuXiShuaiBattlePropertyType.Vigor;
 		}
-		if (_1 == TaiWuXiShuaiBattleDamageType.Strength)
+		if (p1 == TaiWuXiShuaiBattleDamageType.Strength)
 		{
 			return TaiWuXiShuaiBattlePropertyType.Strength;
 		}
-		if (_1 == TaiWuXiShuaiBattleDamageType.Bite)
+		if (p1 == TaiWuXiShuaiBattleDamageType.Bite)
 		{
 			return TaiWuXiShuaiBattlePropertyType.Bite;
 		}
 		return TaiWuXiShuaiBattlePropertyType.Invalid;
 	}
 
-	private TaiWuXiShuaiBattlePropertyType _0024KKc(TaiWuXiShuaiBattleMatchContext _1)
+	private TaiWuXiShuaiBattlePropertyType _0024Ylc(TaiWuXiShuaiBattleMatchContext p1)
 	{
-		return _1.Random.Next(0, 3) switch
+		return p1.Random.Next(0, 3) switch
 		{
 			0 => TaiWuXiShuaiBattlePropertyType.Vigor, 
 			1 => TaiWuXiShuaiBattlePropertyType.Strength, 

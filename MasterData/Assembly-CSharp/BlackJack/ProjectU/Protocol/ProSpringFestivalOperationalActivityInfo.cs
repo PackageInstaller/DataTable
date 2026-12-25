@@ -61,12 +61,12 @@ public sealed class ProSpringFestivalOperationalActivityInfo : IMessage<ProSprin
 	}
 
 	[DebuggerNonUserCode]
-	public ProSpringFestivalOperationalActivityInfo(ProSpringFestivalOperationalActivityInfo _1)
+	public ProSpringFestivalOperationalActivityInfo(ProSpringFestivalOperationalActivityInfo p1)
 		: this()
 	{
-		DecorateHouse_ = ((_1.DecorateHouse_ != null) ? _1.DecorateHouse_.Clone() : null);
-		PrayerInfo_ = ((_1.PrayerInfo_ != null) ? _1.PrayerInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		DecorateHouse_ = ((p1.DecorateHouse_ != null) ? p1.DecorateHouse_.Clone() : null);
+		PrayerInfo_ = ((p1.PrayerInfo_ != null) ? p1.PrayerInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProSpringFestivalOperationalActivityInfo : IMessage<ProSprin
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSpringFestivalOperationalActivityInfo);
+		return Equals(p1 as ProSpringFestivalOperationalActivityInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSpringFestivalOperationalActivityInfo _1)
+	public bool Equals(ProSpringFestivalOperationalActivityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(DecorateHouse, _1.DecorateHouse))
+		if (!object.Equals(DecorateHouse, p1.DecorateHouse))
 		{
 			return false;
 		}
-		if (!object.Equals(PrayerInfo, _1.PrayerInfo))
+		if (!object.Equals(PrayerInfo, p1.PrayerInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProSpringFestivalOperationalActivityInfo : IMessage<ProSprin
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (DecorateHouse_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(DecorateHouse);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(DecorateHouse);
 		}
 		if (PrayerInfo_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(PrayerInfo);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(PrayerInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,55 +167,55 @@ public sealed class ProSpringFestivalOperationalActivityInfo : IMessage<ProSprin
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSpringFestivalOperationalActivityInfo _1)
+	public void MergeFrom(ProSpringFestivalOperationalActivityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.DecorateHouse_ != null)
+		if (p1.DecorateHouse_ != null)
 		{
 			if (DecorateHouse_ == null)
 			{
 				DecorateHouse_ = new ProDecorateHouseInfo();
 			}
-			DecorateHouse.MergeFrom(_1.DecorateHouse);
+			DecorateHouse.MergeFrom(p1.DecorateHouse);
 		}
-		if (_1.PrayerInfo_ != null)
+		if (p1.PrayerInfo_ != null)
 		{
 			if (PrayerInfo_ == null)
 			{
 				PrayerInfo_ = new ProPrayerInfo();
 			}
-			PrayerInfo.MergeFrom(_1.PrayerInfo);
+			PrayerInfo.MergeFrom(p1.PrayerInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (DecorateHouse_ == null)
 				{
 					DecorateHouse_ = new ProDecorateHouseInfo();
 				}
-				_1.ReadMessage(DecorateHouse_);
+				p1.ReadMessage(DecorateHouse_);
 				break;
 			case 18u:
 				if (PrayerInfo_ == null)
 				{
 					PrayerInfo_ = new ProPrayerInfo();
 				}
-				_1.ReadMessage(PrayerInfo_);
+				p1.ReadMessage(PrayerInfo_);
 				break;
 			}
 		}

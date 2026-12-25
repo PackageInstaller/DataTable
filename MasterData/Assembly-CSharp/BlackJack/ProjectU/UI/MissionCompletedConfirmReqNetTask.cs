@@ -16,9 +16,9 @@ public class MissionCompletedConfirmReqNetTask : MissionNetTask
 
 	public int MissionId => m_missionId;
 
-	public MissionCompletedConfirmReqNetTask(int _1)
+	public MissionCompletedConfirmReqNetTask(int p1)
 	{
-		m_missionId = _1;
+		m_missionId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -38,14 +38,14 @@ public class MissionCompletedConfirmReqNetTask : MissionNetTask
 		m_playerContext.EventOnMissionCompletedConfirmAck -= OnMissionCompletedConfirmAck;
 	}
 
-	private void OnMissionCompletedConfirmAck(int _1, ILBGamePlayerProcessingMissionBase _1, List<BagItem> _1, List<BagItem> _1, int _1)
+	private void OnMissionCompletedConfirmAck(int p1, ILBGamePlayerProcessingMissionBase p2, List<BagItem> p3, List<BagItem> p4, int p5)
 	{
-		if (m_missionId == _1)
+		if (m_missionId == p5)
 		{
-			MissionInfo = _1;
-			Rewards = _1;
-			NoviceSpeedRewards = _1;
-			OnMessageAck(_1);
+			MissionInfo = p2;
+			Rewards = p3;
+			NoviceSpeedRewards = p4;
+			OnMessageAck(p1);
 		}
 	}
 }

@@ -6,16 +6,16 @@ public class EasyStateMachine
 
 	public EasyState PreState { get; set; }
 
-	public void ChangeStateTo(EasyState _1)
+	public void ChangeStateTo(EasyState p1)
 	{
-		if (_1 != null && _1 != CurrentState)
+		if (p1 != null && p1 != CurrentState)
 		{
 			PreState = CurrentState;
 			if (PreState != null)
 			{
 				PreState.OnExit();
 			}
-			CurrentState = _1;
+			CurrentState = p1;
 			CurrentState.OnEnter();
 		}
 	}

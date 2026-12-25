@@ -22,7 +22,7 @@ public class FaBaoActor : IFaBaoActor, ICommonActorFaBao, ICommonActorFaBaoBasic
 
 	protected ICommonActorCompBufContainer m_compBufContainerCommon;
 
-	private IPropertiesCalculaterPool _0024HZA;
+	private IPropertiesCalculaterPool _0024fab;
 
 	protected ICommonActorCompFaBao m_compFaBaoCommon;
 
@@ -36,529 +36,529 @@ public class FaBaoActor : IFaBaoActor, ICommonActorFaBao, ICommonActorFaBaoBasic
 
 	protected IFaBaoActorCompEnchant m_compFaBaoEnchant;
 
-	public static IFaBaoActor _0024Zrb(FaBaoInfo _1, IFaBaoActorEnv _1, Action<FaBaoInfo> _1 = null)
+	public static IFaBaoActor _0024hsb(FaBaoInfo p1, IFaBaoActorEnv p2, Action<FaBaoInfo> p3 = null)
 	{
-		FaBaoActorDataContainer faBaoActorDataContainer = new FaBaoActorDataContainer(_1);
-		if (_1 != null)
+		FaBaoActorDataContainer faBaoActorDataContainer = new FaBaoActorDataContainer(p1);
+		if (p3 != null)
 		{
-			faBaoActorDataContainer._0024Yrb(_1);
+			faBaoActorDataContainer._0024gsb(p3);
 		}
-		FaBaoActorDCProvider faBaoActorDCProvider = new FaBaoActorDCProvider(faBaoActorDataContainer);
-		FaBaoActor faBaoActor = new FaBaoActor(_1, faBaoActorDCProvider, _1, PropertiesCalculaterPoolManager.Instance._0024Rw(PropertiesCalculaterType.PropertiesCalculaterType_NoCache, _1: true));
-		faBaoActor._0024aRb();
+		FaBaoActorDCProvider p4 = new FaBaoActorDCProvider(faBaoActorDataContainer);
+		FaBaoActor faBaoActor = new FaBaoActor(p1, p4, p2, PropertiesCalculaterPoolManager.Instance._0024tw(PropertiesCalculaterType.PropertiesCalculaterType_NoCache, p2: true));
+		faBaoActor._0024Hsb();
 		return faBaoActor;
 	}
 
-	private FaBaoActor(FaBaoInfo _1, IFaBaoActorDCProvider _1, IFaBaoActorEnv _1, IPropertiesCalculaterPool _1)
+	private FaBaoActor(FaBaoInfo p1, IFaBaoActorDCProvider p2, IFaBaoActorEnv p3, IPropertiesCalculaterPool p4)
 	{
-		m_fabaoInfo = _1;
-		m_dcProvider = _1;
-		m_env = _1;
-		m_dc = m_dcProvider._0024Spd();
-		_0024HZA = _1;
+		m_fabaoInfo = p1;
+		m_dcProvider = p2;
+		m_env = p3;
+		m_dc = m_dcProvider._0024Uqd();
+		_0024fab = p4;
 	}
 
-	public bool _0024aRb()
+	public bool _0024Hsb()
 	{
-		_0024bRb();
+		_0024Isb();
 		foreach (ICommonActorComp comp in m_comps)
 		{
-			if (!comp._0024dnC())
+			if (!comp._0024BoC())
 			{
-				m_env._0024oPd("Comp:{0} Init Error", comp.GetType());
+				m_env._0024qQd("Comp:{0} Init Error", comp.GetType());
 				return false;
 			}
 		}
 		foreach (ICommonActorComp comp2 in m_comps)
 		{
-			if (!comp2._0024DnC())
+			if (!comp2._0024coC())
 			{
-				m_env._0024oPd("Comp:{0} Init Error", comp2.GetType());
+				m_env._0024qQd("Comp:{0} Init Error", comp2.GetType());
 				return false;
 			}
 		}
 		return true;
 	}
 
-	public FaBaoInstanceInfo _0024Zpd()
+	public FaBaoInstanceInfo _0024BQd()
 	{
-		return InstanceTransformer._0024oSb(m_fabaoInfo);
+		return InstanceTransformer._0024Vtb(m_fabaoInfo);
 	}
 
-	public void _0024aPd()
+	public void _0024cQd()
 	{
-		m_env._0024nPd("[fabao] id:{0} unlock:{1} level:{2} points:{3} --------", _0024RNC(), _0024SNC(), _0024sNC(), _0024fpd());
-		m_env._0024nPd("[fabao] hpMax:{0} physicDefend:{1} magicDefend:{2} attach:{3} spirit:{4} criticalRate:{5}", _0024qFC(PropertiesId.PropertiesId_HpMax_F), _0024qFC(PropertiesId.PropertiesId_PhysicDefend_F), _0024qFC(PropertiesId.PropertiesId_MagicDefend_F), _0024qFC(PropertiesId.PropertiesId_Attack_F), _0024qFC(PropertiesId.PropertiesId_Spirit_F), _0024qFC(PropertiesId.PropertiesId_CriticalRate_F));
-		foreach (ConfigDataFaBaoSoulSlotInfo soulSlotInfo in _0024Dpd().SoulSlotInfos)
+		m_env._0024pQd("[fabao] id:{0} unlock:{1} level:{2} points:{3} --------", _0024qOC(), _0024rOC(), _0024QOC(), _0024hqd());
+		m_env._0024pQd("[fabao] hpMax:{0} physicDefend:{1} magicDefend:{2} attach:{3} spirit:{4} criticalRate:{5}", _0024LGC(PropertiesId.PropertiesId_HpMax_F), _0024LGC(PropertiesId.PropertiesId_PhysicDefend_F), _0024LGC(PropertiesId.PropertiesId_MagicDefend_F), _0024LGC(PropertiesId.PropertiesId_Attack_F), _0024LGC(PropertiesId.PropertiesId_Spirit_F), _0024LGC(PropertiesId.PropertiesId_CriticalRate_F));
+		foreach (ConfigDataFaBaoSoulSlotInfo soulSlotInfo in _0024Fqd().SoulSlotInfos)
 		{
-			if (m_dc._0024hsC(soulSlotInfo.ID, out var , out var _2))
+			if (m_dc._0024FtC(soulSlotInfo.ID, out var p, out var p2))
 			{
-				if (_2 == FaBaoSoulType.FaBaoSoulType_Point)
+				if (p2 == FaBaoSoulType.FaBaoSoulType_Point)
 				{
-					m_env._0024nPd("[fabao]soul slotId:{0} unLock:{1} type:{2} pointLevel:{3}", .SlotId, .Unlock, _2, .PointLevel);
+					m_env._0024pQd("[fabao]soul slotId:{0} unLock:{1} type:{2} pointLevel:{3}", p.SlotId, p.Unlock, p2, p.PointLevel);
 				}
 				else
 				{
-					m_env._0024nPd("[fabao] soul slotId:{0} unLock:{1} type:{2} linbaoHBId:{3} linbaoId:{4}", .SlotId, .Unlock, _2, .LinbaoHandBookId, .LinbaoId);
+					m_env._0024pQd("[fabao] soul slotId:{0} unLock:{1} type:{2} linbaoHBId:{3} linbaoId:{4}", p.SlotId, p.Unlock, p2, p.LinbaoHandBookId, p.LinbaoId);
 				}
 			}
 		}
-		ConfigDataFaBaoLevelInfo levelInfo = _0024Dpd().GetLevelInfo(_0024sNC());
+		ConfigDataFaBaoLevelInfo levelInfo = _0024Fqd().GetLevelInfo(_0024QOC());
 		if (levelInfo != null)
 		{
 			foreach (ConfigDataFaBaoForgeSlotInfo forgeSlotInfo in levelInfo.ForgeSlotInfos)
 			{
-				bool flag = _0024tNC(forgeSlotInfo.ID);
-				m_env._0024nPd("[fabao] level slotId:{0} isActived:{1}", forgeSlotInfo.ID, flag);
+				bool flag = _0024ROC(forgeSlotInfo.ID);
+				m_env._0024pQd("[fabao] level slotId:{0} isActived:{1}", forgeSlotInfo.ID, flag);
 			}
 		}
-		foreach (ConfigDataFaBaoEnchantSlotInfo enchantSlotInfo in _0024Dpd().EnchantSlotInfos)
+		foreach (ConfigDataFaBaoEnchantSlotInfo enchantSlotInfo in _0024Fqd().EnchantSlotInfos)
 		{
-			bool flag2 = _0024Gpd(enchantSlotInfo.ID, out var _);
-			int num = _0024hpd(enchantSlotInfo.ID);
-			m_env._0024nPd("[fabao] enchant slotId:{0} isActived:{1} enchant:{2}", enchantSlotInfo.ID, flag2, num);
+			bool flag2 = _0024Iqd(enchantSlotInfo.ID, out var _);
+			int num = _0024jqd(enchantSlotInfo.ID);
+			m_env._0024pQd("[fabao] enchant slotId:{0} isActived:{1} enchant:{2}", enchantSlotInfo.ID, flag2, num);
 		}
-		m_env._0024nPd("[fabao] --------------------------------");
+		m_env._0024pQd("[fabao] --------------------------------");
 	}
 
-	public Fix64 _0024qFC(PropertiesId _1, PropertieDependency _1 = null)
+	public Fix64 _0024LGC(PropertiesId p1, PropertieDependency p2 = null)
 	{
-		return m_compPropertiesCalc._0024qFC(_1, _1);
+		return m_compPropertiesCalc._0024LGC(p1, p2);
 	}
 
-	public int _0024RNC()
+	public int _0024qOC()
 	{
-		return m_compFaBaoCommon._0024RNC();
+		return m_compFaBaoCommon._0024qOC();
 	}
 
-	public int _0024sNC()
+	public int _0024QOC()
 	{
-		return m_compFaBaoCommon._0024sNC();
+		return m_compFaBaoCommon._0024QOC();
 	}
 
-	public bool _0024SNC()
+	public bool _0024rOC()
 	{
-		return m_compFaBaoCommon._0024SNC();
+		return m_compFaBaoCommon._0024rOC();
 	}
 
-	public bool _0024tNC(int _1)
+	public bool _0024ROC(int p1)
 	{
-		return m_compFaBaoCommon._0024tNC(_1);
+		return m_compFaBaoCommon._0024ROC(p1);
 	}
 
-	public FaBaoForgeSlotInfo _0024TNC(int _1)
+	public FaBaoForgeSlotInfo _0024sOC(int p1)
 	{
-		return m_compFaBaoCommon._0024TNC(_1);
+		return m_compFaBaoCommon._0024sOC(p1);
 	}
 
-	public bool _0024uNC(out ConfigDataSkillInfo _1, out ConfigDataFaBaoSkillInfo _1)
+	public bool _0024SOC(out ConfigDataSkillInfo p1, out ConfigDataFaBaoSkillInfo p2)
 	{
-		return m_compFaBaoCommon._0024uNC(out _1, out _1);
+		return m_compFaBaoCommon._0024SOC(out p1, out p2);
 	}
 
-	public int _0024UNC()
+	public int _0024tOC()
 	{
-		return m_compFaBaoCommon._0024UNC();
+		return m_compFaBaoCommon._0024tOC();
 	}
 
-	public bool _0024vNC(int _1)
+	public bool _0024TOC(int p1)
 	{
-		return m_compFaBaoCommon._0024vNC(_1);
+		return m_compFaBaoCommon._0024TOC(p1);
 	}
 
-	public bool _0024VNC(int _1, out FaBaoSoulType _1)
+	public bool _0024uOC(int p1, out FaBaoSoulType p2)
 	{
-		return m_compFaBaoCommon._0024VNC(_1, out _1);
+		return m_compFaBaoCommon._0024uOC(p1, out p2);
 	}
 
-	public bool _0024WNC(int _1, out int _1)
+	public bool _0024vOC(int p1, out int p2)
 	{
-		return m_compFaBaoCommon._0024WNC(_1, out _1);
+		return m_compFaBaoCommon._0024vOC(p1, out p2);
 	}
 
-	public FaBaoSoulSlotInfo _0024wNC(int _1, out FaBaoSoulType _1)
+	public FaBaoSoulSlotInfo _0024UOC(int p1, out FaBaoSoulType p2)
 	{
-		return m_compFaBaoCommon._0024wNC(_1, out _1);
+		return m_compFaBaoCommon._0024UOC(p1, out p2);
 	}
 
-	public ConfigDataFaBaoInfo _0024Dpd()
+	public ConfigDataFaBaoInfo _0024Fqd()
 	{
-		return m_compFaBaoBasic._0024Dpd();
+		return m_compFaBaoBasic._0024Fqd();
 	}
 
-	public bool _0024epd()
+	public bool _0024gqd()
 	{
-		return m_compFaBaoBasic._0024epd();
+		return m_compFaBaoBasic._0024gqd();
 	}
 
-	public bool _0024Epd()
+	public bool _0024Gqd()
 	{
-		return m_compFaBaoBasic._0024Epd();
+		return m_compFaBaoBasic._0024Gqd();
 	}
 
-	public int _0024fpd()
+	public int _0024hqd()
 	{
-		return m_compFaBaoBasic._0024fpd();
+		return m_compFaBaoBasic._0024hqd();
 	}
 
-	public bool _0024Jpd(int _1)
+	public bool _0024Lqd(int p1)
 	{
-		return m_compFaBaoForge._0024Jpd(_1);
+		return m_compFaBaoForge._0024Lqd(p1);
 	}
 
-	public bool _0024kpd(out int _1)
+	public bool _0024mqd(out int p1)
 	{
-		return m_compFaBaoForge._0024kpd(out _1);
+		return m_compFaBaoForge._0024mqd(out p1);
 	}
 
-	public bool _0024Kpd(out int _1)
+	public bool _0024Mqd(out int p1)
 	{
-		return m_compFaBaoForge._0024Kpd(out _1);
+		return m_compFaBaoForge._0024Mqd(out p1);
 	}
 
-	public bool _0024ARb()
+	public bool _0024isb()
 	{
-		return m_compFaBaoForge._0024lpd();
+		return m_compFaBaoForge._0024nqd();
 	}
 
-	public bool _0024Lpd(int _1, out ConfigDataFaBaoSoulSlotExtInfo _1, out int _1)
+	public bool _0024Nqd(int p1, out ConfigDataFaBaoSoulSlotExtInfo p2, out int p3)
 	{
-		return m_compFaBaoSoul._0024Lpd(_1, out _1, out _1);
+		return m_compFaBaoSoul._0024Nqd(p1, out p2, out p3);
 	}
 
-	public bool _0024mpd(int _1, out ConfigDataFaBaoSoulSlotExtInfo _1, out int _1)
+	public bool _0024oqd(int p1, out ConfigDataFaBaoSoulSlotExtInfo p2, out int p3)
 	{
-		return m_compFaBaoSoul._0024mpd(_1, out _1, out _1);
+		return m_compFaBaoSoul._0024oqd(p1, out p2, out p3);
 	}
 
-	public bool _0024Mpd(int _1, out ConfigDataFaBaoSoulSlotExtInfo _1, out int _1)
+	public bool _0024Oqd(int p1, out ConfigDataFaBaoSoulSlotExtInfo p2, out int p3)
 	{
-		return m_compFaBaoSoul._0024Mpd(_1, out _1, out _1);
+		return m_compFaBaoSoul._0024Oqd(p1, out p2, out p3);
 	}
 
-	public bool _0024npd(int _1, out ConfigDataFaBaoSoulSlotExtInfo _1, out int _1)
+	public bool _0024pqd(int p1, out ConfigDataFaBaoSoulSlotExtInfo p2, out int p3)
 	{
-		return m_compFaBaoSoul._0024npd(_1, out _1, out _1);
+		return m_compFaBaoSoul._0024pqd(p1, out p2, out p3);
 	}
 
-	public bool _0024Npd(int _1, FaBaoLinbaoHandBookInfo _1, out int _1)
+	public bool _0024Pqd(int p1, FaBaoLinbaoHandBookInfo p2, out int p3)
 	{
-		return m_compFaBaoSoul._0024Npd(_1, _1, out _1);
+		return m_compFaBaoSoul._0024Pqd(p1, p2, out p3);
 	}
 
-	public bool _0024opd(int _1, FaBaoLinbaoHandBookInfo _1, out int _1, out int _1)
+	public bool _0024qqd(int p1, FaBaoLinbaoHandBookInfo p2, out int p3, out int p4)
 	{
-		return m_compFaBaoSoul._0024opd(_1, _1, out _1, out _1);
+		return m_compFaBaoSoul._0024qqd(p1, p2, out p3, out p4);
 	}
 
-	public bool _0024Opd(int _1, int _1, out int _1)
+	public bool _0024Qqd(int p1, int p2, out int p3)
 	{
-		return m_compFaBaoSoul._0024Opd(_1, _1, out _1);
+		return m_compFaBaoSoul._0024Qqd(p1, p2, out p3);
 	}
 
-	public bool _0024ppd(int _1)
+	public bool _0024rqd(int p1)
 	{
-		return m_compFaBaoSoul._0024ppd(_1);
+		return m_compFaBaoSoul._0024rqd(p1);
 	}
 
-	public IEnumerable<int> _0024Ppd()
+	public IEnumerable<int> _0024Rqd()
 	{
-		return m_compFaBaoSoul._0024Ppd();
+		return m_compFaBaoSoul._0024Rqd();
 	}
 
-	public bool _0024Gpd(int _1, out int _1)
+	public bool _0024Iqd(int p1, out int p2)
 	{
-		return m_compFaBaoEnchant._0024Gpd(_1, out _1);
+		return m_compFaBaoEnchant._0024Iqd(p1, out p2);
 	}
 
-	public int _0024hpd(int _1)
+	public int _0024jqd(int p1)
 	{
-		return m_compFaBaoEnchant._0024hpd(_1);
+		return m_compFaBaoEnchant._0024jqd(p1);
 	}
 
-	public bool _0024Hpd(int _1, int _1, out int _1)
+	public bool _0024Jqd(int p1, int p2, out int p3)
 	{
-		return m_compFaBaoEnchant._0024Hpd(_1, _1, out _1);
+		return m_compFaBaoEnchant._0024Jqd(p1, p2, out p3);
 	}
 
-	public bool _0024ipd(int _1, int _1, out int _1)
+	public bool _0024kqd(int p1, int p2, out int p3)
 	{
-		return m_compFaBaoEnchant._0024ipd(_1, _1, out _1);
+		return m_compFaBaoEnchant._0024kqd(p1, p2, out p3);
 	}
 
-	public IEnumerable<int> _0024Ipd()
+	public IEnumerable<int> _0024Kqd()
 	{
-		return m_compFaBaoEnchant._0024Ipd();
+		return m_compFaBaoEnchant._0024Kqd();
 	}
 
-	public Dictionary<int, int> _0024jpd()
+	public Dictionary<int, int> _0024lqd()
 	{
-		return m_compFaBaoEnchant._0024jpd();
+		return m_compFaBaoEnchant._0024lqd();
 	}
 
-	private IActorCompPropertiesCalc _0024APd()
+	private IActorCompPropertiesCalc _0024CQd()
 	{
 		return m_compPropertiesCalc;
 	}
 
-	IActorCompPropertiesCalc ICommonActorCompOwner._0024QGd()
+	IActorCompPropertiesCalc ICommonActorCompOwner._0024SHd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $APd
-		return this._0024APd();
+		//ILSpy generated this explicit interface implementation from .override directive in $CQd
+		return this._0024CQd();
 	}
 
-	private ICommonActorCompBufContainer _0024bPd()
+	private ICommonActorCompBufContainer _0024dQd()
 	{
 		return m_compBufContainerCommon;
 	}
 
-	ICommonActorCompBufContainer ICommonActorCompOwner._0024rGd()
+	ICommonActorCompBufContainer ICommonActorCompOwner._0024tHd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $bPd
-		return this._0024bPd();
+		//ILSpy generated this explicit interface implementation from .override directive in $dQd
+		return this._0024dQd();
 	}
 
-	private IActorCompPropertiesCalc _0024BPd()
+	private IActorCompPropertiesCalc _0024DQd()
 	{
 		throw new NotImplementedException();
 	}
 
-	IActorCompPropertiesCalc ICommonActorCompOwner._0024hfC()
+	IActorCompPropertiesCalc ICommonActorCompOwner._0024CgC()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $BPd
-		return this._0024BPd();
+		//ILSpy generated this explicit interface implementation from .override directive in $DQd
+		return this._0024DQd();
 	}
 
-	private ICommonActorCompEquip _0024cPd()
+	private ICommonActorCompEquip _0024eQd()
 	{
 		throw new NotImplementedException();
 	}
 
-	ICommonActorCompEquip ICommonActorCompOwner._0024RGd()
+	ICommonActorCompEquip ICommonActorCompOwner._0024THd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $cPd
-		return this._0024cPd();
+		//ILSpy generated this explicit interface implementation from .override directive in $eQd
+		return this._0024eQd();
 	}
 
-	private ICommonActorCompWeapon _0024CPd()
+	private ICommonActorCompWeapon _0024EQd()
 	{
 		throw new NotImplementedException();
 	}
 
-	ICommonActorCompWeapon ICommonActorCompOwner._0024sGd()
+	ICommonActorCompWeapon ICommonActorCompOwner._0024uHd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $CPd
-		return this._0024CPd();
+		//ILSpy generated this explicit interface implementation from .override directive in $EQd
+		return this._0024EQd();
 	}
 
-	private ICommonActorCompBasic _0024dPd()
+	private ICommonActorCompBasic _0024fQd()
 	{
 		throw new NotImplementedException();
 	}
 
-	ICommonActorCompBasic ICommonActorCompOwner._0024SGd()
+	ICommonActorCompBasic ICommonActorCompOwner._0024UHd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $dPd
-		return this._0024dPd();
+		//ILSpy generated this explicit interface implementation from .override directive in $fQd
+		return this._0024fQd();
 	}
 
-	private ICommonActorCompPropertiesEntry _0024DPd()
+	private ICommonActorCompPropertiesEntry _0024FQd()
 	{
 		throw new NotImplementedException();
 	}
 
-	ICommonActorCompPropertiesEntry ICommonActorCompOwner._0024tGd()
+	ICommonActorCompPropertiesEntry ICommonActorCompOwner._0024vHd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $DPd
-		return this._0024DPd();
+		//ILSpy generated this explicit interface implementation from .override directive in $FQd
+		return this._0024FQd();
 	}
 
-	private ICommonActorTalent _0024ePd()
+	private ICommonActorTalent _0024gQd()
 	{
 		throw new NotImplementedException();
 	}
 
-	ICommonActorTalent ICommonActorCompOwner._0024cfC()
+	ICommonActorTalent ICommonActorCompOwner._0024XFC()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $ePd
-		return this._0024ePd();
+		//ILSpy generated this explicit interface implementation from .override directive in $gQd
+		return this._0024gQd();
 	}
 
-	private ICommonActorCompSkill _0024EPd()
+	private ICommonActorCompSkill _0024GQd()
 	{
 		throw new NotImplementedException();
 	}
 
-	ICommonActorCompSkill ICommonActorCompOwner._0024TGd()
+	ICommonActorCompSkill ICommonActorCompOwner._0024VHd()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $EPd
-		return this._0024EPd();
+		//ILSpy generated this explicit interface implementation from .override directive in $GQd
+		return this._0024GQd();
 	}
 
-	private ICommonActorCompPassiveSkill _0024fPd()
+	private ICommonActorCompPassiveSkill _0024hQd()
 	{
 		throw new NotImplementedException();
 	}
 
-	ICommonActorCompPassiveSkill ICommonActorCompOwner._0024dfC()
+	ICommonActorCompPassiveSkill ICommonActorCompOwner._0024YFC()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $fPd
-		return this._0024fPd();
+		//ILSpy generated this explicit interface implementation from .override directive in $hQd
+		return this._0024hQd();
 	}
 
-	private ICommonActorCompStargazing _0024FPd()
+	private ICommonActorCompStargazing _0024HQd()
 	{
 		throw new NotImplementedException();
 	}
 
-	ICommonActorCompStargazing ICommonActorCompOwner._0024DfC()
+	ICommonActorCompStargazing ICommonActorCompOwner._0024zFC()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $FPd
-		return this._0024FPd();
+		//ILSpy generated this explicit interface implementation from .override directive in $HQd
+		return this._0024HQd();
 	}
 
-	private ICommonActorCompInnerPower _0024gPd()
+	private ICommonActorCompInnerPower _0024iQd()
 	{
 		throw new NotImplementedException();
 	}
 
-	ICommonActorCompInnerPower ICommonActorCompOwner._0024EfC()
+	ICommonActorCompInnerPower ICommonActorCompOwner._0024agC()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $gPd
-		return this._0024gPd();
+		//ILSpy generated this explicit interface implementation from .override directive in $iQd
+		return this._0024iQd();
 	}
 
-	private ICommonActorCompFetterGroup _0024GPd()
+	private ICommonActorCompFetterGroup _0024IQd()
 	{
 		throw new NotImplementedException();
 	}
 
-	ICommonActorCompFetterGroup ICommonActorCompOwner._0024ffC()
+	ICommonActorCompFetterGroup ICommonActorCompOwner._0024AgC()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $GPd
-		return this._0024GPd();
+		//ILSpy generated this explicit interface implementation from .override directive in $IQd
+		return this._0024IQd();
 	}
 
-	private ICommonActorCompStarCrystal _0024hPd()
+	private ICommonActorCompStarCrystal _0024jQd()
 	{
 		throw new NotImplementedException();
 	}
 
-	ICommonActorCompStarCrystal ICommonActorCompOwner._0024ofC()
+	ICommonActorCompStarCrystal ICommonActorCompOwner._0024JgC()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $hPd
-		return this._0024hPd();
+		//ILSpy generated this explicit interface implementation from .override directive in $jQd
+		return this._0024jQd();
 	}
 
-	private ICommonActorCompShield _0024HPd()
+	private ICommonActorCompShield _0024JQd()
 	{
 		throw new NotImplementedException();
 	}
 
-	ICommonActorCompShield ICommonActorCompOwner._0024OfC()
+	ICommonActorCompShield ICommonActorCompOwner._0024kgC()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $HPd
-		return this._0024HPd();
+		//ILSpy generated this explicit interface implementation from .override directive in $JQd
+		return this._0024JQd();
 	}
 
-	private ICommonActorCompDivineWeapon _0024iPd()
+	private ICommonActorCompDivineWeapon _0024kQd()
 	{
 		throw new NotImplementedException();
 	}
 
-	ICommonActorCompDivineWeapon ICommonActorCompOwner._0024gfC()
+	ICommonActorCompDivineWeapon ICommonActorCompOwner._0024BgC()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $iPd
-		return this._0024iPd();
+		//ILSpy generated this explicit interface implementation from .override directive in $kQd
+		return this._0024kQd();
 	}
 
-	private ICommonActorCompBattlePower _0024IPd()
+	private ICommonActorCompBattlePower _0024KQd()
 	{
 		throw new NotImplementedException();
 	}
 
-	ICommonActorCompBattlePower ICommonActorCompOwner._0024efC()
+	ICommonActorCompBattlePower ICommonActorCompOwner._0024ZFC()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $IPd
-		return this._0024IPd();
+		//ILSpy generated this explicit interface implementation from .override directive in $KQd
+		return this._0024KQd();
 	}
 
-	private IPropertiesCalculaterPool _0024jPd()
+	private IPropertiesCalculaterPool _0024lQd()
 	{
-		if (_0024HZA != null)
+		if (_0024fab != null)
 		{
-			return _0024HZA;
+			return _0024fab;
 		}
 		return new PropertiesCalculater.PropertiesCalculaterPoolFakeNormal();
 	}
 
-	IPropertiesCalculaterPool ICommonActorCompOwner._0024FfC()
+	IPropertiesCalculaterPool ICommonActorCompOwner._0024bgC()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $jPd
-		return this._0024jPd();
+		//ILSpy generated this explicit interface implementation from .override directive in $lQd
+		return this._0024lQd();
 	}
 
-	private ICommonActorCompFaBao _0024JPd()
+	private ICommonActorCompFaBao _0024LQd()
 	{
 		return m_compFaBaoCommon;
 	}
 
-	ICommonActorCompFaBao ICommonActorCompOwner._0024pfC()
+	ICommonActorCompFaBao ICommonActorCompOwner._0024KgC()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $JPd
-		return this._0024JPd();
+		//ILSpy generated this explicit interface implementation from .override directive in $LQd
+		return this._0024LQd();
 	}
 
-	public ICommonActorCompExtraProperties _0024PfC()
+	public ICommonActorCompExtraProperties _0024lgC()
 	{
 		return m_compExtraProperties;
 	}
 
-	private ICommonActorCompGodDemon _0024kPd()
+	private ICommonActorCompGodDemon _0024mQd()
 	{
 		return new CommonActorCompGodDemonFake();
 	}
 
-	ICommonActorCompGodDemon ICommonActorCompOwner._0024qfC()
+	ICommonActorCompGodDemon ICommonActorCompOwner._0024LgC()
 	{
-		//ILSpy generated this explicit interface implementation from .override directive in $kPd
-		return this._0024kPd();
+		//ILSpy generated this explicit interface implementation from .override directive in $mQd
+		return this._0024mQd();
 	}
 
-	public IFaBaoActorCompBasic _0024KPd()
+	public IFaBaoActorCompBasic _0024MQd()
 	{
 		return m_compFaBaoBasic;
 	}
 
-	public IFaBaoActorCompForge _0024lPd()
+	public IFaBaoActorCompForge _0024nQd()
 	{
 		return m_compFaBaoForge;
 	}
 
-	public IFaBaoActorCompSoul _0024LPd()
+	public IFaBaoActorCompSoul _0024NQd()
 	{
 		return m_compFaBaoSoul;
 	}
 
-	public IFaBaoActorCompEnchant _0024mPd()
+	public IFaBaoActorCompEnchant _0024oQd()
 	{
 		return m_compFaBaoEnchant;
 	}
 
-	public IFaBaoActorEnv _0024MPd()
+	public IFaBaoActorEnv _0024OQd()
 	{
 		return m_env;
 	}
 
-	private void _0024bRb()
+	private void _0024Isb()
 	{
 		m_compPropertiesCalc = new CommonActorCompPropertiesCalc(this);
 		m_compBufContainerCommon = new CommonActorCompBufContainer(this);
-		m_compFaBaoCommon = new CommonActorCompFaBao(this, m_dcProvider._0024qpd());
-		m_compFaBaoBasic = new FaBaoActorCompBasic(this, m_dcProvider._0024Qpd());
-		m_compFaBaoForge = new FaBaoActorCompForge(this, m_dcProvider._0024rpd());
-		m_compFaBaoSoul = new FaBaoActorCompSoul(this, m_dcProvider._0024Rpd());
-		m_compFaBaoEnchant = new FaBaoActorCompEnchant(this, m_dcProvider._0024spd());
+		m_compFaBaoCommon = new CommonActorCompFaBao(this, m_dcProvider._0024sqd());
+		m_compFaBaoBasic = new FaBaoActorCompBasic(this, m_dcProvider._0024Sqd());
+		m_compFaBaoForge = new FaBaoActorCompForge(this, m_dcProvider._0024tqd());
+		m_compFaBaoSoul = new FaBaoActorCompSoul(this, m_dcProvider._0024Tqd());
+		m_compFaBaoEnchant = new FaBaoActorCompEnchant(this, m_dcProvider._0024uqd());
 		m_comps.Add(m_compPropertiesCalc);
 		m_comps.Add(m_compBufContainerCommon);
 		m_comps.Add(m_compFaBaoCommon);

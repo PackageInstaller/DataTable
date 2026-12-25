@@ -1,0 +1,7 @@
+using BlackJack.ProjectU.Common.Components.Base;
+
+namespace BlackJack.ProjectU.Common.Components.Client;
+
+public interface IGamePlayerCompHome : IGamePlayerCompHomeBase, IGamePlayerComp, IGamePlayerHomeBase, IGamePlayerHomeFlowerPoolBase, IGamePlayerHomeCookingBase, IGamePlayerHomePlantBase, IGamePlayerHomeTravelBase, IGamePlayerHomeDailyBase, IGamePlayerCompHomeFlowerPoolBase, IGamePlayerCompHomeCookingBase, IGamePlayerCompHomePlantBase, IGamePlayerCompHomeTravelBase, IGamePlayerCompHomeDailyBase, IGamePlayerHome
+{
+}

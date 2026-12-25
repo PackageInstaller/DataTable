@@ -18,13 +18,13 @@ public class BattleCardHistoryCardIconItem : UIControllerBase
 
 	public const string m_resPath = "Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/SearchGodBattlePrefab/SerachGodHeroItemUIPrefab.prefab";
 
-	public static BattleCardHistoryCardIconItem Create(Transform _1)
+	public static BattleCardHistoryCardIconItem Create(Transform p1)
 	{
-		return GameObjectUtility.AddControllerToGameObject<BattleCardHistoryCardIconItem>(Object.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/SearchGodBattlePrefab/SerachGodHeroItemUIPrefab.prefab"), _1));
+		return GameObjectUtility.AddControllerToGameObject<BattleCardHistoryCardIconItem>(Object.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/SearchGodBattlePrefab/SerachGodHeroItemUIPrefab.prefab"), p1));
 	}
 
-	public void RefreshUI(BattleCardInstanceInfo _1)
+	public void RefreshUI(BattleCardInstanceInfo p1)
 	{
-		m_cardInstanceInfo = _1;
+		m_cardInstanceInfo = p1;
 	}
 }

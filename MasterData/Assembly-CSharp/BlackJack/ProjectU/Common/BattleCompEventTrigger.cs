@@ -8,185 +8,185 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, IBattleCompBase, IBattleEventProcessor
 {
-	private IBattleCompSceneActionHandler _0024sS;
+	private IBattleCompSceneActionHandler _0024ct;
 
-	private IBattleCompEventPipe _0024SS;
+	private IBattleCompEventPipe _0024Ct;
 
-	private IBattleCompStat _0024tS;
+	private IBattleCompStat _0024dt;
 
-	private IBattleCompActorContainer _0024TS;
+	private IBattleCompActorContainer _0024Dt;
 
-	private List<int> _0024uS = new List<int>();
+	private List<int> _0024et = new List<int>();
 
-	private readonly List<BattleEventTrigger> _0024US = new List<BattleEventTrigger>();
+	private readonly List<BattleEventTrigger> _0024Et = new List<BattleEventTrigger>();
 
-	private readonly List<BattleEventTrigger> _0024vS = new List<BattleEventTrigger>();
+	private readonly List<BattleEventTrigger> _0024ft = new List<BattleEventTrigger>();
 
-	private readonly List<BattleEventTrigger> _0024VS = new List<BattleEventTrigger>();
+	private readonly List<BattleEventTrigger> _0024Ft = new List<BattleEventTrigger>();
 
-	private Dictionary<int, bool> _0024wS = new Dictionary<int, bool>();
+	private Dictionary<int, bool> _0024gt = new Dictionary<int, bool>();
 
-	private readonly Dictionary<int, int> _0024WS = new Dictionary<int, int>();
+	private readonly Dictionary<int, int> _0024Gt = new Dictionary<int, int>();
 
-	public BattleCompEventTrigger(IBattleCompOwner _1, List<int> _1)
-		: base(_1)
+	public BattleCompEventTrigger(IBattleCompOwner p1, List<int> p2)
+		: base(p1)
 	{
-		if (_1.Count > 0)
+		if (p2.Count > 0)
 		{
-			_0024uS.AddRange(_1);
+			_0024et.AddRange(p2);
 		}
 	}
 
-	public override bool _0024BDC()
+	public override bool _0024WeC()
 	{
-		if (!base._0024BDC())
+		if (!base._0024WeC())
 		{
 			return false;
 		}
-		_0024sS = m_owner._0024VCd();
-		_0024SS = m_owner._0024tCd();
-		_0024tS = m_owner._0024ZCd();
-		_0024TS = m_owner._0024rCd();
-		_0024wS.Clear();
-		foreach (int item in _0024uS)
+		_0024ct = m_owner._0024XDd();
+		_0024Ct = m_owner._0024vDd();
+		_0024dt = m_owner._0024Bed();
+		_0024Dt = m_owner._0024tDd();
+		_0024gt.Clear();
+		foreach (int item in _0024et)
 		{
-			_0024tNA(item);
+			_0024joA(item);
 		}
-		foreach (int battleEventTriggerInfo in m_compBasicCtx._0024dDC().BattleEventTriggerInfos)
+		foreach (int battleEventTriggerInfo in m_compBasicCtx._0024yeC().BattleEventTriggerInfos)
 		{
-			_0024tNA(battleEventTriggerInfo);
+			_0024joA(battleEventTriggerInfo);
 		}
 		return true;
 	}
 
-	public override bool _0024iUC()
+	public override bool _0024IVC()
 	{
-		if (!base._0024iUC())
+		if (!base._0024IVC())
 		{
 			return false;
 		}
-		m_owner._0024vCd()._0024XAd().m_eventTriggerIds.AddRange(_0024uS);
+		m_owner._0024xDd()._0024YBd().m_eventTriggerIds.AddRange(_0024et);
 		return true;
 	}
 
-	private void _0024tNA(int _1)
+	private void _0024joA(int p1)
 	{
-		ConfigDataBattleEventTriggerInfo configDataBattleEventTriggerInfo = ConfigDataLoader.Instance.GetConfigDataBattleEventTriggerInfo(_1);
+		ConfigDataBattleEventTriggerInfo configDataBattleEventTriggerInfo = ConfigDataLoader.Instance.GetConfigDataBattleEventTriggerInfo(p1);
 		if (configDataBattleEventTriggerInfo != null)
 		{
 			BattleEventTrigger item = new BattleEventTrigger(configDataBattleEventTriggerInfo);
-			_0024US.Add(item);
+			_0024Et.Add(item);
 		}
 		else
 		{
-			DebugUtility._0024rdb("BattleCompEventTrigger::AddEventTrigger fail eventTriggerInfo not exist triggerId:{0}", _1);
+			DebugUtility._0024WDb("BattleCompEventTrigger::AddEventTrigger fail eventTriggerInfo not exist triggerId:{0}", p1);
 		}
 	}
 
-	private void _0024TNA(BattleEventTrigger _1)
+	private void _0024JoA(BattleEventTrigger p1)
 	{
-		m_owner._0024ZCd()._0024ugd(_1._0024dYA());
-		ConfigDataSceneActionGroup configDataSceneActionGroup = _1._0024rEd(_0024wS, m_owner._0024pCd());
+		m_owner._0024Bed()._0024whd(p1._0024xYA());
+		ConfigDataSceneActionGroup configDataSceneActionGroup = p1._0024tFd(_0024gt, m_owner._0024rDd());
 		if (configDataSceneActionGroup != null)
 		{
 			foreach (ConfigDataBattleSceneActionInfo triggerSceneAction in configDataSceneActionGroup.TriggerSceneActionList)
 			{
-				_0024sS._0024VAd(triggerSceneAction);
+				_0024ct._0024WBd(triggerSceneAction);
 			}
 			for (int i = 0; i < configDataSceneActionGroup.ConfigSceneActionGroup.ExcludeID.Count; i++)
 			{
-				if (!_0024wS.ContainsKey(configDataSceneActionGroup.ConfigSceneActionGroup.ExcludeID.get_Item(i)))
+				if (!_0024gt.ContainsKey(configDataSceneActionGroup.ConfigSceneActionGroup.ExcludeID.get_Item(i)))
 				{
-					_0024wS.Add(configDataSceneActionGroup.ConfigSceneActionGroup.ExcludeID.get_Item(i), value: true);
+					_0024gt.Add(configDataSceneActionGroup.ConfigSceneActionGroup.ExcludeID.get_Item(i), value: true);
 				}
 			}
 		}
-		_0024uNA(_1);
+		_0024koA(p1);
 	}
 
-	public void _0024KUC(BattleEvent _1)
+	public void _0024lVC(BattleEvent p1)
 	{
 		bool flag = false;
-		foreach (BattleEventTrigger item in _0024US)
+		foreach (BattleEventTrigger item in _0024Et)
 		{
-			if (_0024VNA(item, _1))
+			if (_0024LoA(item, p1))
 			{
-				_0024TNA(item);
+				_0024JoA(item);
 				flag = true;
 			}
 		}
-		foreach (BattleEventTrigger item2 in _0024vS)
+		foreach (BattleEventTrigger item2 in _0024ft)
 		{
-			if (_0024VNA(item2, _1))
+			if (_0024LoA(item2, p1))
 			{
-				_0024TNA(item2);
+				_0024JoA(item2);
 				flag = true;
 			}
 			else
 			{
-				_0024US.Add(item2);
+				_0024Et.Add(item2);
 			}
 		}
-		_0024vS.Clear();
+		_0024ft.Clear();
 		if (flag)
 		{
-			foreach (BattleEventTrigger item3 in _0024US)
+			foreach (BattleEventTrigger item3 in _0024Et)
 			{
-				if (_0024WNA(item3))
+				if (_0024MoA(item3))
 				{
-					_0024TNA(item3);
+					_0024JoA(item3);
 				}
 			}
 		}
-		_0024vNA();
+		_0024loA();
 	}
 
-	public void _0024pyC(int _1)
+	public void _0024PzC(int p1)
 	{
-		foreach (BattleEventTrigger item in _0024US)
+		foreach (BattleEventTrigger item in _0024Et)
 		{
-			if (item._0024dYA() == _1)
+			if (item._0024xYA() == p1)
 			{
-				_0024TNA(item);
+				_0024JoA(item);
 			}
 		}
 	}
 
-	public void _0024PyC(BattleEventTrigger _1, bool _1 = true)
+	public void _0024qzC(BattleEventTrigger p1, bool p2 = true)
 	{
-		if (!_1)
+		if (!p2)
 		{
-			_0024VS.Add(_1);
+			_0024Ft.Add(p1);
 		}
-		else if (!_0024VS.Exists((BattleEventTrigger battleEventTrigger) => battleEventTrigger._0024dYA() == _1._0024dYA()) && !_0024US.Exists((BattleEventTrigger battleEventTrigger) => battleEventTrigger._0024dYA() == _1._0024dYA()))
+		else if (!_0024Ft.Exists((BattleEventTrigger battleEventTrigger) => battleEventTrigger._0024xYA() == p1._0024xYA()) && !_0024Et.Exists((BattleEventTrigger battleEventTrigger) => battleEventTrigger._0024xYA() == p1._0024xYA()))
 		{
-			_0024VS.Add(_1);
+			_0024Ft.Add(p1);
 		}
 	}
 
-	public void _0024qyC(BattleEventTrigger _1, bool _1 = true)
+	public void _0024QzC(BattleEventTrigger p1, bool p2 = true)
 	{
-		if (!_1)
+		if (!p2)
 		{
-			_0024vS.Add(_1);
+			_0024ft.Add(p1);
 		}
-		else if (!_0024vS.Exists((BattleEventTrigger battleEventTrigger) => battleEventTrigger._0024dYA() == _1._0024dYA()) && !_0024US.Exists((BattleEventTrigger battleEventTrigger) => battleEventTrigger._0024dYA() == _1._0024dYA()))
+		else if (!_0024ft.Exists((BattleEventTrigger battleEventTrigger) => battleEventTrigger._0024xYA() == p1._0024xYA()) && !_0024Et.Exists((BattleEventTrigger battleEventTrigger) => battleEventTrigger._0024xYA() == p1._0024xYA()))
 		{
-			_0024vS.Add(_1);
+			_0024ft.Add(p1);
 		}
 	}
 
-	public void _0024phB(int _1, bool _1)
+	public void _0024rzC(int p1, bool p2)
 	{
-		List<BattleEventTrigger>[] array = new List<BattleEventTrigger>[3] { _0024US, _0024vS, _0024VS };
+		List<BattleEventTrigger>[] array = new List<BattleEventTrigger>[3] { _0024Et, _0024ft, _0024Ft };
 		foreach (List<BattleEventTrigger> list in array)
 		{
-			if (_1)
+			if (p2)
 			{
-				list.RemoveAll((BattleEventTrigger battleEventTrigger) => battleEventTrigger._0024dYA() == _1);
+				list.RemoveAll((BattleEventTrigger battleEventTrigger) => battleEventTrigger._0024xYA() == p1);
 				continue;
 			}
-			int num = list.FindIndex((BattleEventTrigger battleEventTrigger) => battleEventTrigger._0024dYA() == _1);
+			int num = list.FindIndex((BattleEventTrigger battleEventTrigger) => battleEventTrigger._0024xYA() == p1);
 			if (num >= 0)
 			{
 				list.RemoveAt(num);
@@ -195,29 +195,29 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		}
 	}
 
-	public void _0024QyC(int _1, BattleEventTriggerStatus _1)
+	public void _0024RzC(int p1, BattleEventTriggerStatus p2)
 	{
-		_0024US.Find((BattleEventTrigger battleEventTrigger) => battleEventTrigger._0024dYA() == _1)?._0024fYA(_1);
+		_0024Et.Find((BattleEventTrigger battleEventTrigger) => battleEventTrigger._0024xYA() == p1)?._0024ZYA(p2);
 	}
 
-	public bool _0024ryC(int _1)
+	public bool _0024szC(int p1)
 	{
-		ConfigDataBattleEventTriggerInfo configDataBattleEventTriggerInfo = ConfigDataLoader.Instance.GetConfigDataBattleEventTriggerInfo(_1);
+		ConfigDataBattleEventTriggerInfo configDataBattleEventTriggerInfo = ConfigDataLoader.Instance.GetConfigDataBattleEventTriggerInfo(p1);
 		if (configDataBattleEventTriggerInfo == null)
 		{
-			DebugUtility._0024rdb("CreateTriggerAndTriggerImm fail triggerInfo is null triggerId:{0}", _1);
+			DebugUtility._0024WDb("CreateTriggerAndTriggerImm fail triggerInfo is null triggerId:{0}", p1);
 			return false;
 		}
-		BattleEventTrigger battleEventTrigger = new BattleEventTrigger(configDataBattleEventTriggerInfo);
-		_0024TNA(battleEventTrigger);
+		BattleEventTrigger p2 = new BattleEventTrigger(configDataBattleEventTriggerInfo);
+		_0024JoA(p2);
 		return true;
 	}
 
-	public bool _0024RyC(int _1)
+	public bool _0024SzC(int p1)
 	{
-		foreach (BattleEventTrigger item in _0024US)
+		foreach (BattleEventTrigger item in _0024Et)
 		{
-			if (item != null && item._0024dYA() == _1 && item._0024CYA() == BattleEventTriggerStatus.Success)
+			if (item != null && item._0024xYA() == p1 && item._0024WYA() == BattleEventTriggerStatus.Success)
 			{
 				return true;
 			}
@@ -225,210 +225,210 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		return false;
 	}
 
-	public void _0024syC(int _1)
+	public void _0024tzC(int p1)
 	{
-		_0024US.Find((BattleEventTrigger battleEventTrigger) => battleEventTrigger._0024dYA() == _1)?._0024EYA();
+		_0024Et.Find((BattleEventTrigger battleEventTrigger) => battleEventTrigger._0024xYA() == p1)?._0024zYA();
 	}
 
-	private void _0024uNA(BattleEventTrigger _1)
+	private void _0024koA(BattleEventTrigger p1)
 	{
-		_1._0024eYA();
-		_0024UNA(_1._0024dYA());
-		foreach (BattleActorChar item in _0024TS._0024qUC())
+		p1._0024yYA();
+		_0024KoA(p1._0024xYA());
+		foreach (BattleActorChar item in _0024Dt._0024QVC())
 		{
-			item._0024bjC(null, $"OnTriggerBeTriggered triggerId={_1._0024dYA()}");
+			item._0024xJC(null, $"OnTriggerBeTriggered triggerId={p1._0024xYA()}");
 		}
-		if (BattleLogSetting._0024eeb())
+		if (BattleLogSetting._0024JEb())
 		{
-			m_owner._0024TCd()._0024BZC(_1._0024LYA());
-		}
-	}
-
-	private void _0024UNA(int _1)
-	{
-		BattleEventTriggerBeTriggered battleEventTriggerBeTriggered = new BattleEventTriggerBeTriggered(_1);
-		_0024gyA(battleEventTriggerBeTriggered);
-	}
-
-	private void _0024vNA()
-	{
-		if (_0024VS.Count > 0)
-		{
-			_0024US.AddRange(_0024VS);
-			_0024VS.Clear();
+			m_owner._0024VDd()._0024CAd(p1._0024GzA());
 		}
 	}
 
-	private bool _0024VNA(BattleEventTrigger _1, BattleEvent _1)
+	private void _0024KoA(int p1)
 	{
-		if (_1._0024CYA() == BattleEventTriggerStatus.Fail)
+		BattleEventTriggerBeTriggered p2 = new BattleEventTriggerBeTriggered(p1);
+		_0024aYA(p2);
+	}
+
+	private void _0024loA()
+	{
+		if (_0024Ft.Count > 0)
+		{
+			_0024Et.AddRange(_0024Ft);
+			_0024Ft.Clear();
+		}
+	}
+
+	private bool _0024LoA(BattleEventTrigger p1, BattleEvent p2)
+	{
+		if (p1._0024WYA() == BattleEventTriggerStatus.Fail)
 		{
 			return false;
 		}
-		if (_1._0024CYA() == BattleEventTriggerStatus.Success && !_1.m_triggerInfo.CanRepeat)
+		if (p1._0024WYA() == BattleEventTriggerStatus.Success && !p1.m_triggerInfo.CanRepeat)
 		{
 			return false;
 		}
-		ConfigDataBattleEventTriggerInfo triggerInfo = _1.m_triggerInfo;
-		switch (_1._0024GYA())
+		ConfigDataBattleEventTriggerInfo triggerInfo = p1.m_triggerInfo;
+		switch (p2._0024bzA())
 		{
 		case BattleEventType.BattleEventType_OnBattleTurnStart:
 		{
-			BattleEventOnBattleTurnStart battleEventOnBattleTurnStart = _1 as BattleEventOnBattleTurnStart;
+			BattleEventOnBattleTurnStart battleEventOnBattleTurnStart = p2 as BattleEventOnBattleTurnStart;
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_TurnCount)
 			{
-				return _0024XNA(_1, battleEventOnBattleTurnStart.Turn);
+				return _0024NoA(p1, battleEventOnBattleTurnStart.Turn);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_BattleTurnStart)
 			{
-				return _0024XNA(_1, battleEventOnBattleTurnStart.Turn);
+				return _0024NoA(p1, battleEventOnBattleTurnStart.Turn);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_Delay)
 			{
-				return _0024wNA(_1, battleEventOnBattleTurnStart.Turn, 0);
+				return _0024moA(p1, battleEventOnBattleTurnStart.Turn, 0);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_CharacterCountLessThan)
 			{
-				return _0024roA(_1);
+				return _0024HOA(p1);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_CharacterCountGreaterThan)
 			{
-				return _0024QoA(_1);
+				return _0024hOA(p1);
 			}
-			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_ZoneBattleCampCountGreaterThan && _1.m_triggerInfo.Param5.Count > 0 && _1.m_triggerInfo.Param5.Contains(1))
+			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_ZoneBattleCampCountGreaterThan && p1.m_triggerInfo.Param5.Count > 0 && p1.m_triggerInfo.Param5.Contains(1))
 			{
-				return _0024OoA(_1);
+				return _0024fOA(p1);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_GbufOrFacilityCountGreaterThan)
 			{
-				return _0024JoA(_1);
+				return _0024aOA(p1);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_GbufOrFacilityCountLessThan)
 			{
-				return _0024moA(_1);
+				return _0024COA(p1);
 			}
 			break;
 		}
 		case BattleEventType.BattleEventType_OnBattleCampStart:
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_BattleCampStart)
 			{
-				BattleEventOnBattleCampStart battleEventOnBattleCampStart = _1 as BattleEventOnBattleCampStart;
-				return _0024yNA(_1, battleEventOnBattleCampStart.Turn, battleEventOnBattleCampStart.Camp);
+				BattleEventOnBattleCampStart battleEventOnBattleCampStart = p2 as BattleEventOnBattleCampStart;
+				return _0024ooA(p1, battleEventOnBattleCampStart.Turn, battleEventOnBattleCampStart.Camp);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_Delay)
 			{
-				BattleEventOnBattleCampStart battleEventOnBattleCampStart2 = _1 as BattleEventOnBattleCampStart;
+				BattleEventOnBattleCampStart battleEventOnBattleCampStart2 = p2 as BattleEventOnBattleCampStart;
 				if (battleEventOnBattleCampStart2.Camp == BattleCamp.Attack)
 				{
-					return _0024wNA(_1, battleEventOnBattleCampStart2.Turn, 1);
+					return _0024moA(p1, battleEventOnBattleCampStart2.Turn, 1);
 				}
 				if (battleEventOnBattleCampStart2.Camp == BattleCamp.Defend)
 				{
-					return _0024wNA(_1, battleEventOnBattleCampStart2.Turn, 2);
+					return _0024moA(p1, battleEventOnBattleCampStart2.Turn, 2);
 				}
 			}
-			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_GbufOrFacilityCountGreaterThanDefendTurn && (_1 as BattleEventOnBattleCampStart).Camp == BattleCamp.Defend)
+			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_GbufOrFacilityCountGreaterThanDefendTurn && (p2 as BattleEventOnBattleCampStart).Camp == BattleCamp.Defend)
 			{
-				return _0024JoA(_1);
+				return _0024aOA(p1);
 			}
-			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_GbufOrFacilityCountLessThanDefendTurn && (_1 as BattleEventOnBattleCampStart).Camp == BattleCamp.Defend)
+			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_GbufOrFacilityCountLessThanDefendTurn && (p2 as BattleEventOnBattleCampStart).Camp == BattleCamp.Defend)
 			{
-				return _0024moA(_1);
+				return _0024COA(p1);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_FacilityState)
 			{
-				return _0024WoA(_1);
+				return _0024NOA(p1);
 			}
 			break;
 		case BattleEventType.BattleEventType_OnBattleTurnEnd:
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_BattleTurnEnd)
 			{
-				BattleEventOnBattleTurnEnd battleEventOnBattleTurnEnd = _1 as BattleEventOnBattleTurnEnd;
-				return _0024CoA(_1, battleEventOnBattleTurnEnd.Turn);
+				BattleEventOnBattleTurnEnd battleEventOnBattleTurnEnd = p2 as BattleEventOnBattleTurnEnd;
+				return _0024SoA(p1, battleEventOnBattleTurnEnd.Turn);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_Delay)
 			{
-				BattleEventOnBattleTurnEnd battleEventOnBattleTurnEnd2 = _1 as BattleEventOnBattleTurnEnd;
-				return _0024wNA(_1, battleEventOnBattleTurnEnd2.Turn, 3);
+				BattleEventOnBattleTurnEnd battleEventOnBattleTurnEnd2 = p2 as BattleEventOnBattleTurnEnd;
+				return _0024moA(p1, battleEventOnBattleTurnEnd2.Turn, 3);
 			}
 			break;
 		case BattleEventType.BattleEventType_OnActorActionEnd:
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_CharacterCountLessThan)
 			{
-				return _0024roA(_1);
+				return _0024HOA(p1);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_CharacterCountGreaterThan)
 			{
-				return _0024QoA(_1);
+				return _0024hOA(p1);
 			}
 			break;
 		case BattleEventType.BattleEventType_OnActorOnHit:
 		{
-			BattleEventOnActorOnHit obj2 = _1 as BattleEventOnActorOnHit;
+			BattleEventOnActorOnHit obj2 = p2 as BattleEventOnActorOnHit;
 			BattleActorChar actor2 = obj2.Actor;
 			DamageInfo damageInfo = obj2.DamageInfo;
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_ActorHpLess)
 			{
-				return _0024YNA(_1, actor2);
+				return _0024OoA(p1, actor2);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_ActorHpPercentBetween)
 			{
-				return _0024ZNA(_1, actor2);
+				return _0024PoA(p1, actor2);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_CriticalAttack)
 			{
-				return _0024aoA(_1, damageInfo);
+				return _0024qoA(p1, damageInfo);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_CharacterGetAttack)
 			{
-				return _0024AoA(_1, actor2);
+				return _0024QoA(p1, actor2);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_ActorGetAttack)
 			{
-				return _0024boA(_1, actor2);
+				return _0024roA(p1, actor2);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_ActorDamageGreaterThan)
 			{
-				return _0024BoA(_1, damageInfo);
+				return _0024RoA(p1, damageInfo);
 			}
 			break;
 		}
 		case BattleEventType.BattleEventType_OnActorOnHeal:
 		{
-			BattleActorChar actor = (_1 as BattleEventOnActorOnHeal).Actor;
+			BattleActorChar actor = (p2 as BattleEventOnActorOnHeal).Actor;
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_ActorHpPercentGreaterThan)
 			{
-				return _0024zNA(_1, actor);
+				return _0024poA(p1, actor);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_ActorHpPercentBetween)
 			{
-				return _0024ZNA(_1, actor);
+				return _0024PoA(p1, actor);
 			}
 			break;
 		}
 		case BattleEventType.BattleEventType_OnActorDie:
 		{
-			BattleEventOnActorDie battleEventOnActorDie = _1 as BattleEventOnActorDie;
+			BattleEventOnActorDie battleEventOnActorDie = p2 as BattleEventOnActorDie;
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_ActorDie)
 			{
 				BattleActorChar deadActor = battleEventOnActorDie.DeadActor;
-				return _0024doA(_1, deadActor._0024AFC());
+				return _0024toA(p1, deadActor._0024wgC());
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_ActorDieCount)
 			{
 				BattleActorChar deadActor2 = battleEventOnActorDie.DeadActor;
-				return _0024DoA(_1, deadActor2._0024AFC());
+				return _0024ToA(p1, deadActor2._0024wgC());
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_CharacterKilledByCampCount)
 			{
 				BattleActorChar deadActor3 = battleEventOnActorDie.DeadActor;
 				BattleActorChar attackActor = battleEventOnActorDie.AttackActor;
-				return _0024eoA(_1, deadActor3, attackActor);
+				return _0024uoA(p1, deadActor3, attackActor);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_TeamDie)
 			{
 				BattleActorChar deadActor4 = battleEventOnActorDie.DeadActor;
-				return _0024EoA(_1, deadActor4._0024FFC());
+				return _0024UoA(p1, deadActor4._0024bGC());
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_ActorKillActor)
 			{
@@ -436,194 +436,194 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 				{
 					return false;
 				}
-				int num2 = battleEventOnActorDie.DeadActor._0024AFC();
-				int num3 = battleEventOnActorDie.AttackActor._0024AFC();
-				return _0024foA(_1, num2, num3);
+				int p5 = battleEventOnActorDie.DeadActor._0024wgC();
+				int p6 = battleEventOnActorDie.AttackActor._0024wgC();
+				return _0024voA(p1, p5, p6);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_ActorSkillByCamp)
 			{
-				int num4 = battleEventOnActorDie.DeadActor._0024AFC();
+				int p7 = battleEventOnActorDie.DeadActor._0024wgC();
 				BattleActorChar attackActor2 = battleEventOnActorDie.AttackActor;
-				return _0024FoA(_1, num4, attackActor2);
+				return _0024VoA(p1, p7, attackActor2);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_KillCount)
 			{
-				return _0024PoA(_1);
+				return _0024gOA(p1);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_ActorCountLess)
 			{
-				return _0024qoA(_1);
+				return _0024GOA(p1);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_CharacterCountLessThan)
 			{
-				return _0024roA(_1);
+				return _0024HOA(p1);
 			}
 			break;
 		}
 		case BattleEventType.BattleEventType_OnActorMove:
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_MultiActorReachPosition)
 			{
-				return _0024vpB(_1);
+				return _0024WoA(p1);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_ActorReachPosition)
 			{
 				if (triggerInfo.Param1.Count > 0)
 				{
-					int num = triggerInfo.Param1.get_Item(0);
-					return _0024goA(_1, num);
+					int p3 = triggerInfo.Param1.get_Item(0);
+					return _0024woA(p1, p3);
 				}
-				BattleTeamType battleTeamType = (BattleTeamType)triggerInfo.Param2.get_Item(0);
-				return _0024GoA(_1, battleTeamType);
+				BattleTeamType p4 = (BattleTeamType)triggerInfo.Param2.get_Item(0);
+				return _0024xoA(p1, p4);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_ActorNeighbor)
 			{
-				return _0024hoA(_1);
+				return _0024XoA(p1);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_EnemyNear)
 			{
-				return _0024HoA(_1);
+				return _0024yoA(p1);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_ZoneActorCountGreaterThan)
 			{
-				return _0024IoA(_1);
+				return _0024zoA(p1);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_ZoneActorCountLessThan)
 			{
-				return _0024joA(_1);
+				return _0024ZoA(p1);
 			}
-			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_ZoneBattleCampCountGreaterThan && (_1.m_triggerInfo.Param5.Count == 0 || (_1.m_triggerInfo.Param5.Count > 0 && _1.m_triggerInfo.Param5.Contains(0))))
+			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_ZoneBattleCampCountGreaterThan && (p1.m_triggerInfo.Param5.Count == 0 || (p1.m_triggerInfo.Param5.Count > 0 && p1.m_triggerInfo.Param5.Contains(0))))
 			{
-				return _0024OoA(_1);
+				return _0024fOA(p1);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_EnterAlertRange)
 			{
-				BattleEventOnActorMove battleEventOnActorMove = _1 as BattleEventOnActorMove;
-				return _0024ioA(_1, battleEventOnActorMove.Actor);
+				BattleEventOnActorMove battleEventOnActorMove = p2 as BattleEventOnActorMove;
+				return _0024YoA(p1, battleEventOnActorMove.Actor);
 			}
 			break;
 		case BattleEventType.BattleEventType_OnWin:
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_Win)
 			{
-				return _1._0024GYA() == BattleEventType.BattleEventType_OnWin;
+				return p2._0024bzA() == BattleEventType.BattleEventType_OnWin;
 			}
 			break;
 		case BattleEventType.BattleEventType_OnLose:
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_Lose)
 			{
-				return _1._0024GYA() == BattleEventType.BattleEventType_OnLose;
+				return p2._0024bzA() == BattleEventType.BattleEventType_OnLose;
 			}
 			break;
 		case BattleEventType.BattleEventType_FacilitieTrigger:
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_FacilitieTrigger)
 			{
-				BattleEventFacilitieTrigger obj = _1 as BattleEventFacilitieTrigger;
+				BattleEventFacilitieTrigger obj = p2 as BattleEventFacilitieTrigger;
 				int actorId = obj.ActorId;
 				int state = obj.State;
-				return _0024poA(_1, actorId, state);
+				return _0024FOA(p1, actorId, state);
 			}
-			if (_0024KoA(_1) && _1 is BattleEventFacilitieTrigger { State: >0 } battleEventFacilitieTrigger)
+			if (_0024bOA(p1) && p2 is BattleEventFacilitieTrigger { State: >0 } battleEventFacilitieTrigger)
 			{
-				return _0024koA(_1, _0024TS._0024oUC(battleEventFacilitieTrigger.ActorId));
+				return _0024AOA(p1, _0024Dt._0024OVC(battleEventFacilitieTrigger.ActorId));
 			}
 			break;
 		case BattleEventType.BattleEventType_ChooseDialogConfirm:
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_DialogChooseConfirm)
 			{
-				int chooseItemId = (_1 as BattleEventChooseDialogConfirm).ChooseItemId;
-				return _0024soA(_1, chooseItemId);
+				int chooseItemId = (p2 as BattleEventChooseDialogConfirm).ChooseItemId;
+				return _0024IOA(p1, chooseItemId);
 			}
 			break;
 		case BattleEventType.BattleEventType_SceneActionEnd:
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_ActorCountLess)
 			{
-				return _0024qoA(_1);
+				return _0024GOA(p1);
 			}
 			break;
 		case BattleEventType.BattleEventType_OnActorOnEnterBattle:
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_ZoneActorCountGreaterThan)
 			{
-				return _0024IoA(_1);
+				return _0024zoA(p1);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_CharacterCountGreaterThan)
 			{
-				return _0024QoA(_1);
+				return _0024hOA(p1);
 			}
-			if (_0024KoA(_1))
+			if (_0024bOA(p1))
 			{
-				return _0024koA(_1, (_1 as BattleEventOnActorEnterBattle)?.Actor, _1: true);
+				return _0024AOA(p1, (p2 as BattleEventOnActorEnterBattle)?.Actor, p3: true);
 			}
 			break;
 		case BattleEventType.BattleEventType_OnActorOnLeaveBattle:
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_ZoneActorCountLessThan)
 			{
-				return _0024joA(_1);
+				return _0024ZoA(p1);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_CharacterCountLessThan)
 			{
-				return _0024roA(_1);
+				return _0024HOA(p1);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_WeatherBufEnd)
 			{
-				BattleEventOnActorLeaveBattle battleEventOnActorLeaveBattle = _1 as BattleEventOnActorLeaveBattle;
-				return _0024RoA(_1, battleEventOnActorLeaveBattle.Actor);
+				BattleEventOnActorLeaveBattle battleEventOnActorLeaveBattle = p2 as BattleEventOnActorLeaveBattle;
+				return _0024iOA(p1, battleEventOnActorLeaveBattle.Actor);
 			}
-			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_ActorCountLess && _1.m_triggerInfo.Param4.Count > 0 && _1.m_triggerInfo.Param4.get_Item(0) > 0)
+			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_ActorCountLess && p1.m_triggerInfo.Param4.Count > 0 && p1.m_triggerInfo.Param4.get_Item(0) > 0)
 			{
-				return _0024qoA(_1);
+				return _0024GOA(p1);
 			}
-			if (_0024KoA(_1))
+			if (_0024bOA(p1))
 			{
-				return _0024koA(_1, (_1 as BattleEventOnActorLeaveBattle)?.Actor);
+				return _0024AOA(p1, (p2 as BattleEventOnActorLeaveBattle)?.Actor);
 			}
 			break;
 		case BattleEventType.BattleEventType_UseSkill:
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_ActorUseSkill)
 			{
-				return _0024SoA(_1, _1 as BattleEventOnActorUseSkill);
+				return _0024jOA(p1, p2 as BattleEventOnActorUseSkill);
 			}
 			break;
 		case BattleEventType.BattleEventType_BufAttach:
-			if (!(_1 is BattleEventBufAttach battleEventBufAttach))
+			if (!(p2 is BattleEventBufAttach battleEventBufAttach))
 			{
 				return false;
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_ActorGetBuff)
 			{
-				return _0024toA(_1, battleEventBufAttach.ActorId, battleEventBufAttach.BufId);
+				return _0024JOA(p1, battleEventBufAttach.ActorId, battleEventBufAttach.BufId);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_TeamTypeGetBuff)
 			{
-				return _0024ToA(_1, battleEventBufAttach.ActorId, battleEventBufAttach.BufId);
+				return _0024kOA(p1, battleEventBufAttach.ActorId, battleEventBufAttach.BufId);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_TeamTypeGetBuffAccumu)
 			{
-				return _0024RIA(_1, battleEventBufAttach);
+				return _0024KOA(p1, battleEventBufAttach);
 			}
 			break;
 		case BattleEventType.BattleEventType_BufDetach:
-			if (!(_1 is BattleEventBufDetach battleEventBufDetach))
+			if (!(p2 is BattleEventBufDetach battleEventBufDetach))
 			{
 				return false;
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_ActorGetBuff)
 			{
-				return _0024uoA(_1, battleEventBufDetach.ActorId, battleEventBufDetach.BufId);
+				return _0024lOA(p1, battleEventBufDetach.ActorId, battleEventBufDetach.BufId);
 			}
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_TeamTypeGetBuff)
 			{
-				return _0024UoA(_1, battleEventBufDetach.ActorId, battleEventBufDetach.BufId);
+				return _0024LOA(p1, battleEventBufDetach.ActorId, battleEventBufDetach.BufId);
 			}
 			break;
 		case BattleEventType.BattleEventType_OnActorChangeCamp:
-			if (_0024KoA(_1))
+			if (_0024bOA(p1))
 			{
-				return _0024koA(_1, (_1 as BattleEventOnActorChangeCamp)?.Actor);
+				return _0024AOA(p1, (p2 as BattleEventOnActorChangeCamp)?.Actor);
 			}
 			break;
 		case BattleEventType.BattleEventType_OnBattleCtxTempParamSet:
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_BattleCtxTempParamCompare)
 			{
-				return _0024voA(_1, _1 as BattleEventOnBattleCtxTempParamSet);
+				return _0024mOA(p1, p2 as BattleEventOnBattleCtxTempParamSet);
 			}
 			break;
 		case BattleEventType.BattleEventType_OnBossLoseHpPoint:
@@ -631,54 +631,54 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		case BattleEventType.BattleEventType_ChangeMoralePoint:
 			if (triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_MoralePointCompare)
 			{
-				return _0024VoA(_1, _1 as BattleEventChangeMoralePoint);
+				return _0024MOA(p1, p2 as BattleEventChangeMoralePoint);
 			}
 			break;
 		}
 		return false;
 	}
 
-	private bool _0024wNA(BattleEventTrigger _1, int _1, int _1)
+	private bool _0024moA(BattleEventTrigger p1, int p2, int p3)
 	{
-		if (!(_1 is DelayBattleEventTrigger delayBattleEventTrigger))
+		if (!(p1 is DelayBattleEventTrigger delayBattleEventTrigger))
 		{
 			return false;
 		}
-		if (delayBattleEventTrigger.TriggerTurn != _1)
+		if (delayBattleEventTrigger.TriggerTurn != p2)
 		{
 			return false;
 		}
-		if (_1 != delayBattleEventTrigger.TriggerTimePoint)
+		if (p3 != delayBattleEventTrigger.TriggerTimePoint)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	private bool _0024WNA(BattleEventTrigger _1)
+	private bool _0024MoA(BattleEventTrigger p1)
 	{
-		if (_1._0024CYA() == BattleEventTriggerStatus.Fail)
+		if (p1._0024WYA() == BattleEventTriggerStatus.Fail)
 		{
 			return false;
 		}
-		if (_1._0024CYA() == BattleEventTriggerStatus.Success && !_1.m_triggerInfo.CanRepeat)
+		if (p1._0024WYA() == BattleEventTriggerStatus.Success && !p1.m_triggerInfo.CanRepeat)
 		{
 			return false;
 		}
-		if (_1.m_triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_MultiTrigger)
+		if (p1.m_triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_MultiTrigger)
 		{
-			return _0024xNA(_1);
+			return _0024noA(p1);
 		}
 		return false;
 	}
 
-	private bool _0024xNA(BattleEventTrigger _1)
+	private bool _0024noA(BattleEventTrigger p1)
 	{
-		if (_1.m_triggerInfo.Param2.Count == 0 || _1.m_triggerInfo.Param2.get_Item(0) == 0)
+		if (p1.m_triggerInfo.Param2.Count == 0 || p1.m_triggerInfo.Param2.get_Item(0) == 0)
 		{
-			foreach (int item in _1.m_triggerInfo.Param1)
+			foreach (int item in p1.m_triggerInfo.Param1)
 			{
-				if (m_owner._0024ZCd()._0024vgd(item) <= 0)
+				if (m_owner._0024Bed()._0024xhd(item) <= 0)
 				{
 					return false;
 				}
@@ -687,14 +687,14 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		else
 		{
 			int num = 0;
-			foreach (int item2 in _1.m_triggerInfo.Param1)
+			foreach (int item2 in p1.m_triggerInfo.Param1)
 			{
-				if (m_owner._0024ZCd()._0024vgd(item2) > 0)
+				if (m_owner._0024Bed()._0024xhd(item2) > 0)
 				{
 					num++;
 				}
 			}
-			if (num < _1.m_triggerInfo.Param2.get_Item(0))
+			if (num < p1.m_triggerInfo.Param2.get_Item(0))
 			{
 				return false;
 			}
@@ -702,41 +702,41 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		return true;
 	}
 
-	private bool _0024XNA(BattleEventTrigger _1, int _1)
+	private bool _0024NoA(BattleEventTrigger p1, int p2)
 	{
-		return _1.m_triggerInfo.Param1.get_Item(0) == _1;
+		return p1.m_triggerInfo.Param1.get_Item(0) == p2;
 	}
 
-	private bool _0024yNA(BattleEventTrigger _1, int _1, BattleCamp _1)
+	private bool _0024ooA(BattleEventTrigger p1, int p2, BattleCamp p3)
 	{
-		if (_1.m_triggerInfo.Param1.get_Item(0) == _1)
+		if (p1.m_triggerInfo.Param1.get_Item(0) == p2)
 		{
-			return _1.m_triggerInfo.Param2.get_Item(0) == (int)_1;
+			return p1.m_triggerInfo.Param2.get_Item(0) == (int)p3;
 		}
 		return false;
 	}
 
-	private bool _0024YNA(BattleEventTrigger _1, BattleActorChar _1)
+	private bool _0024OoA(BattleEventTrigger p1, BattleActorChar p2)
 	{
-		if (_1.m_triggerInfo.Param1.Count > 0)
+		if (p1.m_triggerInfo.Param1.Count > 0)
 		{
-			int num = _1.m_triggerInfo.Param1.get_Item(0);
-			if (num == _1._0024AFC())
+			int num = p1.m_triggerInfo.Param1.get_Item(0);
+			if (num == p2._0024wgC())
 			{
-				if (_1.m_triggerInfo.Param5.Count > 0 && _1.m_triggerInfo.Param5.get_Item(0) == 1 && _0024TS._0024oUC(num) != _1)
+				if (p1.m_triggerInfo.Param5.Count > 0 && p1.m_triggerInfo.Param5.get_Item(0) == 1 && _0024Dt._0024OVC(num) != p2)
 				{
 					return false;
 				}
-				return _1.GetHpPercent() <= _1.m_triggerInfo.Param2.get_Item(0);
+				return p2.GetHpPercent() <= p1.m_triggerInfo.Param2.get_Item(0);
 			}
 		}
-		else if (_1.m_triggerInfo.Param4.Count > 0)
+		else if (p1.m_triggerInfo.Param4.Count > 0)
 		{
-			RepeatedField<int> param = _1.m_triggerInfo.Param4;
-			if (_1 != null && param.Count > 0)
+			RepeatedField<int> param = p1.m_triggerInfo.Param4;
+			if (p2 != null && param.Count > 0)
 			{
 				bool flag = false;
-				foreach (ActorBufBase item in _1._0024PgC())
+				foreach (ActorBufBase item in p2._0024LhC())
 				{
 					if (param.Contains(item._0024wK()))
 					{
@@ -746,43 +746,43 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 				}
 				if (flag)
 				{
-					return _1.GetHpPercent() <= _1.m_triggerInfo.Param2.get_Item(0);
+					return p2.GetHpPercent() <= p1.m_triggerInfo.Param2.get_Item(0);
 				}
 			}
 		}
 		return false;
 	}
 
-	private bool _0024zNA(BattleEventTrigger _1, BattleActorChar _1)
+	private bool _0024poA(BattleEventTrigger p1, BattleActorChar p2)
 	{
-		if (_1.m_triggerInfo.Param1.Count > 0)
+		if (p1.m_triggerInfo.Param1.Count > 0)
 		{
-			int num = _1.m_triggerInfo.Param1.get_Item(0);
-			if (num == _1._0024AFC())
+			int num = p1.m_triggerInfo.Param1.get_Item(0);
+			if (num == p2._0024wgC())
 			{
-				BattleActorBase battleActorBase = m_owner._0024rCd()._0024oUC(num);
+				BattleActorBase battleActorBase = m_owner._0024tDd()._0024OVC(num);
 				if (battleActorBase != null)
 				{
-					return battleActorBase.GetHpPercent() >= _1.m_triggerInfo.Param2.get_Item(0);
+					return battleActorBase.GetHpPercent() >= p1.m_triggerInfo.Param2.get_Item(0);
 				}
 			}
 		}
 		return false;
 	}
 
-	private bool _0024ZNA(BattleEventTrigger _1, BattleActorChar _1)
+	private bool _0024PoA(BattleEventTrigger p1, BattleActorChar p2)
 	{
-		if (_1.m_triggerInfo.Param1.Count > 0)
+		if (p1.m_triggerInfo.Param1.Count > 0)
 		{
-			int num = _1.m_triggerInfo.Param1.get_Item(0);
-			if (num == _1._0024AFC())
+			int num = p1.m_triggerInfo.Param1.get_Item(0);
+			if (num == p2._0024wgC())
 			{
-				BattleActorBase battleActorBase = m_owner._0024rCd()._0024oUC(num);
+				BattleActorBase battleActorBase = m_owner._0024tDd()._0024OVC(num);
 				if (battleActorBase != null)
 				{
-					if (battleActorBase.GetHpPercent() >= _1.m_triggerInfo.Param2.get_Item(0))
+					if (battleActorBase.GetHpPercent() >= p1.m_triggerInfo.Param2.get_Item(0))
 					{
-						return battleActorBase.GetHpPercent() <= _1.m_triggerInfo.Param4.get_Item(0);
+						return battleActorBase.GetHpPercent() <= p1.m_triggerInfo.Param4.get_Item(0);
 					}
 					return false;
 				}
@@ -791,53 +791,53 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		return false;
 	}
 
-	private bool _0024aoA(BattleEventTrigger _1, DamageInfo _1)
+	private bool _0024qoA(BattleEventTrigger p1, DamageInfo p2)
 	{
-		if ((_1.m_damageFlag & 1) == 0)
+		if ((p2.m_damageFlag & 1) == 0)
 		{
 			return false;
 		}
-		if (!(_1.m_srcActor is BattleActorChar battleActorChar))
+		if (!(p2.m_srcActor is BattleActorChar battleActorChar))
 		{
 			return false;
 		}
-		if (_1.m_triggerInfo.Param1.Contains(battleActorChar._0024AFC()))
+		if (p1.m_triggerInfo.Param1.Contains(battleActorChar._0024wgC()))
 		{
 			return true;
 		}
-		if (_1.m_triggerInfo.Param2.Contains(battleActorChar._0024FFC()))
+		if (p1.m_triggerInfo.Param2.Contains(battleActorChar._0024bGC()))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	private bool _0024AoA(BattleEventTrigger _1, BattleActorChar _1)
+	private bool _0024QoA(BattleEventTrigger p1, BattleActorChar p2)
 	{
-		RepeatedField<int> param = _1.m_triggerInfo.Param1;
-		RepeatedField<int> param2 = _1.m_triggerInfo.Param2;
-		int num = _1.m_triggerInfo.Param4.get_Item(0);
+		RepeatedField<int> param = p1.m_triggerInfo.Param1;
+		RepeatedField<int> param2 = p1.m_triggerInfo.Param2;
+		int num = p1.m_triggerInfo.Param4.get_Item(0);
 		if (num == 0)
 		{
 			return false;
 		}
-		if (!param.Contains(_1._0024QFC()))
+		if (!param.Contains(p2._0024mGC()))
 		{
 			return false;
 		}
 		int num2 = 0;
-		foreach (BattleActorOnHitInfo item in _0024tS._0024HGd())
+		foreach (BattleActorOnHitInfo item in _0024dt._0024JHd())
 		{
 			DamageInfo damageInfo = item.m_damageInfo;
 			BattleActorBase destActor = damageInfo.m_destActor;
-			if (!param.Contains(destActor._0024QFC()))
+			if (!param.Contains(destActor._0024mGC()))
 			{
 				continue;
 			}
 			BattleActorBase srcActor = damageInfo.m_srcActor;
-			if (param2.Count <= 0 || param2.Contains(srcActor._0024QFC()))
+			if (param2.Count <= 0 || param2.Contains(srcActor._0024mGC()))
 			{
-				if (_0024coA(damageInfo))
+				if (_0024soA(damageInfo))
 				{
 					num2++;
 				}
@@ -850,32 +850,32 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		return num2 >= num;
 	}
 
-	private bool _0024boA(BattleEventTrigger _1, BattleActorChar _1)
+	private bool _0024roA(BattleEventTrigger p1, BattleActorChar p2)
 	{
-		RepeatedField<int> param = _1.m_triggerInfo.Param1;
-		RepeatedField<int> param2 = _1.m_triggerInfo.Param2;
-		int num = _1.m_triggerInfo.Param4.get_Item(0);
+		RepeatedField<int> param = p1.m_triggerInfo.Param1;
+		RepeatedField<int> param2 = p1.m_triggerInfo.Param2;
+		int num = p1.m_triggerInfo.Param4.get_Item(0);
 		if (num == 0)
 		{
 			return false;
 		}
-		if (!param.Contains(_1._0024AFC()))
+		if (!param.Contains(p2._0024wgC()))
 		{
 			return false;
 		}
 		int num2 = 0;
-		foreach (BattleActorOnHitInfo item in _0024tS._0024HGd())
+		foreach (BattleActorOnHitInfo item in _0024dt._0024JHd())
 		{
 			DamageInfo damageInfo = item.m_damageInfo;
 			BattleActorBase destActor = damageInfo.m_destActor;
-			if (!param.Contains(destActor._0024AFC()))
+			if (!param.Contains(destActor._0024wgC()))
 			{
 				continue;
 			}
 			BattleActorBase srcActor = damageInfo.m_srcActor;
-			if (param2.Count <= 0 || param2.Contains(srcActor._0024AFC()))
+			if (param2.Count <= 0 || param2.Contains(srcActor._0024wgC()))
 			{
-				if (_0024coA(damageInfo))
+				if (_0024soA(damageInfo))
 				{
 					num2++;
 				}
@@ -888,21 +888,21 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		return num2 >= num;
 	}
 
-	private bool _0024BoA(BattleEventTrigger _1, DamageInfo _1)
+	private bool _0024RoA(BattleEventTrigger p1, DamageInfo p2)
 	{
-		RepeatedField<int> param = _1.m_triggerInfo.Param2;
+		RepeatedField<int> param = p1.m_triggerInfo.Param2;
 		if (param.Count == 0 || param.get_Item(0) <= 0)
 		{
 			return false;
 		}
-		if (_1.m_destActor == null)
+		if (p2.m_destActor == null)
 		{
 			return false;
 		}
 		bool flag = false;
 		foreach (int item in param)
 		{
-			if (_1.m_destActor._0024mgC(item) != null)
+			if (p2.m_destActor._0024ihC(item) != null)
 			{
 				flag = true;
 				break;
@@ -912,17 +912,17 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		{
 			return false;
 		}
-		RepeatedField<int> param2 = _1.m_triggerInfo.Param1;
+		RepeatedField<int> param2 = p1.m_triggerInfo.Param1;
 		if (param2.Count > 0 && param.get_Item(0) > 0)
 		{
-			if (_1.m_srcActor == null)
+			if (p2.m_srcActor == null)
 			{
 				return false;
 			}
 			bool flag2 = false;
 			foreach (int item2 in param2)
 			{
-				if (_1.m_srcActor._0024mgC(item2) != null)
+				if (p2.m_srcActor._0024ihC(item2) != null)
 				{
 					flag2 = true;
 					break;
@@ -933,60 +933,60 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 				return false;
 			}
 		}
-		RepeatedField<int> param3 = _1.m_triggerInfo.Param4;
+		RepeatedField<int> param3 = p1.m_triggerInfo.Param4;
 		if (param3.Count == 0)
 		{
 			return true;
 		}
 		int num = param3.get_Item(0);
-		int key = _1._0024dYA();
+		int key = p1._0024xYA();
 		int value = 0;
-		_0024WS.TryGetValue(key, out value);
-		value += _1.AllDamage;
-		_0024WS.set_Item(key, value);
+		_0024Gt.TryGetValue(key, out value);
+		value += p2.AllDamage;
+		_0024Gt.set_Item(key, value);
 		return value >= num;
 	}
 
-	private bool _0024coA(DamageInfo _1)
+	private bool _0024soA(DamageInfo p1)
 	{
-		if (_1.m_isFromGuardAttack)
+		if (p1.m_isFromGuardAttack)
 		{
 			return true;
 		}
-		if (_1.m_isFromCooperate)
+		if (p1.m_isFromCooperate)
 		{
 			return true;
 		}
-		if (!_1.m_isFromActiveSkill)
+		if (!p1.m_isFromActiveSkill)
 		{
 			return false;
 		}
-		if ((_1.m_damageFlag & 2) != 0 || (_1.m_damageFlag & 4) != 0 || (_1.m_damageFlag & 0x20) == 0)
+		if ((p1.m_damageFlag & 2) != 0 || (p1.m_damageFlag & 4) != 0 || (p1.m_damageFlag & 0x20) == 0)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	private bool _0024CoA(BattleEventTrigger _1, int _1)
+	private bool _0024SoA(BattleEventTrigger p1, int p2)
 	{
-		return _1.m_triggerInfo.Param1.get_Item(0) == _1;
+		return p1.m_triggerInfo.Param1.get_Item(0) == p2;
 	}
 
-	private bool _0024doA(BattleEventTrigger _1, int _1)
+	private bool _0024toA(BattleEventTrigger p1, int p2)
 	{
-		return _1.m_triggerInfo.Param1.get_Item(0) == _1;
+		return p1.m_triggerInfo.Param1.get_Item(0) == p2;
 	}
 
-	private bool _0024DoA(BattleEventTrigger _1, int _1)
+	private bool _0024ToA(BattleEventTrigger p1, int p2)
 	{
 		int num = 0;
-		foreach (int item in _1.m_triggerInfo.Param1)
+		foreach (int item in p1.m_triggerInfo.Param1)
 		{
-			if (_0024tS._0024tgd(item))
+			if (_0024dt._0024vhd(item))
 			{
 				num++;
-				if (num >= _1.m_triggerInfo.Param2.get_Item(0))
+				if (num >= p1.m_triggerInfo.Param2.get_Item(0))
 				{
 					return true;
 				}
@@ -995,29 +995,29 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		return false;
 	}
 
-	private bool _0024eoA(BattleEventTrigger _1, BattleActorChar _1, BattleActorChar _1)
+	private bool _0024uoA(BattleEventTrigger p1, BattleActorChar p2, BattleActorChar p3)
 	{
-		if (_1 == null || _1 is BattleActorGroundBuf || _1 is BattleActorWeatherBuf || _1 is BattleActorEnclosureBuf || _1 is BattleActorFacilitie)
+		if (p3 == null || p3 is BattleActorGroundBuf || p3 is BattleActorWeatherBuf || p3 is BattleActorEnclosureBuf || p3 is BattleActorFacilitie)
 		{
 			return false;
 		}
-		return _0024tS._0024Pgd(_1.m_triggerInfo.Param1.get_Item(0), _1.m_triggerInfo.Param2) >= _1.m_triggerInfo.Param4.get_Item(0);
+		return _0024dt._0024Rhd(p1.m_triggerInfo.Param1.get_Item(0), p1.m_triggerInfo.Param2) >= p1.m_triggerInfo.Param4.get_Item(0);
 	}
 
-	private bool _0024EoA(BattleEventTrigger _1, int _1)
+	private bool _0024UoA(BattleEventTrigger p1, int p2)
 	{
-		if (_1.m_triggerInfo.Param1.get_Item(0) != _1)
+		if (p1.m_triggerInfo.Param1.get_Item(0) != p2)
 		{
 			return false;
 		}
-		BattleTeamBase battleTeamBase = m_owner._0024rCd()._0024mUC(_1);
+		BattleTeamBase battleTeamBase = m_owner._0024tDd()._0024MVC(p2);
 		if (battleTeamBase == null)
 		{
 			return true;
 		}
-		foreach (BattleActorBase item in battleTeamBase._0024JHA())
+		foreach (BattleActorBase item in battleTeamBase._0024yHA())
 		{
-			if (item._0024aFC() != BattleActorType.Facilitie && item._0024aFC() != BattleActorType.FaBao && !item._0024MFC())
+			if (item._0024VgC() != BattleActorType.Facilitie && item._0024VgC() != BattleActorType.FaBao && !item._0024iGC())
 			{
 				return false;
 			}
@@ -1025,39 +1025,39 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		return true;
 	}
 
-	private bool _0024foA(BattleEventTrigger _1, int _1, int _1)
+	private bool _0024voA(BattleEventTrigger p1, int p2, int p3)
 	{
-		if (_1.m_triggerInfo.Param1.get_Item(0) == _1)
+		if (p1.m_triggerInfo.Param1.get_Item(0) == p2)
 		{
-			return _1.m_triggerInfo.Param2.get_Item(0) == _1;
+			return p1.m_triggerInfo.Param2.get_Item(0) == p3;
 		}
 		return false;
 	}
 
-	private bool _0024FoA(BattleEventTrigger _1, int _1, BattleActorChar _1)
+	private bool _0024VoA(BattleEventTrigger p1, int p2, BattleActorChar p3)
 	{
-		if (_1 == null || _1 is BattleActorGroundBuf || _1 is BattleActorWeatherBuf || _1 is BattleActorEnclosureBuf || _1 is BattleActorFacilitie)
+		if (p3 == null || p3 is BattleActorGroundBuf || p3 is BattleActorWeatherBuf || p3 is BattleActorEnclosureBuf || p3 is BattleActorFacilitie)
 		{
 			return false;
 		}
-		if (_1.m_triggerInfo.Param1.get_Item(0) == _1)
+		if (p1.m_triggerInfo.Param1.get_Item(0) == p2)
 		{
-			return _1.m_triggerInfo.Param2.get_Item(0) == (int)BattleCampHelper._0024Aeb(_1._0024gFC());
+			return p1.m_triggerInfo.Param2.get_Item(0) == (int)BattleCampHelper._0024gEb(p3._0024BGC());
 		}
 		return false;
 	}
 
-	private bool _0024goA(BattleEventTrigger _1, int _1)
+	private bool _0024woA(BattleEventTrigger p1, int p2)
 	{
-		RepeatedField<GridPosition> param = _1.m_triggerInfo.Param3;
-		RepeatedField<int> param2 = _1.m_triggerInfo.Param4;
-		BattleActorBase actor = m_owner._0024rCd()._0024oUC(_1);
+		RepeatedField<GridPosition> param = p1.m_triggerInfo.Param3;
+		RepeatedField<int> param2 = p1.m_triggerInfo.Param4;
+		BattleActorBase actor = m_owner._0024tDd()._0024OVC(p2);
 		if (actor != null)
 		{
 			if (param2.Count > 0)
 			{
 				bool flag = false;
-				foreach (ActorBufBase item in actor._0024PgC())
+				foreach (ActorBufBase item in actor._0024LhC())
 				{
 					if (param2.Contains(item._0024wK()))
 					{
@@ -1070,14 +1070,14 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 					return false;
 				}
 			}
-			return param.Exists((GridPosition gridPosition) => gridPosition.X == actor._0024lFC().m_x && gridPosition.Y == actor._0024lFC().m_y);
+			return param.Exists((GridPosition gridPosition) => gridPosition.X == actor._0024GGC().m_x && gridPosition.Y == actor._0024GGC().m_y);
 		}
 		return false;
 	}
 
-	private bool _0024vpB(BattleEventTrigger _1)
+	private bool _0024WoA(BattleEventTrigger p1)
 	{
-		ConfigDataBattleEventTriggerInfo triggerInfo = _1.m_triggerInfo;
+		ConfigDataBattleEventTriggerInfo triggerInfo = p1.m_triggerInfo;
 		if (triggerInfo.Param5.Count != 2)
 		{
 			return false;
@@ -1087,7 +1087,7 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		{
 			foreach (int item in triggerInfo.Param1.Distinct())
 			{
-				if (_0024goA(_1, item))
+				if (_0024woA(p1, item))
 				{
 					num++;
 				}
@@ -1103,29 +1103,29 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 			{
 				return false;
 			}
-			IEnumerable<BattleActorChar> enumerable = _0024TS._0024pUC((BattleTeamType)triggerInfo.Param2.get_Item(0));
+			IEnumerable<BattleActorChar> enumerable = _0024Dt._0024PVC((BattleTeamType)triggerInfo.Param2.get_Item(0));
 			if (enumerable != null)
 			{
 				foreach (BattleActorChar item2 in enumerable)
 				{
-					if (_0024goA(_1, item2._0024AFC()))
+					if (_0024woA(p1, item2._0024wgC()))
 					{
 						num++;
 					}
 				}
 			}
 		}
-		return _0024woA(triggerInfo.Param5.get_Item(0), num, triggerInfo.Param5.get_Item(1));
+		return _0024nOA(triggerInfo.Param5.get_Item(0), num, triggerInfo.Param5.get_Item(1));
 	}
 
-	private bool _0024GoA(BattleEventTrigger _1, BattleTeamType _1)
+	private bool _0024xoA(BattleEventTrigger p1, BattleTeamType p2)
 	{
-		IEnumerable<BattleActorChar> enumerable = m_owner._0024rCd()._0024pUC(_1);
+		IEnumerable<BattleActorChar> enumerable = m_owner._0024tDd()._0024PVC(p2);
 		if (enumerable != null)
 		{
 			foreach (BattleActorChar item in enumerable)
 			{
-				if (_0024goA(_1, item._0024AFC()))
+				if (_0024woA(p1, item._0024wgC()))
 				{
 					return true;
 				}
@@ -1134,25 +1134,25 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		return false;
 	}
 
-	private bool _0024hoA(BattleEventTrigger _1)
+	private bool _0024XoA(BattleEventTrigger p1)
 	{
-		if (_1.m_triggerInfo.Param1.Count <= 0 || _1.m_triggerInfo.Param2.Count <= 0)
+		if (p1.m_triggerInfo.Param1.Count <= 0 || p1.m_triggerInfo.Param2.Count <= 0)
 		{
 			return false;
 		}
-		for (int i = 0; i < _1.m_triggerInfo.Param1.Count; i++)
+		for (int i = 0; i < p1.m_triggerInfo.Param1.Count; i++)
 		{
-			int num = _1.m_triggerInfo.Param1.get_Item(i);
-			BattleActorBase battleActorBase = m_owner._0024rCd()._0024oUC(num);
+			int p2 = p1.m_triggerInfo.Param1.get_Item(i);
+			BattleActorBase battleActorBase = m_owner._0024tDd()._0024OVC(p2);
 			if (battleActorBase == null)
 			{
 				continue;
 			}
-			for (int j = 0; j < _1.m_triggerInfo.Param2.Count; j++)
+			for (int j = 0; j < p1.m_triggerInfo.Param2.Count; j++)
 			{
-				int num2 = _1.m_triggerInfo.Param2.get_Item(j);
-				BattleActorBase battleActorBase2 = m_owner._0024rCd()._0024oUC(num2);
-				if (battleActorBase2 != null && Grid2D._0024afb(battleActorBase._0024lFC(), battleActorBase2._0024lFC()) == 1)
+				int p3 = p1.m_triggerInfo.Param2.get_Item(j);
+				BattleActorBase battleActorBase2 = m_owner._0024tDd()._0024OVC(p3);
+				if (battleActorBase2 != null && Grid2D._0024gFb(battleActorBase._0024GGC(), battleActorBase2._0024GGC()) == 1)
 				{
 					return true;
 				}
@@ -1161,18 +1161,18 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		return false;
 	}
 
-	private bool _0024HoA(BattleEventTrigger _1)
+	private bool _0024yoA(BattleEventTrigger p1)
 	{
-		int num = _1.m_triggerInfo.Param1.get_Item(0);
-		int num2 = _1.m_triggerInfo.Param2.get_Item(0);
-		BattleActorBase battleActorBase = _0024TS._0024oUC(num);
+		int p2 = p1.m_triggerInfo.Param1.get_Item(0);
+		int num = p1.m_triggerInfo.Param2.get_Item(0);
+		BattleActorBase battleActorBase = _0024Dt._0024OVC(p2);
 		if (battleActorBase == null)
 		{
 			return false;
 		}
-		foreach (BattleActorChar item in _0024TS._0024qUC())
+		foreach (BattleActorChar item in _0024Dt._0024QVC())
 		{
-			if (!BattleTeamTypeRelationship._0024hyA(item, battleActorBase) && Grid2D._0024afb(item._0024lFC(), battleActorBase._0024lFC()) <= num2)
+			if (!BattleTeamTypeRelationship._0024bYA(item, battleActorBase) && Grid2D._0024gFb(item._0024GGC(), battleActorBase._0024GGC()) <= num)
 			{
 				return true;
 			}
@@ -1180,26 +1180,26 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		return false;
 	}
 
-	private bool _0024ioA(BattleEventTrigger _1, BattleActorChar _1)
+	private bool _0024YoA(BattleEventTrigger p1, BattleActorChar p2)
 	{
-		if (_1._0024MFC())
+		if (p2._0024iGC())
 		{
 			return false;
 		}
-		RepeatedField<int> param = _1.m_triggerInfo.Param1;
-		RepeatedField<int> param2 = _1.m_triggerInfo.Param2;
-		RepeatedField<int> param3 = _1.m_triggerInfo.Param4;
-		RepeatedField<int> param4 = _1.m_triggerInfo.Param5;
+		RepeatedField<int> param = p1.m_triggerInfo.Param1;
+		RepeatedField<int> param2 = p1.m_triggerInfo.Param2;
+		RepeatedField<int> param3 = p1.m_triggerInfo.Param4;
+		RepeatedField<int> param4 = p1.m_triggerInfo.Param5;
 		bool flag = false;
 		if (param.Count > 0)
 		{
-			flag = param.Contains(_1._0024AFC());
+			flag = param.Contains(p2._0024wgC());
 		}
 		else if (param2.Count > 0)
 		{
-			flag = param2.Contains(_1._0024FFC());
+			flag = param2.Contains(p2._0024bGC());
 		}
-		if (flag && _1._0024IFC())
+		if (flag && p2._0024eGC())
 		{
 			return false;
 		}
@@ -1207,11 +1207,11 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		List<BattleActorChar> list = new List<BattleActorChar>();
 		if (param3.Count > 0)
 		{
-			flag2 = param3.Contains(_1._0024AFC());
+			flag2 = param3.Contains(p2._0024wgC());
 			foreach (int item in param3)
 			{
-				BattleActorChar battleActorChar = _0024TS._0024OUC(item);
-				if (battleActorChar != null && !battleActorChar._0024MFC())
+				BattleActorChar battleActorChar = _0024Dt._0024pVC(item);
+				if (battleActorChar != null && !battleActorChar._0024iGC())
 				{
 					list.Add(battleActorChar);
 				}
@@ -1219,17 +1219,17 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		}
 		else if (param4.Count > 0)
 		{
-			flag2 = param4.Contains(_1._0024FFC());
+			flag2 = param4.Contains(p2._0024bGC());
 			foreach (int item2 in param4)
 			{
-				BattleTeamBase battleTeamBase = _0024TS._0024mUC(item2);
+				BattleTeamBase battleTeamBase = _0024Dt._0024MVC(item2);
 				if (battleTeamBase == null)
 				{
 					continue;
 				}
-				foreach (BattleActorBase item3 in battleTeamBase._0024JHA())
+				foreach (BattleActorBase item3 in battleTeamBase._0024yHA())
 				{
-					if (item3 is BattleActorChar battleActorChar2 && !battleActorChar2._0024MFC())
+					if (item3 is BattleActorChar battleActorChar2 && !battleActorChar2._0024iGC())
 					{
 						list.Add(battleActorChar2);
 					}
@@ -1240,9 +1240,9 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		{
 			foreach (BattleActorChar item4 in list)
 			{
-				foreach (BattleGridInfo4Attack item5 in item4._0024ijC())
+				foreach (BattleGridInfo4Attack item5 in item4._0024ekC())
 				{
-					if (item5.m_attackable && item5.m_battleGrid._0024JH()._0024AFC() == _1._0024AFC())
+					if (item5.m_attackable && item5.m_battleGrid._0024JH()._0024wgC() == p2._0024wgC())
 					{
 						return true;
 					}
@@ -1251,18 +1251,18 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		}
 		else if (flag2)
 		{
-			foreach (BattleGridInfo4Attack item6 in _1._0024ijC())
+			foreach (BattleGridInfo4Attack item6 in p2._0024ekC())
 			{
 				if (item6.m_attackable)
 				{
 					BattleActorChar battleActorChar3 = item6.m_battleGrid._0024JH();
 					if (param.Count > 0)
 					{
-						return param.Contains(battleActorChar3._0024AFC());
+						return param.Contains(battleActorChar3._0024wgC());
 					}
 					if (param2.Count > 0)
 					{
-						return param2.Contains(battleActorChar3._0024FFC());
+						return param2.Contains(battleActorChar3._0024bGC());
 					}
 				}
 			}
@@ -1270,20 +1270,20 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		return false;
 	}
 
-	private bool _0024IoA(BattleEventTrigger _1)
+	private bool _0024zoA(BattleEventTrigger p1)
 	{
-		RepeatedField<int> param = _1.m_triggerInfo.Param2;
-		RepeatedField<GridPosition> param2 = _1.m_triggerInfo.Param3;
+		RepeatedField<int> param = p1.m_triggerInfo.Param2;
+		RepeatedField<GridPosition> param2 = p1.m_triggerInfo.Param3;
 		int num = 0;
 		if (param.Count > 0)
 		{
 			foreach (int item in param)
 			{
-				BattleActorChar actor = _0024TS._0024OUC(item);
-				if (actor != null && !actor._0024MFC() && !actor._0024ojC() && param2.Exists((GridPosition gridPosition) => gridPosition.X == actor._0024lFC().m_x && gridPosition.Y == actor._0024lFC().m_y))
+				BattleActorChar actor = _0024Dt._0024pVC(item);
+				if (actor != null && !actor._0024iGC() && !actor._0024kkC() && param2.Exists((GridPosition gridPosition) => gridPosition.X == actor._0024GGC().m_x && gridPosition.Y == actor._0024GGC().m_y))
 				{
 					num++;
-					if (num >= _1.m_triggerInfo.Param1.get_Item(0))
+					if (num >= p1.m_triggerInfo.Param1.get_Item(0))
 					{
 						return true;
 					}
@@ -1293,17 +1293,17 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		else
 		{
 			BattleCamp battleCamp = BattleCamp.Attack;
-			if (_1.m_triggerInfo.Param4.Count > 0)
+			if (p1.m_triggerInfo.Param4.Count > 0)
 			{
-				battleCamp = (BattleCamp)_1.m_triggerInfo.Param4.get_Item(0);
+				battleCamp = (BattleCamp)p1.m_triggerInfo.Param4.get_Item(0);
 			}
 			foreach (GridPosition item2 in param2)
 			{
-				BattleActorChar battleActorChar = _0024TS._0024uUC(new Grid2D(item2.X, item2.Y));
-				if (battleActorChar != null && !battleActorChar._0024MFC() && !battleActorChar._0024ojC() && ((battleActorChar._0024gFC()._0024iyA() && battleCamp == BattleCamp.Attack) || (battleActorChar._0024gFC()._0024IyA() && battleCamp == BattleCamp.Defend) || battleCamp == BattleCamp.All))
+				BattleActorChar battleActorChar = _0024Dt._0024UVC(new Grid2D(item2.X, item2.Y));
+				if (battleActorChar != null && !battleActorChar._0024iGC() && !battleActorChar._0024kkC() && ((battleActorChar._0024BGC()._0024cYA() && battleCamp == BattleCamp.Attack) || (battleActorChar._0024BGC()._0024CYA() && battleCamp == BattleCamp.Defend) || battleCamp == BattleCamp.All))
 				{
 					num++;
-					if (num >= _1.m_triggerInfo.Param1.get_Item(0))
+					if (num >= p1.m_triggerInfo.Param1.get_Item(0))
 					{
 						return true;
 					}
@@ -1313,17 +1313,17 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		return false;
 	}
 
-	private bool _0024joA(BattleEventTrigger _1)
+	private bool _0024ZoA(BattleEventTrigger p1)
 	{
-		RepeatedField<int> param = _1.m_triggerInfo.Param2;
-		RepeatedField<GridPosition> param2 = _1.m_triggerInfo.Param3;
+		RepeatedField<int> param = p1.m_triggerInfo.Param2;
+		RepeatedField<GridPosition> param2 = p1.m_triggerInfo.Param3;
 		int num = 0;
 		if (param.Count != 0)
 		{
 			foreach (int item in param)
 			{
-				BattleActorChar actor = _0024TS._0024OUC(item);
-				if (actor != null && !actor._0024MFC() && !actor._0024ojC() && param2.Exists((GridPosition gridPosition) => gridPosition.X == actor._0024lFC().m_x && gridPosition.Y == actor._0024lFC().m_y))
+				BattleActorChar actor = _0024Dt._0024pVC(item);
+				if (actor != null && !actor._0024iGC() && !actor._0024kkC() && param2.Exists((GridPosition gridPosition) => gridPosition.X == actor._0024GGC().m_x && gridPosition.Y == actor._0024GGC().m_y))
 				{
 					num++;
 				}
@@ -1332,78 +1332,78 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		else
 		{
 			BattleCamp battleCamp = BattleCamp.Attack;
-			if (_1.m_triggerInfo.Param4.Count > 0)
+			if (p1.m_triggerInfo.Param4.Count > 0)
 			{
-				battleCamp = (BattleCamp)_1.m_triggerInfo.Param4.get_Item(0);
+				battleCamp = (BattleCamp)p1.m_triggerInfo.Param4.get_Item(0);
 			}
 			foreach (GridPosition item2 in param2)
 			{
-				BattleActorChar battleActorChar = _0024TS._0024uUC(new Grid2D(item2.X, item2.Y));
-				if (battleActorChar != null && !battleActorChar._0024MFC() && !battleActorChar._0024ojC() && ((battleActorChar._0024gFC()._0024iyA() && battleCamp == BattleCamp.Attack) || (battleActorChar._0024gFC()._0024IyA() && battleCamp == BattleCamp.Defend) || battleCamp == BattleCamp.All))
+				BattleActorChar battleActorChar = _0024Dt._0024UVC(new Grid2D(item2.X, item2.Y));
+				if (battleActorChar != null && !battleActorChar._0024iGC() && !battleActorChar._0024kkC() && ((battleActorChar._0024BGC()._0024cYA() && battleCamp == BattleCamp.Attack) || (battleActorChar._0024BGC()._0024CYA() && battleCamp == BattleCamp.Defend) || battleCamp == BattleCamp.All))
 				{
 					num++;
 				}
 			}
 		}
-		return num <= _1.m_triggerInfo.Param1.get_Item(0);
+		return num <= p1.m_triggerInfo.Param1.get_Item(0);
 	}
 
-	private bool _0024JoA(BattleEventTrigger _1)
+	private bool _0024aOA(BattleEventTrigger p1)
 	{
-		return _0024MoA(_1.m_triggerInfo.Param2, _1.m_triggerInfo.Param3, _1.m_triggerInfo.Param4, _1.m_triggerInfo.Param5.get_Item(0)) >= _1.m_triggerInfo.Param1.get_Item(0);
+		return _0024dOA(p1.m_triggerInfo.Param2, p1.m_triggerInfo.Param3, p1.m_triggerInfo.Param4, p1.m_triggerInfo.Param5.get_Item(0)) >= p1.m_triggerInfo.Param1.get_Item(0);
 	}
 
-	private bool _0024koA(BattleEventTrigger _1, BattleActorBase _1, bool _1 = false)
+	private bool _0024AOA(BattleEventTrigger p1, BattleActorBase p2, bool p3 = false)
 	{
-		if (!_0024KoA(_1))
+		if (!_0024bOA(p1))
 		{
 			return false;
 		}
-		if (!_0024loA(_1, _1))
+		if (!_0024BOA(p1, p2))
 		{
 			return false;
 		}
-		if (_1 && _0024LoA(_1))
+		if (p3 && _0024cOA(p2))
 		{
 			return false;
 		}
-		if (_1.m_triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_GbufOrFacilityCountGreaterThanV2)
+		if (p1.m_triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_GbufOrFacilityCountGreaterThanV2)
 		{
-			return _0024JoA(_1);
+			return _0024aOA(p1);
 		}
-		if (_1.m_triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_GbufOrFacilityCountLessThanV2)
+		if (p1.m_triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_GbufOrFacilityCountLessThanV2)
 		{
-			return _0024moA(_1);
+			return _0024COA(p1);
 		}
 		return false;
 	}
 
-	private bool _0024KoA(BattleEventTrigger _1)
+	private bool _0024bOA(BattleEventTrigger p1)
 	{
-		if (_1.m_triggerInfo.TriggerType != BattleEventTriggerType.BattleEventTriggerType_GbufOrFacilityCountGreaterThanV2)
+		if (p1.m_triggerInfo.TriggerType != BattleEventTriggerType.BattleEventTriggerType_GbufOrFacilityCountGreaterThanV2)
 		{
-			return _1.m_triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_GbufOrFacilityCountLessThanV2;
+			return p1.m_triggerInfo.TriggerType == BattleEventTriggerType.BattleEventTriggerType_GbufOrFacilityCountLessThanV2;
 		}
 		return true;
 	}
 
-	private bool _0024loA(BattleEventTrigger _1, BattleActorBase _1)
+	private bool _0024BOA(BattleEventTrigger p1, BattleActorBase p2)
 	{
-		if (_1 == null || _1.m_triggerInfo.Param5.Count == 0)
+		if (p2 == null || p1.m_triggerInfo.Param5.Count == 0)
 		{
 			return false;
 		}
-		return _1.m_triggerInfo.Param5.get_Item(0) switch
+		return p1.m_triggerInfo.Param5.get_Item(0) switch
 		{
-			1 => _1 is BattleActorGroundBuf, 
-			2 => _1 is BattleActorFacilitie, 
+			1 => p2 is BattleActorGroundBuf, 
+			2 => p2 is BattleActorFacilitie, 
 			_ => false, 
 		};
 	}
 
-	private bool _0024LoA(BattleActorBase _1)
+	private bool _0024cOA(BattleActorBase p1)
 	{
-		BattleActorSourceType battleActorSourceType = _1._0024ZfC();
+		BattleActorSourceType battleActorSourceType = p1._0024vgC();
 		if (battleActorSourceType != BattleActorSourceType.Init)
 		{
 			return battleActorSourceType == BattleActorSourceType.Formation;
@@ -1411,38 +1411,38 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		return true;
 	}
 
-	private bool _0024moA(BattleEventTrigger _1)
+	private bool _0024COA(BattleEventTrigger p1)
 	{
-		return _0024MoA(_1.m_triggerInfo.Param2, _1.m_triggerInfo.Param3, _1.m_triggerInfo.Param4, _1.m_triggerInfo.Param5.get_Item(0)) <= _1.m_triggerInfo.Param1.get_Item(0);
+		return _0024dOA(p1.m_triggerInfo.Param2, p1.m_triggerInfo.Param3, p1.m_triggerInfo.Param4, p1.m_triggerInfo.Param5.get_Item(0)) <= p1.m_triggerInfo.Param1.get_Item(0);
 	}
 
-	private int _0024MoA(List<int> _1, List<GridPosition> _1, List<int> _1, int _1)
+	private int _0024dOA(List<int> p1, List<GridPosition> p2, List<int> p3, int p4)
 	{
 		int result = 0;
-		int count = _1.Count;
-		int count2 = _1.Count;
+		int count = p1.Count;
+		int count2 = p3.Count;
 		if (count == 0 && count2 == 0)
 		{
-			result = _0024ooA(_1, _1);
+			result = _0024EOA(p2, p4);
 		}
 		else if (count > 0 && count2 == 0)
 		{
-			result = _0024noA(_1, _1, _1);
+			result = _0024DOA(p1, p2, p4);
 		}
 		else if (count == 0 && count2 > 0)
 		{
-			result = _0024NoA(_1, _1, _1);
+			result = _0024eOA(p3, p2, p4);
 		}
 		return result;
 	}
 
-	private int _0024noA(List<int> _1, List<GridPosition> _1, int _1)
+	private int _0024DOA(List<int> p1, List<GridPosition> p2, int p3)
 	{
 		int num = 0;
-		foreach (BattleActorChar item in _0024TS._0024QUC())
+		foreach (BattleActorChar item in _0024Dt._0024rVC())
 		{
 			BattleActorBase actor = null;
-			switch (_1)
+			switch (p3)
 			{
 			case 1:
 			{
@@ -1452,7 +1452,7 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 					continue;
 				}
 				int iD2 = (item as BattleActorGroundBuf).Config.ID;
-				if (!_1.Contains(iD2))
+				if (!p1.Contains(iD2))
 				{
 					continue;
 				}
@@ -1466,7 +1466,7 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 					continue;
 				}
 				int iD = (item as BattleActorFacilitie).Config.ID;
-				if (!_1.Contains(iD))
+				if (!p1.Contains(iD))
 				{
 					continue;
 				}
@@ -1475,11 +1475,11 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 			}
 			if (actor != null)
 			{
-				if (_1.Count == 0)
+				if (p2.Count == 0)
 				{
 					num++;
 				}
-				else if (_1.Exists((GridPosition gridPosition) => gridPosition.X == actor._0024lFC().m_x && gridPosition.Y == actor._0024lFC().m_y))
+				else if (p2.Exists((GridPosition gridPosition) => gridPosition.X == actor._0024GGC().m_x && gridPosition.Y == actor._0024GGC().m_y))
 				{
 					num++;
 				}
@@ -1488,22 +1488,22 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		return num;
 	}
 
-	private int _0024NoA(List<int> _1, List<GridPosition> _1, int _1)
+	private int _0024eOA(List<int> p1, List<GridPosition> p2, int p3)
 	{
 		int num = 0;
 		BattleCamp battleCamp = BattleCamp.Attack;
-		if (_1.Count > 0)
+		if (p1.Count > 0)
 		{
-			battleCamp = (BattleCamp)_1.get_Item(0);
+			battleCamp = (BattleCamp)p1.get_Item(0);
 		}
-		foreach (BattleActorChar item in _0024TS._0024QUC())
+		foreach (BattleActorChar item in _0024Dt._0024rVC())
 		{
-			if ((battleCamp == BattleCamp.Attack && !item._0024gFC()._0024iyA()) || (battleCamp == BattleCamp.Defend && !item._0024gFC()._0024IyA()))
+			if ((battleCamp == BattleCamp.Attack && !item._0024BGC()._0024cYA()) || (battleCamp == BattleCamp.Defend && !item._0024BGC()._0024CYA()))
 			{
 				continue;
 			}
 			BattleActorBase actor = null;
-			switch (_1)
+			switch (p3)
 			{
 			case 1:
 				actor = item as BattleActorGroundBuf;
@@ -1514,11 +1514,11 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 			}
 			if (actor != null)
 			{
-				if (_1.Count == 0)
+				if (p2.Count == 0)
 				{
 					num++;
 				}
-				else if (_1.Exists((GridPosition gridPosition) => gridPosition.X == actor._0024lFC().m_x && gridPosition.Y == actor._0024lFC().m_y))
+				else if (p2.Exists((GridPosition gridPosition) => gridPosition.X == actor._0024GGC().m_x && gridPosition.Y == actor._0024GGC().m_y))
 				{
 					num++;
 				}
@@ -1527,13 +1527,13 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		return num;
 	}
 
-	private int _0024ooA(List<GridPosition> _1, int _1)
+	private int _0024EOA(List<GridPosition> p1, int p2)
 	{
 		int num = 0;
-		foreach (BattleActorChar item in _0024TS._0024QUC())
+		foreach (BattleActorChar item in _0024Dt._0024rVC())
 		{
 			BattleActorBase actor = null;
-			switch (_1)
+			switch (p2)
 			{
 			case 1:
 				actor = item as BattleActorGroundBuf;
@@ -1552,11 +1552,11 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 			}
 			if (actor != null)
 			{
-				if (_1.Count == 0)
+				if (p1.Count == 0)
 				{
 					num++;
 				}
-				else if (_1.Exists((GridPosition gridPosition) => gridPosition.X == actor._0024lFC().m_x && gridPosition.Y == actor._0024lFC().m_y))
+				else if (p1.Exists((GridPosition gridPosition) => gridPosition.X == actor._0024GGC().m_x && gridPosition.Y == actor._0024GGC().m_y))
 				{
 					num++;
 				}
@@ -1565,31 +1565,31 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		return num;
 	}
 
-	public bool _0024OoA(BattleEventTrigger _1)
+	public bool _0024fOA(BattleEventTrigger p1)
 	{
-		if (_1.m_triggerInfo.Param1.Count == 0)
+		if (p1.m_triggerInfo.Param1.Count == 0)
 		{
 			return false;
 		}
-		if (_1.m_triggerInfo.Param2.Count == 0)
+		if (p1.m_triggerInfo.Param2.Count == 0)
 		{
 			return false;
 		}
-		BattleCamp battleCamp = (BattleCamp)_1.m_triggerInfo.Param1.get_Item(0);
-		BattleCamp battleCamp2 = (BattleCamp)_1.m_triggerInfo.Param2.get_Item(0);
-		RepeatedField<GridPosition> param = _1.m_triggerInfo.Param3;
+		BattleCamp battleCamp = (BattleCamp)p1.m_triggerInfo.Param1.get_Item(0);
+		BattleCamp battleCamp2 = (BattleCamp)p1.m_triggerInfo.Param2.get_Item(0);
+		RepeatedField<GridPosition> param = p1.m_triggerInfo.Param3;
 		int num = 0;
 		int num2 = 0;
 		foreach (GridPosition item in param)
 		{
-			BattleActorChar battleActorChar = _0024TS._0024uUC(new Grid2D(item.X, item.Y));
+			BattleActorChar battleActorChar = _0024Dt._0024UVC(new Grid2D(item.X, item.Y));
 			if (battleActorChar != null)
 			{
-				if (battleActorChar._0024GFC()._0024NHA() == battleCamp)
+				if (battleActorChar._0024cGC()._0024ciA() == battleCamp)
 				{
 					num++;
 				}
-				else if (battleActorChar._0024GFC()._0024NHA() == battleCamp2)
+				else if (battleActorChar._0024cGC()._0024ciA() == battleCamp2)
 				{
 					num2++;
 				}
@@ -1598,54 +1598,54 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		return num > num2;
 	}
 
-	private bool _0024poA(BattleEventTrigger _1, int _1, int _1)
+	private bool _0024FOA(BattleEventTrigger p1, int p2, int p3)
 	{
-		if (_1.m_triggerInfo.Param1.Count == 0)
+		if (p1.m_triggerInfo.Param1.Count == 0)
 		{
 			return false;
 		}
-		if (_1.m_triggerInfo.Param2.Count == 0)
+		if (p1.m_triggerInfo.Param2.Count == 0)
 		{
 			return false;
 		}
-		if (_1 == _1.m_triggerInfo.Param1.get_Item(0))
+		if (p2 == p1.m_triggerInfo.Param1.get_Item(0))
 		{
-			return _1 == _1.m_triggerInfo.Param2.get_Item(0);
+			return p3 == p1.m_triggerInfo.Param2.get_Item(0);
 		}
 		return false;
 	}
 
-	private bool _0024PoA(BattleEventTrigger _1)
+	private bool _0024gOA(BattleEventTrigger p1)
 	{
-		if (_1.m_triggerInfo.Param2.Count == 0)
+		if (p1.m_triggerInfo.Param2.Count == 0)
 		{
 			return false;
 		}
-		int num = _1.m_triggerInfo.Param2.get_Item(0);
-		bool flag = false;
-		if (_1.m_triggerInfo.Param2.Count > 1)
+		int num = p1.m_triggerInfo.Param2.get_Item(0);
+		bool p2 = false;
+		if (p1.m_triggerInfo.Param2.Count > 1)
 		{
-			flag = _1.m_triggerInfo.Param2.get_Item(1) != 0;
+			p2 = p1.m_triggerInfo.Param2.get_Item(1) != 0;
 		}
-		return m_owner._0024ZCd()._0024Ygd(_1.m_triggerInfo.Param1.ToList(), flag) >= num;
+		return m_owner._0024Bed()._0024AHd(p1.m_triggerInfo.Param1.ToList(), p2) >= num;
 	}
 
-	private bool _0024qoA(BattleEventTrigger _1)
+	private bool _0024GOA(BattleEventTrigger p1)
 	{
-		if (_1.m_triggerInfo.Param2.Count == 0)
+		if (p1.m_triggerInfo.Param2.Count == 0)
 		{
 			return false;
 		}
-		int num = _1.m_triggerInfo.Param2.get_Item(0);
-		if (_1.m_triggerInfo.Param1.Count == 0)
+		int num = p1.m_triggerInfo.Param2.get_Item(0);
+		if (p1.m_triggerInfo.Param1.Count == 0)
 		{
-			return m_owner._0024rCd()._0024pUC(BattleTeamType.TeamB).Count((BattleActorChar battleActorChar2) => !battleActorChar2._0024MFC() && !battleActorChar2._0024ojC()) + m_owner._0024rCd()._0024pUC(BattleTeamType.TeamBNpc).Count((BattleActorChar battleActorChar2) => !battleActorChar2._0024MFC() && !battleActorChar2._0024ojC()) < num;
+			return m_owner._0024tDd()._0024PVC(BattleTeamType.TeamB).Count((BattleActorChar battleActorChar2) => !battleActorChar2._0024iGC() && !battleActorChar2._0024kkC()) + m_owner._0024tDd()._0024PVC(BattleTeamType.TeamBNpc).Count((BattleActorChar battleActorChar2) => !battleActorChar2._0024iGC() && !battleActorChar2._0024kkC()) < num;
 		}
 		int num2 = 0;
-		for (int num3 = 0; num3 < _1.m_triggerInfo.Param1.Count; num3++)
+		for (int num3 = 0; num3 < p1.m_triggerInfo.Param1.Count; num3++)
 		{
-			BattleActorChar battleActorChar = m_owner._0024rCd()._0024OUC(_1.m_triggerInfo.Param1.get_Item(num3));
-			if (battleActorChar != null && !battleActorChar._0024MFC() && !battleActorChar._0024ojC())
+			BattleActorChar battleActorChar = m_owner._0024tDd()._0024pVC(p1.m_triggerInfo.Param1.get_Item(num3));
+			if (battleActorChar != null && !battleActorChar._0024iGC() && !battleActorChar._0024kkC())
 			{
 				num2++;
 			}
@@ -1653,15 +1653,15 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		return num2 < num;
 	}
 
-	private bool _0024QoA(BattleEventTrigger _1)
+	private bool _0024hOA(BattleEventTrigger p1)
 	{
-		int num = _1.m_triggerInfo.Param1.get_Item(0);
-		RepeatedField<int> param = _1.m_triggerInfo.Param2;
-		RepeatedField<int> param2 = _1.m_triggerInfo.Param4;
+		int num = p1.m_triggerInfo.Param1.get_Item(0);
+		RepeatedField<int> param = p1.m_triggerInfo.Param2;
+		RepeatedField<int> param2 = p1.m_triggerInfo.Param4;
 		int num2 = 0;
-		foreach (BattleActorChar item in _0024TS._0024qUC())
+		foreach (BattleActorChar item in _0024Dt._0024QVC())
 		{
-			if (!item._0024MFC() && !item._0024ojC() && param.Contains(item._0024MIC()) && param2.Contains((int)item._0024gFC()))
+			if (!item._0024iGC() && !item._0024kkC() && param.Contains(item._0024IJC()) && param2.Contains((int)item._0024BGC()))
 			{
 				num2++;
 			}
@@ -1669,15 +1669,15 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		return num2 >= num;
 	}
 
-	private bool _0024roA(BattleEventTrigger _1)
+	private bool _0024HOA(BattleEventTrigger p1)
 	{
-		int num = _1.m_triggerInfo.Param1.get_Item(0);
-		RepeatedField<int> param = _1.m_triggerInfo.Param2;
-		RepeatedField<int> param2 = _1.m_triggerInfo.Param4;
+		int num = p1.m_triggerInfo.Param1.get_Item(0);
+		RepeatedField<int> param = p1.m_triggerInfo.Param2;
+		RepeatedField<int> param2 = p1.m_triggerInfo.Param4;
 		int num2 = 0;
-		foreach (BattleActorChar item in _0024TS._0024qUC())
+		foreach (BattleActorChar item in _0024Dt._0024QVC())
 		{
-			if (!item._0024MFC() && !item._0024ojC() && param.Contains(item._0024MIC()) && param2.Contains((int)item._0024gFC()))
+			if (!item._0024iGC() && !item._0024kkC() && param.Contains(item._0024IJC()) && param2.Contains((int)item._0024BGC()))
 			{
 				num2++;
 			}
@@ -1685,67 +1685,67 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		return num2 <= num;
 	}
 
-	private bool _0024RoA(BattleEventTrigger _1, BattleActorChar _1)
+	private bool _0024iOA(BattleEventTrigger p1, BattleActorChar p2)
 	{
-		if (!(_1 is BattleActorWeatherBuf battleActorWeatherBuf))
+		if (!(p2 is BattleActorWeatherBuf battleActorWeatherBuf))
 		{
 			return false;
 		}
-		if (!_1.m_triggerInfo.Param1.Contains(battleActorWeatherBuf.Config.ID))
+		if (!p1.m_triggerInfo.Param1.Contains(battleActorWeatherBuf.Config.ID))
 		{
 			return false;
 		}
-		if (_1.m_triggerInfo.Param2.Count > 0 && !_1.m_triggerInfo.Param2.Contains((int)_1._0024gFC()))
+		if (p1.m_triggerInfo.Param2.Count > 0 && !p1.m_triggerInfo.Param2.Contains((int)p2._0024BGC()))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	private bool _0024soA(BattleEventTrigger _1, int _1)
+	private bool _0024IOA(BattleEventTrigger p1, int p2)
 	{
-		return _1.m_triggerInfo.Param1.get_Item(0) == _1;
+		return p1.m_triggerInfo.Param1.get_Item(0) == p2;
 	}
 
-	private bool _0024SoA(BattleEventTrigger _1, BattleEventOnActorUseSkill _1)
+	private bool _0024jOA(BattleEventTrigger p1, BattleEventOnActorUseSkill p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return false;
 		}
 		int num = 0;
 		BattleTeamType battleTeamType = BattleTeamType.Invalid;
-		if (_1.m_triggerInfo.Param1.Count > 0)
+		if (p1.m_triggerInfo.Param1.Count > 0)
 		{
-			num = _1.m_triggerInfo.Param1.get_Item(0);
+			num = p1.m_triggerInfo.Param1.get_Item(0);
 		}
-		if (_1.m_triggerInfo.Param2.Count > 0)
+		if (p1.m_triggerInfo.Param2.Count > 0)
 		{
-			battleTeamType = (BattleTeamType)_1.m_triggerInfo.Param2.get_Item(0);
+			battleTeamType = (BattleTeamType)p1.m_triggerInfo.Param2.get_Item(0);
 		}
 		int num2 = 0;
-		if (_1.m_triggerInfo.Param4.Count > 0)
+		if (p1.m_triggerInfo.Param4.Count > 0)
 		{
-			num2 = _1.m_triggerInfo.Param4.get_Item(0);
+			num2 = p1.m_triggerInfo.Param4.get_Item(0);
 		}
 		if (num > 0)
 		{
-			if (_1.Actor == null)
+			if (p2.Actor == null)
 			{
 				return false;
 			}
-			if (_1.Actor._0024AFC() != num)
+			if (p2.Actor._0024wgC() != num)
 			{
 				return false;
 			}
 		}
 		else if (battleTeamType != BattleTeamType.Invalid)
 		{
-			if (_1.Actor == null)
+			if (p2.Actor == null)
 			{
 				return false;
 			}
-			if (_1.Actor._0024gFC() != battleTeamType)
+			if (p2.Actor._0024BGC() != battleTeamType)
 			{
 				return false;
 			}
@@ -1754,42 +1754,42 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		{
 			return true;
 		}
-		return num2 == _1.SkillId;
+		return num2 == p2.SkillId;
 	}
 
-	private bool _0024toA(BattleEventTrigger _1, int _1, int _1)
+	private bool _0024JOA(BattleEventTrigger p1, int p2, int p3)
 	{
-		RepeatedField<int> param = _1.m_triggerInfo.Param1;
-		RepeatedField<int> param2 = _1.m_triggerInfo.Param2;
-		int num = _1.m_triggerInfo.Param4.get_Item(0);
-		int count = _1.m_triggerInfo.Param5.Count;
-		foreach (int item in _1.m_triggerInfo.Param5)
+		RepeatedField<int> param = p1.m_triggerInfo.Param1;
+		RepeatedField<int> param2 = p1.m_triggerInfo.Param2;
+		int num = p1.m_triggerInfo.Param4.get_Item(0);
+		int count = p1.m_triggerInfo.Param5.Count;
+		foreach (int item in p1.m_triggerInfo.Param5)
 		{
 			if (item == 0)
 			{
 				return false;
 			}
 		}
-		if (!param2.Contains(_1))
+		if (!param2.Contains(p3))
 		{
 			return false;
 		}
-		if (!param.Contains(_1))
+		if (!param.Contains(p2))
 		{
 			return false;
 		}
 		int num2 = 0;
-		foreach (BattleActorChar item2 in _0024TS._0024QUC())
+		foreach (BattleActorChar item2 in _0024Dt._0024rVC())
 		{
-			if (!param.Contains(item2._0024AFC()) || item2._0024MFC())
+			if (!param.Contains(item2._0024wgC()) || item2._0024iGC())
 			{
 				continue;
 			}
 			bool flag = true;
 			for (int i = 0; i < param2.Count; i++)
 			{
-				int num3 = param2.get_Item(i);
-				ActorBufBase actorBufBase = item2._0024mgC(num3);
+				int p4 = param2.get_Item(i);
+				ActorBufBase actorBufBase = item2._0024ihC(p4);
 				if (actorBufBase == null)
 				{
 					flag = false;
@@ -1797,8 +1797,8 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 				}
 				if (i < count)
 				{
-					int num4 = _1.m_triggerInfo.Param5.get_Item(i);
-					if (actorBufBase._0024xK() < num4)
+					int num3 = p1.m_triggerInfo.Param5.get_Item(i);
+					if (actorBufBase._0024xK() < num3)
 					{
 						flag = false;
 						break;
@@ -1813,48 +1813,48 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		return num2 >= num;
 	}
 
-	private bool _0024ToA(BattleEventTrigger _1, int _1, int _1)
+	private bool _0024kOA(BattleEventTrigger p1, int p2, int p3)
 	{
-		RepeatedField<int> param = _1.m_triggerInfo.Param1;
-		RepeatedField<int> param2 = _1.m_triggerInfo.Param2;
-		int num = _1.m_triggerInfo.Param4.get_Item(0);
-		int count = _1.m_triggerInfo.Param5.Count;
-		foreach (int item in _1.m_triggerInfo.Param5)
+		RepeatedField<int> param = p1.m_triggerInfo.Param1;
+		RepeatedField<int> param2 = p1.m_triggerInfo.Param2;
+		int num = p1.m_triggerInfo.Param4.get_Item(0);
+		int count = p1.m_triggerInfo.Param5.Count;
+		foreach (int item in p1.m_triggerInfo.Param5)
 		{
 			if (item == 0)
 			{
 				return false;
 			}
 		}
-		if (!param2.Contains(_1))
+		if (!param2.Contains(p3))
 		{
 			return false;
 		}
-		BattleActorBase battleActorBase = _0024TS._0024oUC(_1);
+		BattleActorBase battleActorBase = _0024Dt._0024OVC(p2);
 		if (battleActorBase == null)
 		{
 			return false;
 		}
-		if (battleActorBase._0024MFC())
+		if (battleActorBase._0024iGC())
 		{
 			return false;
 		}
-		if (!param.Contains((int)battleActorBase._0024gFC()))
+		if (!param.Contains((int)battleActorBase._0024BGC()))
 		{
 			return false;
 		}
 		int num2 = 0;
-		foreach (BattleActorChar item2 in _0024TS._0024qUC())
+		foreach (BattleActorChar item2 in _0024Dt._0024QVC())
 		{
-			if (!param.Contains((int)item2._0024gFC()) || item2._0024MFC())
+			if (!param.Contains((int)item2._0024BGC()) || item2._0024iGC())
 			{
 				continue;
 			}
 			bool flag = true;
 			for (int i = 0; i < param2.Count; i++)
 			{
-				int num3 = param2.get_Item(i);
-				ActorBufBase actorBufBase = item2._0024mgC(num3);
+				int p4 = param2.get_Item(i);
+				ActorBufBase actorBufBase = item2._0024ihC(p4);
 				if (actorBufBase == null)
 				{
 					flag = false;
@@ -1862,8 +1862,8 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 				}
 				if (i < count)
 				{
-					int num4 = _1.m_triggerInfo.Param5.get_Item(i);
-					if (actorBufBase._0024xK() < num4)
+					int num3 = p1.m_triggerInfo.Param5.get_Item(i);
+					if (actorBufBase._0024xK() < num3)
 					{
 						flag = false;
 						break;
@@ -1878,15 +1878,15 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		return num2 >= num;
 	}
 
-	private bool _0024RIA(BattleEventTrigger _1, BattleEventBufAttach _1)
+	private bool _0024KOA(BattleEventTrigger p1, BattleEventBufAttach p2)
 	{
-		ConfigDataBattleEventTriggerInfo triggerInfo = _1.m_triggerInfo;
-		if (!triggerInfo.Param2.Contains(_1.BufId))
+		ConfigDataBattleEventTriggerInfo triggerInfo = p1.m_triggerInfo;
+		if (!triggerInfo.Param2.Contains(p2.BufId))
 		{
 			return false;
 		}
-		BattleActorBase battleActorBase = _0024TS._0024oUC(_1.ActorId);
-		if (battleActorBase == null || !triggerInfo.Param1.Contains((int)battleActorBase._0024gFC()))
+		BattleActorBase battleActorBase = _0024Dt._0024OVC(p2.ActorId);
+		if (battleActorBase == null || !triggerInfo.Param1.Contains((int)battleActorBase._0024BGC()))
 		{
 			return false;
 		}
@@ -1899,13 +1899,13 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 				return false;
 			}
 			int num3;
-			if (num == _1.BufId)
+			if (num == p2.BufId)
 			{
-				num3 = _1.NewLevel;
+				num3 = p2.NewLevel;
 			}
 			else
 			{
-				ActorBufBase actorBufBase = battleActorBase._0024mgC(num);
+				ActorBufBase actorBufBase = battleActorBase._0024ihC(num);
 				if (actorBufBase == null)
 				{
 					return false;
@@ -1917,46 +1917,46 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 				return false;
 			}
 		}
-		bool flag = triggerInfo.Param3.Count > 0 && triggerInfo.Param3.get_Item(0).X == 1;
-		return _1._0024BOA(_1.ActorId, flag, triggerInfo.Param4.get_Item(0));
+		bool p3 = triggerInfo.Param3.Count > 0 && triggerInfo.Param3.get_Item(0).X == 1;
+		return p1._0024YYA(p2.ActorId, p3, triggerInfo.Param4.get_Item(0));
 	}
 
-	private bool _0024uoA(BattleEventTrigger _1, int _1, int _1)
+	private bool _0024lOA(BattleEventTrigger p1, int p2, int p3)
 	{
-		RepeatedField<int> param = _1.m_triggerInfo.Param1;
-		RepeatedField<int> param2 = _1.m_triggerInfo.Param2;
-		int num = _1.m_triggerInfo.Param4.get_Item(0);
-		if (_1.m_triggerInfo.Param5.Count == 0)
+		RepeatedField<int> param = p1.m_triggerInfo.Param1;
+		RepeatedField<int> param2 = p1.m_triggerInfo.Param2;
+		int num = p1.m_triggerInfo.Param4.get_Item(0);
+		if (p1.m_triggerInfo.Param5.Count == 0)
 		{
 			return false;
 		}
-		foreach (int item in _1.m_triggerInfo.Param5)
+		foreach (int item in p1.m_triggerInfo.Param5)
 		{
 			if (item > 0)
 			{
 				return false;
 			}
 		}
-		if (!param2.Contains(_1))
+		if (!param2.Contains(p3))
 		{
 			return false;
 		}
-		if (!param.Contains(_1))
+		if (!param.Contains(p2))
 		{
 			return false;
 		}
 		int num2 = 0;
-		foreach (BattleActorChar item2 in _0024TS._0024QUC())
+		foreach (BattleActorChar item2 in _0024Dt._0024rVC())
 		{
-			if (item2._0024AFC() != _1 || !param.Contains(item2._0024AFC()) || item2._0024MFC())
+			if (item2._0024wgC() != p2 || !param.Contains(item2._0024wgC()) || item2._0024iGC())
 			{
 				continue;
 			}
 			bool flag = true;
 			for (int i = 0; i < param2.Count; i++)
 			{
-				int num3 = param2.get_Item(i);
-				if (item2._0024mgC(num3) != null)
+				int p4 = param2.get_Item(i);
+				if (item2._0024ihC(p4) != null)
 				{
 					flag = false;
 					break;
@@ -1970,51 +1970,51 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		return num2 >= num;
 	}
 
-	private bool _0024UoA(BattleEventTrigger _1, int _1, int _1)
+	private bool _0024LOA(BattleEventTrigger p1, int p2, int p3)
 	{
-		RepeatedField<int> param = _1.m_triggerInfo.Param1;
-		RepeatedField<int> param2 = _1.m_triggerInfo.Param2;
-		int num = _1.m_triggerInfo.Param4.get_Item(0);
-		if (_1.m_triggerInfo.Param5.Count == 0)
+		RepeatedField<int> param = p1.m_triggerInfo.Param1;
+		RepeatedField<int> param2 = p1.m_triggerInfo.Param2;
+		int num = p1.m_triggerInfo.Param4.get_Item(0);
+		if (p1.m_triggerInfo.Param5.Count == 0)
 		{
 			return false;
 		}
-		foreach (int item in _1.m_triggerInfo.Param5)
+		foreach (int item in p1.m_triggerInfo.Param5)
 		{
 			if (item > 0)
 			{
 				return false;
 			}
 		}
-		if (!param2.Contains(_1))
+		if (!param2.Contains(p3))
 		{
 			return false;
 		}
-		BattleActorBase battleActorBase = _0024TS._0024oUC(_1);
+		BattleActorBase battleActorBase = _0024Dt._0024OVC(p2);
 		if (battleActorBase == null)
 		{
 			return false;
 		}
-		if (battleActorBase._0024MFC())
+		if (battleActorBase._0024iGC())
 		{
 			return false;
 		}
-		if (!param.Contains((int)battleActorBase._0024gFC()))
+		if (!param.Contains((int)battleActorBase._0024BGC()))
 		{
 			return false;
 		}
 		int num2 = 0;
-		foreach (BattleActorChar item2 in _0024TS._0024qUC())
+		foreach (BattleActorChar item2 in _0024Dt._0024QVC())
 		{
-			if (item2._0024AFC() != _1 || !param.Contains((int)item2._0024gFC()) || item2._0024MFC())
+			if (item2._0024wgC() != p2 || !param.Contains((int)item2._0024BGC()) || item2._0024iGC())
 			{
 				continue;
 			}
 			bool flag = true;
 			for (int i = 0; i < param2.Count; i++)
 			{
-				int num3 = param2.get_Item(i);
-				if (item2._0024mgC(num3) != null)
+				int p4 = param2.get_Item(i);
+				if (item2._0024ihC(p4) != null)
 				{
 					flag = false;
 					break;
@@ -2028,71 +2028,71 @@ public class BattleCompEventTrigger : BattleCompBase, IBattleCompEventTrigger, I
 		return num2 >= num;
 	}
 
-	private bool _0024voA(BattleEventTrigger _1, BattleEventOnBattleCtxTempParamSet _1)
+	private bool _0024mOA(BattleEventTrigger p1, BattleEventOnBattleCtxTempParamSet p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return false;
 		}
-		int num = _1.m_triggerInfo.Param1.get_Item(0);
-		int num2 = _1.m_triggerInfo.Param2.get_Item(0);
-		int num3 = _1.m_triggerInfo.Param4.get_Item(0);
-		int num4 = m_compBasicCtx._0024PDC(num);
-		return num2 switch
+		int p3 = p1.m_triggerInfo.Param1.get_Item(0);
+		int num = p1.m_triggerInfo.Param2.get_Item(0);
+		int num2 = p1.m_triggerInfo.Param4.get_Item(0);
+		int num3 = m_compBasicCtx._0024KEC(p3);
+		return num switch
 		{
-			0 => num4 == num3, 
-			1 => num4 > num3, 
-			2 => num4 >= num3, 
-			3 => num4 < num3, 
-			4 => num4 <= num3, 
-			5 => num4 != num3, 
+			0 => num3 == num2, 
+			1 => num3 > num2, 
+			2 => num3 >= num2, 
+			3 => num3 < num2, 
+			4 => num3 <= num2, 
+			5 => num3 != num2, 
 			_ => false, 
 		};
 	}
 
-	private bool _0024VoA(BattleEventTrigger _1, BattleEventChangeMoralePoint _1)
+	private bool _0024MOA(BattleEventTrigger p1, BattleEventChangeMoralePoint p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return false;
 		}
-		int num = _1.m_triggerInfo.Param1.get_Item(0);
-		int num2 = _1.m_triggerInfo.Param2.get_Item(0);
-		int newValue = _1.NewValue;
-		bool flag = _0024woA(num, newValue, num2);
+		int p3 = p1.m_triggerInfo.Param1.get_Item(0);
+		int p4 = p1.m_triggerInfo.Param2.get_Item(0);
+		int newValue = p2.NewValue;
+		bool flag = _0024nOA(p3, newValue, p4);
 		if (!flag)
 		{
 			return false;
 		}
-		if (_1.m_triggerInfo.Param4.Count > 0 && _1.m_triggerInfo.Param5.Count > 0)
+		if (p1.m_triggerInfo.Param4.Count > 0 && p1.m_triggerInfo.Param5.Count > 0)
 		{
-			int num3 = _1.m_triggerInfo.Param4.get_Item(0);
-			int num4 = _1.m_triggerInfo.Param5.get_Item(0);
-			flag = _0024woA(num3, newValue, num4);
+			int p5 = p1.m_triggerInfo.Param4.get_Item(0);
+			int p6 = p1.m_triggerInfo.Param5.get_Item(0);
+			flag = _0024nOA(p5, newValue, p6);
 		}
 		return flag;
 	}
 
-	private static bool _0024woA(int _1, int _1, int _1)
+	private static bool _0024nOA(int p1, int p2, int p3)
 	{
-		return _1 switch
+		return p1 switch
 		{
-			0 => _1 == _1, 
-			1 => _1 > _1, 
-			2 => _1 >= _1, 
-			3 => _1 < _1, 
-			4 => _1 <= _1, 
-			5 => _1 != _1, 
+			0 => p2 == p3, 
+			1 => p2 > p3, 
+			2 => p2 >= p3, 
+			3 => p2 < p3, 
+			4 => p2 <= p3, 
+			5 => p2 != p3, 
 			_ => false, 
 		};
 	}
 
-	private bool _0024WoA(BattleEventTrigger _1)
+	private bool _0024NOA(BattleEventTrigger p1)
 	{
-		int num = _1.m_triggerInfo.Param2.get_Item(0);
-		foreach (int item in _1.m_triggerInfo.Param1)
+		int num = p1.m_triggerInfo.Param2.get_Item(0);
+		foreach (int item in p1.m_triggerInfo.Param1)
 		{
-			if (!(_0024TS._0024oUC(item, _1: true) is BattleActorFacilitie battleActorFacilitie))
+			if (!(_0024Dt._0024OVC(item, p2: true) is BattleActorFacilitie battleActorFacilitie))
 			{
 				return false;
 			}

@@ -49,27 +49,27 @@ public class SouShenCardDetailGetPathPanelUIController : UIControllerBase
 		m_getPathItemPool.Setup(m_getPathObj, m_getPathRoot);
 		m_battleItemPool.Setup(m_battlePathObj, m_battlePathRoot);
 		m_qinLingItemPool.Setup(m_qinLingPathObj, m_qinLingPathRoot);
-		m_getPathObj.SetActiveSafely(_1: false);
-		m_battlePathObj.SetActiveSafely(_1: false);
-		m_qinLingPathObj.SetActiveSafely(_1: false);
+		m_getPathObj.SetActiveSafely(p2: false);
+		m_battlePathObj.SetActiveSafely(p2: false);
+		m_qinLingPathObj.SetActiveSafely(p2: false);
 	}
 
-	public void UpdatePanel(int _1)
+	public void UpdatePanel(int p1)
 	{
 		m_getPathItemPool.Deactive();
 		m_battleItemPool.Deactive();
 		m_qinLingItemPool.Deactive();
-		m_battlePathRoot.SetActiveSafely(_1: false);
-		m_getPathRoot.SetActiveSafely(_1: false);
-		gameObject.SetActiveSafely(_1: false);
-		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1);
+		m_battlePathRoot.SetActiveSafely(p2: false);
+		m_getPathRoot.SetActiveSafely(p2: false);
+		gameObject.SetActiveSafely(p2: false);
+		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p1);
 		m_qinLingStateCtrl.SetToUIStateExtra((configDataSouShenCardInfo.CardType == SouShenCardType.SouShenCardType_Character) ? "Character" : "Other");
-		m_qinLingPathRoot.SetActiveSafely(_1: false);
+		m_qinLingPathRoot.SetActiveSafely(p2: false);
 		List<GetPathData> list = new List<GetPathData>();
 		List<GetPathData> list2 = new List<GetPathData>();
 		List<GetPathData> list3 = new List<GetPathData>();
 		List<int> list4 = new List<int>();
-		foreach (SouShenFengYaoLuInfo item in GameStaticVar.gamePlayer._0024gEe())
+		foreach (SouShenFengYaoLuInfo item in GameStaticVar.gamePlayer._0024OFe())
 		{
 			ConfigDataSouShenGuildHallMonsterRefinerInfo configDataSouShenGuildHallMonsterRefinerInfo = ConfigDataLoader.Instance.GetConfigDataSouShenGuildHallMonsterRefinerInfo(item.FengYaoLuConf.GuildHallMonsterRefinerId);
 			if (configDataSouShenGuildHallMonsterRefinerInfo == null)
@@ -78,7 +78,7 @@ public class SouShenCardDetailGetPathPanelUIController : UIControllerBase
 			}
 			foreach (RewardCardInfo item2 in configDataSouShenGuildHallMonsterRefinerInfo.RewardCardsInfo)
 			{
-				if (item2.CardId == _1)
+				if (item2.CardId == p1)
 				{
 					list4.Add(item.ID);
 					break;
@@ -102,12 +102,12 @@ public class SouShenCardDetailGetPathPanelUIController : UIControllerBase
 		}
 		if (list3.Count > 0)
 		{
-			gameObject.SetActiveSafely(_1: true);
-			m_qinLingPathRoot.SetActiveSafely(_1: true);
+			gameObject.SetActiveSafely(p2: true);
+			m_qinLingPathRoot.SetActiveSafely(p2: true);
 			foreach (GetPathData item3 in list3)
 			{
-				SouShenCardGetPathItemUIController souShenCardGetPathItemUIController = m_qinLingItemPool.Allocate(out var _2);
-				if (_2)
+				SouShenCardGetPathItemUIController souShenCardGetPathItemUIController = m_qinLingItemPool.Allocate(out var p2);
+				if (p2)
 				{
 					souShenCardGetPathItemUIController.Init();
 					souShenCardGetPathItemUIController.EventOnGetPathButtonGoClick = (Action<GetPathData>)Delegate.Combine(souShenCardGetPathItemUIController.EventOnGetPathButtonGoClick, new Action<GetPathData>(OnGoButtonClick));
@@ -117,12 +117,12 @@ public class SouShenCardDetailGetPathPanelUIController : UIControllerBase
 		}
 		if (list.Count > 0)
 		{
-			gameObject.SetActiveSafely(_1: true);
-			m_getPathRoot.SetActiveSafely(_1: true);
+			gameObject.SetActiveSafely(p2: true);
+			m_getPathRoot.SetActiveSafely(p2: true);
 			foreach (GetPathData item4 in list)
 			{
-				SouShenCardGetPathItemUIController souShenCardGetPathItemUIController2 = m_getPathItemPool.Allocate(out var _3);
-				if (_3)
+				SouShenCardGetPathItemUIController souShenCardGetPathItemUIController2 = m_getPathItemPool.Allocate(out var p3);
+				if (p3)
 				{
 					souShenCardGetPathItemUIController2.Init();
 					souShenCardGetPathItemUIController2.EventOnGetPathButtonGoClick = (Action<GetPathData>)Delegate.Combine(souShenCardGetPathItemUIController2.EventOnGetPathButtonGoClick, new Action<GetPathData>(OnGoButtonClick));
@@ -134,12 +134,12 @@ public class SouShenCardDetailGetPathPanelUIController : UIControllerBase
 		{
 			return;
 		}
-		gameObject.SetActiveSafely(_1: true);
-		m_battlePathRoot.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
+		m_battlePathRoot.SetActiveSafely(p2: true);
 		foreach (GetPathData item5 in list2)
 		{
-			SouShenCardGetPathItemUIController souShenCardGetPathItemUIController3 = m_battleItemPool.Allocate(out var _4);
-			if (_4)
+			SouShenCardGetPathItemUIController souShenCardGetPathItemUIController3 = m_battleItemPool.Allocate(out var p4);
+			if (p4)
 			{
 				souShenCardGetPathItemUIController3.Init();
 				souShenCardGetPathItemUIController3.EventOnGetPathButtonGoClick = (Action<GetPathData>)Delegate.Combine(souShenCardGetPathItemUIController3.EventOnGetPathButtonGoClick, new Action<GetPathData>(OnGoButtonClick));
@@ -148,8 +148,8 @@ public class SouShenCardDetailGetPathPanelUIController : UIControllerBase
 		}
 		foreach (int item6 in list4)
 		{
-			SouShenCardGetPathItemUIController souShenCardGetPathItemUIController4 = m_battleItemPool.Allocate(out var _5);
-			if (_5)
+			SouShenCardGetPathItemUIController souShenCardGetPathItemUIController4 = m_battleItemPool.Allocate(out var p5);
+			if (p5)
 			{
 				souShenCardGetPathItemUIController4.Init();
 				souShenCardGetPathItemUIController4.EventOnGetPathButtonGoClick = (Action<GetPathData>)Delegate.Combine(souShenCardGetPathItemUIController4.EventOnGetPathButtonGoClick, new Action<GetPathData>(OnGoButtonClick));
@@ -158,11 +158,11 @@ public class SouShenCardDetailGetPathPanelUIController : UIControllerBase
 		}
 	}
 
-	private void OnGoButtonClick(GetPathData _1)
+	private void OnGoButtonClick(GetPathData p1)
 	{
 		if (EventOnGetPathButtonGoClick != null)
 		{
-			EventOnGetPathButtonGoClick(_1);
+			EventOnGetPathButtonGoClick(p1);
 		}
 	}
 }

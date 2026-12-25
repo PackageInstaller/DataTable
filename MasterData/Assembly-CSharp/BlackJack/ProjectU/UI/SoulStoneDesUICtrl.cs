@@ -57,16 +57,16 @@ public sealed class SoulStoneDesUICtrl : UIControllerBase
 
 	public UIProcess CreateShowUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiState, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_uiState, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void ShowSoulViewInsertMode(WeaponInfo _1, int _1, SoulItemInfo _1, CharacterDetailDataType _1)
+	public void ShowSoulViewInsertMode(WeaponInfo p1, int p2, SoulItemInfo p3, CharacterDetailDataType p4)
 	{
 		m_uiPosState.SetToUIStateExtra("Soul");
 		_ = GameManager.Instance.PlayerContext;
-		IStaticActor staticActor = CustomizedCharacterUIUtility.GetStaticActor(_1, _1.CharacterId);
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = staticActor._0024gMd()[_1];
+		IStaticActor staticActor = CustomizedCharacterUIUtility.GetStaticActor(p4, p1.CharacterId);
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = staticActor._0024iNd()[p2];
 		WeaponSlotStatus key = keyValuePair.Key;
 		_ = keyValuePair.Value;
 		rightCtrl.m_curActor = (leftCtrl.m_curActor = staticActor);
@@ -74,197 +74,197 @@ public sealed class SoulStoneDesUICtrl : UIControllerBase
 		{
 		case WeaponSlotStatus.CantUnlock:
 		case WeaponSlotStatus.CanUnlock:
-			m_soulDesLeft.SetActiveSafely(_1: true);
-			leftCtrl.ShowSoulTipDesc(_1, true, true);
-			m_soulDesRight.SetActiveSafely(_1: false);
+			m_soulDesLeft.SetActiveSafely(p2: true);
+			leftCtrl.ShowSoulTipDesc(p3, p2: true);
+			m_soulDesRight.SetActiveSafely(p2: false);
 			break;
 		case WeaponSlotStatus.Unlocked:
-			m_soulDesLeft.SetActiveSafely(_1: true);
-			leftCtrl.ShowSoulWeaponDesc(_1, _1, _1, _1);
-			m_soulDesRight.SetActiveSafely(_1: false);
+			m_soulDesLeft.SetActiveSafely(p2: true);
+			leftCtrl.ShowSoulWeaponDesc(p1, p2, p4, p3);
+			m_soulDesRight.SetActiveSafely(p2: false);
 			break;
 		case WeaponSlotStatus.Inlayed:
-			if (_1 != null)
+			if (p3 != null)
 			{
-				m_soulDesLeft.SetActiveSafely(_1: true);
-				leftCtrl.ShowSoulViewInsertCampare(_1, _1, _1, _1);
-				m_soulDesRight.SetActiveSafely(_1: true);
-				rightCtrl.ShowSoulViewInsert(_1, _1, _1);
+				m_soulDesLeft.SetActiveSafely(p2: true);
+				leftCtrl.ShowSoulViewInsertCampare(p1, p2, p4, p3);
+				m_soulDesRight.SetActiveSafely(p2: true);
+				rightCtrl.ShowSoulViewInsert(p1, p2, p4);
 			}
 			else
 			{
-				m_soulDesLeft.SetActiveSafely(_1: true);
-				leftCtrl.ShowSoulView(_1, _1, _1, true, true, false);
-				m_soulDesRight.SetActiveSafely(_1: false);
+				m_soulDesLeft.SetActiveSafely(p2: true);
+				leftCtrl.ShowSoulView(p1, p2, p4, p4: true, p5: true, p6: false);
+				m_soulDesRight.SetActiveSafely(p2: false);
 			}
 			break;
 		}
 	}
 
-	public void ShowSoulViewTipInWeaponMode(WeaponInfo _1, int _1)
+	public void ShowSoulViewTipInWeaponMode(WeaponInfo p1, int p2)
 	{
-		m_uiPosState.SetToUIStateExtra("Normal", true);
+		m_uiPosState.SetToUIStateExtra("Normal", p2: true);
 		_ = GameManager.Instance.PlayerContext;
-		IStaticActor staticActor = CustomizedCharacterUIUtility.GetStaticActor(CharDetailType, _1.CharacterId);
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = staticActor._0024gMd()[_1];
+		IStaticActor staticActor = CustomizedCharacterUIUtility.GetStaticActor(CharDetailType, p1.CharacterId);
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = staticActor._0024iNd()[p2];
 		_ = keyValuePair.Key;
 		_ = keyValuePair.Value;
 		rightCtrl.m_curActor = (leftCtrl.m_curActor = staticActor);
-		m_soulDesLeft.SetActiveSafely(_1: true);
-		leftCtrl.ShowSoulViewInsert(_1, _1, CharDetailType);
-		m_soulDesRight.SetActiveSafely(_1: false);
+		m_soulDesLeft.SetActiveSafely(p2: true);
+		leftCtrl.ShowSoulViewInsert(p1, p2, CharDetailType);
+		m_soulDesRight.SetActiveSafely(p2: false);
 	}
 
-	public void ShowSoulViewPlanInsertMode(SoulPlanInfo _1, int _1, SoulItemInfo _1)
+	public void ShowSoulViewPlanInsertMode(SoulPlanInfo p1, int p2, SoulItemInfo p3)
 	{
 		m_uiPosState.SetToUIStateExtra("Soul");
-		SoulItemInfo soulItemInfo = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024JhD<SoulItemInfo>(_1.m_soulInstanceIds[_1]);
+		SoulItemInfo soulItemInfo = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024LiD<SoulItemInfo>(p1.m_soulInstanceIds[p2]);
 		rightCtrl.m_curActor = (leftCtrl.m_curActor = null);
 		if (soulItemInfo == null)
 		{
-			m_soulDesLeft.SetActiveSafely(_1: true);
-			leftCtrl.ShowSoulViewWillInPlan(_1, _1, _1, _1: true);
-			m_soulDesRight.SetActiveSafely(_1: false);
+			m_soulDesLeft.SetActiveSafely(p2: true);
+			leftCtrl.ShowSoulViewWillInPlan(p1, p2, p3, p4: true);
+			m_soulDesRight.SetActiveSafely(p2: false);
 		}
-		else if (_1 != null)
+		else if (p3 != null)
 		{
-			m_soulDesLeft.SetActiveSafely(_1: true);
-			leftCtrl.ShowSoulViewWillInPlan(_1, _1, _1, _1: true);
-			m_soulDesRight.SetActiveSafely(_1: true);
-			rightCtrl.ShowSoulViewInPlan(_1, _1, soulItemInfo, _1: false);
+			m_soulDesLeft.SetActiveSafely(p2: true);
+			leftCtrl.ShowSoulViewWillInPlan(p1, p2, p3, p4: true);
+			m_soulDesRight.SetActiveSafely(p2: true);
+			rightCtrl.ShowSoulViewInPlan(p1, p2, soulItemInfo, p4: false);
 		}
 		else
 		{
-			m_soulDesLeft.SetActiveSafely(_1: true);
-			leftCtrl.ShowSoulViewInPlan(_1, _1, soulItemInfo, _1: true);
-			m_soulDesRight.SetActiveSafely(_1: false);
+			m_soulDesLeft.SetActiveSafely(p2: true);
+			leftCtrl.ShowSoulViewInPlan(p1, p2, soulItemInfo, p4: true);
+			m_soulDesRight.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void ShowSoulViewPlanCompareMode(SoulPlanInfo _1, int _1, WeaponInfo _1)
+	public void ShowSoulViewPlanCompareMode(SoulPlanInfo p1, int p2, WeaponInfo p3)
 	{
 		m_uiPosState.SetToUIStateExtra("Soul");
-		SoulItemInfo soulItemInfo = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024JhD<SoulItemInfo>(_1.m_soulInstanceIds[_1]);
-		WeaponSlotStatus _2 = WeaponSlotStatus.Inlayed;
-		SoulItemInfo soulItemInfoBySlotIndex = CharacterUtil.GetSoulItemInfoBySlotIndex(_1, _1, CharDetailType, ref _2);
+		SoulItemInfo soulItemInfo = (GameManager.Instance.PlayerContext as ProjectUPlayerContext).GamePlayer._0024LiD<SoulItemInfo>(p1.m_soulInstanceIds[p2]);
+		WeaponSlotStatus p4 = WeaponSlotStatus.Inlayed;
+		SoulItemInfo soulItemInfoBySlotIndex = CharacterUtil.GetSoulItemInfoBySlotIndex(p3, p2, CharDetailType, ref p4);
 		rightCtrl.m_curActor = (leftCtrl.m_curActor = null);
 		if (soulItemInfo == null)
 		{
 			if (soulItemInfoBySlotIndex != null)
 			{
-				m_soulDesLeft.SetActiveSafely(_1: true);
-				leftCtrl.ShowSoulViewInsert(_1, _1, CharDetailType);
-				m_soulDesRight.SetActiveSafely(_1: false);
+				m_soulDesLeft.SetActiveSafely(p2: true);
+				leftCtrl.ShowSoulViewInsert(p3, p2, CharDetailType);
+				m_soulDesRight.SetActiveSafely(p2: false);
 			}
 		}
 		else if (soulItemInfoBySlotIndex != null)
 		{
-			m_soulDesLeft.SetActiveSafely(_1: true);
-			leftCtrl.ShowSoulViewInPlan(_1, _1, soulItemInfo, _1: false);
-			m_soulDesRight.SetActiveSafely(_1: true);
-			rightCtrl.ShowSoulViewInsert(_1, _1, CharDetailType);
+			m_soulDesLeft.SetActiveSafely(p2: true);
+			leftCtrl.ShowSoulViewInPlan(p1, p2, soulItemInfo, p4: false);
+			m_soulDesRight.SetActiveSafely(p2: true);
+			rightCtrl.ShowSoulViewInsert(p3, p2, CharDetailType);
 		}
 		else
 		{
-			m_soulDesLeft.SetActiveSafely(_1: true);
-			leftCtrl.ShowSoulViewInPlan(_1, _1, soulItemInfo, _1: false);
-			m_soulDesRight.SetActiveSafely(_1: false);
+			m_soulDesLeft.SetActiveSafely(p2: true);
+			leftCtrl.ShowSoulViewInPlan(p1, p2, soulItemInfo, p4: false);
+			m_soulDesRight.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void ShowSoulViewInWeaponMode(WeaponInfo _1, int _1, CharacterDetailDataType _1, bool _1 = true)
+	public void ShowSoulViewInWeaponMode(WeaponInfo p1, int p2, CharacterDetailDataType p3, bool p4 = true)
 	{
 		m_uiPosState.SetToUIStateExtra("Normal");
 		_ = GameManager.Instance.PlayerContext;
-		IStaticActor staticActor = CustomizedCharacterUIUtility.GetStaticActor(_1, _1.CharacterId);
+		IStaticActor staticActor = CustomizedCharacterUIUtility.GetStaticActor(p3, p1.CharacterId);
 		rightCtrl.m_curActor = (leftCtrl.m_curActor = staticActor);
-		KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = staticActor._0024gMd()[_1];
+		KeyValuePair<WeaponSlotStatus, SoulItemInfo> keyValuePair = staticActor._0024iNd()[p2];
 		_ = keyValuePair.Key;
 		_ = keyValuePair.Value;
-		m_soulDesLeft.SetActiveSafely(_1: true);
-		leftCtrl.ShowSoulView(_1, _1, _1, _1: false, _1, _1);
-		m_soulDesRight.SetActiveSafely(_1: false);
+		m_soulDesLeft.SetActiveSafely(p2: true);
+		leftCtrl.ShowSoulView(p1, p2, p3, p4: false, p4, p4);
+		m_soulDesRight.SetActiveSafely(p2: false);
 	}
 
-	public void ShowSoulViewInWeaponInstanceMode(WeaponInstanceInfo _1, int _1, GameObject _1)
+	public void ShowSoulViewInWeaponInstanceMode(WeaponInstanceInfo p1, int p2, GameObject p3)
 	{
 		m_uiPosState.SetToUIStateExtra("Normal");
 		_ = GameManager.Instance.PlayerContext;
 		rightCtrl.m_curActor = (leftCtrl.m_curActor = null);
-		m_soulDesLeft.SetActiveSafely(_1: true);
-		leftCtrl.ShowSoulView(_1, _1);
-		m_soulDesRight.SetActiveSafely(_1: false);
-		UpdatePos(_1);
+		m_soulDesLeft.SetActiveSafely(p2: true);
+		leftCtrl.ShowSoulView(p1, p2);
+		m_soulDesRight.SetActiveSafely(p2: false);
+		UpdatePos(p3);
 	}
 
-	public void ShowSoulViewCompareMerge(SoulItemInfo _1, SoulItemInfo _1)
+	public void ShowSoulViewCompareMerge(SoulItemInfo p1, SoulItemInfo p2)
 	{
 		m_uiPosState.SetToUIStateExtra("Soul");
 		_ = GameManager.Instance.PlayerContext;
 		rightCtrl.m_curActor = (leftCtrl.m_curActor = null);
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_soulDesLeft.SetActiveSafely(_1: true);
-			leftCtrl.ShowSoulTipDescMergeLeft(_1, _1 != null);
+			m_soulDesLeft.SetActiveSafely(p2: true);
+			leftCtrl.ShowSoulTipDescMergeLeft(p1, p2 != null);
 		}
 		else
 		{
-			m_soulDesLeft.SetActiveSafely(_1: false);
+			m_soulDesLeft.SetActiveSafely(p2: false);
 		}
-		if (_1 != null)
+		if (p2 != null)
 		{
-			m_soulDesRight.SetActiveSafely(_1: true);
-			rightCtrl.ShowSoulTipDescMergeRight(_1, _1 != null);
+			m_soulDesRight.SetActiveSafely(p2: true);
+			rightCtrl.ShowSoulTipDescMergeRight(p2, p1 != null);
 		}
 		else
 		{
-			m_soulDesRight.SetActiveSafely(_1: false);
+			m_soulDesRight.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void ShowSoulTipDesc(SoulItemInfo _1, GameObject _1, bool _1 = false, bool _1 = true)
+	public void ShowSoulTipDesc(SoulItemInfo p1, GameObject p2, bool p3 = false, bool p4 = true)
 	{
-		if (_1)
+		if (p3)
 		{
-			_1 = null;
-			m_uiPosState.SetToUIStateExtra("Soul", true);
+			p2 = null;
+			m_uiPosState.SetToUIStateExtra("Soul", p2: true);
 		}
 		else
 		{
-			m_uiPosState.SetToUIStateExtra("Normal", true);
+			m_uiPosState.SetToUIStateExtra("Normal", p2: true);
 		}
 		rightCtrl.m_curActor = (leftCtrl.m_curActor = null);
-		m_soulDesLeft.SetActiveSafely(_1: true);
-		leftCtrl.ShowSoulTipDesc(_1, _1);
-		m_soulDesRight.SetActiveSafely(_1: false);
-		if (!_1)
+		m_soulDesLeft.SetActiveSafely(p2: true);
+		leftCtrl.ShowSoulTipDesc(p1, p4);
+		m_soulDesRight.SetActiveSafely(p2: false);
+		if (!p3)
 		{
-			UpdatePos(_1);
+			UpdatePos(p2);
 		}
 	}
 
-	public void ShowSoulViewArrangeMode(SoulItemInfo _1, GameObject _1)
+	public void ShowSoulViewArrangeMode(SoulItemInfo p1, GameObject p2)
 	{
-		m_uiPosState.SetToUIStateExtra("Soul", true);
+		m_uiPosState.SetToUIStateExtra("Soul", p2: true);
 		rightCtrl.m_curActor = (leftCtrl.m_curActor = null);
-		m_soulDesLeft.SetActiveSafely(_1: true);
-		leftCtrl.ShowSoulTipsInArrange(_1);
-		m_soulDesRight.SetActiveSafely(_1: false);
+		m_soulDesLeft.SetActiveSafely(p2: true);
+		leftCtrl.ShowSoulTipsInArrange(p1);
+		m_soulDesRight.SetActiveSafely(p2: false);
 	}
 
-	private void UpdatePos(GameObject _1)
+	private void UpdatePos(GameObject p1)
 	{
 		transform.localPosition = Vector3.zero;
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
 			RectTransform rectTransform = transform.transform as RectTransform;
-			Vector3 vector = m_canvasCamera.WorldToScreenPoint(_1.transform.position);
+			Vector3 vector = m_canvasCamera.WorldToScreenPoint(p1.transform.position);
 			if (RectTransformUtility.ScreenPointToLocalPointInRectangle(m_parentTransform, vector, m_canvasCamera, out var localPoint))
 			{
 				rectTransform.anchoredPosition = new Vector2(localPoint.x, rectTransform.anchoredPosition.y);
 			}
 			LayoutRebuilder.ForceRebuildLayoutImmediate(gameObject.transform as RectTransform);
-			float num = _1.GetComponent<RectTransform>().rect.width * 0.5f;
+			float num = p1.GetComponent<RectTransform>().rect.width * 0.5f;
 			float num2 = rectTransform.rect.width / 2f + num;
 			if (vector.x > (float)Screen.width / 2f)
 			{
@@ -293,19 +293,19 @@ public sealed class SoulStoneDesUICtrl : UIControllerBase
 		m_ClickPenetrator = m_BackButton.gameObject.AddComponent<ClickPenetrator>();
 	}
 
-	private void OnForgeBtnCb(SoulItemInfo _1)
+	private void OnForgeBtnCb(SoulItemInfo p1)
 	{
 		if (EventOnEquiptForgeCb != null)
 		{
-			EventOnEquiptForgeCb(_1);
+			EventOnEquiptForgeCb(p1);
 		}
 	}
 
-	private void OnRegineBtnCb(SoulItemInfo _1)
+	private void OnRegineBtnCb(SoulItemInfo p1)
 	{
 		if (EventOnEquiptRefineCb != null)
 		{
-			EventOnEquiptRefineCb(_1);
+			EventOnEquiptRefineCb(p1);
 		}
 	}
 

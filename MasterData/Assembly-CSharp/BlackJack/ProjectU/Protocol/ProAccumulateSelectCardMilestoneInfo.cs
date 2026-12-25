@@ -78,13 +78,13 @@ public sealed class ProAccumulateSelectCardMilestoneInfo : IMessage<ProAccumulat
 	}
 
 	[DebuggerNonUserCode]
-	public ProAccumulateSelectCardMilestoneInfo(ProAccumulateSelectCardMilestoneInfo _1)
+	public ProAccumulateSelectCardMilestoneInfo(ProAccumulateSelectCardMilestoneInfo p1)
 		: this()
 	{
-		MilestoneId_ = _1.MilestoneId_;
-		ClaimedTopRewardIndex_ = _1.ClaimedTopRewardIndex_;
-		HasClaimedMilestoneReward_ = _1.HasClaimedMilestoneReward_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		MilestoneId_ = p1.MilestoneId_;
+		ClaimedTopRewardIndex_ = p1.ClaimedTopRewardIndex_;
+		HasClaimedMilestoneReward_ = p1.HasClaimedMilestoneReward_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProAccumulateSelectCardMilestoneInfo : IMessage<ProAccumulat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProAccumulateSelectCardMilestoneInfo);
+		return Equals(p1 as ProAccumulateSelectCardMilestoneInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProAccumulateSelectCardMilestoneInfo _1)
+	public bool Equals(ProAccumulateSelectCardMilestoneInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (MilestoneId != _1.MilestoneId)
+		if (MilestoneId != p1.MilestoneId)
 		{
 			return false;
 		}
-		if (ClaimedTopRewardIndex != _1.ClaimedTopRewardIndex)
+		if (ClaimedTopRewardIndex != p1.ClaimedTopRewardIndex)
 		{
 			return false;
 		}
-		if (HasClaimedMilestoneReward != _1.HasClaimedMilestoneReward)
+		if (HasClaimedMilestoneReward != p1.HasClaimedMilestoneReward)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProAccumulateSelectCardMilestoneInfo : IMessage<ProAccumulat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (MilestoneId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(MilestoneId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(MilestoneId);
 		}
 		if (ClaimedTopRewardIndex != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ClaimedTopRewardIndex);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ClaimedTopRewardIndex);
 		}
 		if (HasClaimedMilestoneReward)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(HasClaimedMilestoneReward);
+			p1.WriteRawTag(24);
+			p1.WriteBool(HasClaimedMilestoneReward);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ProAccumulateSelectCardMilestoneInfo : IMessage<ProAccumulat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProAccumulateSelectCardMilestoneInfo _1)
+	public void MergeFrom(ProAccumulateSelectCardMilestoneInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.MilestoneId != 0)
+			if (p1.MilestoneId != 0)
 			{
-				MilestoneId = _1.MilestoneId;
+				MilestoneId = p1.MilestoneId;
 			}
-			if (_1.ClaimedTopRewardIndex != 0)
+			if (p1.ClaimedTopRewardIndex != 0)
 			{
-				ClaimedTopRewardIndex = _1.ClaimedTopRewardIndex;
+				ClaimedTopRewardIndex = p1.ClaimedTopRewardIndex;
 			}
-			if (_1.HasClaimedMilestoneReward)
+			if (p1.HasClaimedMilestoneReward)
 			{
-				HasClaimedMilestoneReward = _1.HasClaimedMilestoneReward;
+				HasClaimedMilestoneReward = p1.HasClaimedMilestoneReward;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				MilestoneId = _1.ReadInt32();
+				MilestoneId = p1.ReadInt32();
 				break;
 			case 16u:
-				ClaimedTopRewardIndex = _1.ReadInt32();
+				ClaimedTopRewardIndex = p1.ReadInt32();
 				break;
 			case 24u:
-				HasClaimedMilestoneReward = _1.ReadBool();
+				HasClaimedMilestoneReward = p1.ReadBool();
 				break;
 			}
 		}

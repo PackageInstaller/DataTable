@@ -5,9 +5,9 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerBossChallengeEx : IGamePlayerBossChallengeExBase
 {
-	int _0024wTd();
+	int _0024yUd();
 
-	void _0024WTd(int _1, bool _1, bool _1, List<int> _1);
+	void _0024YUd(int p1, bool p2, bool p3, List<int> p4);
 
-	void _0024xTd(int _1);
+	void _0024zUd(int p1);
 }

@@ -35,33 +35,33 @@ public class MoziRoadSelectSkillSlotItemController : UIControllerBase
 		SetButtonClickListener("m_slotBtn", OnSlotBtnClick);
 	}
 
-	public void Init(int _1, CommonUIStateController _1)
+	public void Init(int p1, CommonUIStateController p2)
 	{
-		m_index = _1;
-		m_lineState = _1;
+		m_index = p1;
+		m_lineState = p2;
 	}
 
-	public void SetId(int _1)
+	public void SetId(int p1)
 	{
-		m_Id = _1;
+		m_Id = p1;
 	}
 
-	public void SetIcon(string _1)
+	public void SetIcon(string p1)
 	{
-		m_slotIcon.sprite = AssetUtility.GetSprite(_1);
+		m_slotIcon.sprite = AssetUtility.GetSprite(p1);
 	}
 
-	public void SetLineState(string _1)
+	public void SetLineState(string p1)
 	{
-		m_lineState.SetToUIStateExtra(_1);
+		m_lineState.SetToUIStateExtra(p1);
 	}
 
-	public void SetSlotState(string _1)
+	public void SetSlotState(string p1)
 	{
-		m_slotState.SetToUIStateExtra(_1);
+		m_slotState.SetToUIStateExtra(p1);
 	}
 
-	private void OnSlotBtnClick(UIControllerBase _1)
+	private void OnSlotBtnClick(UIControllerBase p1)
 	{
 		if (EventOnSlotBtnClick != null)
 		{

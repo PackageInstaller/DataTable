@@ -8,7 +8,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FriendHelperSelectUITask(string _1) : UITask(_1)
+public class FriendHelperSelectUITask(string p1) : UITask(p1)
 {
 	private FriendHelperSelectUIController m_mainCtrl;
 
@@ -49,14 +49,14 @@ public class FriendHelperSelectUITask(string _1) : UITask(_1)
 
 	public static FriendHelperSelectUITask StartTask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(FriendHelperSelectUITask).Name);
-		return UIManager.Instance.StartUITask(uIIntentCustom) as FriendHelperSelectUITask;
+		UIIntentCustom p = new UIIntentCustom(typeof(FriendHelperSelectUITask).Name);
+		return UIManager.Instance.StartUITask(p) as FriendHelperSelectUITask;
 	}
 
 	public static void StopTask()
 	{
 		string name = typeof(FriendHelperSelectUITask).Name;
-		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(name, _1: false);
+		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(name, p2: false);
 		if (uITaskBase != null)
 		{
 			Debug.Log($"StopUITask task={name}");
@@ -67,7 +67,7 @@ public class FriendHelperSelectUITask(string _1) : UITask(_1)
 	public static void PauseTask()
 	{
 		string name = typeof(FriendHelperSelectUITask).Name;
-		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(name, _1: false);
+		UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(name, p2: false);
 		if (uITaskBase != null && (uITaskBase.State == TaskState.Init || uITaskBase.State == TaskState.Running))
 		{
 			Debug.Log($"PauseUITask task={name}");
@@ -106,18 +106,18 @@ public class FriendHelperSelectUITask(string _1) : UITask(_1)
 	protected override void OnLoadAllResCompleted()
 	{
 		base.OnLoadAllResCompleted();
-		UpdateSelectableCharList(_1: true);
+		UpdateSelectableCharList(p1: true);
 	}
 
 	protected override void UpdateView()
 	{
 		m_mainCtrl.UpdateFriendHelperSelectPanel(m_friendHelperActorList);
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true));
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true));
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			if (EventOnClose != null)
@@ -127,23 +127,23 @@ public class FriendHelperSelectUITask(string _1) : UITask(_1)
 		});
 	}
 
-	private void OnActorDetailShow(FriendAidCharSimpleInfo _1)
+	private void OnActorDetailShow(FriendAidCharSimpleInfo p1)
 	{
-		Debug.Log($"[FriendHelpSel] OnActorDetailShow, {_1 != null}, {_1 != null && _1.CharSimpleInfo != null}");
-		if (_1 != null && _1.CharSimpleInfo != null)
+		Debug.Log($"[FriendHelpSel] OnActorDetailShow, {p1 != null}, {p1 != null && p1.CharSimpleInfo != null}");
+		if (p1 != null && p1.CharSimpleInfo != null)
 		{
-			CharacterSinlgeDetailUITask.StartUITask(_1.CharSimpleInfo, null, false);
+			CharacterSinlgeDetailUITask.StartUITask(p1.CharSimpleInfo, null, p3: false);
 		}
 	}
 
-	private void OnBatchChangeBtnClick(UIControllerBase _1)
+	private void OnBatchChangeBtnClick(UIControllerBase p1)
 	{
-		UpdateSelectableCharList(_1: true);
+		UpdateSelectableCharList(p1: true);
 	}
 
-	private void OnFriendHelperSelect(string _1, string _1, bool _1, int _1)
+	private void OnFriendHelperSelect(string p1, string p2, bool p3, int p4)
 	{
-		FriendAidSelectCharacterNetTask friendAidSelectCharacterNetTask = new FriendAidSelectCharacterNetTask(_1, _1, _1, _1);
+		FriendAidSelectCharacterNetTask friendAidSelectCharacterNetTask = new FriendAidSelectCharacterNetTask(p1, p2, p3, p4);
 		friendAidSelectCharacterNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is FriendAidSelectCharacterNetTask friendAidSelectCharacterNetTask2)
@@ -155,42 +155,42 @@ public class FriendHelperSelectUITask(string _1) : UITask(_1)
 					{
 						Action<CharInstanceInfo, string, int, string, bool> action = EventOnFriendHelperSelect;
 						EventOnFriendHelperSelect = null;
-						action(charInsInfo, _1, _1, _1, _1);
+						action(charInsInfo, p1, p4, p2, p3);
 						OnCloseBtnClick(null);
 					}
 				}
 				else
 				{
-					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(friendAidSelectCharacterNetTask2.Result));
+					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024Thb(friendAidSelectCharacterNetTask2.Result));
 				}
 			}
 		};
 		friendAidSelectCharacterNetTask.Start();
 	}
 
-	private void UpdateSelectableCharList(bool _1)
+	private void UpdateSelectableCharList(bool p1)
 	{
 		m_friendHelperActorList.Clear();
-		FriendAidGetCharacterListNetTask friendAidGetCharacterListNetTask = new FriendAidGetCharacterListNetTask(_1);
+		FriendAidGetCharacterListNetTask friendAidGetCharacterListNetTask = new FriendAidGetCharacterListNetTask(p1);
 		friendAidGetCharacterListNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is FriendAidGetCharacterListNetTask friendAidGetCharacterListNetTask2)
 			{
 				if (friendAidGetCharacterListNetTask2.Result == 0)
 				{
-					m_friendHelperActorList.AddRange(m_playerContext.GamePlayer._0024KWd());
+					m_friendHelperActorList.AddRange(m_playerContext.GamePlayer._0024MXd());
 					m_mainCtrl.UpdateFriendHelperSelectPanel(m_friendHelperActorList);
 				}
 				else
 				{
-					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024NGb(friendAidGetCharacterListNetTask2.Result));
+					TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024Thb(friendAidGetCharacterListNetTask2.Result));
 				}
 			}
 		};
 		friendAidGetCharacterListNetTask.Start();
 	}
 
-	private void OnSwitchBtnClick(UIControllerBase _1)
+	private void OnSwitchBtnClick(UIControllerBase p1)
 	{
 		if (EventOnSwitchButtonClick != null)
 		{

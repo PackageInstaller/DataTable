@@ -5,11 +5,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class PreviewLevelDataSection : PreviewLevelDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
 		ClearInitedData();
-		PreviewLevelDataSectionNtf previewLevelDataSectionNtf = _1 as PreviewLevelDataSectionNtf;
-		_0024Kcb((ushort)previewLevelDataSectionNtf.Version, (ushort)previewLevelDataSectionNtf.Version);
+		PreviewLevelDataSectionNtf previewLevelDataSectionNtf = p1 as PreviewLevelDataSectionNtf;
+		_0024PCb((ushort)previewLevelDataSectionNtf.Version, (ushort)previewLevelDataSectionNtf.Version);
 		foreach (int passLevelId in previewLevelDataSectionNtf.PassLevelIds)
 		{
 			PassLevelIdSet.Add(passLevelId);

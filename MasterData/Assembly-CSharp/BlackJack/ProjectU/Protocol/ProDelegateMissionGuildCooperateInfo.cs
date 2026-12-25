@@ -61,12 +61,12 @@ public sealed class ProDelegateMissionGuildCooperateInfo : IMessage<ProDelegateM
 	}
 
 	[DebuggerNonUserCode]
-	public ProDelegateMissionGuildCooperateInfo(ProDelegateMissionGuildCooperateInfo _1)
+	public ProDelegateMissionGuildCooperateInfo(ProDelegateMissionGuildCooperateInfo p1)
 		: this()
 	{
-		Seq_ = _1.Seq_;
-		CooperateAssistName_ = _1.CooperateAssistName_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Seq_ = p1.Seq_;
+		CooperateAssistName_ = p1.CooperateAssistName_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProDelegateMissionGuildCooperateInfo : IMessage<ProDelegateM
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProDelegateMissionGuildCooperateInfo);
+		return Equals(p1 as ProDelegateMissionGuildCooperateInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProDelegateMissionGuildCooperateInfo _1)
+	public bool Equals(ProDelegateMissionGuildCooperateInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Seq != _1.Seq)
+		if (Seq != p1.Seq)
 		{
 			return false;
 		}
-		if (CooperateAssistName != _1.CooperateAssistName)
+		if (CooperateAssistName != p1.CooperateAssistName)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProDelegateMissionGuildCooperateInfo : IMessage<ProDelegateM
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Seq != 0L)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteUInt64(Seq);
+			p1.WriteRawTag(8);
+			p1.WriteUInt64(Seq);
 		}
 		if (CooperateAssistName.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(CooperateAssistName);
+			p1.WriteRawTag(18);
+			p1.WriteString(CooperateAssistName);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ProDelegateMissionGuildCooperateInfo : IMessage<ProDelegateM
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProDelegateMissionGuildCooperateInfo _1)
+	public void MergeFrom(ProDelegateMissionGuildCooperateInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Seq != 0L)
+			if (p1.Seq != 0L)
 			{
-				Seq = _1.Seq;
+				Seq = p1.Seq;
 			}
-			if (_1.CooperateAssistName.Length != 0)
+			if (p1.CooperateAssistName.Length != 0)
 			{
-				CooperateAssistName = _1.CooperateAssistName;
+				CooperateAssistName = p1.CooperateAssistName;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Seq = _1.ReadUInt64();
+				Seq = p1.ReadUInt64();
 				break;
 			case 18u:
-				CooperateAssistName = _1.ReadString();
+				CooperateAssistName = p1.ReadString();
 				break;
 			}
 		}

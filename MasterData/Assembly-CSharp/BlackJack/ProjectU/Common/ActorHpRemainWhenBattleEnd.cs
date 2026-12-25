@@ -5,34 +5,34 @@ namespace BlackJack.ProjectU.Common;
 public class ActorHpRemainWhenBattleEnd
 {
 	[CompilerGenerated]
-	private int _0024ez;
+	private int _0024Uz;
 
 	[CompilerGenerated]
-	private int _0024Ez;
+	private int _0024vz;
 
 	[CompilerGenerated]
-	private int _0024fz;
+	private int _0024Vz;
 
 	[CompilerGenerated]
-	private int _0024Fz;
+	private int _0024wz;
 
 	[CompilerGenerated]
-	private int _0024gz;
+	private int _0024Wz;
 
 	[CompilerGenerated]
-	private int _0024Gz;
+	private int _0024xz;
 
 	public int ActorId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024ez;
+			return _0024Uz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ez = value;
+			_0024Uz = value;
 		}
 	}
 
@@ -41,12 +41,12 @@ public class ActorHpRemainWhenBattleEnd
 		[CompilerGenerated]
 		get
 		{
-			return _0024Ez;
+			return _0024vz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Ez = value;
+			_0024vz = value;
 		}
 	}
 
@@ -55,12 +55,12 @@ public class ActorHpRemainWhenBattleEnd
 		[CompilerGenerated]
 		get
 		{
-			return _0024fz;
+			return _0024Vz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024fz = value;
+			_0024Vz = value;
 		}
 	}
 
@@ -69,12 +69,12 @@ public class ActorHpRemainWhenBattleEnd
 		[CompilerGenerated]
 		get
 		{
-			return _0024Fz;
+			return _0024wz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Fz = value;
+			_0024wz = value;
 		}
 	}
 
@@ -83,12 +83,12 @@ public class ActorHpRemainWhenBattleEnd
 		[CompilerGenerated]
 		get
 		{
-			return _0024gz;
+			return _0024Wz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024gz = value;
+			_0024Wz = value;
 		}
 	}
 
@@ -97,49 +97,49 @@ public class ActorHpRemainWhenBattleEnd
 		[CompilerGenerated]
 		get
 		{
-			return _0024Gz;
+			return _0024xz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024Gz = value;
+			_0024xz = value;
 		}
 	}
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		if (!(_1 is ActorHpRemainWhenBattleEnd actorHpRemainWhenBattleEnd))
+		if (!(p1 is ActorHpRemainWhenBattleEnd actorHpRemainWhenBattleEnd))
 		{
 			return false;
 		}
 		if (ActorId != actorHpRemainWhenBattleEnd.ActorId)
 		{
-			DebugUtility._0024rdb("ActorId not match, src={0} dest={1}", ActorId, actorHpRemainWhenBattleEnd.ActorId);
+			DebugUtility._0024WDb("ActorId not match, src={0} dest={1}", ActorId, actorHpRemainWhenBattleEnd.ActorId);
 			return false;
 		}
 		if (CharId != actorHpRemainWhenBattleEnd.CharId)
 		{
-			DebugUtility._0024rdb("CharId not match, src={0} dest={1}", CharId, actorHpRemainWhenBattleEnd.CharId);
+			DebugUtility._0024WDb("CharId not match, src={0} dest={1}", CharId, actorHpRemainWhenBattleEnd.CharId);
 			return false;
 		}
 		if (HpRemainPercent != actorHpRemainWhenBattleEnd.HpRemainPercent)
 		{
-			DebugUtility._0024rdb("HpRemainPercent not match, src={0} dest={1}", HpRemainPercent, actorHpRemainWhenBattleEnd.HpRemainPercent);
+			DebugUtility._0024WDb("HpRemainPercent not match, src={0} dest={1}", HpRemainPercent, actorHpRemainWhenBattleEnd.HpRemainPercent);
 			return false;
 		}
 		if (SourceType != actorHpRemainWhenBattleEnd.SourceType)
 		{
-			DebugUtility._0024rdb("SourceType not match, src={0} dest={1}", SourceType, actorHpRemainWhenBattleEnd.SourceType);
+			DebugUtility._0024WDb("SourceType not match, src={0} dest={1}", SourceType, actorHpRemainWhenBattleEnd.SourceType);
 			return false;
 		}
 		if (BattleTeamType != actorHpRemainWhenBattleEnd.BattleTeamType)
 		{
-			DebugUtility._0024rdb("BattleTeamType not match, src={0} dest={1}", BattleTeamType, actorHpRemainWhenBattleEnd.BattleTeamType);
+			DebugUtility._0024WDb("BattleTeamType not match, src={0} dest={1}", BattleTeamType, actorHpRemainWhenBattleEnd.BattleTeamType);
 			return false;
 		}
 		if (HpRemainValue != actorHpRemainWhenBattleEnd.HpRemainValue)
 		{
-			DebugUtility._0024rdb("HpRemainValue not match, src={0} dest={1}", HpRemainValue, actorHpRemainWhenBattleEnd.HpRemainValue);
+			DebugUtility._0024WDb("HpRemainValue not match, src={0} dest={1}", HpRemainValue, actorHpRemainWhenBattleEnd.HpRemainValue);
 			return false;
 		}
 		return true;

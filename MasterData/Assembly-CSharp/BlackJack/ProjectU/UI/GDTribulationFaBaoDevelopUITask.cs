@@ -14,7 +14,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class GDTribulationFaBaoDevelopUITask(string _1) : UITask(typeof(GDTribulationFaBaoDevelopUITask).Name)
+public sealed class GDTribulationFaBaoDevelopUITask(string p1) : UITask(typeof(GDTribulationFaBaoDevelopUITask).Name)
 {
 	private static string ParamKey_EntryId = "EntryId";
 
@@ -147,11 +147,11 @@ public sealed class GDTribulationFaBaoDevelopUITask(string _1) : UITask(typeof(G
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static GDTribulationFaBaoDevelopUITask StartUITask(int _1, UIIntent _1)
+	public static GDTribulationFaBaoDevelopUITask StartUITask(int p1, UIIntent p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(GDTribulationFaBaoDevelopUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_EntryId, _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, true) as GDTribulationFaBaoDevelopUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(GDTribulationFaBaoDevelopUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_EntryId, p1);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as GDTribulationFaBaoDevelopUITask;
 	}
 
 	[ConsoleMethod("fabaoLevelUp", "测试法宝升级弹窗", new string[] { })]
@@ -160,11 +160,11 @@ public sealed class GDTribulationFaBaoDevelopUITask(string _1) : UITask(typeof(G
 		(UIManager.Instance.FindUITaskWithName("GDTribulationFaBaoDevelopUITask") as GDTribulationFaBaoDevelopUITask)?.TryShowFaBaoPointDrop();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -177,11 +177,11 @@ public sealed class GDTribulationFaBaoDevelopUITask(string _1) : UITask(typeof(G
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -200,10 +200,10 @@ public sealed class GDTribulationFaBaoDevelopUITask(string _1) : UITask(typeof(G
 
 	private void UpdateFabaoActor()
 	{
-		if (((GamePlayer)GameStaticVar.gamePlayer)._0024Axd(m_entryInfo.Id, out var , out var _2, out var _3))
+		if (((GamePlayer)GameStaticVar.gamePlayer)._0024Cyd(m_entryInfo.Id, out var p, out var p2, out var p3))
 		{
-			m_fabaoActor = ((GamePlayer)GameStaticVar.gamePlayer)._0024Hwd(, _2, _3);
-			m_fabaoLevelInfos = m_fabaoActor._0024Dpd().LevelInfos.ToDictionary((ConfigDataFaBaoLevelInfo configDataFaBaoLevelInfo) => configDataFaBaoLevelInfo.Level);
+			m_fabaoActor = ((GamePlayer)GameStaticVar.gamePlayer)._0024Jxd(p, p2, p3);
+			m_fabaoLevelInfos = m_fabaoActor._0024Fqd().LevelInfos.ToDictionary((ConfigDataFaBaoLevelInfo configDataFaBaoLevelInfo) => configDataFaBaoLevelInfo.Level);
 		}
 	}
 
@@ -279,8 +279,8 @@ public sealed class GDTribulationFaBaoDevelopUITask(string _1) : UITask(typeof(G
 
 	protected override void UpdateView()
 	{
-		bool flag = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
-		m_fabaoDevUICtrl.ShowUI(m_entryConf, m_fabaoActor, flag);
+		bool p = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
+		m_fabaoDevUICtrl.ShowUI(m_entryConf, m_fabaoActor, p);
 	}
 
 	protected override void PostUpdateView()
@@ -344,19 +344,19 @@ public sealed class GDTribulationFaBaoDevelopUITask(string _1) : UITask(typeof(G
 		m_fabaoModuleUICtrl.ClosePanel();
 	}
 
-	private void OnFaBaoModuleActiveBtnClick(int _1)
+	private void OnFaBaoModuleActiveBtnClick(int p1)
 	{
-		UnlockFaBaoModule(_1);
+		UnlockFaBaoModule(p1);
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1, GameObject _1)
+	private void OnContentLinkTextClick(string p1, string p2, GameObject p3)
 	{
-		UIUtility.OnContentLinkTextClick(_1, _1, _1, _1: false);
+		UIUtility.OnContentLinkTextClick(p1, p2, p3, p4: false);
 	}
 
 	private void OnMainFaBaoClick()
 	{
-		int key = m_entryInfo._0024wib();
+		int key = m_entryInfo._0024cjb();
 		if (m_fabaoLevelInfos.ContainsKey(key))
 		{
 			if (m_layerArray[1].State != SceneLayerBase.LayerState.InStack)
@@ -364,35 +364,35 @@ public sealed class GDTribulationFaBaoDevelopUITask(string _1) : UITask(typeof(G
 				SceneManager.Instance.PushLayer(m_layerArray[1]);
 			}
 			ConfigDataFaBaoLevelInfo configDataFaBaoLevelInfo = m_fabaoLevelInfos.get_Item(key);
-			ConfigDataFaBaoInfo configDataFaBaoInfo = m_fabaoActor?._0024Dpd();
-			m_fabaoSkillUICtrl.ShowPanel(m_entryConf.ID, configDataFaBaoLevelInfo.SkillId, configDataFaBaoInfo, m_entryInfo.UnlockFaBaoSlotIds);
+			ConfigDataFaBaoInfo p = m_fabaoActor?._0024Fqd();
+			m_fabaoSkillUICtrl.ShowPanel(m_entryConf.ID, configDataFaBaoLevelInfo.SkillId, p, m_entryInfo.UnlockFaBaoSlotIds);
 		}
 	}
 
-	private void OnFaBaoSlotModuleClick(int _1)
+	private void OnFaBaoSlotModuleClick(int p1)
 	{
 		if (m_layerArray[2].State != SceneLayerBase.LayerState.InStack)
 		{
 			SceneManager.Instance.PushLayer(m_layerArray[2]);
 		}
-		m_fabaoModuleUICtrl.ShowModuleDescPanel(_1, m_entryInfo.UnlockFaBaoSlotIds.Contains(_1), m_fabaoSetupConf.SlotPointItemId);
+		m_fabaoModuleUICtrl.ShowModuleDescPanel(p1, m_entryInfo.UnlockFaBaoSlotIds.Contains(p1), m_fabaoSetupConf.SlotPointItemId);
 	}
 
-	private void OnFaBaoStrengthModuleClick(int _1)
+	private void OnFaBaoStrengthModuleClick(int p1)
 	{
-		ShowStrengthModule(_1);
+		ShowStrengthModule(p1);
 	}
 
-	private void ShowStrengthModule(int _1, bool _1 = true)
+	private void ShowStrengthModule(int p1, bool p2 = true)
 	{
-		ConfigDataGDTribulationFabaoStrengthInfo configDataGDTribulationFabaoStrengthInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationFabaoStrengthInfo(_1);
+		ConfigDataGDTribulationFabaoStrengthInfo configDataGDTribulationFabaoStrengthInfo = ConfigDataLoader.Instance.GetConfigDataGDTribulationFabaoStrengthInfo(p1);
 		if (configDataGDTribulationFabaoStrengthInfo.SType == GDTribulationFabaoStrengthType.GDTribulationFabaoStrengthType_SlotLevel)
 		{
 			if (m_layerArray[4].State != SceneLayerBase.LayerState.InStack)
 			{
 				SceneManager.Instance.PushLayer(m_layerArray[4]);
 			}
-			m_fabaoStrengthSlideUICtrl.ShowUI(m_entryInfo.Id, _1, m_fabaoSetupConf.StrengthPointItemId, _1);
+			m_fabaoStrengthSlideUICtrl.ShowUI(m_entryInfo.Id, p1, m_fabaoSetupConf.StrengthPointItemId, p2);
 			return;
 		}
 		if (m_layerArray[3].State != SceneLayerBase.LayerState.InStack)
@@ -400,7 +400,7 @@ public sealed class GDTribulationFaBaoDevelopUITask(string _1) : UITask(typeof(G
 			SceneManager.Instance.PushLayer(m_layerArray[3]);
 		}
 		m_entryInfo.StrengthLevelInfos.TryGetValue((int)configDataGDTribulationFabaoStrengthInfo.SType, out var value);
-		m_fabaoStrengthUICtrl.ShowUI(m_entryConf.ID, _1, value, m_fabaoSetupConf.StrengthPointItemId, _1);
+		m_fabaoStrengthUICtrl.ShowUI(m_entryConf.ID, p1, value, m_fabaoSetupConf.StrengthPointItemId, p2);
 	}
 
 	private void OnFaBaoStrengthPanelBGClick()
@@ -413,48 +413,48 @@ public sealed class GDTribulationFaBaoDevelopUITask(string _1) : UITask(typeof(G
 		m_fabaoStrengthSlideUICtrl.CloseUI();
 	}
 
-	private void OnFaBaoStrengthPanelUpgradeBtnClick(int _1, int _1, int _1)
+	private void OnFaBaoStrengthPanelUpgradeBtnClick(int p1, int p2, int p3)
 	{
-		new GDTribulationFaBaoStrengthNetTask(m_entryInfo.Id, _1, _1).Send((GDTribulationFaBaoStrengthNetTask gDTribulationFaBaoStrengthNetTask) =>
+		new GDTribulationFaBaoStrengthNetTask(m_entryInfo.Id, p1, p2).Send((GDTribulationFaBaoStrengthNetTask gDTribulationFaBaoStrengthNetTask) =>
 		{
 			if (gDTribulationFaBaoStrengthNetTask.Result == 0)
 			{
-				StartUpdatePipeLine(CurrentIntent, _1: false, _1: false, _1: true, (bool flag) =>
+				StartUpdatePipeLine(CurrentIntent, p2: false, p3: false, p4: true, (bool flag) =>
 				{
 					if (flag)
 					{
-						ShowStrengthModule(_1, _1: false);
-						m_fabaoDevUICtrl.ShowStrengthAnim(_1);
+						ShowStrengthModule(p3, p2: false);
+						m_fabaoDevUICtrl.ShowStrengthAnim(p1);
 					}
 				});
 			}
 		});
 	}
 
-	private void OnFaBaoPointItemClick(ItemType _1, int _1)
+	private void OnFaBaoPointItemClick(ItemType p1, int p2)
 	{
-		ItemGetApproachUITask.StartUITask(_1, _1, CurrentIntent);
+		ItemGetApproachUITask.StartUITask(p1, p2, CurrentIntent);
 	}
 
-	private void UnlockFaBaoModule(int _1)
+	private void UnlockFaBaoModule(int p1)
 	{
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024iUD(m_entryInfo.Id, _1, out _2))
+		int p2 = 0;
+		if (!GameStaticVar.gamePlayer._0024kVD(m_entryInfo.Id, p1, out p2))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p2, TipWindowUITask.TipType.Normal);
 			return;
 		}
-		new GDTribulationFaBaoUnlockNetTask(m_entryInfo.Id, _1).Send((GDTribulationFaBaoUnlockNetTask gDTribulationFaBaoUnlockNetTask) =>
+		new GDTribulationFaBaoUnlockNetTask(m_entryInfo.Id, p1).Send((GDTribulationFaBaoUnlockNetTask gDTribulationFaBaoUnlockNetTask) =>
 		{
 			if (gDTribulationFaBaoUnlockNetTask.Result == 0)
 			{
 				m_fabaoModuleUICtrl.ClosePanel(() =>
 				{
-					StartUpdatePipeLine(CurrentIntent, _1: false, _1: false, _1: true, (bool flag) =>
+					StartUpdatePipeLine(CurrentIntent, p2: false, p3: false, p4: true, (bool flag) =>
 					{
 						if (flag)
 						{
-							m_fabaoDevUICtrl.ShowModuleUnlockAnim(_1);
+							m_fabaoDevUICtrl.ShowModuleUnlockAnim(p1);
 						}
 					});
 				});
@@ -462,9 +462,9 @@ public sealed class GDTribulationFaBaoDevelopUITask(string _1) : UITask(typeof(G
 		});
 	}
 
-	public void OnResetConfirmBtnClick(int _1)
+	public void OnResetConfirmBtnClick(int p1)
 	{
-		new GDTribulationFaBaoResetNetTask(m_entryInfo.Id, _1).Send((GDTribulationFaBaoResetNetTask gDTribulationFaBaoResetNetTask) =>
+		new GDTribulationFaBaoResetNetTask(m_entryInfo.Id, p1).Send((GDTribulationFaBaoResetNetTask gDTribulationFaBaoResetNetTask) =>
 		{
 			if (gDTribulationFaBaoResetNetTask.Result == 0)
 			{
@@ -478,8 +478,8 @@ public sealed class GDTribulationFaBaoDevelopUITask(string _1) : UITask(typeof(G
 	{
 		if (Singleton<GuideManager>.Instance.isGuiding)
 		{
-			Singleton<EventManager>.Instance._0024tNb<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
-			Singleton<EventManager>.Instance._0024QNb<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
+			Singleton<EventManager>.Instance._0024zob<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
+			Singleton<EventManager>.Instance._0024Wob<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
 		}
 		else
 		{
@@ -487,38 +487,38 @@ public sealed class GDTribulationFaBaoDevelopUITask(string _1) : UITask(typeof(G
 		}
 	}
 
-	private void OnGuideStepGroupFinished(int _1)
+	private void OnGuideStepGroupFinished(int p1)
 	{
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
-		if (!GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_GDTribulationFaBao, m_entryInfo.Id, out var _2) || _2 < m_entryInfo._0024wib())
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.GuideStepGroupFinished, OnGuideStepGroupFinished);
+		if (!GameStaticVar.gamePlayer._0024BAD(GameFunctionType.GameFunctionType_GDTribulationFaBao, m_entryInfo.Id, out var p2) || p2 < m_entryInfo._0024cjb())
 		{
-			GameStaticVar.gamePlayer._0024zzd(GameFunctionType.GameFunctionType_GDTribulationFaBao, m_entryInfo.Id);
-			GameStaticVar.gamePlayer._0024Yzd(GameFunctionType.GameFunctionType_GDTribulationFaBao, m_entryInfo.Id, m_entryInfo._0024wib());
+			GameStaticVar.gamePlayer._0024bAD(GameFunctionType.GameFunctionType_GDTribulationFaBao, m_entryInfo.Id);
+			GameStaticVar.gamePlayer._0024AAD(GameFunctionType.GameFunctionType_GDTribulationFaBao, m_entryInfo.Id, m_entryInfo._0024cjb());
 			UpdateFabaoActor();
-			ShowOrHideLayer(_1: true, m_layerArray[6]);
+			ShowOrHideLayer(p1: true, m_layerArray[6]);
 			m_fabaoLevelUpUICtrl.ShowUI(m_entryConf.ID, m_fabaoActor);
 		}
 	}
 
 	private void OnFaBaoLevelUpPanelBGClick()
 	{
-		m_fabaoLevelUpUICtrl.CloseUI((bool flag) =>
+		m_fabaoLevelUpUICtrl.CloseUI((bool p1) =>
 		{
-			if (flag)
+			if (p1)
 			{
-				ShowOrHideLayer(_1: false, m_layerArray[6]);
+				ShowOrHideLayer(p1: false, m_layerArray[6]);
 				StartUpdatePipeLine(CurrentIntent);
 			}
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			int structParam = uIIntentCustom.GetStructParam<int>(ParamKey_EntryId);
 			m_entryConf = ConfigDataLoader.Instance.GetConfigDataGDTribulationEntryInfo(structParam);
-			m_entryInfo = GameStaticVar.gamePlayer._0024xWd(structParam);
+			m_entryInfo = GameStaticVar.gamePlayer._0024zXd(structParam);
 		}
 	}
 

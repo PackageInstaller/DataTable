@@ -78,13 +78,13 @@ public sealed class ConfigDataBuddhaOurAffixIdsUnlockInfo : IMessage<ConfigDataB
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBuddhaOurAffixIdsUnlockInfo(ConfigDataBuddhaOurAffixIdsUnlockInfo _1)
+	public ConfigDataBuddhaOurAffixIdsUnlockInfo(ConfigDataBuddhaOurAffixIdsUnlockInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SelectNum_ = _1.SelectNum_;
-		UnlockScore_ = _1.UnlockScore_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SelectNum_ = p1.SelectNum_;
+		UnlockScore_ = p1.UnlockScore_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ConfigDataBuddhaOurAffixIdsUnlockInfo : IMessage<ConfigDataB
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBuddhaOurAffixIdsUnlockInfo);
+		return Equals(p1 as ConfigDataBuddhaOurAffixIdsUnlockInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBuddhaOurAffixIdsUnlockInfo _1)
+	public bool Equals(ConfigDataBuddhaOurAffixIdsUnlockInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SelectNum != _1.SelectNum)
+		if (SelectNum != p1.SelectNum)
 		{
 			return false;
 		}
-		if (UnlockScore != _1.UnlockScore)
+		if (UnlockScore != p1.UnlockScore)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ConfigDataBuddhaOurAffixIdsUnlockInfo : IMessage<ConfigDataB
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SelectNum != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SelectNum);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SelectNum);
 		}
 		if (UnlockScore != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(UnlockScore);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(UnlockScore);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ConfigDataBuddhaOurAffixIdsUnlockInfo : IMessage<ConfigDataB
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBuddhaOurAffixIdsUnlockInfo _1)
+	public void MergeFrom(ConfigDataBuddhaOurAffixIdsUnlockInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.SelectNum != 0)
+			if (p1.SelectNum != 0)
 			{
-				SelectNum = _1.SelectNum;
+				SelectNum = p1.SelectNum;
 			}
-			if (_1.UnlockScore != 0)
+			if (p1.UnlockScore != 0)
 			{
-				UnlockScore = _1.UnlockScore;
+				UnlockScore = p1.UnlockScore;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SelectNum = _1.ReadInt32();
+				SelectNum = p1.ReadInt32();
 				break;
 			case 32u:
-				UnlockScore = _1.ReadInt32();
+				UnlockScore = p1.ReadInt32();
 				break;
 			}
 		}

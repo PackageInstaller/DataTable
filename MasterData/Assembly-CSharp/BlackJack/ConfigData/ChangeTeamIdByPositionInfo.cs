@@ -78,13 +78,13 @@ public sealed class ChangeTeamIdByPositionInfo : IMessage<ChangeTeamIdByPosition
 	}
 
 	[DebuggerNonUserCode]
-	public ChangeTeamIdByPositionInfo(ChangeTeamIdByPositionInfo _1)
+	public ChangeTeamIdByPositionInfo(ChangeTeamIdByPositionInfo p1)
 		: this()
 	{
-		X_ = _1.X_;
-		Y_ = _1.Y_;
-		TeamId_ = _1.TeamId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		X_ = p1.X_;
+		Y_ = p1.Y_;
+		TeamId_ = p1.TeamId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ChangeTeamIdByPositionInfo : IMessage<ChangeTeamIdByPosition
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ChangeTeamIdByPositionInfo);
+		return Equals(p1 as ChangeTeamIdByPositionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ChangeTeamIdByPositionInfo _1)
+	public bool Equals(ChangeTeamIdByPositionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (X != _1.X)
+		if (X != p1.X)
 		{
 			return false;
 		}
-		if (Y != _1.Y)
+		if (Y != p1.Y)
 		{
 			return false;
 		}
-		if (TeamId != _1.TeamId)
+		if (TeamId != p1.TeamId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ChangeTeamIdByPositionInfo : IMessage<ChangeTeamIdByPosition
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (X != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(X);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(X);
 		}
 		if (Y != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Y);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Y);
 		}
 		if (TeamId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(TeamId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(TeamId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ChangeTeamIdByPositionInfo : IMessage<ChangeTeamIdByPosition
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ChangeTeamIdByPositionInfo _1)
+	public void MergeFrom(ChangeTeamIdByPositionInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.X != 0)
+			if (p1.X != 0)
 			{
-				X = _1.X;
+				X = p1.X;
 			}
-			if (_1.Y != 0)
+			if (p1.Y != 0)
 			{
-				Y = _1.Y;
+				Y = p1.Y;
 			}
-			if (_1.TeamId != 0)
+			if (p1.TeamId != 0)
 			{
-				TeamId = _1.TeamId;
+				TeamId = p1.TeamId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				X = _1.ReadInt32();
+				X = p1.ReadInt32();
 				break;
 			case 16u:
-				Y = _1.ReadInt32();
+				Y = p1.ReadInt32();
 				break;
 			case 24u:
-				TeamId = _1.ReadInt32();
+				TeamId = p1.ReadInt32();
 				break;
 			}
 		}

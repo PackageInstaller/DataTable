@@ -61,12 +61,12 @@ public sealed class LevelPower : IMessage<LevelPower>, IMessage, IEquatable<Leve
 	}
 
 	[DebuggerNonUserCode]
-	public LevelPower(LevelPower _1)
+	public LevelPower(LevelPower p1)
 		: this()
 	{
-		Level_ = _1.Level_;
-		BattlePower_ = _1.BattlePower_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Level_ = p1.Level_;
+		BattlePower_ = p1.BattlePower_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class LevelPower : IMessage<LevelPower>, IMessage, IEquatable<Leve
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as LevelPower);
+		return Equals(p1 as LevelPower);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(LevelPower _1)
+	public bool Equals(LevelPower p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (BattlePower != _1.BattlePower)
+		if (BattlePower != p1.BattlePower)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class LevelPower : IMessage<LevelPower>, IMessage, IEquatable<Leve
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Level != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Level);
 		}
 		if (BattlePower != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(BattlePower);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(BattlePower);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class LevelPower : IMessage<LevelPower>, IMessage, IEquatable<Leve
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(LevelPower _1)
+	public void MergeFrom(LevelPower p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.BattlePower != 0)
+			if (p1.BattlePower != 0)
 			{
-				BattlePower = _1.BattlePower;
+				BattlePower = p1.BattlePower;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 16u:
-				BattlePower = _1.ReadInt32();
+				BattlePower = p1.ReadInt32();
 				break;
 			}
 		}

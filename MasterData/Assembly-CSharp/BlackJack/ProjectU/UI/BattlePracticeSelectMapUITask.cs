@@ -49,13 +49,13 @@ public class BattlePracticeSelectMapUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static BattlePracticeSelectMapUITask StartTask(BattleType _1, Action<int> _1, Action _1)
+	public static BattlePracticeSelectMapUITask StartTask(BattleType p1, Action<int> p2, Action p3)
 	{
 		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(null, typeof(BattlePracticeSelectMapUITask).Name);
-		uIIntentReturnable.SetParam("BattleType", _1);
-		uIIntentReturnable.SetParam("OKCallback", _1);
-		uIIntentReturnable.SetParam("CancelCallback", _1);
-		BattlePracticeSelectMapUITask battlePracticeSelectMapUITask = UIManager.Instance.StartUITask(uIIntentReturnable, true) as BattlePracticeSelectMapUITask;
+		uIIntentReturnable.SetParam("BattleType", p1);
+		uIIntentReturnable.SetParam("OKCallback", p2);
+		uIIntentReturnable.SetParam("CancelCallback", p3);
+		BattlePracticeSelectMapUITask battlePracticeSelectMapUITask = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as BattlePracticeSelectMapUITask;
 		if (battlePracticeSelectMapUITask == null)
 		{
 			Debug.LogErrorFormat("{0} start failed!", typeof(BattlePracticeSelectMapUITask).Name);
@@ -63,20 +63,20 @@ public class BattlePracticeSelectMapUITask : UITask
 		return battlePracticeSelectMapUITask;
 	}
 
-	public BattlePracticeSelectMapUITask(string _1)
-		: base(_1)
+	public BattlePracticeSelectMapUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	public static PracticeMapUIData GetPracticeMapInfo(BattleType _1, int _1)
+	public static PracticeMapUIData GetPracticeMapInfo(BattleType p1, int p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case BattleType.BattleType_ArenaBattle:
 		{
-			ConfigDataArenaBattlePracticeMapInfo configDataArenaBattlePracticeMapInfo = ConfigDataLoader.Instance.GetConfigDataArenaBattlePracticeMapInfo(_1);
+			ConfigDataArenaBattlePracticeMapInfo configDataArenaBattlePracticeMapInfo = ConfigDataLoader.Instance.GetConfigDataArenaBattlePracticeMapInfo(p2);
 			PracticeMapUIData practiceMapUIData2 = new PracticeMapUIData();
-			practiceMapUIData2.battleSceneId = _1;
+			practiceMapUIData2.battleSceneId = p2;
 			if (configDataArenaBattlePracticeMapInfo != null)
 			{
 				practiceMapUIData2.name = configDataArenaBattlePracticeMapInfo.MapName;
@@ -89,10 +89,10 @@ public class BattlePracticeSelectMapUITask : UITask
 		case BattleType.BattleType_PeakArena:
 		{
 			PracticeMapUIData practiceMapUIData3 = new PracticeMapUIData();
-			practiceMapUIData3.battleSceneId = _1;
+			practiceMapUIData3.battleSceneId = p2;
 			foreach (KeyValuePair<int, ConfigDataPeakArenaBattleInfo> item in ConfigDataLoader.Instance.GetAllConfigDataPeakArenaBattleInfo())
 			{
-				if (item.Value.BattleScene_ID == _1)
+				if (item.Value.BattleScene_ID == p2)
 				{
 					practiceMapUIData3.name = item.Value.MapName;
 					practiceMapUIData3.desc = item.Value.Desc;
@@ -107,10 +107,10 @@ public class BattlePracticeSelectMapUITask : UITask
 		case BattleType.BattleType_PeakArenaOldWorld:
 		{
 			PracticeMapUIData practiceMapUIData = new PracticeMapUIData();
-			practiceMapUIData.battleSceneId = _1;
+			practiceMapUIData.battleSceneId = p2;
 			foreach (KeyValuePair<int, ConfigDataPeakArenaBattleInfo> item2 in ConfigDataLoader.Instance.GetAllConfigDataPeakArenaBattleInfo())
 			{
-				if (item2.Value.BattleScene_ID == _1)
+				if (item2.Value.BattleScene_ID == p2)
 				{
 					practiceMapUIData.name = item2.Value.MapName;
 					practiceMapUIData.desc = item2.Value.Desc;
@@ -126,29 +126,29 @@ public class BattlePracticeSelectMapUITask : UITask
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
-		return base.OnNewIntent(_1, _1);
+		AnalyseIntent(p1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void AnalyseIntent(UIIntent _1)
+	private void AnalyseIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_battleType = uIIntentCustom.GetStructParam<BattleType>("BattleType");
 			m_okCallback = uIIntentCustom.GetClassParam<Action<int>>("OKCallback");
@@ -234,7 +234,7 @@ public class BattlePracticeSelectMapUITask : UITask
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetUIProcess(p1: true));
 			m_mainCtrl.RefreshView(m_mapDatas);
 		}
 		else
@@ -243,9 +243,9 @@ public class BattlePracticeSelectMapUITask : UITask
 		}
 	}
 
-	private void OnCancelBtnClick(UIControllerBase _1)
+	private void OnCancelBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();
@@ -256,9 +256,9 @@ public class BattlePracticeSelectMapUITask : UITask
 		});
 	}
 
-	private void OnOkBtnClick(UIControllerBase _1)
+	private void OnOkBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			ReturnPrevUITask();
@@ -308,20 +308,20 @@ public class BattlePracticeSelectMapUITask : UITask
 		m_mapDatas.Sort(MapSorter);
 	}
 
-	private int MapSorter(PracticeMapUIData _1, PracticeMapUIData _1)
+	private int MapSorter(PracticeMapUIData p1, PracticeMapUIData p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return -1;
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 1;
 		}
-		if (_1.sort != _1.sort)
+		if (p1.sort != p2.sort)
 		{
-			return _1.sort - _1.sort;
+			return p1.sort - p2.sort;
 		}
-		return _1.battleSceneId - _1.battleSceneId;
+		return p1.battleSceneId - p2.battleSceneId;
 	}
 }

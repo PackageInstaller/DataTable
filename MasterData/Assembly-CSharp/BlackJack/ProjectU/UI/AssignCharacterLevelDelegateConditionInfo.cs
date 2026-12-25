@@ -7,17 +7,17 @@ public class AssignCharacterLevelDelegateConditionInfo : AssignCharacterP2CountD
 {
 	public override DelegateCondType condType => DelegateCondType.DelegateCondType_AssignCharacterLevel;
 
-	public override int GetCount(IStaticActor _1)
+	public override int GetCount(IStaticActor p1)
 	{
-		if (_1._0024MIC() == GetParam(0))
+		if (p1._0024IJC() == GetParam(0))
 		{
-			return _1._0024bFC();
+			return p1._0024WgC();
 		}
 		return 0;
 	}
 
-	public override bool CheckCountComplete(int _1, int _1)
+	public override bool CheckCountComplete(int p1, int p2)
 	{
-		return _1 >= _1;
+		return p1 >= p2;
 	}
 }

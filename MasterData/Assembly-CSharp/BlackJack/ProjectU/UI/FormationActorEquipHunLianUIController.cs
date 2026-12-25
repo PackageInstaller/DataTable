@@ -39,8 +39,8 @@ public class FormationActorEquipHunLianUIController : UIControllerBase
 				{
 					return null;
 				}
-				GameObject gameObject = GameObjectUtility.CloneGameObject(asset, m_hunLianDummy.transform);
-				m_previewCtrl = GameObjectUtility.AddControllerToGameObject<BattleActorGodDemonInfoUIController>(gameObject);
+				GameObject p = GameObjectUtility.CloneGameObject(asset, m_hunLianDummy.transform);
+				m_previewCtrl = GameObjectUtility.AddControllerToGameObject<BattleActorGodDemonInfoUIController>(p);
 			}
 			return m_previewCtrl;
 		}
@@ -57,8 +57,8 @@ public class FormationActorEquipHunLianUIController : UIControllerBase
 				{
 					return null;
 				}
-				GameObject gameObject = GameObjectUtility.CloneGameObject(asset, m_hunLianDummy.transform);
-				m_editCtrl = GameObjectUtility.AddControllerToGameObject<FormationActorEditorHunLianUIController>(gameObject);
+				GameObject p = GameObjectUtility.CloneGameObject(asset, m_hunLianDummy.transform);
+				m_editCtrl = GameObjectUtility.AddControllerToGameObject<FormationActorEditorHunLianUIController>(p);
 				m_editCtrl.EventOnSlotCharChange = OnSlotCharChange;
 				m_editCtrl.EventOnSlotCharChangeClose = OnSlotCharChangeClose;
 			}
@@ -66,59 +66,59 @@ public class FormationActorEquipHunLianUIController : UIControllerBase
 		}
 	}
 
-	public void ShowInfo(StaticActor _1, bool _1, List<int> _1)
+	public void ShowInfo(StaticActor p1, bool p2, List<int> p3)
 	{
 		if (m_previewCtrl != null)
 		{
-			m_previewCtrl.SetActiveSafely(_1: false);
+			m_previewCtrl.SetActiveSafely(p2: false);
 		}
-		EditCtrl.SetActiveSafely(_1: true);
-		EditCtrl.ShowInfo(_1, BattleHelper._0024xUb(), BattleHelper._0024vUb(), _1, _1);
-		m_mainRootUIController.SetToUIStateExtra("Show", false, false);
+		EditCtrl.SetActiveSafely(p2: true);
+		EditCtrl.ShowInfo(p1, BattleHelper._0024EVb(), BattleHelper._0024CVb(), p2, p3);
+		m_mainRootUIController.SetToUIStateExtra("Show", p2: false, p3: false);
 	}
 
-	public void ShowInfoForPreview(BattleActorInfo _1, List<int> _1)
+	public void ShowInfoForPreview(BattleActorInfo p1, List<int> p2)
 	{
 		if (m_editCtrl != null)
 		{
-			m_editCtrl.SetActiveSafely(_1: false);
+			m_editCtrl.SetActiveSafely(p2: false);
 		}
-		PreviewCtrl.SetActiveSafely(_1: true);
-		PreviewCtrl.ShowInfo(_1, _1);
-		m_mainRootUIController.SetToUIStateExtra("Show", false, false);
+		PreviewCtrl.SetActiveSafely(p2: true);
+		PreviewCtrl.ShowInfo(p1, p2);
+		m_mainRootUIController.SetToUIStateExtra("Show", p2: false, p3: false);
 	}
 
-	public void ShowInfoForPreview(StaticActor _1, List<int> _1)
+	public void ShowInfoForPreview(StaticActor p1, List<int> p2)
 	{
 		if (m_editCtrl != null)
 		{
-			m_editCtrl.SetActiveSafely(_1: false);
+			m_editCtrl.SetActiveSafely(p2: false);
 		}
-		PreviewCtrl.SetActiveSafely(_1: true);
-		PreviewCtrl.ShowInfo(_1, _1);
-		m_mainRootUIController.SetToUIStateExtra("Show", false, false);
+		PreviewCtrl.SetActiveSafely(p2: true);
+		PreviewCtrl.ShowInfo(p1, p2);
+		m_mainRootUIController.SetToUIStateExtra("Show", p2: false, p3: false);
 	}
 
-	public bool UpdateInfo(StaticActor _1, bool _1, List<int> _1)
+	public bool UpdateInfo(StaticActor p1, bool p2, List<int> p3)
 	{
 		if (!m_mainRootUIController.CheckCurrentUIState("Show"))
 		{
 			return false;
 		}
-		ShowInfo(_1, _1, _1);
+		ShowInfo(p1, p2, p3);
 		return true;
 	}
 
 	public void Close()
 	{
-		m_mainRootUIController.SetToUIStateExtra("Close", false, false);
+		m_mainRootUIController.SetToUIStateExtra("Close", p2: false, p3: false);
 	}
 
-	private void OnSlotCharChange(int _1, int _1, int _1, int _1)
+	private void OnSlotCharChange(int p1, int p2, int p3, int p4)
 	{
 		if (EventOnSlotCharChange != null)
 		{
-			EventOnSlotCharChange(_1, _1, _1, _1);
+			EventOnSlotCharChange(p1, p2, p3, p4);
 		}
 	}
 

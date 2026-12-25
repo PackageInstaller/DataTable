@@ -357,5 +357,185 @@
         "P1": 4509
       }
     ]
+  },
+  {
+    "ID": 28,
+    "Name": "changbanpo_01",
+    "SettingId": 79,
+    "HideCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7901
+      }
+    ]
+  },
+  {
+    "ID": 29,
+    "Name": "changbanpo_02",
+    "SettingId": 79,
+    "ShowCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7901
+      }
+    ],
+    "HideCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7907
+      }
+    ]
+  },
+  {
+    "ID": 30,
+    "Name": "changbanpo_03",
+    "SettingId": 79,
+    "ShowCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7907
+      }
+    ],
+    "HideCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7908
+      }
+    ]
+  },
+  {
+    "ID": 31,
+    "Name": "wuhuizhai_02",
+    "SettingId": 79,
+    "HideCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7902
+      }
+    ]
+  },
+  {
+    "ID": 32,
+    "Name": "wuhuizhai_01",
+    "SettingId": 79,
+    "ShowCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7902
+      }
+    ],
+    "HideCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7903
+      }
+    ]
+  },
+  {
+    "ID": 33,
+    "Name": "wuhuizhai_02",
+    "SettingId": 79,
+    "ShowCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7903
+      }
+    ]
+  },
+  {
+    "ID": 34,
+    "Name": "qishengu_04",
+    "SettingId": 79,
+    "HideCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7904
+      }
+    ]
+  },
+  {
+    "ID": 35,
+    "Name": "qishengu_01",
+    "SettingId": 79,
+    "ShowCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7904
+      }
+    ],
+    "HideCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7905
+      }
+    ]
+  },
+  {
+    "ID": 36,
+    "Name": "qishengu_02",
+    "SettingId": 79,
+    "ShowCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7905
+      }
+    ],
+    "HideCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7906
+      }
+    ]
+  },
+  {
+    "ID": 37,
+    "Name": "qishengu_03",
+    "SettingId": 79,
+    "ShowCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7906
+      }
+    ],
+    "HideCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7907
+      }
+    ]
+  },
+  {
+    "ID": 38,
+    "Name": "qishengu_04",
+    "SettingId": 79,
+    "ShowCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7907
+      }
+    ]
+  },
+  {
+    "ID": 39,
+    "Name": "luohundang_01",
+    "SettingId": 79
+  },
+  {
+    "ID": 40,
+    "Name": "LevelRoot4",
+    "SettingId": 79,
+    "Type": 1,
+    "ShowCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7907
+      }
+    ],
+    "HideCond": [
+      {
+        "CondType": "ConditionType_UnrealSeaLevelComplete",
+        "P1": 7909
+      }
+    ]
   }
 ]

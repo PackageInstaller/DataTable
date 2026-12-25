@@ -113,54 +113,54 @@ public class BattleFirstHandUICtrl : UIControllerBase
 		m_textGroupArray[3] = m_textGroup4;
 	}
 
-	public UIProcess CreateUIProcess(bool _1, bool _1, bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1, bool p2, bool p3 = true)
 	{
-		if (_1)
+		if (p1)
 		{
 			for (int i = 0; i < m_textGroupArray.Length; i++)
 			{
-				m_textGroupArray[i].SetActiveSafely(_1);
-				if ((_1 && i > 1) || (!_1 && i < 2))
+				m_textGroupArray[i].SetActiveSafely(p3);
+				if ((p2 && i > 1) || (!p2 && i < 2))
 				{
-					m_textGroupArray[i].SetActiveSafely(_1: false);
+					m_textGroupArray[i].SetActiveSafely(p2: false);
 				}
 			}
 		}
 		CommonUIStateController mainStateCtrl = m_mainStateCtrl;
-		string text;
-		if (_1)
+		string p4;
+		if (p2)
 		{
-			text = (_1 ? "FirstHandShow" : "FirstHandClose");
+			p4 = (p1 ? "FirstHandShow" : "FirstHandClose");
 		}
 		else
 		{
-			text = (_1 ? "SecondHandShow" : "SecondHandClose");
+			p4 = (p1 ? "SecondHandShow" : "SecondHandClose");
 		}
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(mainStateCtrl, text);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(mainStateCtrl, p4);
 		UIPlayingEffectInfo uIPlayingEffectInfo2 = null;
-		if (_1 && !_1 && !BattleStaticVar.isInMainBattleState && BattleStaticVar.mainBattle._0024gXC(BattleStaticVar.hostTeamControllerId))
+		if (p1 && !p2 && !BattleStaticVar.isInMainBattleState && BattleStaticVar.mainBattle._0024GYC(BattleStaticVar.hostTeamControllerId))
 		{
 			uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_mainStateCtrl, "LayoutChange");
 		}
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo, uIPlayingEffectInfo2);
 	}
 
-	public UIProcess HideOldCardsUIProcess(List<int> _1)
+	public UIProcess HideOldCardsUIProcess(List<int> p1)
 	{
-		UIPlayingEffectInfo[] array = new UIPlayingEffectInfo[_1.Count];
-		for (int i = 0; i < _1.Count; i++)
+		UIPlayingEffectInfo[] array = new UIPlayingEffectInfo[p1.Count];
+		for (int i = 0; i < p1.Count; i++)
 		{
-			array[i] = new UIPlayingEffectInfo(m_cardItemCtrls.get_Item(_1.get_Item(i)).m_mainUIState, "Disappear", false, true);
+			array[i] = new UIPlayingEffectInfo(m_cardItemCtrls.get_Item(p1.get_Item(i)).m_mainUIState, "Disappear", p3: false, p4: true);
 		}
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, array);
 	}
 
-	public UIProcess ShowNewCardsUIProcess(List<int> _1)
+	public UIProcess ShowNewCardsUIProcess(List<int> p1)
 	{
-		UIPlayingEffectInfo[] array = new UIPlayingEffectInfo[_1.Count];
-		for (int i = 0; i < _1.Count; i++)
+		UIPlayingEffectInfo[] array = new UIPlayingEffectInfo[p1.Count];
+		for (int i = 0; i < p1.Count; i++)
 		{
-			array[i] = new UIPlayingEffectInfo(m_cardItemCtrls.get_Item(_1.get_Item(i)).m_mainUIState, "Appear", false, true);
+			array[i] = new UIPlayingEffectInfo(m_cardItemCtrls.get_Item(p1.get_Item(i)).m_mainUIState, "Appear", p3: false, p4: true);
 		}
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, array);
 	}
@@ -171,41 +171,41 @@ public class BattleFirstHandUICtrl : UIControllerBase
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void RefreshCards(List<int> _1)
+	public void RefreshCards(List<int> p1)
 	{
-		for (int i = 0; i < _1.Count && i < m_cardItemCtrls.Count; i++)
+		for (int i = 0; i < p1.Count && i < m_cardItemCtrls.Count; i++)
 		{
-			BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024AVC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, _1.get_Item(i));
-			m_cardItemCtrls.get_Item(i).UpdateItem(i, battleSouShenCard._0024rLA(), _1: true, 1, _1: false, _1: true, battleSouShenCard._0024sLA());
-			m_cardItemCtrls.get_Item(i).SetActiveSafely(_1: true);
+			BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024bWC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, p1.get_Item(i));
+			m_cardItemCtrls.get_Item(i).UpdateItem(i, battleSouShenCard._0024hmA(), p3: true, 1, p5: false, p6: true, battleSouShenCard._0024imA());
+			m_cardItemCtrls.get_Item(i).SetActiveSafely(p2: true);
 		}
 	}
 
-	public void UpdateView(BattleFirstHandUITask.SelectType _1, List<int> _1, List<int> _1)
+	public void UpdateView(BattleFirstHandUITask.SelectType p1, List<int> p2, List<int> p3)
 	{
-		m_selectType = _1;
-		switch (_1)
+		m_selectType = p1;
+		switch (p1)
 		{
 		case BattleFirstHandUITask.SelectType.CardReplace:
-			UpdateView4Replace(_1, _1);
+			UpdateView4Replace(p2, p3);
 			break;
 		case BattleFirstHandUITask.SelectType.CardSelect:
-			UpdateView4Select(_1, _1);
+			UpdateView4Select(p2, p3);
 			break;
 		}
 		UpdateRemainTime();
 		UpdateBattleTeamInfo();
 	}
 
-	private void UpdateView4Replace(List<int> _1, List<int> _1)
+	private void UpdateView4Replace(List<int> p1, List<int> p2)
 	{
-		m_remindGroup.SetActiveSafely(_1: true);
-		for (int i = 0; i < _1.Count && i < m_cardItemCtrls.Count; i++)
+		m_remindGroup.SetActiveSafely(p2: true);
+		for (int i = 0; i < p1.Count && i < m_cardItemCtrls.Count; i++)
 		{
-			BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024AVC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, _1.get_Item(i));
-			m_cardItemCtrls.get_Item(i).UpdateItem(i, battleSouShenCard._0024rLA(), _1: true, 1, _1: false, _1: true, battleSouShenCard._0024sLA());
-			m_cardItemCtrls.get_Item(i).SetActiveSafely(_1: true);
-			if (_1.Contains(_1.get_Item(i)))
+			BattleSouShenCard battleSouShenCard = BattleStaticVar.mainBattle._0024bWC(Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId, p1.get_Item(i));
+			m_cardItemCtrls.get_Item(i).UpdateItem(i, battleSouShenCard._0024hmA(), p3: true, 1, p5: false, p6: true, battleSouShenCard._0024imA());
+			m_cardItemCtrls.get_Item(i).SetActiveSafely(p2: true);
+			if (p2.Contains(p1.get_Item(i)))
 			{
 				m_cardItemCtrls.get_Item(i).m_simpleItemCtrl.SetReplaceState();
 			}
@@ -214,42 +214,42 @@ public class BattleFirstHandUICtrl : UIControllerBase
 				m_cardItemCtrls.get_Item(i).m_simpleItemCtrl.SetNormalState();
 			}
 		}
-		if (!BattleStaticVar.isInMainBattleState && BattleStaticVar.mainBattle._0024gXC(BattleStaticVar.hostTeamControllerId))
+		if (!BattleStaticVar.isInMainBattleState && BattleStaticVar.mainBattle._0024GYC(BattleStaticVar.hostTeamControllerId))
 		{
 			m_bottomBtnState.SetToUIStateExtra("ReadyTip");
 			m_readyTipsStateCtrl.SetToUIStateExtra("Waiting");
 		}
 		else
 		{
-			m_bottomBtnState.SetToUIStateExtra((_1.Count > 0) ? "ReplaceButton" : "ConfirmButton");
+			m_bottomBtnState.SetToUIStateExtra((p2.Count > 0) ? "ReplaceButton" : "ConfirmButton");
 		}
 	}
 
-	private void UpdateView4Select(List<int> _1, List<int> _1)
+	private void UpdateView4Select(List<int> p1, List<int> p2)
 	{
-		m_remindGroup.SetActiveSafely(_1: false);
-		for (int i = 0; i < _1.Count && i < m_cardItemCtrls.Count; i++)
+		m_remindGroup.SetActiveSafely(p2: false);
+		for (int i = 0; i < p1.Count && i < m_cardItemCtrls.Count; i++)
 		{
-			int num = _1.get_Item(i);
-			m_cardItemCtrls.get_Item(i).UpdateItem(i, num, true);
-			m_cardItemCtrls.get_Item(i).SetActiveSafely(_1: true);
-			if (_1.Contains(num))
+			int num = p1.get_Item(i);
+			m_cardItemCtrls.get_Item(i).UpdateItem(i, num, p3: true);
+			m_cardItemCtrls.get_Item(i).SetActiveSafely(p2: true);
+			if (p2.Contains(num))
 			{
-				m_cardItemCtrls.get_Item(i).m_simpleItemCtrl.SetSelectState(_1: true);
+				m_cardItemCtrls.get_Item(i).m_simpleItemCtrl.SetSelectState(p1: true);
 			}
 			else
 			{
-				m_cardItemCtrls.get_Item(i).m_simpleItemCtrl.SetSelectState(_1: false);
+				m_cardItemCtrls.get_Item(i).m_simpleItemCtrl.SetSelectState(p1: false);
 			}
 		}
 		m_bottomBtnState.SetToUIStateExtra("ConfirmButton");
-		if (_1.Count > 0)
+		if (p2.Count > 0)
 		{
-			m_bottomBtnState.SetActiveSafely(_1: true);
+			m_bottomBtnState.SetActiveSafely(p2: true);
 		}
 		else
 		{
-			m_bottomBtnState.SetActiveSafely(_1: false);
+			m_bottomBtnState.SetActiveSafely(p2: false);
 		}
 	}
 
@@ -264,9 +264,9 @@ public class BattleFirstHandUICtrl : UIControllerBase
 
 	private void UpdateRemainTime()
 	{
-		if (BattleHelper._0024nUb())
+		if (BattleHelper._0024Uvb())
 		{
-			m_remainTimeRoot.SetActiveSafely(_1: true);
+			m_remainTimeRoot.SetActiveSafely(p2: true);
 			if (m_updateRemainTimeCoroutine != null)
 			{
 				StopCoroutine(m_updateRemainTimeCoroutine);
@@ -288,18 +288,18 @@ public class BattleFirstHandUICtrl : UIControllerBase
 			int num;
 			if (m_selectType == BattleFirstHandUITask.SelectType.CardReplace)
 			{
-				num = timeoutTime - (int)(GameStaticVar.playerContext.GetCurrServerTime() - new DateTime(BattleStaticVar.mainBattle._0024ted())).TotalSeconds;
+				num = timeoutTime - (int)(GameStaticVar.playerContext.GetCurrServerTime() - new DateTime(BattleStaticVar.mainBattle._0024vfd())).TotalSeconds;
 			}
 			else
 			{
 				BattleUITask uITask = BattleUITask.GetUITask();
-				num = ((uITask == null) ? ((int)(Singleton<BattleManager>.Instance.mainBattle._0024IYC() - GameStaticVar.playerContext.GetCurrServerTime()).TotalSeconds) : Mathf.CeilToInt(uITask.BattleActionTime));
+				num = ((uITask == null) ? ((int)(Singleton<BattleManager>.Instance.mainBattle._0024JZC() - GameStaticVar.playerContext.GetCurrServerTime()).TotalSeconds) : Mathf.CeilToInt(uITask.BattleActionTime));
 			}
 			if (num <= 0)
 			{
 				break;
 			}
-			m_remainTimeStateCtrl.SetToUIStateExtra((num <= 10) ? "Reciprocal" : "Normal", false, false);
+			m_remainTimeStateCtrl.SetToUIStateExtra((num <= 10) ? "Reciprocal" : "Normal", p2: false, p3: false);
 			m_remainTimeText.text = num.ToString();
 			yield return m_waitForSeconds05;
 		}
@@ -309,19 +309,19 @@ public class BattleFirstHandUICtrl : UIControllerBase
 		}
 	}
 
-	private void OnCardClick(int _1, int _1)
+	private void OnCardClick(int p1, int p2)
 	{
-		if (ActionOnCardClick != null && _1 < 3)
+		if (ActionOnCardClick != null && p1 < 3)
 		{
-			ActionOnCardClick(_1);
+			ActionOnCardClick(p2);
 		}
 	}
 
-	private void OnCardDetailBtnClick(int _1)
+	private void OnCardDetailBtnClick(int p1)
 	{
 		if (ActionOnCardDetailBtnClick != null)
 		{
-			ActionOnCardDetailBtnClick(_1);
+			ActionOnCardDetailBtnClick(p1);
 		}
 	}
 
@@ -329,8 +329,8 @@ public class BattleFirstHandUICtrl : UIControllerBase
 	{
 		m_tipText.text = StringTableId.StringTableId_SouShenChangeCard.GetString();
 		m_battleCardCharInfoUI = BattleCardCharInfoUI.Create(m_cardDetailUIRoot.transform);
-		m_battleCardCharInfoUI.SetActiveSafely(_1: false);
-		m_battleCardCharInfoUI.EventOnCardDetailUIClose += delegate
+		m_battleCardCharInfoUI.SetActiveSafely(p2: false);
+		m_battleCardCharInfoUI.EventOnCardDetailUIClose += (BattleCardDetailInfoUIBase p1) =>
 		{
 			if (EventOnCardDetailUIClose != null)
 			{
@@ -338,8 +338,8 @@ public class BattleFirstHandUICtrl : UIControllerBase
 			}
 		};
 		m_battleCardYokaiInfoUI = BattleCardYokaiInfoUI.Create(m_cardDetailUIRoot.transform);
-		m_battleCardYokaiInfoUI.SetActiveSafely(_1: false);
-		m_battleCardYokaiInfoUI.EventOnCardDetailUIClose += delegate
+		m_battleCardYokaiInfoUI.SetActiveSafely(p2: false);
+		m_battleCardYokaiInfoUI.EventOnCardDetailUIClose += (BattleCardDetailInfoUIBase p1) =>
 		{
 			if (EventOnCardDetailUIClose != null)
 			{
@@ -347,8 +347,8 @@ public class BattleFirstHandUICtrl : UIControllerBase
 			}
 		};
 		m_battleCardSpellInfoUI = BattleCardSpellInfoUI.Create(m_cardDetailUIRoot.transform);
-		m_battleCardSpellInfoUI.SetActiveSafely(_1: false);
-		m_battleCardSpellInfoUI.EventOnCardDetailUIClose += delegate
+		m_battleCardSpellInfoUI.SetActiveSafely(p2: false);
+		m_battleCardSpellInfoUI.EventOnCardDetailUIClose += (BattleCardDetailInfoUIBase p1) =>
 		{
 			if (EventOnCardDetailUIClose != null)
 			{
@@ -356,7 +356,7 @@ public class BattleFirstHandUICtrl : UIControllerBase
 			}
 		};
 		m_skillDescUIController = SkillDescUIController.Create(m_cardDetailUIRoot.transform);
-		m_skillDescUIController.SetActiveSafely(_1: false);
+		m_skillDescUIController.SetActiveSafely(p2: false);
 		m_battleCardCharInfoUI.m_closeSelfUIWhenClickOut.m_selfUIObjs.Add(m_skillDescUIController.m_quit.gameObject);
 		m_battleCardYokaiInfoUI.m_closeSelfUIWhenClickOut.m_selfUIObjs.Add(m_skillDescUIController.m_quit.gameObject);
 	}
@@ -371,14 +371,14 @@ public class BattleFirstHandUICtrl : UIControllerBase
 		{
 			GameObject gameObject2 = GameObjectInstanteUtil.Instantiate(cardGameObject);
 			gameObject2.transform.SetParent(gameObject.transform, worldPositionStays: false);
-			gameObject2.SetActiveSafely(_1: false);
+			gameObject2.SetActiveSafely(p2: false);
 			BattleFirstCardItemUI ctrl = GameObjectUtility.AddControllerToGameObject<BattleFirstCardItemUI>(gameObject2);
 			if (ctrl != null)
 			{
 				ctrl.Init();
 				m_cardItemCtrls.Add(ctrl);
 				ctrl.EventOnClickInBattle = OnCardClick;
-				ctrl.EventOnDetailButtonClick = delegate
+				ctrl.EventOnDetailButtonClick = (int p1) =>
 				{
 					OnCardDetailBtnClick((ctrl.m_cardInstanceId == 0) ? ctrl.m_cardId : ctrl.m_cardInstanceId);
 				};
@@ -389,14 +389,14 @@ public class BattleFirstHandUICtrl : UIControllerBase
 
 	private void UpdateBattleTeamInfo()
 	{
-		if (BattleHelper._0024nUb())
+		if (BattleHelper._0024Uvb())
 		{
 			if (m_battleTeamUIController == null)
 			{
 				GameObject asset = AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/BattleTeamUIPrefab.prefab");
 				m_battleTeamUIController = GameObjectUtility.AddControllerToGameObject<BattleTeamUIController>(GameObjectInstanteUtil.Instantiate(asset, m_teamUIDummy));
 			}
-			m_teamUIDummy.SetActiveSafely(_1: true);
+			m_teamUIDummy.SetActiveSafely(p2: true);
 			if (m_battleTeamUIController != null)
 			{
 				m_battleTeamUIController.UpdateTeamPlayers();

@@ -12,7 +12,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class BuddhaUITask(string _1) : UITask(typeof(BuddhaUITask).Name)
+public class BuddhaUITask(string p1) : UITask(typeof(BuddhaUITask).Name)
 {
 	private BuddhaUIController m_mainCtrl;
 
@@ -74,7 +74,7 @@ public class BuddhaUITask(string _1) : UITask(typeof(BuddhaUITask).Name)
 	{
 		get
 		{
-			if (m_lastUserId == GameStaticVar.gamePlayer._0024ojD())
+			if (m_lastUserId == GameStaticVar.gamePlayer._0024qkD())
 			{
 				return m_lastChallengLevel;
 			}
@@ -83,7 +83,7 @@ public class BuddhaUITask(string _1) : UITask(typeof(BuddhaUITask).Name)
 		set
 		{
 			m_lastChallengLevel = value;
-			m_lastUserId = GameStaticVar.gamePlayer._0024ojD();
+			m_lastUserId = GameStaticVar.gamePlayer._0024qkD();
 		}
 	}
 
@@ -91,74 +91,74 @@ public class BuddhaUITask(string _1) : UITask(typeof(BuddhaUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_controllers;
 
-	public static BuddhaUITask StartTask(int _1 = 1, UIIntent _1 = null, Action _1 = null, Action<bool> _1 = null)
+	public static BuddhaUITask StartTask(int p1 = 1, UIIntent p2 = null, Action p3 = null, Action<bool> p4 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(BuddhaUITask).Name);
-		uIIntentReturnable.SetParam(m_sLevel, _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1, _1) as BuddhaUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(BuddhaUITask).Name);
+		uIIntentReturnable.SetParam(m_sLevel, p1);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3, p4) as BuddhaUITask;
 	}
 
-	public static void StartTaskFromActivity(int _1, UIIntent _1 = null, Action _1 = null, Action<bool> _1 = null)
+	public static void StartTaskFromActivity(int p1, UIIntent p2 = null, Action p3 = null, Action<bool> p4 = null)
 	{
-		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(_1);
-		int num = (OperateActivityUIUtil.IsValidActivity(activityInfo) ? ((activityInfo._0024QIe().OperationalActivityParms != null && activityInfo._0024QIe().OperationalActivityParms.Count > 0) ? activityInfo._0024QIe().OperationalActivityParms.get_Item(0).P1 : 0) : 0);
+		ILBOperationalActivityBase activityInfo = OperateActivityUIUtil.GetActivityInfo(p1);
+		int num = (OperateActivityUIUtil.IsValidActivity(activityInfo) ? ((activityInfo._0024Fke().OperationalActivityParms != null && activityInfo._0024Fke().OperationalActivityParms.Count > 0) ? activityInfo._0024Fke().OperationalActivityParms.get_Item(0).P1 : 0) : 0);
 		if (num <= 0)
 		{
-			Debug.LogError($"浮屠城 StartTaskFromActivity 运营活动没开或者运营活动没有配置浮屠城ID, activityId={_1},buddhaId={num}");
+			Debug.LogError($"浮屠城 StartTaskFromActivity 运营活动没开或者运营活动没有配置浮屠城ID, activityId={p1},buddhaId={num}");
 		}
 		else
 		{
-			StartTaskFromBuddhaId(num, _1, _1, _1);
+			StartTaskFromBuddhaId(num, p2, p3, p4);
 		}
 	}
 
-	public static void StartTaskFromBuddhaId(int _1, UIIntent _1 = null, Action _1 = null, Action<bool> _1 = null)
+	public static void StartTaskFromBuddhaId(int p1, UIIntent p2 = null, Action p3 = null, Action<bool> p4 = null)
 	{
-		Debug.Log("buddha StartTaskFromBuddhaId buddhaId=" + _1);
-		int dailyLevelId = BuddhaUIUtil.GetDailyLevelId(_1);
-		int num;
-		if ((BuddhaUIUtil.GetLevelRewardHighestScore(dailyLevelId) <= BuddhaUIUtil.GetLevelHighestDifficultyScore(dailyLevelId)) | !BuddhaUIUtil.HaveDailyLevel(_1))
+		Debug.Log("buddha StartTaskFromBuddhaId buddhaId=" + p1);
+		int dailyLevelId = BuddhaUIUtil.GetDailyLevelId(p1);
+		int p5;
+		if ((BuddhaUIUtil.GetLevelRewardHighestScore(dailyLevelId) <= BuddhaUIUtil.GetLevelHighestDifficultyScore(dailyLevelId)) | !BuddhaUIUtil.HaveDailyLevel(p1))
 		{
-			num = ((lastChallengLevel > 0) ? lastChallengLevel : BuddhaUIUtil.GetFirstChanllengeLevelId(_1));
+			p5 = ((lastChallengLevel > 0) ? lastChallengLevel : BuddhaUIUtil.GetFirstChanllengeLevelId(p1));
 		}
 		else
 		{
-			num = dailyLevelId;
+			p5 = dailyLevelId;
 		}
-		StartTask(num, _1, _1, _1);
+		StartTask(p5, p2, p3, p4);
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		GetPipeLineCtx();
-		InitPipeline(_1);
+		InitPipeline(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeline(_1);
+		InitPipeline(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnPause()
 	{
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 		base.OnPause();
 	}
 
 	protected override void OnStop()
 	{
-		Singleton<EventManager>.Instance._0024tNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		Singleton<EventManager>.Instance._0024zob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 		base.OnStop();
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void InitAllUIControllers()
@@ -232,10 +232,10 @@ public class BuddhaUITask(string _1) : UITask(typeof(BuddhaUITask).Name)
 		}
 	}
 
-	private void InitPipeline(UIIntent _1)
+	private void InitPipeline(UIIntent p1)
 	{
-		UIIntentCustom obj = _1 as UIIntentCustom;
-		Singleton<EventManager>.Instance._0024QNb<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
+		UIIntentCustom obj = p1 as UIIntentCustom;
+		Singleton<EventManager>.Instance._0024Wob<string>(EventID.UITask_OnPause, OnUITaskStopOrPause);
 		int structParam = obj.GetStructParam<int>(m_sLevel);
 		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(structParam);
 		if (configDataBuddhaAffixLevelInfo == null)
@@ -254,7 +254,7 @@ public class BuddhaUITask(string _1) : UITask(typeof(BuddhaUITask).Name)
 		Debug.Log("buddha InitPipeline levelId=" + structParam);
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
 		ReturnPrevUITask((bool flag) =>
 		{
@@ -265,12 +265,12 @@ public class BuddhaUITask(string _1) : UITask(typeof(BuddhaUITask).Name)
 		});
 	}
 
-	private void OnExplainBtnClick(UIControllerBase _1)
+	private void OnExplainBtnClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_Buddha);
 	}
 
-	private void OnEquipCb(UIControllerBase _1)
+	private void OnEquipCb(UIControllerBase p1)
 	{
 		EquipSeparatorType buddhaCityEquipType = BuddhaUIUtil.GetBuddhaCityEquipType(m_curLevelId);
 		if (buddhaCityEquipType == EquipSeparatorType.EquipSeparatorType_Unknow)
@@ -286,14 +286,14 @@ public class BuddhaUITask(string _1) : UITask(typeof(BuddhaUITask).Name)
 		});
 	}
 
-	private void OnDaliyBtnClick(UIControllerBase _1)
+	private void OnDaliyBtnClick(UIControllerBase p1)
 	{
 		if (m_curLevelInfo.LevelType != BuddhaLevelType.BuddhaLevelType_Daily)
 		{
 			int dailyLevelId = BuddhaUIUtil.GetDailyLevelId(m_curLevelInfo.BuddhaId);
 			if (dailyLevelId <= 0)
 			{
-				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_NoDailyLevel));
+				TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_NoDailyLevel));
 				return;
 			}
 			Debug.Log("buddha OnDaliyBtnClick dailyId=" + dailyLevelId);
@@ -301,23 +301,23 @@ public class BuddhaUITask(string _1) : UITask(typeof(BuddhaUITask).Name)
 		}
 	}
 
-	private void OnChallengeBtnClick(UIControllerBase _1)
+	private void OnChallengeBtnClick(UIControllerBase p1)
 	{
 		if (m_curLevelInfo.LevelType != BuddhaLevelType.BuddhaLevelType_Challenge)
 		{
-			int num = ((lastChallengLevel <= 0) ? BuddhaUIUtil.GetFirstChanllengeLevelId(m_curLevelInfo.BuddhaId) : lastChallengLevel);
-			Debug.Log("buddha OnChallengeBtnClick level=" + num);
-			RefreshBuddhaLevel(num);
+			int p2 = ((lastChallengLevel <= 0) ? BuddhaUIUtil.GetFirstChanllengeLevelId(m_curLevelInfo.BuddhaId) : lastChallengLevel);
+			Debug.Log("buddha OnChallengeBtnClick level=" + p2);
+			RefreshBuddhaLevel(p2);
 		}
 	}
 
-	private void OnChapterInfoBtnClick(UIControllerBase _1)
+	private void OnChapterInfoBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("BuddhaUITask.OnChapterInfoBtnClick");
 		BuddhaMissionInfoUITask.StartBuddhaMissionInfoUITask(m_currIntent, m_curLevelId);
 	}
 
-	private void OnAchBtnClick(UIControllerBase _1)
+	private void OnAchBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("BuddhaUITask.OnAchBtnClick");
 		ConfigDataBuddhaCityInfo configDataBuddhaCityInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaCityInfo((m_curLevelInfo != null) ? m_curLevelInfo.BuddhaId : 0);
@@ -331,7 +331,7 @@ public class BuddhaUITask(string _1) : UITask(typeof(BuddhaUITask).Name)
 		}
 	}
 
-	private void OnShopBtnClick(UIControllerBase _1)
+	private void OnShopBtnClick(UIControllerBase p1)
 	{
 		ConfigDataBuddhaCityInfo configDataBuddhaCityInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaCityInfo((m_curLevelInfo != null) ? m_curLevelInfo.BuddhaId : 0);
 		int storeId = ((configDataBuddhaCityInfo != null && configDataBuddhaCityInfo.StoreID > 0) ? configDataBuddhaCityInfo.StoreID : 0);
@@ -346,7 +346,7 @@ public class BuddhaUITask(string _1) : UITask(typeof(BuddhaUITask).Name)
 		});
 	}
 
-	private void OnRankBtnClick(UIControllerBase _1)
+	private void OnRankBtnClick(UIControllerBase p1)
 	{
 		Debug.Log("BuddhaUITask.OnRankBtnClick");
 		CommonActivityRankUITask.StartUITask(m_currIntent, RankingListType.RankingListType_BuddhaChallengeScore, m_curLevelInfo.Group, null, (bool flag) =>
@@ -358,11 +358,11 @@ public class BuddhaUITask(string _1) : UITask(typeof(BuddhaUITask).Name)
 		});
 	}
 
-	private void OnBattleBtnClick(UIControllerBase _1)
+	private void OnBattleBtnClick(UIControllerBase p1)
 	{
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			if (!projectUPlayerContext.GamePlayer._0024ZiD(m_curLevelInfo.Energy))
+			if (!projectUPlayerContext.GamePlayer._0024BJD(m_curLevelInfo.Energy))
 			{
 				CommonUtility.ShowErroCodesStringInfoAndSpecial(2005);
 				return;
@@ -373,12 +373,12 @@ public class BuddhaUITask(string _1) : UITask(typeof(BuddhaUITask).Name)
 		}
 	}
 
-	private void BattleStartNetworkOnStop(Task _1)
+	private void BattleStartNetworkOnStop(Task p1)
 	{
-		BuddhaBattleStartNetwork btask = _1 as BuddhaBattleStartNetwork;
+		BuddhaBattleStartNetwork btask = p1 as BuddhaBattleStartNetwork;
 		if (btask == null)
 		{
-			Debug.LogError($"BattleStartNetworkOnStop networkError {_1.GetType().Name}");
+			Debug.LogError($"BattleStartNetworkOnStop networkError {p1.GetType().Name}");
 			RefreshBuddhaLevel(curLevelId);
 		}
 		else if (btask.Result != 0)
@@ -388,104 +388,104 @@ public class BuddhaUITask(string _1) : UITask(typeof(BuddhaUITask).Name)
 		}
 		else
 		{
-			PlayUIProcess(m_mainCtrl.CreateBattleEffect(), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.CreateBattleEffect(), p2: true, (UIProcess uIProcess, bool flag) =>
 			{
 				StartBattle(btask.m_ourAffixIds, btask.m_enemyAffixIds);
 			});
 		}
 	}
 
-	private void StartBattle(List<int> _1, List<int> _1)
+	private void StartBattle(List<int> p1, List<int> p2)
 	{
-		m_mainCtrl.m_battleEffectCtrl.SetActiveSafely(_1: false);
-		List<int> list = new List<int>(m_parameter.selectAffixIds);
-		m_parameter.SetLevelAffixList(m_curLevelInfo.LevelType, m_curLevelInfo.ID, list);
-		Singleton<BattleManager>.Instance.StartBattle(m_curLevelInfo.BattleSceneId, false, true);
+		m_mainCtrl.m_battleEffectCtrl.SetActiveSafely(p2: false);
+		List<int> p3 = new List<int>(m_parameter.selectAffixIds);
+		m_parameter.SetLevelAffixList(m_curLevelInfo.LevelType, m_curLevelInfo.ID, p3);
+		Singleton<BattleManager>.Instance.StartBattle(m_curLevelInfo.BattleSceneId, p2: false, p3: true);
 	}
 
-	private void OnResetBtnClick(UIControllerBase _1)
+	private void OnResetBtnClick(UIControllerBase p1)
 	{
 		TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_BuddhaTips3);
 		m_mainCtrl.ResetSelectAffix(curLevelId);
 	}
 
-	private void OnEventSelectChallengLevel(int _1)
+	private void OnEventSelectChallengLevel(int p1)
 	{
-		Debug.Log("buddha OnEventSelectChallengLevel level=" + _1);
-		if (m_curLevelInfo.LevelType == BuddhaLevelType.BuddhaLevelType_Challenge && lastChallengLevel == _1)
+		Debug.Log("buddha OnEventSelectChallengLevel level=" + p1);
+		if (m_curLevelInfo.LevelType == BuddhaLevelType.BuddhaLevelType_Challenge && lastChallengLevel == p1)
 		{
 			return;
 		}
-		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1);
+		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(p1);
 		if (GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext && configDataBuddhaAffixLevelInfo != null)
 		{
-			int prevChallengeLevelId = BuddhaUIUtil.GetPrevChallengeLevelId(_1);
+			int prevChallengeLevelId = BuddhaUIUtil.GetPrevChallengeLevelId(p1);
 			if (prevChallengeLevelId > 0)
 			{
 				ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(prevChallengeLevelId);
 			}
 			bool flag = configDataBuddhaAffixLevelInfo.UnlockMaxScore <= BuddhaUIUtil.GetLevelHighestDifficultyScore(prevChallengeLevelId);
 			int unlockMaxScore = configDataBuddhaAffixLevelInfo.UnlockMaxScore;
-			if (!((projectUPlayerContext.GamePlayer._0024uiD() >= configDataBuddhaAffixLevelInfo.MinLevel) | flag))
+			if (!((projectUPlayerContext.GamePlayer._0024wjD() >= configDataBuddhaAffixLevelInfo.MinLevel) | flag))
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BuddhaTips4), configDataBuddhaAffixLevelInfo.MinLevel, unlockMaxScore));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_BuddhaTips4), configDataBuddhaAffixLevelInfo.MinLevel, unlockMaxScore));
 				return;
 			}
 			m_currPipeLineCtx.SetUpdateMask(2);
-			(m_currIntent as UIIntentReturnable).SetParam(m_sLevel, _1);
+			(m_currIntent as UIIntentReturnable).SetParam(m_sLevel, p1);
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnEventOpenItemGetPathTask(ItemType _1, int _1)
+	private void OnEventOpenItemGetPathTask(ItemType p1, int p2)
 	{
-		ItemGetApproachUITask.StartUITask(_1, _1, m_currIntent);
+		ItemGetApproachUITask.StartUITask(p1, p2, m_currIntent);
 	}
 
-	private void OnCloseAffixTipPanel(UIControllerBase _1)
+	private void OnCloseAffixTipPanel(UIControllerBase p1)
 	{
 		PlayUIProcess(m_affixTipCtrl.CreateUIProcess("Close"));
 	}
 
-	private void OnEventAffixItemClick(int _1, int _1)
+	private void OnEventAffixItemClick(int p1, int p2)
 	{
-		if (_1 != curLevelId)
+		if (p1 != curLevelId)
 		{
-			Debug.LogError($"浮屠城 OnEventAffixItemClick 错误 当前关卡={curLevelId}, 参数关卡={_1}, 不相等");
+			Debug.LogError($"浮屠城 OnEventAffixItemClick 错误 当前关卡={curLevelId}, 参数关卡={p1}, 不相等");
 			return;
 		}
 		_ = GameManager.Instance.PlayerContext;
-		ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(_1);
-		bool flag = m_parameter.selectAffixIds.Contains(_1);
-		bool flag2 = BuddhaUIUtil.IsAffixUnLock(curLevelId, _1);
+		ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(p2);
+		bool flag = m_parameter.selectAffixIds.Contains(p2);
+		bool flag2 = BuddhaUIUtil.IsAffixUnLock(curLevelId, p2);
 		if (!flag)
 		{
 			if (!flag2 && configDataBuddhaAffixInfo != null)
 			{
 				PlayUIProcess(m_affixTipCtrl.CreateUIProcess("Show"));
-				m_affixTipCtrl.ShowAffix(_1, _1, m_parameter);
+				m_affixTipCtrl.ShowAffix(p1, p2, m_parameter);
 				return;
 			}
-			if (m_parameter.ExistMutexAffix(_1))
+			if (m_parameter.ExistMutexAffix(p2))
 			{
-				m_parameter.ResetMutexSelectAffix(_1);
+				m_parameter.ResetMutexSelectAffix(p2);
 			}
-			int _2 = 0;
-			if (!m_parameter.IsAffixCanSelect(_1, out _2))
+			int p3 = 0;
+			if (!m_parameter.IsAffixCanSelect(p2, out p3))
 			{
-				CommonUtility.ShowErrorCodeStringInfo(_2);
+				CommonUtility.ShowErrorCodeStringInfo(p3);
 				return;
 			}
 		}
-		(m_currIntent as UIIntentReturnable).SetParam(m_sChangeAffix, _1);
+		(m_currIntent as UIIntentReturnable).SetParam(m_sChangeAffix, p2);
 		m_currPipeLineCtx.SetUpdateMask(1);
 		StartUpdatePipeLine();
 	}
 
-	private void BuyAffix(int _1)
+	private void BuyAffix(int p1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(_1);
+		ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(p1);
 		if (projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null || configDataBuddhaAffixInfo == null)
 		{
 			return;
@@ -501,15 +501,15 @@ public class BuddhaUITask(string _1) : UITask(typeof(BuddhaUITask).Name)
 		}
 		else
 		{
-			BuddhaBuyAffixNetwork buddhaBuyAffixNetwork = new BuddhaBuyAffixNetwork(m_curLevelInfo.BuddhaId, _1);
+			BuddhaBuyAffixNetwork buddhaBuyAffixNetwork = new BuddhaBuyAffixNetwork(m_curLevelInfo.BuddhaId, p1);
 			buddhaBuyAffixNetwork.EventOnStop += BuyAffixNetworkOnStop;
 			buddhaBuyAffixNetwork.Start();
 		}
 	}
 
-	private void BuyAffixNetworkOnStop(Task _1)
+	private void BuyAffixNetworkOnStop(Task p1)
 	{
-		if (_1 is BuddhaBuyAffixNetwork buddhaBuyAffixNetwork)
+		if (p1 is BuddhaBuyAffixNetwork buddhaBuyAffixNetwork)
 		{
 			if (buddhaBuyAffixNetwork.Result != 0)
 			{
@@ -526,18 +526,18 @@ public class BuddhaUITask(string _1) : UITask(typeof(BuddhaUITask).Name)
 		}
 	}
 
-	private void RefreshBuddhaLevel(int _1 = 0)
+	private void RefreshBuddhaLevel(int p1 = 0)
 	{
-		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1);
+		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(p1);
 		if (configDataBuddhaAffixLevelInfo == null)
 		{
-			Debug.LogError($"浮屠城 RefreshBuddhaLevel 错误 关卡Id={_1}");
+			Debug.LogError($"浮屠城 RefreshBuddhaLevel 错误 关卡Id={p1}");
 			return;
 		}
 		m_currPipeLineCtx.SetUpdateMask(new int[1]);
 		if (m_currIntent != null)
 		{
-			(m_currIntent as UIIntentReturnable).SetParam(m_sLevel, _1);
+			(m_currIntent as UIIntentReturnable).SetParam(m_sLevel, p1);
 			StartUpdatePipeLine();
 		}
 	}
@@ -549,13 +549,13 @@ public class BuddhaUITask(string _1) : UITask(typeof(BuddhaUITask).Name)
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 	}
 
-	public bool NeedPlayPv(int _1)
+	public bool NeedPlayPv(int p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return false;
 		}
-		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1);
+		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(p1);
 		if (configDataBuddhaAffixLevelInfo == null)
 		{
 			return false;
@@ -570,17 +570,17 @@ public class BuddhaUITask(string _1) : UITask(typeof(BuddhaUITask).Name)
 		{
 			return false;
 		}
-		if (!projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_Buddha, configDataBuddhaAffixLevelInfo.BuddhaId))
+		if (!projectUPlayerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_Buddha, configDataBuddhaAffixLevelInfo.BuddhaId))
 		{
-			projectUPlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_Buddha, configDataBuddhaAffixLevelInfo.BuddhaId);
+			projectUPlayerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_Buddha, configDataBuddhaAffixLevelInfo.BuddhaId);
 			return true;
 		}
 		return false;
 	}
 
-	public void PlayEnterVideo(int _1)
+	public void PlayEnterVideo(int p1)
 	{
-		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(_1);
+		ConfigDataBuddhaAffixLevelInfo configDataBuddhaAffixLevelInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixLevelInfo(p1);
 		if (configDataBuddhaAffixLevelInfo == null)
 		{
 			return;
@@ -596,14 +596,14 @@ public class BuddhaUITask(string _1) : UITask(typeof(BuddhaUITask).Name)
 			CommonUITask.Instance.m_videoCtrl.StartPlayVideo(configDataCutInVideo, () =>
 			{
 				PlayUIProcess(m_mainCtrl.CreateShowEffect());
-				RefreshBuddhaLevel(_1);
+				RefreshBuddhaLevel(p1);
 			});
 		}
 	}
 
-	private void OnUITaskStopOrPause(string _1)
+	private void OnUITaskStopOrPause(string p1)
 	{
-		if (_1 == CommonActivityAchievementUITask.TaskName && State == TaskState.Running)
+		if (p1 == CommonActivityAchievementUITask.TaskName && State == TaskState.Running)
 		{
 			m_currPipeLineCtx.SetUpdateMask(3);
 			StartUpdatePipeLine();

@@ -4,12 +4,12 @@ namespace BlackJack.ProjectU.Common;
 
 public class BattleActorCompCharCtx4MonsterRefiner : BattleActorCompCharCtx
 {
-	public BattleActorCompCharCtx4MonsterRefiner(IBattleActorCharCompOwner _1, ConfigDataCharacterInfo _1)
-		: base(_1, _1)
+	public BattleActorCompCharCtx4MonsterRefiner(IBattleActorCharCompOwner p1, ConfigDataCharacterInfo p2)
+		: base(p1, p2)
 	{
 	}
 
-	public override bool _0024ZOC()
+	public override bool _0024yPC()
 	{
 		return true;
 	}

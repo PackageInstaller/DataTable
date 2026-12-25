@@ -12,7 +12,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class WishJewelryUITask(string _1) : UITask(typeof(WishJewelryUITask).Name)
+public class WishJewelryUITask(string p1) : UITask(typeof(WishJewelryUITask).Name)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -94,16 +94,19 @@ public class WishJewelryUITask(string _1) : UITask(typeof(WishJewelryUITask).Nam
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static WishJewelryUITask StartUITask(UIIntent _1)
+	public static WishJewelryUITask StartUITask(UIIntent p1, int p2 = 0)
 	{
-		if (!WishJewelryUIUtil.IsFuncOpen(_1: true))
+		if (!WishJewelryUIUtil.IsFuncOpen(p1: true, p2))
 		{
 			return null;
 		}
-		int num = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_SelectWishJewelry)._0024pIe();
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(WishJewelryUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_ActivityId, num);
-		WishJewelryUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as WishJewelryUITask;
+		if (p2 == 0)
+		{
+			p2 = GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_SelectWishJewelry)._0024eke();
+		}
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(WishJewelryUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_ActivityId, p2);
+		WishJewelryUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as WishJewelryUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start WishJewelryUITask failed.");
@@ -111,10 +114,10 @@ public class WishJewelryUITask(string _1) : UITask(typeof(WishJewelryUITask).Nam
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		if (!CheckActivityCanShow())
 		{
 			CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
@@ -124,12 +127,12 @@ public class WishJewelryUITask(string _1) : UITask(typeof(WishJewelryUITask).Nam
 			}, FadeStyle.Black, 0f);
 			return false;
 		}
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		if (!CheckActivityCanShow())
 		{
 			CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
@@ -139,12 +142,12 @@ public class WishJewelryUITask(string _1) : UITask(typeof(WishJewelryUITask).Nam
 			}, FadeStyle.Black, 0f);
 			return false;
 		}
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -237,7 +240,7 @@ public class WishJewelryUITask(string _1) : UITask(typeof(WishJewelryUITask).Nam
 	{
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			m_config = GameStaticVar.gamePlayer._0024ade(m_activityId);
+			m_config = GameStaticVar.gamePlayer._0024Iee(m_activityId);
 			m_poolIdList.Clear();
 			m_poolIdList.AddRange(m_config.PoolIds);
 			m_poolId = m_poolIdList.get_Item(0);
@@ -256,7 +259,7 @@ public class WishJewelryUITask(string _1) : UITask(typeof(WishJewelryUITask).Nam
 		m_unlockPoolCount = 0;
 		foreach (int poolId in m_config.PoolIds)
 		{
-			if (GameStaticVar.gamePlayer._0024Ade(m_activityId, poolId))
+			if (GameStaticVar.gamePlayer._0024jee(m_activityId, poolId))
 			{
 				m_unlockPoolCount++;
 			}
@@ -272,7 +275,7 @@ public class WishJewelryUITask(string _1) : UITask(typeof(WishJewelryUITask).Nam
 		m_mainCtrl.UpdatePanel(m_activityId, m_poolId, m_rewardIdList, m_unlockPoolCount, m_config.PoolIds.Count);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 	}
 
@@ -288,12 +291,12 @@ public class WishJewelryUITask(string _1) : UITask(typeof(WishJewelryUITask).Nam
 		{
 			return;
 		}
-		EnableUIInput(false, true);
+		EnableUIInput(p1: false, p2: true);
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
 			UIManager.Instance.FindUITaskWithName(typeof(WishJewelrySelectUITask).Name)?.Pause();
-			EnableUIInput(true, true);
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+			EnableUIInput(p1: true, p2: true);
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess p1, bool p2) =>
 			{
 				ReturnPrevUITask();
 				Pause();
@@ -302,23 +305,23 @@ public class WishJewelryUITask(string _1) : UITask(typeof(WishJewelryUITask).Nam
 		});
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("WishJewelryUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("WishJewelryUITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_SelectWishJewelry);
 	}
 
-	private void OnSelectJewelryButtonClick(UIControllerBase _1)
+	private void OnSelectJewelryButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("WishJewelryUITask.OnSelectJewelryButtonClick");
 		if (!WishJewelryUIUtil.CanSelectJewelry(m_poolId))
@@ -331,7 +334,7 @@ public class WishJewelryUITask(string _1) : UITask(typeof(WishJewelryUITask).Nam
 		}
 	}
 
-	private void OnChangeSelectJewelryButtonClick(UIControllerBase _1)
+	private void OnChangeSelectJewelryButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("WishJewelryUITask.OnChangeSelectJewelryButtonClick");
 		if (WishJewelryUIUtil.HasSelectJewelry(m_poolId))
@@ -347,7 +350,7 @@ public class WishJewelryUITask(string _1) : UITask(typeof(WishJewelryUITask).Nam
 		}
 	}
 
-	private void OnRewardRecordButtonClick(UIControllerBase _1)
+	private void OnRewardRecordButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("WishJewelryUITask.OnRewardRecordButtonClick");
 		if (m_layerArray[2] != null && m_layerArray[2].State != SceneLayerBase.LayerState.InStack)
@@ -355,10 +358,10 @@ public class WishJewelryUITask(string _1) : UITask(typeof(WishJewelryUITask).Nam
 			SceneManager.Instance.PushLayer(m_layerArray[2]);
 		}
 		m_rewardRecordPanelCtrl.UpdatePanel(m_poolId);
-		PlayUIProcess(m_rewardRecordPanelCtrl.GetShowOrCloseUIProcess(_1: true));
+		PlayUIProcess(m_rewardRecordPanelCtrl.GetShowOrCloseUIProcess(p1: true));
 	}
 
-	private void OnPoolDescButtonClick(UIControllerBase _1)
+	private void OnPoolDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("WishJewelryUITask.OnPoolDescButtonClick");
 		if (m_layerArray[1] != null && m_layerArray[1].State != SceneLayerBase.LayerState.InStack)
@@ -366,49 +369,49 @@ public class WishJewelryUITask(string _1) : UITask(typeof(WishJewelryUITask).Nam
 			SceneManager.Instance.PushLayer(m_layerArray[1]);
 		}
 		m_rewardPreviewPanelCtrl.UpdatePanel(m_activityId);
-		PlayUIProcess(m_rewardPreviewPanelCtrl.GetShowOrCloseUIProcess(_1: true));
+		PlayUIProcess(m_rewardPreviewPanelCtrl.GetShowOrCloseUIProcess(p1: true));
 	}
 
-	private void OnPoolTabItemClick(int _1)
+	private void OnPoolTabItemClick(int p1)
 	{
 		Debug.Log("WishJewelryUITask.OnPoolTabItemClick");
-		if (GameStaticVar.gamePlayer._0024Ade(m_activityId, _1) && _1 != m_poolId)
+		if (GameStaticVar.gamePlayer._0024jee(m_activityId, p1) && p1 != m_poolId)
 		{
 			EnablePipelineStateMask(PipeLineStateMaskType.ChangePool);
-			m_poolId = _1;
+			m_poolId = p1;
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnRewardItemClick(GameObject _1, int _1)
+	private void OnRewardItemClick(GameObject p1, int p2)
 	{
 		Debug.Log("WishJewelryUITask.OnRewardItemClick");
-		ConfigDataWishJewelryItemInfo configDataWishJewelryItemInfo = ConfigDataLoader.Instance.GetConfigDataWishJewelryItemInfo(_1);
+		ConfigDataWishJewelryItemInfo configDataWishJewelryItemInfo = ConfigDataLoader.Instance.GetConfigDataWishJewelryItemInfo(p2);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataWishJewelryItemInfo.Items.get_Item(0).ItemId);
-		CommonUITask.Instance.ShowItemDescView(configDataItemInfo.ItemType, configDataItemInfo.ID, _1);
+		CommonUITask.Instance.ShowItemDescView(configDataItemInfo.ItemType, configDataItemInfo.ID, p1);
 	}
 
-	private void OnDrawOneButtonClick(UIControllerBase _1)
+	private void OnDrawOneButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("WishJewelryUITask.OnDrawOneButtonClick");
 		m_isDrawSingle = true;
 		DrawCard();
 	}
 
-	private void OnDrawTenButtonClick(UIControllerBase _1)
+	private void OnDrawTenButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("WishJewelryUITask.OnDrawTenButtonClick");
 		m_isDrawSingle = false;
 		DrawCard();
 	}
 
-	private void OnGiftStoreButtonClick(UIControllerBase _1)
+	private void OnGiftStoreButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("WishJewelryUITask.OnGiftStoreButtonClick");
 		JumpToGiftStore();
 	}
 
-	private void OnSummonGiftButtonClick(UIControllerBase _1)
+	private void OnSummonGiftButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("WishJewelryUITask.OnSummonGiftButtonClick");
 		ILBSelectWishJewelryOperationalActivityBase activity = WishJewelryUIUtil.GetActivity(m_activityId);
@@ -422,7 +425,7 @@ public class WishJewelryUITask(string _1) : UITask(typeof(WishJewelryUITask).Nam
 			m_mainCtrl.RefreshSummonGiftGroup(m_activityId);
 			return;
 		}
-		WishJewelryClaimGiftItemsNetTask wishJewelryClaimGiftItemsNetTask = new WishJewelryClaimGiftItemsNetTask(activity._0024PIe());
+		WishJewelryClaimGiftItemsNetTask wishJewelryClaimGiftItemsNetTask = new WishJewelryClaimGiftItemsNetTask(activity._0024Eke());
 		wishJewelryClaimGiftItemsNetTask.EventOnStop += (Task task) =>
 		{
 			if (task is WishJewelryClaimGiftItemsNetTask wishJewelryClaimGiftItemsNetTask2)
@@ -440,10 +443,10 @@ public class WishJewelryUITask(string _1) : UITask(typeof(WishJewelryUITask).Nam
 					}
 					else
 					{
-						ShowRewardUITask.StartUITask(list, false, () =>
+						ShowRewardUITask.StartUITask(list, p2: false, () =>
 						{
 							StartUpdatePipeLine();
-						}, true, false);
+						}, p4: true, p5: false);
 					}
 				}
 			}
@@ -451,15 +454,15 @@ public class WishJewelryUITask(string _1) : UITask(typeof(WishJewelryUITask).Nam
 		wishJewelryClaimGiftItemsNetTask.Start();
 	}
 
-	private void OnCrystalButtonClick(UIControllerBase _1)
+	private void OnCrystalButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("WishJewelryUITask.OnCrystalButtonClick");
-		ConfigDataWishJewelryOperationalInfo configDataWishJewelryOperationalInfo = GameStaticVar.gamePlayer._0024ade(m_activityId);
+		ConfigDataWishJewelryOperationalInfo configDataWishJewelryOperationalInfo = GameStaticVar.gamePlayer._0024Iee(m_activityId);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataWishJewelryOperationalInfo.SingleExtConsumeItems.get_Item(0).ItemId);
 		ItemGetApproachUITask.StartUITask(configDataItemInfo.ItemType, configDataItemInfo.ID, m_currIntent);
 	}
 
-	private void OnCurrencyButtonClick(UIControllerBase _1)
+	private void OnCurrencyButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("WishJewelryUITask.OnCurrencyButtonClick");
 		ConfigDataWishJewelryPoolInfo configDataWishJewelryPoolInfo = ConfigDataLoader.Instance.GetConfigDataWishJewelryPoolInfo(m_poolId);
@@ -467,18 +470,18 @@ public class WishJewelryUITask(string _1) : UITask(typeof(WishJewelryUITask).Nam
 		ItemGetApproachUITask.StartFromCurrency(configDataItemInfo.ItemType, configDataItemInfo.ID, m_currIntent);
 	}
 
-	private void OnCrystalAddButtonClick(UIControllerBase _1)
+	private void OnCrystalAddButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("WishJewelryUITask.OnCrystalButtonClick");
-		ConfigDataWishJewelryOperationalInfo configDataWishJewelryOperationalInfo = GameStaticVar.gamePlayer._0024ade(m_activityId);
+		ConfigDataWishJewelryOperationalInfo configDataWishJewelryOperationalInfo = GameStaticVar.gamePlayer._0024Iee(m_activityId);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataWishJewelryOperationalInfo.SingleExtConsumeItems.get_Item(0).ItemId);
 		ItemGetApproachUITask.StartFromCurrency(configDataItemInfo.ItemType, configDataItemInfo.ID, m_currIntent);
 	}
 
-	private void OnPreviewPanelCloseButtonClick(UIControllerBase _1)
+	private void OnPreviewPanelCloseButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("WishJewelryUITask.OnPreviewPanelCloseButtonClick");
-		PlayUIProcess(m_rewardPreviewPanelCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_rewardPreviewPanelCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (m_layerArray[1] != null && m_layerArray[1].State == SceneLayerBase.LayerState.InStack)
 			{
@@ -487,10 +490,10 @@ public class WishJewelryUITask(string _1) : UITask(typeof(WishJewelryUITask).Nam
 		});
 	}
 
-	private void OnRecordPanelCloseButtonClick(UIControllerBase _1)
+	private void OnRecordPanelCloseButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("WishJewelryUITask.OnRecordPanelCloseButtonClick");
-		PlayUIProcess(m_rewardRecordPanelCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_rewardRecordPanelCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (m_layerArray[2] != null && m_layerArray[2].State == SceneLayerBase.LayerState.InStack)
 			{
@@ -513,7 +516,7 @@ public class WishJewelryUITask(string _1) : UITask(typeof(WishJewelryUITask).Nam
 		int num;
 		if (activityInfo != null)
 		{
-			num = (activityInfo._0024vIe(GameStaticVar.playerContext.GetCurrServerTime()) ? 1 : 0);
+			num = (activityInfo._0024kke(GameStaticVar.playerContext.GetCurrServerTime()) ? 1 : 0);
 			if (num != 0)
 			{
 				goto IL_0030;
@@ -534,9 +537,9 @@ public class WishJewelryUITask(string _1) : UITask(typeof(WishJewelryUITask).Nam
 		WishJewelryPoolInfo poolInfo = WishJewelryUIUtil.GetPoolInfo(m_poolId);
 		List<int> selectedItems = new List<int>(poolInfo.SelectedCoreItemIds);
 		WishJewelryDrawNetTask wishJewelryDrawNetTask = new WishJewelryDrawNetTask(m_activityId, m_poolId, m_isDrawSingle);
-		wishJewelryDrawNetTask.EventOnStop += (Task task) =>
+		wishJewelryDrawNetTask.EventOnStop += (Task p1) =>
 		{
-			WishJewelryDrawNetTask drawTask = task as WishJewelryDrawNetTask;
+			WishJewelryDrawNetTask drawTask = p1 as WishJewelryDrawNetTask;
 			if (drawTask != null)
 			{
 				if (drawTask.IsNetworkError || drawTask.Result != 0)
@@ -545,14 +548,14 @@ public class WishJewelryUITask(string _1) : UITask(typeof(WishJewelryUITask).Nam
 				}
 				else
 				{
-					EnableUIInput(false, false);
+					EnableUIInput(p1: false, p2: false);
 					ShowGetAni(m_isDrawSingle ? 1 : 5, selectedItems, drawTask.GotItems, () =>
 					{
-						EnableUIInput(true, true);
-						ShowRewardUITask.StartUITask(drawTask.Rewards, false, () =>
+						EnableUIInput(p1: true, p2: true);
+						ShowRewardUITask.StartUITask(drawTask.Rewards, p2: false, () =>
 						{
 							StartUpdatePipeLine();
-						}, true, false);
+						}, p4: true, p5: false);
 					});
 					m_mainCtrl.RefreshCurrency(m_activityId, m_poolId);
 				}
@@ -565,43 +568,43 @@ public class WishJewelryUITask(string _1) : UITask(typeof(WishJewelryUITask).Nam
 	{
 		ItemInfo itemInfo = ConfigDataLoader.Instance.GetConfigDataWishJewelryPoolInfo(m_poolId).SingleConsumeItems.get_Item(0);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(itemInfo.ItemId);
-		int  = 0;
-		int _2 = 0;
-		int _3 = 0;
-		List<ItemInfo> selectNeedConsumeItems = WishJewelryUIUtil.GetSelectNeedConsumeItems(m_activityId, m_poolId, m_isDrawSingle, out _2, out _3);
+		int p = 0;
+		int p2 = 0;
+		int p3 = 0;
+		List<ItemInfo> selectNeedConsumeItems = WishJewelryUIUtil.GetSelectNeedConsumeItems(m_activityId, m_poolId, m_isDrawSingle, out p2, out p3);
 		int num = (m_isDrawSingle ? 1 : 5);
 		int extraDrawRemainTime = WishJewelryUIUtil.GetExtraDrawRemainTime(m_activityId);
-		if (GameStaticVar.gamePlayer._0024cde(m_activityId, m_poolId, m_isDrawSingle, out ))
+		if (GameStaticVar.gamePlayer._0024Kee(m_activityId, m_poolId, m_isDrawSingle, out p))
 		{
-			if (_3 > 0)
+			if (p3 > 0)
 			{
 				ItemInfo itemInfo2 = selectNeedConsumeItems.Find((ItemInfo itemInfo3) => itemInfo3.ItemId == 2);
-				MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_WishJewelryBuyDrawItemTip2), configDataItemInfo.ItemName, itemInfo2?.Count ?? 0, _3, extraDrawRemainTime), DoDrawCard, null);
+				MessageBox.Show(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_WishJewelryBuyDrawItemTip2), configDataItemInfo.ItemName, itemInfo2?.Count ?? 0, p3, extraDrawRemainTime), DoDrawCard, null);
 			}
 			else
 			{
 				DoDrawCard();
 			}
 		}
-		else if ( == 15202)
+		else if (p == 15202)
 		{
-			if (_3 < extraDrawRemainTime && _2 - _3 + extraDrawRemainTime >= num)
+			if (p3 < extraDrawRemainTime && p2 - p3 + extraDrawRemainTime >= num)
 			{
-				int num2 = num - _2 + _3;
-				int num3 = num2 * (GameStaticVar.gamePlayer._0024ade(m_activityId).SingleExtConsumeItems.Find((ItemInfo itemInfo3) => itemInfo3.ItemId == 2)?.Count ?? 0);
-				MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_WishJewelryBuyDrawItemLackCrystalTip2), num3, num2, configDataItemInfo.ItemName, extraDrawRemainTime), () =>
+				int num2 = num - p2 + p3;
+				int num3 = num2 * (GameStaticVar.gamePlayer._0024Iee(m_activityId).SingleExtConsumeItems.Find((ItemInfo itemInfo3) => itemInfo3.ItemId == 2)?.Count ?? 0);
+				MessageBox.Show(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_WishJewelryBuyDrawItemLackCrystalTip2), num3, num2, configDataItemInfo.ItemName, extraDrawRemainTime), () =>
 				{
 					WindowJump.JumpToStore(StoreId.StoreId_Recharge, 0, m_currIntent);
 				}, null);
 			}
 			else
 			{
-				MessageBox.Show(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_WishJewelryBuyDrawItemFromGiftStoreTip2), configDataItemInfo.ItemName, extraDrawRemainTime), JumpToGiftStore, null);
+				MessageBox.Show(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_WishJewelryBuyDrawItemFromGiftStoreTip2), configDataItemInfo.ItemName, extraDrawRemainTime), JumpToGiftStore, null);
 			}
 		}
 		else
 		{
-			TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p, TipWindowUITask.TipType.Normal);
 		}
 	}
 
@@ -620,27 +623,27 @@ public class WishJewelryUITask(string _1) : UITask(typeof(WishJewelryUITask).Nam
 		});
 	}
 
-	private void ShowGetAni(int _1, List<int> _1, List<int> _1, Action _1)
+	private void ShowGetAni(int p1, List<int> p2, List<int> p3, Action p4)
 	{
 		List<WishJewelryRewardItemUIController> rewardList = m_mainCtrl.GetRewardList();
 		List<WishJewelryRewardItemUIController> list = new List<WishJewelryRewardItemUIController>();
 		foreach (WishJewelryRewardItemUIController item in rewardList)
 		{
-			if (m_coreRewardIdList.Contains(item.ItemId) && !_1.Contains(item.ItemId))
+			if (m_coreRewardIdList.Contains(item.ItemId) && !p2.Contains(item.ItemId))
 			{
 				list.Add(item);
 			}
 		}
 		if (list.Count == 0)
 		{
-			_1?.Invoke();
+			p4?.Invoke();
 		}
-		m_mainCtrl.ShowGetAni(_1, list, _1, _1);
+		m_mainCtrl.ShowGetAni(p1, list, p3, p4);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_activityId = uIIntentCustom.GetStructParam<int>(ParamKey_ActivityId);
 		}
@@ -648,21 +651,21 @@ public class WishJewelryUITask(string _1) : UITask(typeof(WishJewelryUITask).Nam
 
 	private void RegisterNetEvent()
 	{
-		Singleton<EventManager>.Instance._0024qNb(EventID.Bag_ItemChange, OnItemChange);
+		Singleton<EventManager>.Instance._0024wob(EventID.Bag_ItemChange, OnItemChange);
 	}
 
 	private void UnRegisterNetEvent()
 	{
-		Singleton<EventManager>.Instance._0024SNb(EventID.Bag_ItemChange, OnItemChange);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Bag_ItemChange, OnItemChange);
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 }

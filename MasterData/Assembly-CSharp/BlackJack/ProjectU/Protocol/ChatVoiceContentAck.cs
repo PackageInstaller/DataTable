@@ -95,14 +95,14 @@ public sealed class ChatVoiceContentAck : IMessage<ChatVoiceContentAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public ChatVoiceContentAck(ChatVoiceContentAck _1)
+	public ChatVoiceContentAck(ChatVoiceContentAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		ChatChannelType_ = _1.ChatChannelType_;
-		InstanceId_ = _1.InstanceId_;
-		ChatContentVoice_ = ((_1.ChatContentVoice_ != null) ? _1.ChatContentVoice_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		ChatChannelType_ = p1.ChatChannelType_;
+		InstanceId_ = p1.InstanceId_;
+		ChatContentVoice_ = ((p1.ChatContentVoice_ != null) ? p1.ChatContentVoice_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -112,39 +112,39 @@ public sealed class ChatVoiceContentAck : IMessage<ChatVoiceContentAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ChatVoiceContentAck);
+		return Equals(p1 as ChatVoiceContentAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ChatVoiceContentAck _1)
+	public bool Equals(ChatVoiceContentAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (ChatChannelType != _1.ChatChannelType)
+		if (ChatChannelType != p1.ChatChannelType)
 		{
 			return false;
 		}
-		if (InstanceId != _1.InstanceId)
+		if (InstanceId != p1.InstanceId)
 		{
 			return false;
 		}
-		if (!object.Equals(ChatContentVoice, _1.ChatContentVoice))
+		if (!object.Equals(ChatContentVoice, p1.ChatContentVoice))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -181,31 +181,31 @@ public sealed class ChatVoiceContentAck : IMessage<ChatVoiceContentAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (ChatChannelType != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ChatChannelType);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ChatChannelType);
 		}
 		if (InstanceId != 0L)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteUInt64(InstanceId);
+			p1.WriteRawTag(24);
+			p1.WriteUInt64(InstanceId);
 		}
 		if (ChatContentVoice_ != null)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteMessage(ChatContentVoice);
+			p1.WriteRawTag(34);
+			p1.WriteMessage(ChatContentVoice);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,61 +237,61 @@ public sealed class ChatVoiceContentAck : IMessage<ChatVoiceContentAck>, IMessag
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ChatVoiceContentAck _1)
+	public void MergeFrom(ChatVoiceContentAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.ChatChannelType != 0)
+		if (p1.ChatChannelType != 0)
 		{
-			ChatChannelType = _1.ChatChannelType;
+			ChatChannelType = p1.ChatChannelType;
 		}
-		if (_1.InstanceId != 0L)
+		if (p1.InstanceId != 0L)
 		{
-			InstanceId = _1.InstanceId;
+			InstanceId = p1.InstanceId;
 		}
-		if (_1.ChatContentVoice_ != null)
+		if (p1.ChatContentVoice_ != null)
 		{
 			if (ChatContentVoice_ == null)
 			{
 				ChatContentVoice_ = new ProChatContentVoice();
 			}
-			ChatContentVoice.MergeFrom(_1.ChatContentVoice);
+			ChatContentVoice.MergeFrom(p1.ChatContentVoice);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 16u:
-				ChatChannelType = _1.ReadInt32();
+				ChatChannelType = p1.ReadInt32();
 				break;
 			case 24u:
-				InstanceId = _1.ReadUInt64();
+				InstanceId = p1.ReadUInt64();
 				break;
 			case 34u:
 				if (ChatContentVoice_ == null)
 				{
 					ChatContentVoice_ = new ProChatContentVoice();
 				}
-				_1.ReadMessage(ChatContentVoice_);
+				p1.ReadMessage(ChatContentVoice_);
 				break;
 			}
 		}

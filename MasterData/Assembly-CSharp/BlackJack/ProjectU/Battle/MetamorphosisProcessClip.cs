@@ -9,7 +9,7 @@ public class MetamorphosisProcessClip : ActionProcessClip
 	{
 		base.OnStartClip();
 		ActionProcessMetamorphosis actionProcessMetamorphosis = m_actionProcess as ActionProcessMetamorphosis;
-		BattleSceneActorMultiForm battleSceneActorMultiForm = BattleSceneActorManager.Instance.GetSceneActor(m_actionProcess.m_owner._0024AFC()) as BattleSceneActorMultiForm;
+		BattleSceneActorMultiForm battleSceneActorMultiForm = BattleSceneActorManager.Instance.GetSceneActor(m_actionProcess.m_owner._0024wgC()) as BattleSceneActorMultiForm;
 		if (battleSceneActorMultiForm != null)
 		{
 			battleSceneActorMultiForm.ChangeForm(actionProcessMetamorphosis.Morph);

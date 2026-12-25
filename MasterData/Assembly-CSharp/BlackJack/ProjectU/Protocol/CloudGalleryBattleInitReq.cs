@@ -44,11 +44,11 @@ public sealed class CloudGalleryBattleInitReq : IMessage<CloudGalleryBattleInitR
 	}
 
 	[DebuggerNonUserCode]
-	public CloudGalleryBattleInitReq(CloudGalleryBattleInitReq _1)
+	public CloudGalleryBattleInitReq(CloudGalleryBattleInitReq p1)
 		: this()
 	{
-		DifficultyId_ = _1.DifficultyId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		DifficultyId_ = p1.DifficultyId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class CloudGalleryBattleInitReq : IMessage<CloudGalleryBattleInitR
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CloudGalleryBattleInitReq);
+		return Equals(p1 as CloudGalleryBattleInitReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CloudGalleryBattleInitReq _1)
+	public bool Equals(CloudGalleryBattleInitReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (DifficultyId != _1.DifficultyId)
+		if (DifficultyId != p1.DifficultyId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class CloudGalleryBattleInitReq : IMessage<CloudGalleryBattleInitR
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (DifficultyId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(DifficultyId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(DifficultyId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class CloudGalleryBattleInitReq : IMessage<CloudGalleryBattleInitR
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CloudGalleryBattleInitReq _1)
+	public void MergeFrom(CloudGalleryBattleInitReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.DifficultyId != 0)
+			if (p1.DifficultyId != 0)
 			{
-				DifficultyId = _1.DifficultyId;
+				DifficultyId = p1.DifficultyId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 8)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				DifficultyId = _1.ReadInt32();
+				DifficultyId = p1.ReadInt32();
 			}
 		}
 	}

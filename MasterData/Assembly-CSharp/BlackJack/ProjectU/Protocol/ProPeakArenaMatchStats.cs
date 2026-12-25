@@ -97,15 +97,15 @@ public sealed class ProPeakArenaMatchStats : IMessage<ProPeakArenaMatchStats>, I
 	}
 
 	[DebuggerNonUserCode]
-	public ProPeakArenaMatchStats(ProPeakArenaMatchStats _1)
+	public ProPeakArenaMatchStats(ProPeakArenaMatchStats p1)
 		: this()
 	{
-		Matches_ = _1.Matches_;
-		Wins_ = _1.Wins_;
-		ConsecutiveWins_ = _1.ConsecutiveWins_;
-		RecentMatchResults_ = _1.RecentMatchResults_.Clone();
-		IgnorePlayers_ = _1.IgnorePlayers_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Matches_ = p1.Matches_;
+		Wins_ = p1.Wins_;
+		ConsecutiveWins_ = p1.ConsecutiveWins_;
+		RecentMatchResults_ = p1.RecentMatchResults_.Clone();
+		IgnorePlayers_ = p1.IgnorePlayers_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -115,43 +115,43 @@ public sealed class ProPeakArenaMatchStats : IMessage<ProPeakArenaMatchStats>, I
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPeakArenaMatchStats);
+		return Equals(p1 as ProPeakArenaMatchStats);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPeakArenaMatchStats _1)
+	public bool Equals(ProPeakArenaMatchStats p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Matches != _1.Matches)
+		if (Matches != p1.Matches)
 		{
 			return false;
 		}
-		if (Wins != _1.Wins)
+		if (Wins != p1.Wins)
 		{
 			return false;
 		}
-		if (ConsecutiveWins != _1.ConsecutiveWins)
+		if (ConsecutiveWins != p1.ConsecutiveWins)
 		{
 			return false;
 		}
-		if (!RecentMatchResults_.Equals(_1.RecentMatchResults_))
+		if (!RecentMatchResults_.Equals(p1.RecentMatchResults_))
 		{
 			return false;
 		}
-		if (!IgnorePlayers_.Equals(_1.IgnorePlayers_))
+		if (!IgnorePlayers_.Equals(p1.IgnorePlayers_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -186,28 +186,28 @@ public sealed class ProPeakArenaMatchStats : IMessage<ProPeakArenaMatchStats>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Matches != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Matches);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Matches);
 		}
 		if (Wins != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(Wins);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(Wins);
 		}
 		if (ConsecutiveWins != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ConsecutiveWins);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ConsecutiveWins);
 		}
-		RecentMatchResults_.WriteTo(_1, _repeated_RecentMatchResults_codec);
-		IgnorePlayers_.WriteTo(_1, _repeated_IgnorePlayers_codec);
+		RecentMatchResults_.WriteTo(p1, _repeated_RecentMatchResults_codec);
+		IgnorePlayers_.WriteTo(p1, _repeated_IgnorePlayers_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -237,54 +237,54 @@ public sealed class ProPeakArenaMatchStats : IMessage<ProPeakArenaMatchStats>, I
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPeakArenaMatchStats _1)
+	public void MergeFrom(ProPeakArenaMatchStats p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Matches != 0)
+			if (p1.Matches != 0)
 			{
-				Matches = _1.Matches;
+				Matches = p1.Matches;
 			}
-			if (_1.Wins != 0)
+			if (p1.Wins != 0)
 			{
-				Wins = _1.Wins;
+				Wins = p1.Wins;
 			}
-			if (_1.ConsecutiveWins != 0)
+			if (p1.ConsecutiveWins != 0)
 			{
-				ConsecutiveWins = _1.ConsecutiveWins;
+				ConsecutiveWins = p1.ConsecutiveWins;
 			}
-			RecentMatchResults_.Add(_1.RecentMatchResults_);
-			IgnorePlayers_.Add(_1.IgnorePlayers_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			RecentMatchResults_.Add(p1.RecentMatchResults_);
+			IgnorePlayers_.Add(p1.IgnorePlayers_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Matches = _1.ReadInt32();
+				Matches = p1.ReadInt32();
 				break;
 			case 16u:
-				Wins = _1.ReadInt32();
+				Wins = p1.ReadInt32();
 				break;
 			case 24u:
-				ConsecutiveWins = _1.ReadInt32();
+				ConsecutiveWins = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
-				RecentMatchResults_.AddEntriesFrom(_1, _repeated_RecentMatchResults_codec);
+				RecentMatchResults_.AddEntriesFrom(p1, _repeated_RecentMatchResults_codec);
 				break;
 			case 42u:
-				IgnorePlayers_.AddEntriesFrom(_1, _repeated_IgnorePlayers_codec);
+				IgnorePlayers_.AddEntriesFrom(p1, _repeated_IgnorePlayers_codec);
 				break;
 			}
 		}

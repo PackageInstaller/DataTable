@@ -146,17 +146,17 @@ public sealed class ProFriendAidCharSimpleInfo : IMessage<ProFriendAidCharSimple
 	}
 
 	[DebuggerNonUserCode]
-	public ProFriendAidCharSimpleInfo(ProFriendAidCharSimpleInfo _1)
+	public ProFriendAidCharSimpleInfo(ProFriendAidCharSimpleInfo p1)
 		: this()
 	{
-		UserId_ = _1.UserId_;
-		UserName_ = _1.UserName_;
-		IsFriend_ = _1.IsFriend_;
-		LogoutTime_ = _1.LogoutTime_;
-		CharSimpleInfo_ = ((_1.CharSimpleInfo_ != null) ? _1.CharSimpleInfo_.Clone() : null);
-		Online_ = _1.Online_;
-		EquipTitleId_ = _1.EquipTitleId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		UserId_ = p1.UserId_;
+		UserName_ = p1.UserName_;
+		IsFriend_ = p1.IsFriend_;
+		LogoutTime_ = p1.LogoutTime_;
+		CharSimpleInfo_ = ((p1.CharSimpleInfo_ != null) ? p1.CharSimpleInfo_.Clone() : null);
+		Online_ = p1.Online_;
+		EquipTitleId_ = p1.EquipTitleId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -166,51 +166,51 @@ public sealed class ProFriendAidCharSimpleInfo : IMessage<ProFriendAidCharSimple
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProFriendAidCharSimpleInfo);
+		return Equals(p1 as ProFriendAidCharSimpleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProFriendAidCharSimpleInfo _1)
+	public bool Equals(ProFriendAidCharSimpleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (UserId != _1.UserId)
+		if (UserId != p1.UserId)
 		{
 			return false;
 		}
-		if (UserName != _1.UserName)
+		if (UserName != p1.UserName)
 		{
 			return false;
 		}
-		if (IsFriend != _1.IsFriend)
+		if (IsFriend != p1.IsFriend)
 		{
 			return false;
 		}
-		if (LogoutTime != _1.LogoutTime)
+		if (LogoutTime != p1.LogoutTime)
 		{
 			return false;
 		}
-		if (!object.Equals(CharSimpleInfo, _1.CharSimpleInfo))
+		if (!object.Equals(CharSimpleInfo, p1.CharSimpleInfo))
 		{
 			return false;
 		}
-		if (Online != _1.Online)
+		if (Online != p1.Online)
 		{
 			return false;
 		}
-		if (EquipTitleId != _1.EquipTitleId)
+		if (EquipTitleId != p1.EquipTitleId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -259,46 +259,46 @@ public sealed class ProFriendAidCharSimpleInfo : IMessage<ProFriendAidCharSimple
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (UserId.Length != 0)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteString(UserId);
+			p1.WriteRawTag(10);
+			p1.WriteString(UserId);
 		}
 		if (UserName.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(UserName);
+			p1.WriteRawTag(18);
+			p1.WriteString(UserName);
 		}
 		if (IsFriend)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteBool(IsFriend);
+			p1.WriteRawTag(24);
+			p1.WriteBool(IsFriend);
 		}
 		if (LogoutTime != 0L)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt64(LogoutTime);
+			p1.WriteRawTag(32);
+			p1.WriteInt64(LogoutTime);
 		}
 		if (CharSimpleInfo_ != null)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteMessage(CharSimpleInfo);
+			p1.WriteRawTag(42);
+			p1.WriteMessage(CharSimpleInfo);
 		}
 		if (Online)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(Online);
+			p1.WriteRawTag(48);
+			p1.WriteBool(Online);
 		}
 		if (EquipTitleId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(EquipTitleId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(EquipTitleId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -342,82 +342,82 @@ public sealed class ProFriendAidCharSimpleInfo : IMessage<ProFriendAidCharSimple
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProFriendAidCharSimpleInfo _1)
+	public void MergeFrom(ProFriendAidCharSimpleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.UserId.Length != 0)
+		if (p1.UserId.Length != 0)
 		{
-			UserId = _1.UserId;
+			UserId = p1.UserId;
 		}
-		if (_1.UserName.Length != 0)
+		if (p1.UserName.Length != 0)
 		{
-			UserName = _1.UserName;
+			UserName = p1.UserName;
 		}
-		if (_1.IsFriend)
+		if (p1.IsFriend)
 		{
-			IsFriend = _1.IsFriend;
+			IsFriend = p1.IsFriend;
 		}
-		if (_1.LogoutTime != 0L)
+		if (p1.LogoutTime != 0L)
 		{
-			LogoutTime = _1.LogoutTime;
+			LogoutTime = p1.LogoutTime;
 		}
-		if (_1.CharSimpleInfo_ != null)
+		if (p1.CharSimpleInfo_ != null)
 		{
 			if (CharSimpleInfo_ == null)
 			{
 				CharSimpleInfo_ = new ProCharSimpleInfo();
 			}
-			CharSimpleInfo.MergeFrom(_1.CharSimpleInfo);
+			CharSimpleInfo.MergeFrom(p1.CharSimpleInfo);
 		}
-		if (_1.Online)
+		if (p1.Online)
 		{
-			Online = _1.Online;
+			Online = p1.Online;
 		}
-		if (_1.EquipTitleId != 0)
+		if (p1.EquipTitleId != 0)
 		{
-			EquipTitleId = _1.EquipTitleId;
+			EquipTitleId = p1.EquipTitleId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				UserId = _1.ReadString();
+				UserId = p1.ReadString();
 				break;
 			case 18u:
-				UserName = _1.ReadString();
+				UserName = p1.ReadString();
 				break;
 			case 24u:
-				IsFriend = _1.ReadBool();
+				IsFriend = p1.ReadBool();
 				break;
 			case 32u:
-				LogoutTime = _1.ReadInt64();
+				LogoutTime = p1.ReadInt64();
 				break;
 			case 42u:
 				if (CharSimpleInfo_ == null)
 				{
 					CharSimpleInfo_ = new ProCharSimpleInfo();
 				}
-				_1.ReadMessage(CharSimpleInfo_);
+				p1.ReadMessage(CharSimpleInfo_);
 				break;
 			case 48u:
-				Online = _1.ReadBool();
+				Online = p1.ReadBool();
 				break;
 			case 56u:
-				EquipTitleId = _1.ReadInt32();
+				EquipTitleId = p1.ReadInt32();
 				break;
 			}
 		}

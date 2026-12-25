@@ -4,23 +4,23 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ILBStaticActorProcessingAchievement
 {
-	int _0024cKd();
+	int _0024eLd();
 
-	ConfigDataCharacterAchievementInfo _0024CKd();
+	ConfigDataCharacterAchievementInfo _0024ELd();
 
-	int _0024dKd();
+	int _0024fLd();
 
-	int _0024DKd();
+	int _0024FLd();
 
-	int _0024eKd();
+	int _0024gLd();
 
-	bool _0024EKd();
+	bool _0024GLd();
 
-	bool _0024fKd();
+	bool _0024hLd();
 
-	void _0024FKd();
+	void _0024HLd();
 
-	void _0024gKd();
+	void _0024iLd();
 
-	bool _0024GKd();
+	bool _0024ILd();
 }

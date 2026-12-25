@@ -4,5 +4,5 @@ namespace BlackJack.ProjectU.Common;
 
 public interface ICommonActorFetterGroupDataContainer
 {
-	List<CharacterFetterInfo> _0024kRC();
+	List<CharacterFetterInfo> _0024ISC();
 }

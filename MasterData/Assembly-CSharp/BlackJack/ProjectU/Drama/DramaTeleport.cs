@@ -21,42 +21,42 @@ public class DramaTeleport : DramaBase
 
 	public Grid2D targetPos;
 
-	public override bool TryGet(string _1, ref int _1)
+	public override bool TryGet(string p1, ref int p2)
 	{
-		if (_1 != null && _1 == "teleportType")
+		if (p1 != null && p1 == "teleportType")
 		{
-			_1 = (int)m_teleportType;
+			p2 = (int)m_teleportType;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public override bool TryGet(string _1, ref float _1)
+	public override bool TryGet(string p1, ref float p2)
 	{
-		if (_1 != null && _1 == "duration")
+		if (p1 != null && p1 == "duration")
 		{
-			_1 = m_duration;
+			p2 = m_duration;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public override void Set(string _1, int _1)
+	public override void Set(string p1, int p2)
 	{
-		if (_1 != null && _1 == "teleportType")
+		if (p1 != null && p1 == "teleportType")
 		{
-			m_teleportType = (DramaTeleportType)_1;
+			m_teleportType = (DramaTeleportType)p2;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
-	public override void Set(string _1, float _1)
+	public override void Set(string p1, float p2)
 	{
-		if (_1 != null && _1 == "duration")
+		if (p1 != null && p1 == "duration")
 		{
-			m_duration = _1;
+			m_duration = p2;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
 	public override bool ParseData()
@@ -86,23 +86,23 @@ public class DramaTeleport : DramaBase
 		}
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
-		base.OnTick(_1);
-		m_curTime += _1;
+		base.OnTick(p1);
+		m_curTime += p1;
 		switch (m_teleportType)
 		{
 		case DramaTeleportType.RootMotionMove:
-			TickRootMotion(_1);
+			TickRootMotion(p1);
 			break;
 		case DramaTeleportType.ActorMove:
-			TickActorMove(_1);
+			TickActorMove(p1);
 			break;
 		}
 		if (m_curTime > m_duration)
 		{
 			m_actor.BattleActorInfo.RawLocation = targetPos;
-			m_actor.BattleActorInfo._0024Ntb(m_actor.BattleActorInfo.RawLocation);
+			m_actor.BattleActorInfo._0024vTb(m_actor.BattleActorInfo.RawLocation);
 			m_actor.SetActorPosition(targetPos);
 			Singleton<BattleSceneEffectManager>.Instance.UpdateChainEffectById(m_actor.ActorId);
 			mbCheckEnd = true;
@@ -120,7 +120,7 @@ public class DramaTeleport : DramaBase
 		m_actor.SetHorizontalMotionRootRatio(magnitude);
 	}
 
-	private void TickRootMotion(float _1)
+	private void TickRootMotion(float p1)
 	{
 	}
 
@@ -128,10 +128,10 @@ public class DramaTeleport : DramaBase
 	{
 	}
 
-	private void TickActorMove(float _1)
+	private void TickActorMove(float p1)
 	{
 		Vector3 posFollowGrid2D = Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(targetPos);
-		Vector3 vector = Vector3.Lerp(Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(m_actor.BattleActorInfo.RawLocation), posFollowGrid2D, (m_duration < float.Epsilon) ? 1f : Mathf.Clamp01(m_curTime / m_duration));
-		m_actor.transform.position = SceneUtility.GetPhysicsGroundPosition(vector);
+		Vector3 p2 = Vector3.Lerp(Singleton<BattleSceneManager>.Instance.BattleMapInfo.GetPosFollowGrid2D(m_actor.BattleActorInfo.RawLocation), posFollowGrid2D, (m_duration < float.Epsilon) ? 1f : Mathf.Clamp01(m_curTime / m_duration));
+		m_actor.transform.position = SceneUtility.GetPhysicsGroundPosition(p2);
 	}
 }

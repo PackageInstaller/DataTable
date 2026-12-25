@@ -18,10 +18,10 @@ public class WorldMapState : MapBaseState
 		m_state = WorldMapOrEnterBattleState.WorldMap;
 	}
 
-	public void SetEnterMapParam(int _1, Action _1)
+	public void SetEnterMapParam(int p1, Action p2)
 	{
-		m_eventId = _1;
-		m_enterEndAction = _1;
+		m_eventId = p1;
+		m_enterEndAction = p2;
 	}
 
 	public override void OnEnter()

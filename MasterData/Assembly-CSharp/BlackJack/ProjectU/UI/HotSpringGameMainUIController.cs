@@ -167,22 +167,22 @@ public class HotSpringGameMainUIController : UIControllerBase
 		m_cdTxtWarnColor = new Color(243f / 255f, 107f / 255f, 107f / 255f, 1f);
 	}
 
-	public UIProcess ShowMainUI(bool _1)
+	public UIProcess ShowMainUI(bool p1)
 	{
 		m_rootUIState.SetToUIStateExtra("Normal");
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
 	public UIProcess ShowRoundUI()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_roundGroup, "Round", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_roundGroup, "Round", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void SetGameInstance(GameInstance _1)
+	public void SetGameInstance(GameInstance p1)
 	{
-		m_gameInstance = _1;
+		m_gameInstance = p1;
 	}
 
 	public void Tick()
@@ -200,21 +200,21 @@ public class HotSpringGameMainUIController : UIControllerBase
 		}
 		if (m_gameInstance.m_gameContext.m_levelMapConfig.EnableSpaTime && m_gameInstance.m_gameContext.m_spaTimeStateData.m_isInSpaTimeState)
 		{
-			SwitchAndRefreshRightTopUI(_1: true);
+			SwitchAndRefreshRightTopUI(p1: true);
 		}
 	}
 
 	public void RefreshAllUIByLogic()
 	{
-		RefreshLeftSecondsUI(m_gameInstance._0024MWc());
+		RefreshLeftSecondsUI(m_gameInstance._0024HXc());
 		RefreshCurrentScore((int)(long)m_gameInstance.m_gameContext.m_currentTotalScore);
 		if (m_gameInstance.m_gameContext.m_levelConfig.PassSocre == 0)
 		{
-			SwitchScoreGroupState(_1: false);
+			SwitchScoreGroupState(p1: false);
 		}
 		else
 		{
-			SwitchScoreGroupState(_1: true);
+			SwitchScoreGroupState(p1: true);
 			RefreshTargetScore(m_gameInstance.m_gameContext.m_levelConfig.PassSocre);
 		}
 		RefreshTeaBowlUI();
@@ -228,50 +228,50 @@ public class HotSpringGameMainUIController : UIControllerBase
 		ShowOrHideDesk(!m_gameInstance.m_gameContext.m_spaTimeStateData.m_isInSpaTimeState);
 	}
 
-	public void RefreshLeftSecondsUI(int _1)
+	public void RefreshLeftSecondsUI(int p1)
 	{
-		m_cdSecondsText.color = ((_1 >= 30) ? m_cdTxtColor : m_cdTxtWarnColor);
-		m_cdSecondsText.text = _1.ToString();
+		m_cdSecondsText.color = ((p1 >= 30) ? m_cdTxtColor : m_cdTxtWarnColor);
+		m_cdSecondsText.text = p1.ToString();
 	}
 
-	public void RefreshCurrentScore(int _1)
+	public void RefreshCurrentScore(int p1)
 	{
-		m_currentScoreNumText.text = _1.ToString();
+		m_currentScoreNumText.text = p1.ToString();
 	}
 
-	public void RefreshTargetScore(int _1)
+	public void RefreshTargetScore(int p1)
 	{
-		m_targetScoreNumText.text = _1.ToString();
+		m_targetScoreNumText.text = p1.ToString();
 	}
 
-	public void SwitchScoreGroupState(bool _1)
+	public void SwitchScoreGroupState(bool p1)
 	{
-		m_scoreGroup.SetToUIStateExtra(_1 ? "ScoreAndTarget" : "Score");
+		m_scoreGroup.SetToUIStateExtra(p1 ? "ScoreAndTarget" : "Score");
 	}
 
-	public void SwitchWorkBenchState(bool _1)
+	public void SwitchWorkBenchState(bool p1)
 	{
-		m_itemGroupState.SetToUIStateExtra(_1 ? "Bothside" : "OneSide");
+		m_itemGroupState.SetToUIStateExtra(p1 ? "Bothside" : "OneSide");
 	}
 
-	public void SwitchAndRefreshRightTopUI(bool _1)
+	public void SwitchAndRefreshRightTopUI(bool p1)
 	{
 		if (!m_gameInstance.m_gameContext.m_levelMapConfig.EnableCombo)
 		{
-			m_rightTopGroup.SetActiveSafely(_1: false);
+			m_rightTopGroup.SetActiveSafely(p2: false);
 			return;
 		}
-		m_rightTopGroup.SetActiveSafely(_1: true);
+		m_rightTopGroup.SetActiveSafely(p2: true);
 		bool isInSpaTimeState = m_gameInstance.m_gameContext.m_spaTimeStateData.m_isInSpaTimeState;
-		m_rightTopGroup.SetToUIStateExtra(isInSpaTimeState ? "Full" : "Normal", true);
+		m_rightTopGroup.SetToUIStateExtra(isInSpaTimeState ? "Full" : "Normal", p2: true);
 		if (isInSpaTimeState)
 		{
-			m_spaTimeSlider.value = (float)m_gameInstance.m_gameContext.m_spaTimeStateData._0024xwc();
+			m_spaTimeSlider.value = (float)m_gameInstance.m_gameContext.m_spaTimeStateData._0024sxc();
 			return;
 		}
-		float num = (float)m_gameInstance.m_gameContext.m_comboProgressData._0024Xwc();
+		float num = (float)m_gameInstance.m_gameContext.m_comboProgressData._0024Sxc();
 		m_comboSlider.value = num;
-		m_comboEffectText.text = string.Format(StringTableId.StringTableId_HotSpringGameComboEffect.GetString(), (int)(long)m_gameInstance._0024LWc());
+		m_comboEffectText.text = string.Format(StringTableId.StringTableId_HotSpringGameComboEffect.GetString(), (int)(long)m_gameInstance._0024GXc());
 		m_comboSliderIcon.SetActiveSafely(num < 0.9999f);
 	}
 
@@ -284,13 +284,13 @@ public class HotSpringGameMainUIController : UIControllerBase
 		m_wishTipPool.Deactive();
 	}
 
-	public HotSpringGameWishTipUI GetWishTipUIByCharId(int _1)
+	public HotSpringGameWishTipUI GetWishTipUIByCharId(int p1)
 	{
 		List<HotSpringGameWishTipUI> list = m_wishTipPool.GetList();
 		for (int i = 0; i < list.Count; i++)
 		{
 			HotSpringGameWishTipUI hotSpringGameWishTipUI = list.get_Item(i);
-			if (hotSpringGameWishTipUI.gameObject.activeSelf && hotSpringGameWishTipUI.m_charId == _1)
+			if (hotSpringGameWishTipUI.gameObject.activeSelf && hotSpringGameWishTipUI.m_charId == p1)
 			{
 				return hotSpringGameWishTipUI;
 			}
@@ -298,13 +298,13 @@ public class HotSpringGameMainUIController : UIControllerBase
 		return null;
 	}
 
-	public HotSpringGameHeartUI GetHeartUIById(int _1)
+	public HotSpringGameHeartUI GetHeartUIById(int p1)
 	{
 		List<HotSpringGameHeartUI> list = m_heartPool.GetList();
 		for (int i = 0; i < list.Count; i++)
 		{
 			HotSpringGameHeartUI hotSpringGameHeartUI = list.get_Item(i);
-			if (hotSpringGameHeartUI.gameObject.activeSelf && hotSpringGameHeartUI.m_instanceId == _1)
+			if (hotSpringGameHeartUI.gameObject.activeSelf && hotSpringGameHeartUI.m_instanceId == p1)
 			{
 				return hotSpringGameHeartUI;
 			}
@@ -313,21 +313,21 @@ public class HotSpringGameMainUIController : UIControllerBase
 		return null;
 	}
 
-	public HotSpringGameWishTipUI SpawnWishTipUI(int _1)
+	public HotSpringGameWishTipUI SpawnWishTipUI(int p1)
 	{
-		if (GetWishTipUIByCharId(_1) != null)
+		if (GetWishTipUIByCharId(p1) != null)
 		{
-			Debug.LogError($"oldWish is not null charId:{_1}");
+			Debug.LogError($"oldWish is not null charId:{p1}");
 			return null;
 		}
 		HotSpringGameWishTipUI hotSpringGameWishTipUI = m_wishTipPool.Allocate();
-		hotSpringGameWishTipUI.Init(_1, m_gameInstance);
+		hotSpringGameWishTipUI.Init(p1, m_gameInstance);
 		return hotSpringGameWishTipUI;
 	}
 
-	public void GameEnd(Action<bool> _1)
+	public void GameEnd(Action<bool> p1)
 	{
-		m_rootUIState.SetToUIStateExtra("ZoomIn", _1: false, _1: true, _1);
+		m_rootUIState.SetToUIStateExtra("ZoomIn", p2: false, p3: true, p1);
 	}
 
 	public void RefreshTeaBowlUI()
@@ -337,21 +337,21 @@ public class HotSpringGameMainUIController : UIControllerBase
 			switch (m_gameInstance.m_gameContext.m_hotSpringTeaBowl.m_state)
 			{
 			case HotSpringTeaBowl.State.Idle:
-				m_ironPotProgressbarObj.SetActiveSafely(_1: false);
+				m_ironPotProgressbarObj.SetActiveSafely(p2: false);
 				m_ironPotState.SetToUIStateExtra("Normal");
 				break;
 			case HotSpringTeaBowl.State.Burning:
-				m_ironPotProgressbarObj.SetActiveSafely(_1: true);
+				m_ironPotProgressbarObj.SetActiveSafely(p2: true);
 				m_ironPotState.SetToUIStateExtra("InProgress");
 				break;
 			}
 		}
 	}
 
-	public void RefreshBurnFinishedTeaCupUI(TeaCup _1)
+	public void RefreshBurnFinishedTeaCupUI(TeaCup p1)
 	{
 		CanvasGroup component = m_teaCupState.GetComponent<CanvasGroup>();
-		if (_1 == null)
+		if (p1 == null)
 		{
 			component.alpha = 0f;
 			component.interactable = false;
@@ -359,37 +359,37 @@ public class HotSpringGameMainUIController : UIControllerBase
 		}
 		component.alpha = 1f;
 		component.interactable = true;
-		switch (_1.m_teaType)
+		switch (p1.m_teaType)
 		{
 		case TeaCup.TeaType.Lemon:
-			m_teaCupState.SetToUIStateExtra("YellowTea", true);
+			m_teaCupState.SetToUIStateExtra("YellowTea", p2: true);
 			break;
 		case TeaCup.TeaType.Green:
-			m_teaCupState.SetToUIStateExtra("GreenTea", true);
+			m_teaCupState.SetToUIStateExtra("GreenTea", p2: true);
 			break;
 		case TeaCup.TeaType.Flower:
-			m_teaCupState.SetToUIStateExtra("RedTea", true);
+			m_teaCupState.SetToUIStateExtra("RedTea", p2: true);
 			break;
 		case TeaCup.TeaType.Oolong:
-			m_teaCupState.SetToUIStateExtra("BlackTea", true);
+			m_teaCupState.SetToUIStateExtra("BlackTea", p2: true);
 			break;
 		}
 	}
 
-	public HotSpringGameHeartUI SpawnHeartUI(int _1)
+	public HotSpringGameHeartUI SpawnHeartUI(int p1)
 	{
 		HotSpringGameHeartUI hotSpringGameHeartUI = m_heartPool.Allocate();
-		hotSpringGameHeartUI.Init(_1, m_gameInstance);
+		hotSpringGameHeartUI.Init(p1, m_gameInstance);
 		return hotSpringGameHeartUI;
 	}
 
-	public void ReleaseHeartUIToPool(int _1)
+	public void ReleaseHeartUIToPool(int p1)
 	{
-		Debug.Log($"ReleaseHeartUIToPool likeBubbleInstanceId:{_1}");
-		HotSpringGameHeartUI heartUIById = GetHeartUIById(_1);
+		Debug.Log($"ReleaseHeartUIToPool likeBubbleInstanceId:{p1}");
+		HotSpringGameHeartUI heartUIById = GetHeartUIById(p1);
 		if (!heartUIById)
 		{
-			Debug.LogError($"heartUI is null likeBubbleInstanceId:{_1}");
+			Debug.LogError($"heartUI is null likeBubbleInstanceId:{p1}");
 		}
 		else
 		{
@@ -401,21 +401,21 @@ public class HotSpringGameMainUIController : UIControllerBase
 	{
 		m_teaBowlObjList.Add(m_teaBowlTopObj);
 		m_teaBowlObjList.Add(m_teaBowlBottomObj);
-		m_redTea.gameObject.GetOrAddComponent<HotSpringGameDragHandler>().Init(m_dragItemUI, HotSpringGameWishType.HotSpringGameWishType_Tea, m_gameInstance, _1: false, TeaCup.TeaType.Flower, m_teaBowlObjList);
-		m_blackTea.gameObject.GetOrAddComponent<HotSpringGameDragHandler>().Init(m_dragItemUI, HotSpringGameWishType.HotSpringGameWishType_Tea, m_gameInstance, _1: false, TeaCup.TeaType.Oolong, m_teaBowlObjList);
-		m_greenTea.gameObject.GetOrAddComponent<HotSpringGameDragHandler>().Init(m_dragItemUI, HotSpringGameWishType.HotSpringGameWishType_Tea, m_gameInstance, _1: false, TeaCup.TeaType.Green, m_teaBowlObjList);
-		m_yellowTea.gameObject.GetOrAddComponent<HotSpringGameDragHandler>().Init(m_dragItemUI, HotSpringGameWishType.HotSpringGameWishType_Tea, m_gameInstance, _1: false, TeaCup.TeaType.Lemon, m_teaBowlObjList);
-		m_teaCupState.gameObject.GetOrAddComponent<HotSpringGameDragHandler>().Init(m_dragItemUI, HotSpringGameWishType.HotSpringGameWishType_Tea, m_gameInstance, _1: true, TeaCup.TeaType.Lemon);
-		m_zaodouArea.gameObject.GetOrAddComponent<HotSpringGameDragHandler>().Init(m_dragItemUI, HotSpringGameWishType.HotSpringGameWishType_ZaoDou, m_gameInstance, _1: false, TeaCup.TeaType.Lemon);
-		m_towelArea.gameObject.GetOrAddComponent<HotSpringGameDragHandler>().Init(m_dragItemUI, HotSpringGameWishType.HotSpringGameWishType_Towel, m_gameInstance, _1: false, TeaCup.TeaType.Lemon);
-		m_flowerArea.gameObject.GetOrAddComponent<HotSpringGameDragHandler>().Init(m_dragItemUI, HotSpringGameWishType.HotSpringGameWishType_Flower, m_gameInstance, _1: false, TeaCup.TeaType.Lemon);
-		m_zaodouArea2.gameObject.GetOrAddComponent<HotSpringGameDragHandler>().Init(m_dragItemUI, HotSpringGameWishType.HotSpringGameWishType_ZaoDou, m_gameInstance, _1: false, TeaCup.TeaType.Lemon);
-		m_towelArea2.gameObject.GetOrAddComponent<HotSpringGameDragHandler>().Init(m_dragItemUI, HotSpringGameWishType.HotSpringGameWishType_Towel, m_gameInstance, _1: false, TeaCup.TeaType.Lemon);
-		m_flowerArea2.gameObject.GetOrAddComponent<HotSpringGameDragHandler>().Init(m_dragItemUI, HotSpringGameWishType.HotSpringGameWishType_Flower, m_gameInstance, _1: false, TeaCup.TeaType.Lemon);
+		m_redTea.gameObject.GetOrAddComponent<HotSpringGameDragHandler>().Init(m_dragItemUI, HotSpringGameWishType.HotSpringGameWishType_Tea, m_gameInstance, p4: false, TeaCup.TeaType.Flower, m_teaBowlObjList);
+		m_blackTea.gameObject.GetOrAddComponent<HotSpringGameDragHandler>().Init(m_dragItemUI, HotSpringGameWishType.HotSpringGameWishType_Tea, m_gameInstance, p4: false, TeaCup.TeaType.Oolong, m_teaBowlObjList);
+		m_greenTea.gameObject.GetOrAddComponent<HotSpringGameDragHandler>().Init(m_dragItemUI, HotSpringGameWishType.HotSpringGameWishType_Tea, m_gameInstance, p4: false, TeaCup.TeaType.Green, m_teaBowlObjList);
+		m_yellowTea.gameObject.GetOrAddComponent<HotSpringGameDragHandler>().Init(m_dragItemUI, HotSpringGameWishType.HotSpringGameWishType_Tea, m_gameInstance, p4: false, TeaCup.TeaType.Lemon, m_teaBowlObjList);
+		m_teaCupState.gameObject.GetOrAddComponent<HotSpringGameDragHandler>().Init(m_dragItemUI, HotSpringGameWishType.HotSpringGameWishType_Tea, m_gameInstance, p4: true, TeaCup.TeaType.Lemon);
+		m_zaodouArea.gameObject.GetOrAddComponent<HotSpringGameDragHandler>().Init(m_dragItemUI, HotSpringGameWishType.HotSpringGameWishType_ZaoDou, m_gameInstance, p4: false, TeaCup.TeaType.Lemon);
+		m_towelArea.gameObject.GetOrAddComponent<HotSpringGameDragHandler>().Init(m_dragItemUI, HotSpringGameWishType.HotSpringGameWishType_Towel, m_gameInstance, p4: false, TeaCup.TeaType.Lemon);
+		m_flowerArea.gameObject.GetOrAddComponent<HotSpringGameDragHandler>().Init(m_dragItemUI, HotSpringGameWishType.HotSpringGameWishType_Flower, m_gameInstance, p4: false, TeaCup.TeaType.Lemon);
+		m_zaodouArea2.gameObject.GetOrAddComponent<HotSpringGameDragHandler>().Init(m_dragItemUI, HotSpringGameWishType.HotSpringGameWishType_ZaoDou, m_gameInstance, p4: false, TeaCup.TeaType.Lemon);
+		m_towelArea2.gameObject.GetOrAddComponent<HotSpringGameDragHandler>().Init(m_dragItemUI, HotSpringGameWishType.HotSpringGameWishType_Towel, m_gameInstance, p4: false, TeaCup.TeaType.Lemon);
+		m_flowerArea2.gameObject.GetOrAddComponent<HotSpringGameDragHandler>().Init(m_dragItemUI, HotSpringGameWishType.HotSpringGameWishType_Flower, m_gameInstance, p4: false, TeaCup.TeaType.Lemon);
 	}
 
-	public void ShowOrHideDesk(bool _1)
+	public void ShowOrHideDesk(bool p1)
 	{
-		m_desckSwitchUIState.SetToUIStateExtra(_1 ? "Desk" : "Cloud", true);
+		m_desckSwitchUIState.SetToUIStateExtra(p1 ? "Desk" : "Cloud", p2: true);
 	}
 }

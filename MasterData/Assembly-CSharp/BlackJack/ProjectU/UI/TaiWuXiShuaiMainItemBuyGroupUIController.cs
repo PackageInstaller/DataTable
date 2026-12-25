@@ -60,27 +60,27 @@ internal sealed class TaiWuXiShuaiMainItemBuyGroupUIController : UIControllerBas
 		base.Clear();
 	}
 
-	public void Refresh(int _1)
+	public void Refresh(int p1)
 	{
-		List<ConfigDataTaiWuXiShuaiToolInfo> list = TaiWuXiShuaiViewDataUtility.GetToolConfigs().Take(2).ToList();
-		RefreshSlot(_1, list, 0, m_leftIconImage, m_leftCountText, m_leftToolButton);
-		RefreshSlot(_1, list, 1, m_rightIconImage, m_rightCountText, m_rightToolButton);
+		List<ConfigDataTaiWuXiShuaiToolInfo> p2 = TaiWuXiShuaiViewDataUtility.GetToolConfigs().Take(2).ToList();
+		RefreshSlot(p1, p2, 0, m_leftIconImage, m_leftCountText, m_leftToolButton);
+		RefreshSlot(p1, p2, 1, m_rightIconImage, m_rightCountText, m_rightToolButton);
 	}
 
-	private static void RefreshSlot(int _1, IReadOnlyList<ConfigDataTaiWuXiShuaiToolInfo> _1, int _1, Image _1, Text _1, ButtonEx _1)
+	private static void RefreshSlot(int p1, IReadOnlyList<ConfigDataTaiWuXiShuaiToolInfo> p2, int p3, Image p4, Text p5, ButtonEx p6)
 	{
-		ConfigDataTaiWuXiShuaiToolInfo configDataTaiWuXiShuaiToolInfo = ((_1 >= 0 && _1 < _1.Count) ? _1.get_Item(_1) : null);
-		if (_1 != null)
+		ConfigDataTaiWuXiShuaiToolInfo configDataTaiWuXiShuaiToolInfo = ((p3 >= 0 && p3 < p2.Count) ? p2.get_Item(p3) : null);
+		if (p4 != null)
 		{
-			_1.sprite = ((configDataTaiWuXiShuaiToolInfo == null || string.IsNullOrEmpty(configDataTaiWuXiShuaiToolInfo.ToolIcon)) ? null : AssetUtility.GetSprite(configDataTaiWuXiShuaiToolInfo.ToolIcon));
+			p4.sprite = ((configDataTaiWuXiShuaiToolInfo == null || string.IsNullOrEmpty(configDataTaiWuXiShuaiToolInfo.ToolIcon)) ? null : AssetUtility.GetSprite(configDataTaiWuXiShuaiToolInfo.ToolIcon));
 		}
-		if (_1 != null)
+		if (p5 != null)
 		{
-			_1.text = ((configDataTaiWuXiShuaiToolInfo == null) ? "0" : TaiWuXiShuaiViewDataUtility.GetToolCount(_1, configDataTaiWuXiShuaiToolInfo.ID).ToString());
+			p5.text = ((configDataTaiWuXiShuaiToolInfo == null) ? "0" : TaiWuXiShuaiViewDataUtility.GetToolCount(p1, configDataTaiWuXiShuaiToolInfo.ID).ToString());
 		}
-		if (_1 != null)
+		if (p6 != null)
 		{
-			_1.interactable = configDataTaiWuXiShuaiToolInfo != null;
+			p6.interactable = configDataTaiWuXiShuaiToolInfo != null;
 		}
 	}
 
@@ -94,8 +94,8 @@ internal sealed class TaiWuXiShuaiMainItemBuyGroupUIController : UIControllerBas
 		OnToolClick(1);
 	}
 
-	private void OnToolClick(int _1)
+	private void OnToolClick(int p1)
 	{
-		ActionOnToolSlotClick?.Invoke(_1);
+		ActionOnToolSlotClick?.Invoke(p1);
 	}
 }

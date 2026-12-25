@@ -17,7 +17,7 @@ using UnityEngine.SceneManagement;
 
 namespace BlackJack.ProjectU.Scene;
 
-public class MapSceneBase(string _1) : MapSceneTaskBase(_1)
+public class MapSceneBase(string p1) : MapSceneTaskBase(p1)
 {
 	protected Transform m_sceneActorRootTransform;
 
@@ -73,15 +73,15 @@ public class MapSceneBase(string _1) : MapSceneTaskBase(_1)
 
 	protected override LayerDesc[] LayerDescArray => m_layerDescs;
 
-	protected override bool OnStart(object _1, Action<bool> _1)
+	protected override bool OnStart(object p1, Action<bool> p2)
 	{
-		AnalyzeIntent(_1);
+		AnalyzeIntent(p1);
 		Singleton<BattleSceneManager>.CreateInstance();
 		Singleton<BattleSceneGridManager>.CreateInstance();
 		return StartUpdatePipeLine();
 	}
 
-	protected virtual void AnalyzeIntent(object _1)
+	protected virtual void AnalyzeIntent(object p1)
 	{
 	}
 
@@ -140,15 +140,15 @@ public class MapSceneBase(string _1) : MapSceneTaskBase(_1)
 		base.OnStop();
 	}
 
-	protected override void StartLoadStaticRes(MapSceneUpdatePipeLineCtxBase _1)
+	protected override void StartLoadStaticRes(MapSceneUpdatePipeLineCtxBase p1)
 	{
 		PreloadSceneResource();
-		base.StartLoadStaticRes(_1);
+		base.StartLoadStaticRes(p1);
 	}
 
-	protected override void InitLayerStateOnLoadAllResCompleted(MapSceneUpdatePipeLineCtxBase _1)
+	protected override void InitLayerStateOnLoadAllResCompleted(MapSceneUpdatePipeLineCtxBase p1)
 	{
-		base.InitLayerStateOnLoadAllResCompleted(_1);
+		base.InitLayerStateOnLoadAllResCompleted(p1);
 		if (m_layerArray.Length != 0)
 		{
 			m_mainBattleLayer = m_layerArray[0] as UnitySceneLayer;
@@ -159,7 +159,7 @@ public class MapSceneBase(string _1) : MapSceneTaskBase(_1)
 		}
 	}
 
-	protected override void UpdateView(MapSceneUpdatePipeLineCtxBase _1)
+	protected override void UpdateView(MapSceneUpdatePipeLineCtxBase p1)
 	{
 		InitializeVirtualCameraComponent();
 		InitializeSceneActorComponent();
@@ -167,12 +167,12 @@ public class MapSceneBase(string _1) : MapSceneTaskBase(_1)
 		InitializeSceneEffectComponent();
 		InitializeFogOfWarComponent();
 		InitializeSceneSceneContainer();
-		base.UpdateView(_1);
+		base.UpdateView(p1);
 	}
 
-	protected override void PostUpdateView(MapSceneUpdatePipeLineCtxBase _1)
+	protected override void PostUpdateView(MapSceneUpdatePipeLineCtxBase p1)
 	{
-		base.PostUpdateView(_1);
+		base.PostUpdateView(p1);
 		if (ResourceManager.Instance != null)
 		{
 			ResourceManager.Instance.UnloadAllBundle("BattleSceneBase.PostUpdateView");
@@ -191,7 +191,7 @@ public class MapSceneBase(string _1) : MapSceneTaskBase(_1)
 		base.OnTick();
 	}
 
-	protected virtual void ResetBeforeChangeScene(bool _1 = false)
+	protected virtual void ResetBeforeChangeScene(bool p1 = false)
 	{
 		if (SceneFogOfWarHandler != null)
 		{
@@ -200,37 +200,37 @@ public class MapSceneBase(string _1) : MapSceneTaskBase(_1)
 		}
 	}
 
-	public void ToggleScene(MapType _1, bool _1 = false)
+	public void ToggleScene(MapType p1, bool p2 = false)
 	{
-		if (!_1 && m_currentScene == _1)
+		if (!p2 && m_currentScene == p1)
 		{
 			return;
 		}
-		Singleton<BattleSceneEffectManager>.Instance.ToggleSceneEffect(_1);
-		Singleton<BattleSceneGridManager>.Instance.AbsolutelyShowOrHideGridEffect(_1 == MapType.E_MAIN);
+		Singleton<BattleSceneEffectManager>.Instance.ToggleSceneEffect(p1);
+		Singleton<BattleSceneGridManager>.Instance.AbsolutelyShowOrHideGridEffect(p1 == MapType.E_MAIN);
 		foreach (KeyValuePair<MapType, List<GameObject>> item in m_mapObjectDic)
 		{
-			bool flag = item.Key == _1;
+			bool p3 = item.Key == p1;
 			foreach (GameObject item2 in item.Value)
 			{
-				item2.SetActiveSafely(flag);
+				item2.SetActiveSafely(p3);
 			}
 		}
-		UnitySceneLayer unitySceneLayer = m_layerArray[(uint)_1] as UnitySceneLayer;
+		UnitySceneLayer unitySceneLayer = m_layerArray[(uint)p1] as UnitySceneLayer;
 		if (unitySceneLayer != null)
 		{
 			UnityEngine.SceneManagement.SceneManager.SetActiveScene(unitySceneLayer.Scene);
 		}
-		if (LightProbes[(uint)_1] != null)
+		if (LightProbes[(uint)p1] != null)
 		{
-			LightProbes[(uint)_1]._0024Sob();
+			LightProbes[(uint)p1]._0024YOb();
 		}
 		else
 		{
-			LightProbeBaker._0024Tob();
+			LightProbeBaker._0024ZOb();
 		}
-		Singleton<EventManager>.Instance._0024VNb(EventID.Change_BattleScene, _1);
-		m_currentScene = _1;
+		Singleton<EventManager>.Instance._0024BOb(EventID.Change_BattleScene, p1);
+		m_currentScene = p1;
 	}
 
 	public Transform GetSceneActorRootTransform()
@@ -242,7 +242,7 @@ public class MapSceneBase(string _1) : MapSceneTaskBase(_1)
 	{
 		SceneOverlay = m_mainBattleLayer.LayerCamera.gameObject.GetOrAddComponent<BattleSceneOverlay>();
 		string objName = "CinemachineCamera";
-		GameObject gameObject = m_mainBattleLayer.UnitySceneRootObjs.Find((GameObject gameObject3) => gameObject3.name == objName);
+		GameObject gameObject = m_mainBattleLayer.UnitySceneRootObjs.Find((GameObject p1) => p1.name == objName);
 		if (gameObject == null)
 		{
 			GameObject gameObject2 = Singleton<LoaderManager>.Instance.GetResource("Assets/GameProject/RuntimeAssets/Scenes/CommonPrefab_ABS/CinemachineCameraPrefab.prefab") as GameObject;
@@ -282,25 +282,25 @@ public class MapSceneBase(string _1) : MapSceneTaskBase(_1)
 
 	protected void InitializeSceneGridComponent()
 	{
-		GameObject gameObject = m_mainBattleLayer.UnitySceneRootObjs.Find((GameObject gameObject3) => gameObject3.name == "DecalsRoot");
-		GameObject gameObject2 = m_mainBattleLayer.UnitySceneRootObjs.Find((GameObject gameObject3) => gameObject3.name == "DynamicGridRoot");
-		if (gameObject2 == null)
+		GameObject p = m_mainBattleLayer.UnitySceneRootObjs.Find((GameObject gameObject2) => gameObject2.name == "DecalsRoot");
+		GameObject gameObject = m_mainBattleLayer.UnitySceneRootObjs.Find((GameObject gameObject2) => gameObject2.name == "DynamicGridRoot");
+		if (gameObject == null)
 		{
-			gameObject2 = CreateGameObject("DynamicGridRoot");
+			gameObject = CreateGameObject("DynamicGridRoot");
 		}
-		UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(gameObject2, m_mainBattleLayer.Scene);
+		UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(gameObject, m_mainBattleLayer.Scene);
 		if (SceneOverlay != null && !string.IsNullOrEmpty(SceneOverlay.m_gridMatPathOfDangerRange))
 		{
 			ConstDefine.GridMatPathOfDangerRange = SceneOverlay.m_gridMatPathOfDangerRange;
 		}
-		Singleton<BattleSceneGridManager>.Instance.Initialize(gameObject, gameObject2);
+		Singleton<BattleSceneGridManager>.Instance.Initialize(p, gameObject);
 	}
 
 	protected void InitializeSceneEffectComponent()
 	{
 		if (SceneEffectRoot == null)
 		{
-			SceneEffectRoot = CreateGameObject("SceneEffectRoot", _1: true);
+			SceneEffectRoot = CreateGameObject("SceneEffectRoot", p2: true);
 		}
 		else
 		{
@@ -326,7 +326,7 @@ public class MapSceneBase(string _1) : MapSceneTaskBase(_1)
 		if (!(m_sceneObjContainer == null) && !(m_sceneObjContainer.gameObject.scene == m_mainBattleLayer.Scene))
 		{
 			UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(m_sceneObjContainer.gameObject, m_mainBattleLayer.Scene);
-			if (m_mainBattleLayer.UnitySceneRootObjs.Find((GameObject gameObject) => gameObject.name == "SceneObjContainer") == null)
+			if (m_mainBattleLayer.UnitySceneRootObjs.Find((GameObject p1) => p1.name == "SceneObjContainer") == null)
 			{
 				m_mainBattleLayer.UnitySceneRootObjs.Add(m_sceneObjContainer.gameObject);
 			}
@@ -337,14 +337,14 @@ public class MapSceneBase(string _1) : MapSceneTaskBase(_1)
 	{
 	}
 
-	protected GameObject CreateGameObject(string _1, bool _1 = false)
+	protected GameObject CreateGameObject(string p1, bool p2 = false)
 	{
-		GameObject gameObject = new GameObject(_1);
+		GameObject gameObject = new GameObject(p1);
 		gameObject.transform.position = Vector3.zero;
 		gameObject.transform.rotation = Quaternion.identity;
 		gameObject.transform.localScale = Vector3.one;
 		m_mainBattleLayer.UnitySceneRootObjs.Add(gameObject);
-		if (!_1)
+		if (!p2)
 		{
 			return gameObject;
 		}
@@ -356,9 +356,9 @@ public class MapSceneBase(string _1) : MapSceneTaskBase(_1)
 		return gameObject;
 	}
 
-	protected void CollectSceneObject(MapType _1)
+	protected void CollectSceneObject(MapType p1)
 	{
-		UnitySceneLayer unitySceneLayer = m_layerArray[(uint)_1] as UnitySceneLayer;
+		UnitySceneLayer unitySceneLayer = m_layerArray[(uint)p1] as UnitySceneLayer;
 		if (!(unitySceneLayer != null))
 		{
 			return;
@@ -393,7 +393,7 @@ public class MapSceneBase(string _1) : MapSceneTaskBase(_1)
 					fogOfWarPass = unitySceneRootObj.GetComponent<FogOfWarPass>();
 					if (fogOfWarPass != null)
 					{
-						unitySceneRootObj.SetActiveSafely(_1: true);
+						unitySceneRootObj.SetActiveSafely(p2: true);
 						SceneFogOfWarHandler = new SceneFogOfWarHandler();
 						BJCustomRender component2 = unitySceneRootObj.GetComponent<BJCustomRender>();
 						if (component2 != null)
@@ -402,7 +402,7 @@ public class MapSceneBase(string _1) : MapSceneTaskBase(_1)
 						}
 					}
 				}
-				if (_1 == MapType.E_MAIN && BJCustomShadow == null && unitySceneRootObj.name.Equals("Light"))
+				if (p1 == MapType.E_MAIN && BJCustomShadow == null && unitySceneRootObj.name.Equals("Light"))
 				{
 					BJCustomShadow = unitySceneRootObj.GetComponentInChildren<BJCustomShadow>();
 					if (BJCustomShadow != null)
@@ -410,24 +410,24 @@ public class MapSceneBase(string _1) : MapSceneTaskBase(_1)
 						BJCustomShadow.Init();
 					}
 				}
-				if (SceneEclipses[(uint)_1] == null)
+				if (SceneEclipses[(uint)p1] == null)
 				{
 					BattleSceneEclipse component3 = unitySceneRootObj.GetComponent<BattleSceneEclipse>();
 					if (component3 != null)
 					{
-						SceneEclipses[(uint)_1] = component3;
+						SceneEclipses[(uint)p1] = component3;
 					}
 				}
-				if (LightProbes[(uint)_1] == null)
+				if (LightProbes[(uint)p1] == null)
 				{
-					if (_1 == MapType.E_MAIN)
+					if (p1 == MapType.E_MAIN)
 					{
 						if (unitySceneRootObj.name.Equals("LightProbeBaker"))
 						{
 							LightProbeBaker component4 = unitySceneRootObj.GetComponent<LightProbeBaker>();
 							if (component4 != null)
 							{
-								LightProbes[(uint)_1] = component4;
+								LightProbes[(uint)p1] = component4;
 							}
 						}
 					}
@@ -439,19 +439,19 @@ public class MapSceneBase(string _1) : MapSceneTaskBase(_1)
 							LightProbeBaker component5 = transform.GetComponent<LightProbeBaker>();
 							if (component5 != null)
 							{
-								LightProbes[(uint)_1] = component5;
+								LightProbes[(uint)p1] = component5;
 							}
 						}
 					}
 				}
-				if (!m_mapObjectDic.ContainsKey(_1))
+				if (!m_mapObjectDic.ContainsKey(p1))
 				{
-					m_mapObjectDic.set_Item(_1, new List<GameObject>());
+					m_mapObjectDic.set_Item(p1, new List<GameObject>());
 				}
-				m_mapObjectDic.get_Item(_1).Add(unitySceneRootObj);
+				m_mapObjectDic.get_Item(p1).Add(unitySceneRootObj);
 			}
 		}
-		if (_1 != MapType.E_MAIN)
+		if (p1 != MapType.E_MAIN)
 		{
 			return;
 		}
@@ -461,7 +461,7 @@ public class MapSceneBase(string _1) : MapSceneTaskBase(_1)
 			SceneFogOfWarHandler.ShowOrHideFogOfWar(BattleStaticVar.HasPveWarFog);
 			if (BattleStaticVar.HasPveWarFog)
 			{
-				SceneFogOfWarHandler.UpdateFogOfWar(Singleton<BattleManager>.Instance.mainBattle._0024Jdd(), _1: true);
+				SceneFogOfWarHandler.UpdateFogOfWar(Singleton<BattleManager>.Instance.mainBattle._0024Led(), p2: true);
 			}
 		}
 		if (m_newCharacterManager == null)
@@ -480,44 +480,44 @@ public class MapSceneBase(string _1) : MapSceneTaskBase(_1)
 		}
 	}
 
-	public virtual void ChangeSceneByIndex(int _1, Action _1 = null, bool _1 = false)
+	public virtual void ChangeSceneByIndex(int p1, Action p2 = null, bool p3 = false)
 	{
 	}
 
-	public void UpdateSceneObjState(List<BattleSceneObjectInfo> _1, bool _1 = true)
+	public void UpdateSceneObjState(List<BattleSceneObjectInfo> p1, bool p2 = true)
 	{
-		if (m_sceneObjContainer == null || _1.IsNullOrEmpty())
+		if (m_sceneObjContainer == null || p1.IsNullOrEmpty())
 		{
 			return;
 		}
-		if (_1)
+		if (p2)
 		{
 			foreach (SceneObj sceneObj2 in m_sceneObjContainer.sceneObjList)
 			{
 				sceneObj2.ResetState();
 			}
 		}
-		foreach (BattleSceneObjectInfo item in _1)
+		foreach (BattleSceneObjectInfo item in p1)
 		{
 			SceneObj sceneObj = GetSceneObj(item.ID);
 			if (sceneObj != null)
 			{
-				sceneObj.view.SetActiveSafely(_1: true);
-				Vector3 vector = new Vector3(item.PosX, item.PosY, item.PosZ);
-				Vector3 vector2 = new Vector3(item.DirX, item.DirY, item.DirZ);
-				Vector3 vector3 = Vector3.one * item.Scale;
-				sceneObj.UpdateState(vector, vector2, vector3);
+				sceneObj.view.SetActiveSafely(p2: true);
+				Vector3 p3 = new Vector3(item.PosX, item.PosY, item.PosZ);
+				Vector3 p4 = new Vector3(item.DirX, item.DirY, item.DirZ);
+				Vector3 p5 = Vector3.one * item.Scale;
+				sceneObj.UpdateState(p3, p4, p5);
 			}
 		}
 	}
 
-	public SceneObj GetSceneObj(int _1)
+	public SceneObj GetSceneObj(int p1)
 	{
 		if (m_sceneObjContainer != null)
 		{
 			for (int i = 0; i < m_sceneObjContainer.sceneObjList.Count; i++)
 			{
-				if (m_sceneObjContainer.sceneObjList.get_Item(i).id == _1)
+				if (m_sceneObjContainer.sceneObjList.get_Item(i).id == p1)
 				{
 					return m_sceneObjContainer.sceneObjList.get_Item(i);
 				}
@@ -526,14 +526,14 @@ public class MapSceneBase(string _1) : MapSceneTaskBase(_1)
 		return null;
 	}
 
-	public GameObject GetSceneObj(string _1)
+	public GameObject GetSceneObj(string p1)
 	{
 		if (m_sceneObjContainer != null)
 		{
 			for (int i = 0; i < m_sceneObjContainer.sceneObjList.Count; i++)
 			{
 				SceneObjView view = m_sceneObjContainer.sceneObjList.get_Item(i).view;
-				if (view != null && view.name == _1)
+				if (view != null && view.name == p1)
 				{
 					return view.gameObject;
 				}
@@ -542,7 +542,7 @@ public class MapSceneBase(string _1) : MapSceneTaskBase(_1)
 		return null;
 	}
 
-	public void SetSceneObjActive(bool _1)
+	public void SetSceneObjActive(bool p1)
 	{
 		if (!(m_sceneObjContainer != null))
 		{
@@ -555,21 +555,21 @@ public class MapSceneBase(string _1) : MapSceneTaskBase(_1)
 			{
 				continue;
 			}
-			if (_1)
+			if (p1)
 			{
 				if (sceneObj.isActive)
 				{
-					sceneObj.view.SetActive(_1: true);
+					sceneObj.view.SetActive(p1: true);
 				}
 			}
 			else
 			{
-				sceneObj.view.SetActive(_1: false);
+				sceneObj.view.SetActive(p1: false);
 			}
 		}
 	}
 
-	public void SetSceneObjActive(int _1, bool _1)
+	public void SetSceneObjActive(int p1, bool p2)
 	{
 		if (!(m_sceneObjContainer != null))
 		{
@@ -578,15 +578,15 @@ public class MapSceneBase(string _1) : MapSceneTaskBase(_1)
 		for (int i = 0; i < m_sceneObjContainer.sceneObjList.Count; i++)
 		{
 			SceneObj sceneObj = m_sceneObjContainer.sceneObjList.get_Item(i);
-			if (sceneObj.view != null && sceneObj.id == _1)
+			if (sceneObj.view != null && sceneObj.id == p1)
 			{
-				sceneObj.view.SetActive(_1);
-				sceneObj.isActive = _1;
+				sceneObj.view.SetActive(p2);
+				sceneObj.isActive = p2;
 			}
 		}
 	}
 
-	public void SetSceneObjPostion(int _1, Vector3 _1)
+	public void SetSceneObjPostion(int p1, Vector3 p2)
 	{
 		if (!(m_sceneObjContainer != null))
 		{
@@ -595,14 +595,14 @@ public class MapSceneBase(string _1) : MapSceneTaskBase(_1)
 		for (int i = 0; i < m_sceneObjContainer.sceneObjList.Count; i++)
 		{
 			SceneObj sceneObj = m_sceneObjContainer.sceneObjList.get_Item(i);
-			if (sceneObj.view != null && sceneObj.id == _1)
+			if (sceneObj.view != null && sceneObj.id == p1)
 			{
-				sceneObj.view.transform.position = _1;
+				sceneObj.view.transform.position = p2;
 			}
 		}
 	}
 
-	public void SetSceneObjRotation(int _1, Vector3 _1)
+	public void SetSceneObjRotation(int p1, Vector3 p2)
 	{
 		if (!(m_sceneObjContainer != null))
 		{
@@ -611,9 +611,9 @@ public class MapSceneBase(string _1) : MapSceneTaskBase(_1)
 		for (int i = 0; i < m_sceneObjContainer.sceneObjList.Count; i++)
 		{
 			SceneObj sceneObj = m_sceneObjContainer.sceneObjList.get_Item(i);
-			if (sceneObj.view != null && sceneObj.id == _1)
+			if (sceneObj.view != null && sceneObj.id == p1)
 			{
-				sceneObj.view.transform.eulerAngles = _1;
+				sceneObj.view.transform.eulerAngles = p2;
 			}
 		}
 	}
@@ -630,16 +630,16 @@ public class MapSceneBase(string _1) : MapSceneTaskBase(_1)
 				m_sceneObjContainer.sceneObjList.get_Item(i).ResetState();
 			}
 		}
-		UpdateSceneObjState(BattleSceneInfo.SceneObjectList, _1: false);
+		UpdateSceneObjState(BattleSceneInfo.SceneObjectList, p2: false);
 	}
 
-	public void LoadSceneObjs(List<BattleSceneObjectInfo> _1 = null)
+	public void LoadSceneObjs(List<BattleSceneObjectInfo> p1 = null)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			_1 = ((BattleSceneInfo != null) ? BattleSceneInfo.SceneObjectList : null);
+			p1 = ((BattleSceneInfo != null) ? BattleSceneInfo.SceneObjectList : null);
 		}
-		if (!_1.IsNullOrEmpty())
+		if (!p1.IsNullOrEmpty())
 		{
 			if (m_sceneObjContainer == null)
 			{
@@ -656,7 +656,7 @@ public class MapSceneBase(string _1) : MapSceneTaskBase(_1)
 				sceneObj2.ResetState();
 			}
 			{
-				foreach (BattleSceneObjectInfo item in _1)
+				foreach (BattleSceneObjectInfo item in p1)
 				{
 					SceneObj sceneObj = GetSceneObj(item.ID);
 					if (sceneObj == null)

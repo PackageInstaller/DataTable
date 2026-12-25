@@ -41,9 +41,9 @@ public class NoticeTextUIController : UIControllerBase
 
 	public bool IsShowNotice => m_isShowingNotice;
 
-	public void ShowNoticeText(string _1)
+	public void ShowNoticeText(string p1)
 	{
-		m_noticeObj.SetActiveSafely(_1: true);
+		m_noticeObj.SetActiveSafely(p2: true);
 		if (m_delayHideNoticeCoroutine != null)
 		{
 			StopCoroutine(m_delayHideNoticeCoroutine);
@@ -53,7 +53,7 @@ public class NoticeTextUIController : UIControllerBase
 		{
 			EventOnStart();
 		}
-		m_noticeText.text = _1;
+		m_noticeText.text = p1;
 		m_noticeText.lineSpacing = 0f;
 		RectTransform rectTransform = m_noticeText.transform as RectTransform;
 		m_noticeTextInitShowPos = m_noticeTextInitPos;
@@ -119,9 +119,9 @@ public class NoticeTextUIController : UIControllerBase
 		m_delayHideNoticeCoroutine = StartCoroutine(DelayHideNotice(ShowNoticeInterval));
 	}
 
-	private IEnumerator DelayHideNotice(float _1)
+	private IEnumerator DelayHideNotice(float p1)
 	{
-		yield return new WaitForSeconds(_1);
+		yield return new WaitForSeconds(p1);
 		m_isShowingNotice = false;
 		if (!m_isTotalEnd && EventOnFinished != null)
 		{
@@ -129,8 +129,8 @@ public class NoticeTextUIController : UIControllerBase
 		}
 	}
 
-	public void SetNoticeInterVal(float _1 = 2f)
+	public void SetNoticeInterVal(float p1 = 2f)
 	{
-		ShowNoticeInterval = _1;
+		ShowNoticeInterval = p1;
 	}
 }

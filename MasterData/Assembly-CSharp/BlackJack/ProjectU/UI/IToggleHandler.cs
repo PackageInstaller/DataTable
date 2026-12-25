@@ -4,5 +4,5 @@ public interface IToggleHandler
 {
 	UIToggleGroup toggleGroup { get; set; }
 
-	void SetToggle(bool _1, bool _1);
+	void SetToggle(bool p1, bool p2);
 }

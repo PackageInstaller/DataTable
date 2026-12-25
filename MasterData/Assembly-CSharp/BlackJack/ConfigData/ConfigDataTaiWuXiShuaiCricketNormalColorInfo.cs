@@ -213,7 +213,7 @@ public sealed class ConfigDataTaiWuXiShuaiCricketNormalColorInfo : IMessage<Conf
 		}
 	}
 
-	public string ColorName => ConfigDataUtils._0024MGb(ColorNameStrKey);
+	public string ColorName => ConfigDataUtils._0024Shb(ColorNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameAtSecondStrKey
@@ -228,7 +228,7 @@ public sealed class ConfigDataTaiWuXiShuaiCricketNormalColorInfo : IMessage<Conf
 		}
 	}
 
-	public string NameAtSecond => ConfigDataUtils._0024MGb(NameAtSecondStrKey);
+	public string NameAtSecond => ConfigDataUtils._0024Shb(NameAtSecondStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataTaiWuXiShuaiCricketNormalColorInfo()
@@ -236,22 +236,22 @@ public sealed class ConfigDataTaiWuXiShuaiCricketNormalColorInfo : IMessage<Conf
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataTaiWuXiShuaiCricketNormalColorInfo(ConfigDataTaiWuXiShuaiCricketNormalColorInfo _1)
+	public ConfigDataTaiWuXiShuaiCricketNormalColorInfo(ConfigDataTaiWuXiShuaiCricketNormalColorInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		GroupID_ = _1.GroupID_;
-		ColorType_ = _1.ColorType_;
-		Grade_ = _1.Grade_;
-		SellPrice_ = _1.SellPrice_;
-		CricketLuckDelta_ = _1.CricketLuckDelta_;
-		BattleProp_ = _1.BattleProp_;
-		IsTrash_ = _1.IsTrash_;
-		DisplayColor_ = _1.DisplayColor_;
-		NameOrder_ = _1.NameOrder_;
-		ColorNameStrKey_ = _1.ColorNameStrKey_;
-		NameAtSecondStrKey_ = _1.NameAtSecondStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		GroupID_ = p1.GroupID_;
+		ColorType_ = p1.ColorType_;
+		Grade_ = p1.Grade_;
+		SellPrice_ = p1.SellPrice_;
+		CricketLuckDelta_ = p1.CricketLuckDelta_;
+		BattleProp_ = p1.BattleProp_;
+		IsTrash_ = p1.IsTrash_;
+		DisplayColor_ = p1.DisplayColor_;
+		NameOrder_ = p1.NameOrder_;
+		ColorNameStrKey_ = p1.ColorNameStrKey_;
+		NameAtSecondStrKey_ = p1.NameAtSecondStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -261,71 +261,71 @@ public sealed class ConfigDataTaiWuXiShuaiCricketNormalColorInfo : IMessage<Conf
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataTaiWuXiShuaiCricketNormalColorInfo);
+		return Equals(p1 as ConfigDataTaiWuXiShuaiCricketNormalColorInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataTaiWuXiShuaiCricketNormalColorInfo _1)
+	public bool Equals(ConfigDataTaiWuXiShuaiCricketNormalColorInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (GroupID != _1.GroupID)
+		if (GroupID != p1.GroupID)
 		{
 			return false;
 		}
-		if (ColorType != _1.ColorType)
+		if (ColorType != p1.ColorType)
 		{
 			return false;
 		}
-		if (Grade != _1.Grade)
+		if (Grade != p1.Grade)
 		{
 			return false;
 		}
-		if (SellPrice != _1.SellPrice)
+		if (SellPrice != p1.SellPrice)
 		{
 			return false;
 		}
-		if (CricketLuckDelta != _1.CricketLuckDelta)
+		if (CricketLuckDelta != p1.CricketLuckDelta)
 		{
 			return false;
 		}
-		if (BattleProp != _1.BattleProp)
+		if (BattleProp != p1.BattleProp)
 		{
 			return false;
 		}
-		if (IsTrash != _1.IsTrash)
+		if (IsTrash != p1.IsTrash)
 		{
 			return false;
 		}
-		if (DisplayColor != _1.DisplayColor)
+		if (DisplayColor != p1.DisplayColor)
 		{
 			return false;
 		}
-		if (NameOrder != _1.NameOrder)
+		if (NameOrder != p1.NameOrder)
 		{
 			return false;
 		}
-		if (ColorNameStrKey != _1.ColorNameStrKey)
+		if (ColorNameStrKey != p1.ColorNameStrKey)
 		{
 			return false;
 		}
-		if (NameAtSecondStrKey != _1.NameAtSecondStrKey)
+		if (NameAtSecondStrKey != p1.NameAtSecondStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -394,71 +394,71 @@ public sealed class ConfigDataTaiWuXiShuaiCricketNormalColorInfo : IMessage<Conf
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (GroupID != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GroupID);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GroupID);
 		}
 		if (ColorType != TaiWuXiShuaiCricketColorType.TaiWuXiShuaiCricketColorType_All)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)ColorType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)ColorType);
 		}
 		if (Grade != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Grade);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Grade);
 		}
 		if (SellPrice != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(SellPrice);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(SellPrice);
 		}
 		if (CricketLuckDelta != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(CricketLuckDelta);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(CricketLuckDelta);
 		}
 		if (BattleProp != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(BattleProp);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(BattleProp);
 		}
 		if (IsTrash)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteBool(IsTrash);
+			p1.WriteRawTag(72);
+			p1.WriteBool(IsTrash);
 		}
 		if (DisplayColor.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(DisplayColor);
+			p1.WriteRawTag(82);
+			p1.WriteString(DisplayColor);
 		}
 		if (NameOrder != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(NameOrder);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(NameOrder);
 		}
 		if (ColorNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(ColorNameStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(ColorNameStrKey);
 		}
 		if (NameAtSecondStrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(NameAtSecondStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(NameAtSecondStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -522,108 +522,108 @@ public sealed class ConfigDataTaiWuXiShuaiCricketNormalColorInfo : IMessage<Conf
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataTaiWuXiShuaiCricketNormalColorInfo _1)
+	public void MergeFrom(ConfigDataTaiWuXiShuaiCricketNormalColorInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.GroupID != 0)
+			if (p1.GroupID != 0)
 			{
-				GroupID = _1.GroupID;
+				GroupID = p1.GroupID;
 			}
-			if (_1.ColorType != TaiWuXiShuaiCricketColorType.TaiWuXiShuaiCricketColorType_All)
+			if (p1.ColorType != TaiWuXiShuaiCricketColorType.TaiWuXiShuaiCricketColorType_All)
 			{
-				ColorType = _1.ColorType;
+				ColorType = p1.ColorType;
 			}
-			if (_1.Grade != 0)
+			if (p1.Grade != 0)
 			{
-				Grade = _1.Grade;
+				Grade = p1.Grade;
 			}
-			if (_1.SellPrice != 0)
+			if (p1.SellPrice != 0)
 			{
-				SellPrice = _1.SellPrice;
+				SellPrice = p1.SellPrice;
 			}
-			if (_1.CricketLuckDelta != 0)
+			if (p1.CricketLuckDelta != 0)
 			{
-				CricketLuckDelta = _1.CricketLuckDelta;
+				CricketLuckDelta = p1.CricketLuckDelta;
 			}
-			if (_1.BattleProp != 0)
+			if (p1.BattleProp != 0)
 			{
-				BattleProp = _1.BattleProp;
+				BattleProp = p1.BattleProp;
 			}
-			if (_1.IsTrash)
+			if (p1.IsTrash)
 			{
-				IsTrash = _1.IsTrash;
+				IsTrash = p1.IsTrash;
 			}
-			if (_1.DisplayColor.Length != 0)
+			if (p1.DisplayColor.Length != 0)
 			{
-				DisplayColor = _1.DisplayColor;
+				DisplayColor = p1.DisplayColor;
 			}
-			if (_1.NameOrder != 0)
+			if (p1.NameOrder != 0)
 			{
-				NameOrder = _1.NameOrder;
+				NameOrder = p1.NameOrder;
 			}
-			if (_1.ColorNameStrKey.Length != 0)
+			if (p1.ColorNameStrKey.Length != 0)
 			{
-				ColorNameStrKey = _1.ColorNameStrKey;
+				ColorNameStrKey = p1.ColorNameStrKey;
 			}
-			if (_1.NameAtSecondStrKey.Length != 0)
+			if (p1.NameAtSecondStrKey.Length != 0)
 			{
-				NameAtSecondStrKey = _1.NameAtSecondStrKey;
+				NameAtSecondStrKey = p1.NameAtSecondStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				GroupID = _1.ReadInt32();
+				GroupID = p1.ReadInt32();
 				break;
 			case 32u:
-				ColorType_ = (TaiWuXiShuaiCricketColorType)_1.ReadEnum();
+				ColorType_ = (TaiWuXiShuaiCricketColorType)p1.ReadEnum();
 				break;
 			case 40u:
-				Grade = _1.ReadInt32();
+				Grade = p1.ReadInt32();
 				break;
 			case 48u:
-				SellPrice = _1.ReadInt32();
+				SellPrice = p1.ReadInt32();
 				break;
 			case 56u:
-				CricketLuckDelta = _1.ReadInt32();
+				CricketLuckDelta = p1.ReadInt32();
 				break;
 			case 64u:
-				BattleProp = _1.ReadInt32();
+				BattleProp = p1.ReadInt32();
 				break;
 			case 72u:
-				IsTrash = _1.ReadBool();
+				IsTrash = p1.ReadBool();
 				break;
 			case 82u:
-				DisplayColor = string.Intern(_1.ReadString());
+				DisplayColor = string.Intern(p1.ReadString());
 				break;
 			case 88u:
-				NameOrder = _1.ReadInt32();
+				NameOrder = p1.ReadInt32();
 				break;
 			case 98u:
-				ColorNameStrKey = string.Intern(_1.ReadString());
+				ColorNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				NameAtSecondStrKey = string.Intern(_1.ReadString());
+				NameAtSecondStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

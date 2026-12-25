@@ -11,20 +11,20 @@ public static class GuildNetworkUtil
 {
 	private static List<UserSummary> m_userSummaryList;
 
-	public static void GetUserSummaryList(IEnumerable<string> _1, Action<bool, List<UserSummary>> _1)
+	public static void GetUserSummaryList(IEnumerable<string> p1, Action<bool, List<UserSummary>> p2)
 	{
-		if (_1 == null || !_1.Any())
+		if (p1 == null || !p1.Any())
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(arg1: false, null);
+				p2(arg1: false, null);
 			}
 			return;
 		}
-		GetUserSummaryNetWork getUserSummaryNetWork = new GetUserSummaryNetWork(_1);
+		GetUserSummaryNetWork getUserSummaryNetWork = new GetUserSummaryNetWork(p1);
 		getUserSummaryNetWork.EventOnStop += (Task task) =>
 		{
-			Action<bool, List<UserSummary>> action = _1;
+			Action<bool, List<UserSummary>> action = p2;
 			GetUserSummaryNetWork getUserSummaryNetWork2 = task as GetUserSummaryNetWork;
 			if (getUserSummaryNetWork2.Result != 0)
 			{
@@ -35,21 +35,21 @@ public static class GuildNetworkUtil
 		getUserSummaryNetWork.Start();
 	}
 
-	public static void GetUserSummaryList(string _1, Action<bool, List<UserSummary>> _1)
+	public static void GetUserSummaryList(string p1, Action<bool, List<UserSummary>> p2)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			Debug.Log("GetUserSummaryList USERID=NULL");
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(arg1: false, null);
+				p2(arg1: false, null);
 			}
 			return;
 		}
-		GetUserSummaryNetWork getUserSummaryNetWork = new GetUserSummaryNetWork(_1);
+		GetUserSummaryNetWork getUserSummaryNetWork = new GetUserSummaryNetWork(p1);
 		getUserSummaryNetWork.EventOnStop += (Task task) =>
 		{
-			Action<bool, List<UserSummary>> action = _1;
+			Action<bool, List<UserSummary>> action = p2;
 			GetUserSummaryNetWork getUserSummaryNetWork2 = task as GetUserSummaryNetWork;
 			if (getUserSummaryNetWork2.Result != 0)
 			{
@@ -60,17 +60,17 @@ public static class GuildNetworkUtil
 		getUserSummaryNetWork.Start();
 	}
 
-	public static void BuyFixStoreItem(int _1, FixedStoreItem _1, Action<bool, List<BagItem>> _1)
+	public static void BuyFixStoreItem(int p1, FixedStoreItem p2, Action<bool, List<BagItem>> p3)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1(arg1: false, null);
+				p3(arg1: false, null);
 			}
 			return;
 		}
-		BuyFixStoreItemNetWork buyFixStoreItemNetWork = new BuyFixStoreItemNetWork(_1, _1);
+		BuyFixStoreItemNetWork buyFixStoreItemNetWork = new BuyFixStoreItemNetWork(p1, p2);
 		buyFixStoreItemNetWork.EventOnStop += (Task task) =>
 		{
 			BuyFixStoreItemNetWork buyFixStoreItemNetWork2 = task as BuyFixStoreItemNetWork;
@@ -78,37 +78,37 @@ public static class GuildNetworkUtil
 			{
 				CommonUtility.ShowErrorCodeStringInfo(buyFixStoreItemNetWork2.Result);
 			}
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1(buyFixStoreItemNetWork2.Result == 0, buyFixStoreItemNetWork2.RewardList);
+				p3(buyFixStoreItemNetWork2.Result == 0, buyFixStoreItemNetWork2.RewardList);
 			}
 		};
 		buyFixStoreItemNetWork.Start();
 	}
 
-	public static bool IsSameIEnumerables<T1, T2>(IEnumerable<T1> _1, IEnumerable<T2> _1, Func<T1, bool> _1, Func<T2, bool> _1)
+	public static bool IsSameIEnumerables<T1, T2>(IEnumerable<T1> p1, IEnumerable<T2> p2, Func<T1, bool> p3, Func<T2, bool> p4)
 	{
-		if (_1 == null || _1 == null)
+		if (p1 == null || p2 == null)
 		{
 			return false;
 		}
-		bool num = _1 != null && _1.Any(_1);
-		bool flag = _1 != null && _1.Any(_1);
+		bool num = p3 != null && p1.Any(p3);
+		bool flag = p4 != null && p2.Any(p4);
 		return !(num | flag);
 	}
 
-	public static IEnumerable<TResult> SelectFromIEnumerable<TSource, TResult>(IEnumerable<TSource> _1, Func<TSource, bool> _1, Func<TSource, TResult> _1)
+	public static IEnumerable<TResult> SelectFromIEnumerable<TSource, TResult>(IEnumerable<TSource> p1, Func<TSource, bool> p2, Func<TSource, TResult> p3)
 	{
-		if (_1 == null || _1 == null || _1 == null)
+		if (p1 == null || p2 == null || p3 == null)
 		{
 			return null;
 		}
-		return _1.Where(_1).Select(_1);
+		return p1.Where(p2).Select(p3);
 	}
 
-	public static void UpdateGuildInfo(GuildDataSectionId? _1, Action<bool> _1 = null)
+	public static void UpdateGuildInfo(GuildDataSectionId? p1, Action<bool> p2 = null)
 	{
-		GuildGetGuildInfoNetTask guildGetGuildInfoNetTask = new GuildGetGuildInfoNetTask(_1);
+		GuildGetGuildInfoNetTask guildGetGuildInfoNetTask = new GuildGetGuildInfoNetTask(p1);
 		guildGetGuildInfoNetTask.EventOnStop += (Task task) =>
 		{
 			GuildGetGuildInfoNetTask guildGetGuildInfoNetTask2 = task as GuildGetGuildInfoNetTask;
@@ -116,9 +116,9 @@ public static class GuildNetworkUtil
 			{
 				CommonUtility.ShowErrorCodeStringInfo(guildGetGuildInfoNetTask2.Result);
 			}
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1(guildGetGuildInfoNetTask2.Result == 0);
+				p2(guildGetGuildInfoNetTask2.Result == 0);
 			}
 		};
 		guildGetGuildInfoNetTask.Start();

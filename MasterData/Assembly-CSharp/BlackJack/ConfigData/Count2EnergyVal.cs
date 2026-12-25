@@ -61,12 +61,12 @@ public sealed class Count2EnergyVal : IMessage<Count2EnergyVal>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public Count2EnergyVal(Count2EnergyVal _1)
+	public Count2EnergyVal(Count2EnergyVal p1)
 		: this()
 	{
-		Count_ = _1.Count_;
-		EnergyVal_ = _1.EnergyVal_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Count_ = p1.Count_;
+		EnergyVal_ = p1.EnergyVal_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class Count2EnergyVal : IMessage<Count2EnergyVal>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as Count2EnergyVal);
+		return Equals(p1 as Count2EnergyVal);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(Count2EnergyVal _1)
+	public bool Equals(Count2EnergyVal p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Count != _1.Count)
+		if (Count != p1.Count)
 		{
 			return false;
 		}
-		if (EnergyVal != _1.EnergyVal)
+		if (EnergyVal != p1.EnergyVal)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class Count2EnergyVal : IMessage<Count2EnergyVal>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Count != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Count);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Count);
 		}
 		if (EnergyVal != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(EnergyVal);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(EnergyVal);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class Count2EnergyVal : IMessage<Count2EnergyVal>, IMessage, IEqua
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(Count2EnergyVal _1)
+	public void MergeFrom(Count2EnergyVal p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Count != 0)
+			if (p1.Count != 0)
 			{
-				Count = _1.Count;
+				Count = p1.Count;
 			}
-			if (_1.EnergyVal != 0)
+			if (p1.EnergyVal != 0)
 			{
-				EnergyVal = _1.EnergyVal;
+				EnergyVal = p1.EnergyVal;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Count = _1.ReadInt32();
+				Count = p1.ReadInt32();
 				break;
 			case 16u:
-				EnergyVal = _1.ReadInt32();
+				EnergyVal = p1.ReadInt32();
 				break;
 			}
 		}

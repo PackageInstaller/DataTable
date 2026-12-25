@@ -35,33 +35,33 @@ public class BuddhaAffixDetailItemUIController : MonoBehaviour
 		m_showImageBuff = transform.Find("ShowImageBuff").GetComponent<CommonUIStateController>();
 	}
 
-	public void Show(int _1, int _1, bool _1 = true)
+	public void Show(int p1, int p2, bool p3 = true)
 	{
-		bool flag = BuddhaUIUtil.isEnemyAffix(_1, _1);
-		m_showImageBuff.SetActiveSafely(!flag & _1);
-		m_showImageDebuff.SetActiveSafely(flag & _1);
-		if (flag & _1)
+		bool flag = BuddhaUIUtil.isEnemyAffix(p1, p2);
+		m_showImageBuff.SetActiveSafely(!flag & p3);
+		m_showImageDebuff.SetActiveSafely(flag & p3);
+		if (flag & p3)
 		{
 			m_showImageDebuff.SetToUIStateExtra("Show");
 		}
-		if (!flag & _1)
+		if (!flag & p3)
 		{
 			m_showImageBuff.SetToUIStateExtra("Show");
 		}
 		_ = GameManager.Instance.PlayerContext;
-		m_valueText.text = BuddhaHelper._0024snB(_1, _1).ToString();
-		string text = (flag ? "Value" : "Aid");
-		if (!m_stateCtrl.CheckCurrentUIState(text))
+		m_valueText.text = BuddhaHelper._0024AoB(p1, p2).ToString();
+		string p4 = (flag ? "Value" : "Aid");
+		if (!m_stateCtrl.CheckCurrentUIState(p4))
 		{
-			m_stateCtrl.SetToUIStateExtra(text, false, false);
+			m_stateCtrl.SetToUIStateExtra(p4, p2: false, p3: false);
 		}
-		if (m_affixId != _1)
+		if (m_affixId != p2)
 		{
-			ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(_1);
+			ConfigDataBuddhaAffixInfo configDataBuddhaAffixInfo = ConfigDataLoader.Instance.GetConfigDataBuddhaAffixInfo(p2);
 			if (configDataBuddhaAffixInfo != null)
 			{
-				m_affixId = _1;
-				m_descText.text = ConfigDataUtils._0024MGb(configDataBuddhaAffixInfo.BuddhaAffixInfoStrKey);
+				m_affixId = p2;
+				m_descText.text = ConfigDataUtils._0024Shb(configDataBuddhaAffixInfo.BuddhaAffixInfoStrKey);
 				m_icon.sprite = AssetUtility.GetSprite(configDataBuddhaAffixInfo.Icon);
 			}
 		}

@@ -88,21 +88,21 @@ public class FengShenSelectInitHeroUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(int _1, int _1, bool _1, int _1, bool _1)
+	public void UpdatePanel(int p1, int p2, bool p3, int p4, bool p5)
 	{
-		int chiefCompleteRound = FengShenGameUtil.GetChiefCompleteRound(_1);
-		int chiefCompleteRound2 = FengShenGameUtil.GetChiefCompleteRound(_1);
-		int chiefNextRoundId = FengShenGameUtil.GetChiefNextRoundId(_1);
-		int chiefNextRoundId2 = FengShenGameUtil.GetChiefNextRoundId(_1);
-		int roundIndex = GetRoundIndex(_1, chiefCompleteRound);
-		int roundIndex2 = GetRoundIndex(_1, chiefCompleteRound2);
+		int chiefCompleteRound = FengShenGameUtil.GetChiefCompleteRound(p2);
+		int chiefCompleteRound2 = FengShenGameUtil.GetChiefCompleteRound(p4);
+		int chiefNextRoundId = FengShenGameUtil.GetChiefNextRoundId(p2);
+		int chiefNextRoundId2 = FengShenGameUtil.GetChiefNextRoundId(p4);
+		int roundIndex = GetRoundIndex(p1, chiefCompleteRound);
+		int roundIndex2 = GetRoundIndex(p1, chiefCompleteRound2);
 		UpdateRoundUI(roundIndex, roundIndex2);
-		UpdateLockUI(chiefNextRoundId, _1, chiefNextRoundId2, _1);
+		UpdateLockUI(chiefNextRoundId, p3, chiefNextRoundId2, p5);
 		UpdateRedMark();
 	}
 
@@ -111,17 +111,17 @@ public class FengShenSelectInitHeroUIController : UIControllerBase
 		m_taskRedMark.SetActiveSafely(FengShenGameUtil.HaveMissionRedMark());
 	}
 
-	private void UpdateRoundUI(int _1, int _1)
+	private void UpdateRoundUI(int p1, int p2)
 	{
-		m_leftZhoumu.SetActiveSafely(_1 >= 0);
-		m_rightZhoumu.SetActiveSafely(_1 >= 0);
+		m_leftZhoumu.SetActiveSafely(p1 >= 0);
+		m_rightZhoumu.SetActiveSafely(p2 >= 0);
 		m_leftZhoumu1.SetToUIStateExtra("UnFinished");
 		m_leftZhoumu2.SetToUIStateExtra("UnFinished");
 		m_leftZhoumu3.SetToUIStateExtra("UnFinished");
 		m_rightZhoumu1.SetToUIStateExtra("UnFinished");
 		m_rightZhoumu2.SetToUIStateExtra("UnFinished");
 		m_rightZhoumu3.SetToUIStateExtra("UnFinished");
-		switch (_1)
+		switch (p1)
 		{
 		case -1:
 			m_leftZhoumu1.SetToUIStateExtra("Now");
@@ -141,7 +141,7 @@ public class FengShenSelectInitHeroUIController : UIControllerBase
 			m_leftZhoumu3.SetToUIStateExtra("FinishedNow");
 			break;
 		}
-		switch (_1)
+		switch (p2)
 		{
 		case -1:
 			m_rightZhoumu1.SetToUIStateExtra("Now");
@@ -163,42 +163,42 @@ public class FengShenSelectInitHeroUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateLockUI(int _1, bool _1, int _1, bool _1)
+	private void UpdateLockUI(int p1, bool p2, int p3, bool p4)
 	{
-		if (_1)
+		if (p2)
 		{
-			string text = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(_1).UnlockDescStrKey);
-			m_leftStateCtrl.SetToUIStateExtra("Gray", true);
+			string text = ConfigDataUtils._0024Shb(ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(p1).UnlockDescStrKey);
+			m_leftStateCtrl.SetToUIStateExtra("Gray", p2: true);
 			m_leftStateCtrl.gameObject.FindChild("TipGroup/DescText").GetComponent<Text>().text = text;
 		}
 		else
 		{
-			m_leftStateCtrl.SetToUIStateExtra("Normal", true);
+			m_leftStateCtrl.SetToUIStateExtra("Normal", p2: true);
 		}
-		if (_1)
+		if (p4)
 		{
-			string text2 = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(_1).UnlockDescStrKey);
-			m_rightStateCtrl.SetToUIStateExtra("Gray", true);
+			string text2 = ConfigDataUtils._0024Shb(ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(p3).UnlockDescStrKey);
+			m_rightStateCtrl.SetToUIStateExtra("Gray", p2: true);
 			m_rightStateCtrl.gameObject.FindChild("TipGroup/DescText").GetComponent<Text>().text = text2;
 		}
 		else
 		{
-			m_rightStateCtrl.SetToUIStateExtra("Normal", true);
+			m_rightStateCtrl.SetToUIStateExtra("Normal", p2: true);
 		}
 	}
 
-	private int GetRoundIndex(int _1, int _1)
+	private int GetRoundIndex(int p1, int p2)
 	{
-		ConfigDataFengShenRoundInfo configDataFengShenRoundInfo = ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(_1);
-		if (configDataFengShenRoundInfo == null || _1 == 0)
+		ConfigDataFengShenRoundInfo configDataFengShenRoundInfo = ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(p1);
+		if (configDataFengShenRoundInfo == null || p2 == 0)
 		{
 			return -1;
 		}
-		if (_1 == _1)
+		if (p1 == p2)
 		{
 			return 0;
 		}
-		int roundIndex = GetRoundIndex(configDataFengShenRoundInfo.NextRoundId, _1);
+		int roundIndex = GetRoundIndex(configDataFengShenRoundInfo.NextRoundId, p2);
 		if (roundIndex == -1)
 		{
 			return -1;

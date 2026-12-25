@@ -45,13 +45,13 @@ public class LibClientStateMachine : StateMachine
 		State = 0;
 	}
 
-	public override int SetStateCheck(int _1, int _1 = -1, bool _1 = false)
+	public override int SetStateCheck(int p1, int p2 = -1, bool p3 = false)
 	{
 		int num = -1;
 		switch (State)
 		{
 		case 0:
-			switch (_1)
+			switch (p1)
 			{
 			case 1:
 				num = 1;
@@ -64,14 +64,14 @@ public class LibClientStateMachine : StateMachine
 			}
 			break;
 		case 99:
-			if (_1 == 4)
+			if (p1 == 4)
 			{
 				num = 100;
 				break;
 			}
 			return -1;
 		case 100:
-			switch (_1)
+			switch (p1)
 			{
 			case 1:
 				num = 1;
@@ -84,7 +84,7 @@ public class LibClientStateMachine : StateMachine
 			}
 			break;
 		case 1:
-			switch (_1)
+			switch (p1)
 			{
 			case 4:
 				num = 100;
@@ -97,7 +97,7 @@ public class LibClientStateMachine : StateMachine
 			}
 			break;
 		case 2:
-			switch (_1)
+			switch (p1)
 			{
 			case 4:
 				num = 100;
@@ -119,7 +119,7 @@ public class LibClientStateMachine : StateMachine
 			}
 			break;
 		case 3:
-			switch (_1)
+			switch (p1)
 			{
 			case 4:
 				num = 100;
@@ -135,7 +135,7 @@ public class LibClientStateMachine : StateMachine
 			}
 			break;
 		case 4:
-			switch (_1)
+			switch (p1)
 			{
 			case 4:
 				num = 100;
@@ -148,7 +148,7 @@ public class LibClientStateMachine : StateMachine
 			}
 			break;
 		case 5:
-			switch (_1)
+			switch (p1)
 			{
 			case 4:
 				num = 100;
@@ -165,7 +165,7 @@ public class LibClientStateMachine : StateMachine
 			}
 			break;
 		case 6:
-			switch (_1)
+			switch (p1)
 			{
 			case 3:
 				num = 99;
@@ -180,11 +180,11 @@ public class LibClientStateMachine : StateMachine
 		default:
 			return -1;
 		}
-		if (_1 != -1 && num != _1)
+		if (p2 != -1 && num != p2)
 		{
 			return -1;
 		}
-		if (!_1)
+		if (!p3)
 		{
 			State = num;
 		}

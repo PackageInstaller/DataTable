@@ -69,43 +69,43 @@ public class MergeSuccessPanelUICtrl : UIControllerBase
 	private void OnClose()
 	{
 		m_panelState.SetToUIStateExtra("Close");
-		m_btnClose.SetActiveSafely(_1: false);
+		m_btnClose.SetActiveSafely(p2: false);
 		if (OnCloseAction != null)
 		{
 			OnCloseAction();
 		}
 	}
 
-	public void ShowProp(SoulItemInfo _1)
+	public void ShowProp(SoulItemInfo p1)
 	{
 		m_panelState.SetToUIStateExtra("Show");
-		m_btnClose.SetActiveSafely(_1: true);
+		m_btnClose.SetActiveSafely(p2: true);
 		m_propItems.ClearItem();
 		m_propState.SetToUIStateExtra("Normal");
-		if (_1.AdvanceProperties != null)
+		if (p1.AdvanceProperties != null)
 		{
 			Dictionary<int, ConfigDataSoulLevelInfo> allConfigDataSoulLevelInfo = ConfigDataLoader.Instance.GetAllConfigDataSoulLevelInfo();
-			ConfigDataSoulLevelInfo configDataSoulLevelInfo = ConfigDataLoader.Instance.GetConfigDataSoulLevelInfo(_1.Level);
+			ConfigDataSoulLevelInfo configDataSoulLevelInfo = ConfigDataLoader.Instance.GetConfigDataSoulLevelInfo(p1.Level);
 			IOrderedEnumerable<KeyValuePair<int, ConfigDataSoulLevelInfo>> source = allConfigDataSoulLevelInfo.OrderBy((KeyValuePair<int, ConfigDataSoulLevelInfo> keyValuePair2) => keyValuePair2.Key);
 			if (configDataSoulLevelInfo != null)
 			{
 				int i;
-				for (i = 0; i < _1.AdvanceProperties.Count; i++)
+				for (i = 0; i < p1.AdvanceProperties.Count; i++)
 				{
 					PropertyItemMergeCtrl propertyItemMergeCtrl = m_propItems.CreateItem();
 					KeyValuePair<int, ConfigDataSoulLevelInfo> keyValuePair = source.FirstOrDefault((KeyValuePair<int, ConfigDataSoulLevelInfo> keyValuePair2) => keyValuePair2.Value.UnlockCount > i);
 					if (keyValuePair.Value != null)
 					{
-						propertyItemMergeCtrl.ShowProp(_1.AdvanceProperties.get_Item(i).Id, keyValuePair.Value.ID);
+						propertyItemMergeCtrl.ShowProp(p1.AdvanceProperties.get_Item(i).Id, keyValuePair.Value.ID);
 					}
 					else
 					{
-						propertyItemMergeCtrl.ShowProp(_1.AdvanceProperties.get_Item(i).Id, 0);
+						propertyItemMergeCtrl.ShowProp(p1.AdvanceProperties.get_Item(i).Id, 0);
 					}
 				}
 			}
 		}
-		m_item = _1;
+		m_item = p1;
 		CommonItemIconUIController commonItemIconUIController = null;
 		if (m_goSoulIconRoot.transform.childCount == 0)
 		{
@@ -124,9 +124,9 @@ public class MergeSuccessPanelUICtrl : UIControllerBase
 		}
 		if (commonItemIconUIController != null)
 		{
-			commonItemIconUIController.SetItemInfo(m_item, false);
+			commonItemIconUIController.SetItemInfo(m_item, p2: false);
 		}
-		m_txtName.text = ConfigDataUtils._0024MGb(m_item.ItemConfig.ItemNameStrKey);
+		m_txtName.text = ConfigDataUtils._0024Shb(m_item.ItemConfig.ItemNameStrKey);
 		UpdateLockState();
 	}
 
@@ -135,12 +135,12 @@ public class MergeSuccessPanelUICtrl : UIControllerBase
 		if (m_item.IsLocked)
 		{
 			m_lockState.SetToUIStateExtra("Lock");
-			m_btnDiscard.SetActiveSafely(_1: false);
+			m_btnDiscard.SetActiveSafely(p2: false);
 		}
 		else if (m_item.PreDiscard)
 		{
 			m_discardState.SetToUIStateExtra("Lock");
-			m_btnLock.SetActiveSafely(_1: false);
+			m_btnLock.SetActiveSafely(p2: false);
 		}
 		else
 		{
@@ -152,9 +152,9 @@ public class MergeSuccessPanelUICtrl : UIControllerBase
 	private void OnLockSwitch()
 	{
 		ItemLockNetTask itemLockNetTask = new ItemLockNetTask(m_item.InstanceId, !m_item.IsLocked);
-		itemLockNetTask.EventOnStop += (Task task) =>
+		itemLockNetTask.EventOnStop += (Task p1) =>
 		{
-			if (task is ItemLockNetTask { IsNetworkError: false } itemLockNetTask2)
+			if (p1 is ItemLockNetTask { IsNetworkError: false } itemLockNetTask2)
 			{
 				if (itemLockNetTask2.Result == 0)
 				{
@@ -187,9 +187,9 @@ public class MergeSuccessPanelUICtrl : UIControllerBase
 	public void OnDiscardSwitch()
 	{
 		ItemDiscardNetTask itemDiscardNetTask = new ItemDiscardNetTask(m_item.InstanceId, !m_item.PreDiscard);
-		itemDiscardNetTask.EventOnStop += (Task task) =>
+		itemDiscardNetTask.EventOnStop += (Task p1) =>
 		{
-			if (task is ItemDiscardNetTask { IsNetworkError: false } itemDiscardNetTask2)
+			if (p1 is ItemDiscardNetTask { IsNetworkError: false } itemDiscardNetTask2)
 			{
 				if (itemDiscardNetTask2.Result == 0)
 				{
@@ -197,7 +197,7 @@ public class MergeSuccessPanelUICtrl : UIControllerBase
 					{
 						UpdateLockState();
 					}
-					TipWindowUITask.ShowTipWindow(itemDiscardNetTask2.m_isDiscard ? ConfigDataUtils._0024nGb(StringTableId.StringTableId_BagDisCardTip1) : ConfigDataUtils._0024nGb(StringTableId.StringTableId_BagDisCardTip2));
+					TipWindowUITask.ShowTipWindow(itemDiscardNetTask2.m_isDiscard ? ConfigDataUtils._0024thb(StringTableId.StringTableId_BagDisCardTip1) : ConfigDataUtils._0024thb(StringTableId.StringTableId_BagDisCardTip2));
 				}
 				else
 				{

@@ -24,17 +24,17 @@ public class OneGradePanelMatItemUIController : UIControllerBase
 
 	public event Action<ItemInfo, int> EventOnItemClick;
 
-	public void ShowView(ItemInfo _1)
+	public void ShowView(ItemInfo p1)
 	{
-		m_itemInfo = _1;
+		m_itemInfo = p1;
 		m_hasCount = null;
 		ShowInternal();
 	}
 
-	public void ShowView(ItemInfo _1, int _1)
+	public void ShowView(ItemInfo p1, int p2)
 	{
-		m_itemInfo = _1;
-		m_hasCount = _1;
+		m_itemInfo = p1;
+		m_hasCount = p2;
 		ShowInternal();
 	}
 
@@ -52,7 +52,7 @@ public class OneGradePanelMatItemUIController : UIControllerBase
 
 	private void ShowInternal()
 	{
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		UIUtility.SetItemIcon(m_itemImage, m_itemInfo.ItemId, m_itemInfo.ItemType);
 		int count = m_itemInfo.Count;
 		if (!m_hasCount.HasValue)

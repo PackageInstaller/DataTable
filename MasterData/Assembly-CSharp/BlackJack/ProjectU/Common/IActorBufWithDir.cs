@@ -4,7 +4,7 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IActorBufWithDir
 {
-	void _0024xkC(BattleDir _1);
+	void _0024UlC(BattleDir p1);
 
-	BattleDir? _0024IlC();
+	BattleDir? _0024gmC();
 }

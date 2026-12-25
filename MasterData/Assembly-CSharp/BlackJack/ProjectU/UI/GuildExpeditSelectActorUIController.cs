@@ -101,11 +101,11 @@ public class GuildExpeditSelectActorUIController : UIControllerBase
 		m_nessConditionCtrl = m_nessConditionObj.gameObject.AddComponent<GuildExpeditSelectConditionUIController>();
 	}
 
-	public void UpdateInfo(ConfigDataGuildExpeditionBossInfo _1)
+	public void UpdateInfo(ConfigDataGuildExpeditionBossInfo p1)
 	{
-		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, true, true);
-		bool flag = BossInfo != _1;
-		BossInfo = _1;
+		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, p2: true);
+		bool flag = BossInfo != p1;
+		BossInfo = p1;
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return;
@@ -116,28 +116,28 @@ public class GuildExpeditSelectActorUIController : UIControllerBase
 		}
 		else
 		{
-			UpdateConditionState(_1: true);
+			UpdateConditionState(p1: true);
 		}
 		m_memberPool.ReleaseAll();
 		m_slotList.Clear();
-		for (int i = 0; i < _1.CharacterCount; i++)
+		for (int i = 0; i < p1.CharacterCount; i++)
 		{
 			DelegateActorSlotUIController delegateActorSlotUIController = m_memberPool.FetchComponent<DelegateActorSlotUIController>();
-			delegateActorSlotUIController.SetCooperateSlot(_1: false);
+			delegateActorSlotUIController.SetCooperateSlot(p1: false);
 			delegateActorSlotUIController.SetEmpty();
 			m_slotList.Add(delegateActorSlotUIController);
 		}
 		m_tempIntList.Clear();
-		foreach (IStaticActor item in projectUPlayerContext.GamePlayer._0024QmD())
+		foreach (IStaticActor item in projectUPlayerContext.GamePlayer._0024SnD())
 		{
-			m_tempIntList.Add(item._0024MIC());
+			m_tempIntList.Add(item._0024IJC());
 		}
 		m_actorListCtrl.UpdateView(m_tempIntList);
 	}
 
 	public void Close()
 	{
-		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, false, true);
+		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, p2: false);
 	}
 
 	private void ChangeConditionInfo()
@@ -181,10 +181,10 @@ public class GuildExpeditSelectActorUIController : UIControllerBase
 			_ = addConditionInfo;
 			m_conditionPool.Allocate(out var _);
 		}
-		UpdateConditionState(_1: true);
+		UpdateConditionState(p1: true);
 	}
 
-	private void UpdateConditionState(bool _1)
+	private void UpdateConditionState(bool p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || BossInfo == null)
 		{
@@ -193,7 +193,7 @@ public class GuildExpeditSelectActorUIController : UIControllerBase
 		bool flag = false;
 		int num = 0;
 		int num2 = 0;
-		if (_1)
+		if (p1)
 		{
 			m_nessConditionCtrl.UpdateText(m_nessCondition.GetProgressStr(0, BossInfo.CharacterCount));
 			List<GuildExpeditSelectConditionUIController> list = m_conditionPool.GetList();
@@ -214,7 +214,7 @@ public class GuildExpeditSelectActorUIController : UIControllerBase
 			flag = conditionCountAfterSelect >= BossInfo.CharacterCount;
 			foreach (IStaticActor item in charList)
 			{
-				num += item._0024dJC();
+				num += item._0024AKC();
 			}
 			List<GuildExpeditSelectConditionUIController> list2 = m_conditionPool.GetList();
 			for (int j = 0; j < m_addConditionInfos.Count; j++)
@@ -226,7 +226,7 @@ public class GuildExpeditSelectActorUIController : UIControllerBase
 					guildExpeditSelectConditionUIController2.UpdateText(m_addConditionInfos.get_Item(j).GetProgressStr(conditionCountAfterSelect, 1), conditionCountAfterSelect >= 1);
 				}
 			}
-			num2 = projectUPlayerContext.GamePlayer._0024wyD(BossInfo.ID, m_actorListCtrl.SelectActorIdList);
+			num2 = projectUPlayerContext.GamePlayer._0024yzD(BossInfo.ID, m_actorListCtrl.SelectActorIdList);
 			num2 -= num;
 		}
 		m_teamBtn.interactable = flag;
@@ -236,9 +236,9 @@ public class GuildExpeditSelectActorUIController : UIControllerBase
 		m_addValueTxt.text = "+" + num2;
 	}
 
-	private int GetConditionCountAfterSelect(DelegateConditionInfo _1)
+	private int GetConditionCountAfterSelect(DelegateConditionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return 0;
 		}
@@ -246,20 +246,20 @@ public class GuildExpeditSelectActorUIController : UIControllerBase
 		int num = 0;
 		foreach (IStaticActor item in charList)
 		{
-			num += _1.GetCount(item);
+			num += p1.GetCount(item);
 		}
 		return num;
 	}
 
-	private int OnOnCalcActorConditionFit(int _1, bool _1)
+	private int OnOnCalcActorConditionFit(int p1, bool p2)
 	{
 		return 0;
 	}
 
-	private void ActionAfterSortActorByCondition(List<int> _1)
+	private void ActionAfterSortActorByCondition(List<int> p1)
 	{
 		m_recommendActorList.Clear();
-		if (_1.IsNullOrEmpty())
+		if (p1.IsNullOrEmpty())
 		{
 			return;
 		}
@@ -267,14 +267,14 @@ public class GuildExpeditSelectActorUIController : UIControllerBase
 		{
 			if (m_addConditionInfos.get_Item(num) is DelegateBoolConditionInfo delegateBoolConditionInfo)
 			{
-				for (int i = 0; i < _1.Count; i++)
+				for (int i = 0; i < p1.Count; i++)
 				{
-					int num2 = _1.get_Item(i);
-					IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(num2);
-					if (delegateBoolConditionInfo.Check(staticActor) && i != 0)
+					int num2 = p1.get_Item(i);
+					IStaticActor p2 = GameStaticVar.gamePlayer._0024snD(num2);
+					if (delegateBoolConditionInfo.Check(p2) && i != 0)
 					{
-						_1.RemoveAt(i);
-						_1.Insert(0, num2);
+						p1.RemoveAt(i);
+						p1.Insert(0, num2);
 						m_recommendActorList.Add(num2);
 						break;
 					}
@@ -283,23 +283,23 @@ public class GuildExpeditSelectActorUIController : UIControllerBase
 		}
 	}
 
-	private bool SetRecommendState(int _1)
+	private bool SetRecommendState(int p1)
 	{
 		if (m_actorListCtrl.m_sortType != ESortType.Condition)
 		{
 			return false;
 		}
-		return m_recommendActorList.Contains(_1);
+		return m_recommendActorList.Contains(p1);
 	}
 
-	private void OnHandleActorClick(int _1, bool _1)
+	private void OnHandleActorClick(int p1, bool p2)
 	{
 		bool flag = false;
 		foreach (DelegateActorSlotUIController slot in m_slotList)
 		{
-			if (_1)
+			if (p2)
 			{
-				if (!slot.isEmpty && slot.actorId == _1)
+				if (!slot.isEmpty && slot.actorId == p1)
 				{
 					slot.SetEmpty();
 					flag = true;
@@ -308,15 +308,15 @@ public class GuildExpeditSelectActorUIController : UIControllerBase
 			}
 			else if (!slot.isCooperate && slot.isEmpty)
 			{
-				slot.SetActor(_1);
+				slot.SetActor(p1);
 				flag = true;
 				break;
 			}
 		}
 		if (flag)
 		{
-			m_actorListCtrl.SelectActor(_1, !_1);
-			UpdateConditionState(_1: false);
+			m_actorListCtrl.SelectActor(p1, !p2);
+			UpdateConditionState(p1: false);
 		}
 	}
 
@@ -326,16 +326,16 @@ public class GuildExpeditSelectActorUIController : UIControllerBase
 		m_actorListCtrl.m_sortType = ((sortType == ESortType.Condition) ? ESortType.BattlePowerUp : ESortType.Condition);
 	}
 
-	private void OnMemberItemInit(GameObjectPool.PoolObjHolder _1)
+	private void OnMemberItemInit(GameObjectPool.PoolObjHolder p1)
 	{
-		DelegateActorSlotUIController delegateActorSlotUIController = GameObjectUtility.AddControllerToGameObject<DelegateActorSlotUIController>(_1.obj);
+		DelegateActorSlotUIController delegateActorSlotUIController = GameObjectUtility.AddControllerToGameObject<DelegateActorSlotUIController>(p1.obj);
 		delegateActorSlotUIController.AddClickCbToIcon(ActorSlotClickCb);
-		_1.AddComponent(delegateActorSlotUIController);
+		p1.AddComponent(delegateActorSlotUIController);
 	}
 
-	private void ActorSlotClickCb(int _1)
+	private void ActorSlotClickCb(int p1)
 	{
-		OnHandleActorClick(_1, _1: true);
+		OnHandleActorClick(p1, p2: true);
 	}
 
 	private void OnCloseBtnClick()

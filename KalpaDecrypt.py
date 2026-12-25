@@ -1,6 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""《天地劫：幽城再临》UnityFS 完整性检测与 UnityCN 原地解密模块。"""
 from __future__ import annotations
 
 import json

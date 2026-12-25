@@ -58,38 +58,38 @@ public class GuildBattleGradeRewardUIController : UIControllerBase
 		m_starList.AddRange(m_starRoot.GetChildren());
 		foreach (GameObject star in m_starList)
 		{
-			star.SetActiveSafely(_1: false);
+			star.SetActiveSafely(p2: false);
 		}
 	}
 
-	public void InitItemPool(GameObject _1)
+	public void InitItemPool(GameObject p1)
 	{
-		GameObjectUtility.AddControllerToGameObject<GuildBattleGradeRewardItemUIController>(_1);
-		m_itemPool.Setup(_1, m_itemRoot);
+		GameObjectUtility.AddControllerToGameObject<GuildBattleGradeRewardItemUIController>(p1);
+		m_itemPool.Setup(p1, m_itemRoot);
 	}
 
 	public void UpdatePanel()
 	{
-		IGuild guild = GameStaticVar.playerContext.GamePlayer._0024mxd();
-		GuildBattleEntityBasicInfo basicInfo = GameStaticVar.playerContext.GamePlayer._0024mxd().GetGuildBattleEntityStaticInfo().BasicInfo;
-		m_guildName.text = guild._0024WAC();
-		UIUtility.SetPlayerHeadIcon(guild._0024DBC().Summary, m_charImage, m_rarityImage, m_frameImage);
-		GuildBattleGrade  = GuildBattleGrade.GuildBattleGrade_Unknow;
-		int _2 = 0;
-		GuildBattleUtil.ParseGradeScore(basicInfo.GradeScore, out , out _2);
-		if ( == GuildBattleGrade.GuildBattleGrade_Unknow)
+		IGuild guild = GameStaticVar.playerContext.GamePlayer._0024oyd();
+		GuildBattleEntityBasicInfo basicInfo = GameStaticVar.playerContext.GamePlayer._0024oyd().GetGuildBattleEntityStaticInfo().BasicInfo;
+		m_guildName.text = guild._0024RBC();
+		UIUtility.SetPlayerHeadIcon(guild._0024YcC().Summary, m_charImage, m_rarityImage, m_frameImage);
+		GuildBattleGrade p = GuildBattleGrade.GuildBattleGrade_Unknow;
+		int p2 = 0;
+		GuildBattleUtil.ParseGradeScore(basicInfo.GradeScore, out p, out p2);
+		if (p == GuildBattleGrade.GuildBattleGrade_Unknow)
 		{
 			return;
 		}
-		ConfigDataGuildBattleGradeInfo configDataGuildBattleGradeInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattleGradeInfo((int));
-		m_gradeName.text = ConfigDataUtils._0024MGb(configDataGuildBattleGradeInfo.NameStrKey);
+		ConfigDataGuildBattleGradeInfo configDataGuildBattleGradeInfo = ConfigDataLoader.Instance.GetConfigDataGuildBattleGradeInfo((int)p);
+		m_gradeName.text = ConfigDataUtils._0024Shb(configDataGuildBattleGradeInfo.NameStrKey);
 		m_gradeImage.sprite = AssetUtility.GetSprite(configDataGuildBattleGradeInfo.ResPath);
 		for (int i = 0; i < m_starBgList.Count; i++)
 		{
 			m_starBgList.get_Item(i).SetActiveSafely(i < configDataGuildBattleGradeInfo.StarLimit);
 			if (i < m_starList.Count)
 			{
-				m_starList.get_Item(i).SetActiveSafely(i < _2);
+				m_starList.get_Item(i).SetActiveSafely(i < p2);
 			}
 		}
 		List<ConfigDataGuildBattleGradeInfo> list = new List<ConfigDataGuildBattleGradeInfo>();
@@ -99,9 +99,9 @@ public class GuildBattleGradeRewardUIController : UIControllerBase
 		m_itemPool.Deactive();
 		foreach (ConfigDataGuildBattleGradeInfo item in list)
 		{
-			bool _3 = false;
-			GuildBattleGradeRewardItemUIController guildBattleGradeRewardItemUIController = m_itemPool.Allocate(out _3);
-			if (_3)
+			bool p3 = false;
+			GuildBattleGradeRewardItemUIController guildBattleGradeRewardItemUIController = m_itemPool.Allocate(out p3);
+			if (p3)
 			{
 				guildBattleGradeRewardItemUIController.Init(OnItemClick);
 			}
@@ -110,11 +110,11 @@ public class GuildBattleGradeRewardUIController : UIControllerBase
 		}
 	}
 
-	private void OnItemClick(GuildBattleGrade _1, int _1)
+	private void OnItemClick(GuildBattleGrade p1, int p2)
 	{
 		if (EventOnRewardBoxClick != null)
 		{
-			EventOnRewardBoxClick(_1, _1);
+			EventOnRewardBoxClick(p1, p2);
 		}
 	}
 }

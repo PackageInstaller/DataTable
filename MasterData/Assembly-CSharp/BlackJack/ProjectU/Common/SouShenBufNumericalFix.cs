@@ -5,43 +5,43 @@ namespace BlackJack.ProjectU.Common;
 
 public class SouShenBufNumericalFix : SouShenBufBase, INumericalCalcUnit
 {
-	public SouShenBufNumericalFix(int _1, ISouShenBufEnv _1)
-		: base(_1, _1)
+	public SouShenBufNumericalFix(int p1, ISouShenBufEnv p2)
+		: base(p1, p2)
 	{
 	}
 
-	public NumericalId _0024xvC()
+	public NumericalId _0024XwC()
 	{
-		return (NumericalId)_0024LJA().P1;
+		return (NumericalId)_0024BkA().P1;
 	}
 
-	public bool _0024XvC(NumericalCalcParam _1 = null)
+	public bool _0024ywC(NumericalCalcParam p1 = null)
 	{
-		if (!_0024oJA())
+		if (!_0024ekA())
 		{
 			return false;
 		}
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		ControllerId controllerId = (ControllerId)_1._0024KmA(0);
-		if (_0024VJA() ^ (controllerId == m_env._0024iWC()))
+		ControllerId controllerId = (ControllerId)p1._0024AMA(0);
+		if (_0024LkA() ^ (controllerId == m_env._0024IXC()))
 		{
 			return false;
 		}
-		BattleSouShenCard battleSouShenCard = _1._0024JmA<BattleSouShenCard>(0);
+		BattleSouShenCard battleSouShenCard = p1._0024ZmA<BattleSouShenCard>(0);
 		if (battleSouShenCard == null)
 		{
 			return false;
 		}
 		if (m_conf.P5 != null && m_conf.P5.Count > 0)
 		{
-			if (m_conf.P4 == 0 && !m_conf.P5.Contains((int)battleSouShenCard._0024RLA().CardType))
+			if (m_conf.P4 == 0 && !m_conf.P5.Contains((int)battleSouShenCard._0024HmA().CardType))
 			{
 				return false;
 			}
-			if (m_conf.P4 > 0 && !m_conf.P5.Contains(battleSouShenCard._0024rLA()))
+			if (m_conf.P4 > 0 && !m_conf.P5.Contains(battleSouShenCard._0024hmA()))
 			{
 				return false;
 			}
@@ -49,72 +49,72 @@ public class SouShenBufNumericalFix : SouShenBufBase, INumericalCalcUnit
 		return true;
 	}
 
-	public NumericalALG _0024yvC()
+	public NumericalALG _0024YwC()
 	{
-		return (NumericalALG)_0024LJA().P2;
+		return (NumericalALG)_0024BkA().P2;
 	}
 
-	public Fix64 _0024YvC()
+	public Fix64 _0024zwC()
 	{
-		return new Fix64(_0024LJA().P3);
+		return new Fix64(_0024BkA().P3);
 	}
 
-	public NumericalCalcUnitLifetime _0024zvC()
+	public NumericalCalcUnitLifetime _0024ZwC()
 	{
 		return NumericalCalcUnitLifetime.Continuous;
 	}
 
-	public void _0024ZvC(NumericalCalcUnitLifetime _1)
+	public void _0024aWC(NumericalCalcUnitLifetime p1)
 	{
 	}
 
-	private object _0024vJA(object[] _1, int _1)
+	private object _0024lkA(object[] p1, int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		if (_1.Length > _1)
+		if (p1.Length > p2)
 		{
-			return _1[_1];
+			return p1[p2];
 		}
 		return null;
 	}
 
-	private bool _0024VJA()
+	private bool _0024LkA()
 	{
 		return m_conf.P6 == 0;
 	}
 
-	private void _0024wJA()
+	private void _0024mkA()
 	{
-		if (!m_env._0024AxC())
+		if (!m_env._0024byC())
 		{
 			return;
 		}
-		ControllerId controllerId = m_env._0024iWC();
-		foreach (BattleSouShenCard item in m_env._0024DWC())
+		ControllerId p = m_env._0024IXC();
+		foreach (BattleSouShenCard item in m_env._0024eXC())
 		{
-			int num = (int)(long)_0024YvC();
-			m_env._0024fWC()._0024xab(controllerId, item, num);
+			int p2 = (int)(long)_0024zwC();
+			m_env._0024FXC()._0024Bbb(p, item, p2);
 		}
 	}
 
-	public override void _0024wvC()
+	public override void _0024WwC()
 	{
-		base._0024wvC();
-		if (_0024xvC() == NumericalId.NumericalId_CardCost)
+		base._0024WwC();
+		if (_0024XwC() == NumericalId.NumericalId_CardCost)
 		{
-			_0024wJA();
+			_0024mkA();
 		}
 	}
 
-	public override void _0024WvC()
+	public override void _0024xwC()
 	{
-		base._0024WvC();
-		if (_0024xvC() == NumericalId.NumericalId_CardCost)
+		base._0024xwC();
+		if (_0024XwC() == NumericalId.NumericalId_CardCost)
 		{
-			_0024wJA();
+			_0024mkA();
 		}
 	}
 }

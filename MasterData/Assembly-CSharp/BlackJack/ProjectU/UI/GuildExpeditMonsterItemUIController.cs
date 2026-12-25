@@ -33,11 +33,11 @@ public class GuildExpeditMonsterItemUIController : MonoBehaviour
 		m_stateButton.onClick.AddListener(OnItemBtnClick);
 	}
 
-	public void UpdateInfo(int _1)
+	public void UpdateInfo(int p1)
 	{
-		m_bossInfo = ConfigDataLoader.Instance.GetConfigDataGuildExpeditionBossInfo(_1);
-		m_stateCtrl.SetToUIStateExtra(GuildUIUtilExpedit.GetState(_1));
-		float scale = GuildUIUtilExpedit.GetScale(_1);
+		m_bossInfo = ConfigDataLoader.Instance.GetConfigDataGuildExpeditionBossInfo(p1);
+		m_stateCtrl.SetToUIStateExtra(GuildUIUtilExpedit.GetState(p1));
+		float scale = GuildUIUtilExpedit.GetScale(p1);
 		transform.localScale = new Vector3(scale, scale, scale);
 		if (m_bossInfo != null)
 		{
@@ -58,12 +58,12 @@ public class GuildExpeditMonsterItemUIController : MonoBehaviour
 	private void UpdateTime()
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (m_bossInfo != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && projectUPlayerContext.GamePlayer._0024mxd() != null)
+		if (m_bossInfo != null && projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null && projectUPlayerContext.GamePlayer._0024oyd() != null)
 		{
-			ILBExpeditionBossBase iLBExpeditionBossBase = projectUPlayerContext.GamePlayer._0024mxd()._0024rAC()._0024AAC(m_bossInfo.ID);
+			ILBExpeditionBossBase iLBExpeditionBossBase = projectUPlayerContext.GamePlayer._0024oyd()._0024mBC()._0024VbC(m_bossInfo.ID);
 			if (iLBExpeditionBossBase != null)
 			{
-				m_countDownTimeTxt.text = UIUtility.TimeSpanToString3(iLBExpeditionBossBase._0024VaC() - projectUPlayerContext.GetCurrServerTime(), "00:00:00");
+				m_countDownTimeTxt.text = UIUtility.TimeSpanToString3(iLBExpeditionBossBase._0024QbC() - projectUPlayerContext.GetCurrServerTime(), "00:00:00");
 			}
 		}
 	}

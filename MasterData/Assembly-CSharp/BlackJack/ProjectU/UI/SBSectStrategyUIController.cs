@@ -27,12 +27,12 @@ public class SBSectStrategyUIController : UIControllerBase
 		m_explainTip.AddClickListener(OnExplainBtnDown);
 	}
 
-	public void SetStrategyInfo(string _1, string _1, bool _1)
+	public void SetStrategyInfo(string p1, string p2, bool p3)
 	{
-		m_strategyTag.SetTextSafely(_1);
-		m_strategyText.SetTextSafely(_1);
-		m_explainTip.SetActiveSafely(_1);
-		m_strategyState.SetToUIStateExtra(string.IsNullOrEmpty(_1) ? "Empty" : "Common");
+		m_strategyTag.SetTextSafely(p1);
+		m_strategyText.SetTextSafely(p2);
+		m_explainTip.SetActiveSafely(p3);
+		m_strategyState.SetToUIStateExtra(string.IsNullOrEmpty(p2) ? "Empty" : "Common");
 	}
 
 	private void OnExplainBtnDown()

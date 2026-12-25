@@ -54,13 +54,13 @@ public class OperateBackFlowUIController : UIControllerBase
 		m_stateCtrl.SetToUIStateExtra("Show");
 	}
 
-	public void UpdateAllInfos(List<ConfigDataBackFlowActivity> _1)
+	public void UpdateAllInfos(List<ConfigDataBackFlowActivity> p1)
 	{
-		m_buttonParentCtrl.UpdateAllInfos(_1);
+		m_buttonParentCtrl.UpdateAllInfos(p1);
 		m_curSelectInfo = null;
-		if (_1 != null && _1.Count > 0)
+		if (p1 != null && p1.Count > 0)
 		{
-			EventToggleBtnClickCbInfo(_1.get_Item(0));
+			EventToggleBtnClickCbInfo(p1.get_Item(0));
 		}
 		else
 		{
@@ -68,29 +68,29 @@ public class OperateBackFlowUIController : UIControllerBase
 		}
 	}
 
-	public void SelectInfo(ConfigDataBackFlowActivity _1)
+	public void SelectInfo(ConfigDataBackFlowActivity p1)
 	{
-		if (m_curSelectInfo != _1)
+		if (m_curSelectInfo != p1)
 		{
-			m_curSelectInfo = _1;
-			m_buttonParentCtrl.UpdateInfo(_1);
-			m_buttonParentCtrl.SetSelectState(_1);
-			m_panelParentCtrl.OpenInfo(_1);
+			m_curSelectInfo = p1;
+			m_buttonParentCtrl.UpdateInfo(p1);
+			m_buttonParentCtrl.SetSelectState(p1);
+			m_panelParentCtrl.OpenInfo(p1);
 		}
 	}
 
-	public void UpdateInfo(ConfigDataBackFlowActivity _1)
+	public void UpdateInfo(ConfigDataBackFlowActivity p1)
 	{
-		if (m_curSelectInfo == _1)
+		if (m_curSelectInfo == p1)
 		{
-			m_buttonParentCtrl.UpdateInfo(_1);
-			m_panelParentCtrl.UpdateInfo(_1);
+			m_buttonParentCtrl.UpdateInfo(p1);
+			m_panelParentCtrl.UpdateInfo(p1);
 		}
 	}
 
 	public UIProcess CreateUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_stateCtrl, "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -99,43 +99,43 @@ public class OperateBackFlowUIController : UIControllerBase
 		m_panelParentCtrl.CloseAll();
 	}
 
-	private void EventToggleBtnClickCbInfo(ConfigDataBackFlowActivity _1)
+	private void EventToggleBtnClickCbInfo(ConfigDataBackFlowActivity p1)
 	{
 		if (EventPanelActivityBtnClickCb != null)
 		{
-			EventPanelActivityBtnClickCb(_1);
+			EventPanelActivityBtnClickCb(p1);
 		}
 	}
 
-	private void OnPanelItemClick(ConfigDataBackFlowActivity _1, ActivityParam _1)
+	private void OnPanelItemClick(ConfigDataBackFlowActivity p1, ActivityParam p2)
 	{
 		if (EventPanelItemClickCb != null)
 		{
-			EventPanelItemClickCb(_1, _1);
+			EventPanelItemClickCb(p1, p2);
 		}
 	}
 
-	private void OnPanelExplainBtnClick(ConfigDataBackFlowActivity _1)
+	private void OnPanelExplainBtnClick(ConfigDataBackFlowActivity p1)
 	{
 		if (EventPanelExplainBtnClickCb != null)
 		{
-			EventPanelExplainBtnClickCb(_1);
+			EventPanelExplainBtnClickCb(p1);
 		}
 	}
 
-	private void OnPanelTaskItemClick(ConfigDataBackFlowActivity _1, int _1)
+	private void OnPanelTaskItemClick(ConfigDataBackFlowActivity p1, int p2)
 	{
 		if (EventPanelTaskItemClickCb != null)
 		{
-			EventPanelTaskItemClickCb(_1, _1);
+			EventPanelTaskItemClickCb(p1, p2);
 		}
 	}
 
-	private void OnPanelTaskScoreClick(ConfigDataBackFlowActivity _1, int _1)
+	private void OnPanelTaskScoreClick(ConfigDataBackFlowActivity p1, int p2)
 	{
 		if (EventPanelTaskScoreClickCb != null)
 		{
-			EventPanelTaskScoreClickCb(_1, _1);
+			EventPanelTaskScoreClickCb(p1, p2);
 		}
 	}
 }

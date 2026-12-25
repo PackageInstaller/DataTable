@@ -70,54 +70,54 @@ public class TeamReadyPlayerUIController : UIControllerBase, IDragHandler, IEven
 		base.OnBindFiledsCompleted();
 		m_blessingBtn.onClick.AddListener(OnBlessingBtnClick);
 		EventTriggerListener eventTriggerListener = EventTriggerListener.Get(m_blessingBtn.gameObject);
-		eventTriggerListener.onDeselect = (EventTriggerListener.VoidDelegate)Delegate.Combine(eventTriggerListener.onDeselect, (EventTriggerListener.VoidDelegate)delegate
+		eventTriggerListener.onDeselect = (EventTriggerListener.VoidDelegate)Delegate.Combine(eventTriggerListener.onDeselect, (EventTriggerListener.VoidDelegate)((GameObject p1) =>
 		{
-			m_blessingTips.SetActiveSafely(_1: false);
-		});
+			m_blessingTips.SetActiveSafely(p2: false);
+		}));
 	}
 
-	public void OnDrag(PointerEventData _1)
+	public void OnDrag(PointerEventData p1)
 	{
 		if (actionOnDrag != null)
 		{
-			actionOnDrag(_1, this);
+			actionOnDrag(p1, this);
 		}
 	}
 
-	public void OnBeginDrag(PointerEventData _1)
+	public void OnBeginDrag(PointerEventData p1)
 	{
 		if (actionOnBeginDrag != null)
 		{
-			actionOnBeginDrag(_1, this);
+			actionOnBeginDrag(p1, this);
 		}
 	}
 
-	public void OnEndDrag(PointerEventData _1)
+	public void OnEndDrag(PointerEventData p1)
 	{
 		if (actionOnEndDrag != null)
 		{
-			actionOnEndDrag(_1, this);
+			actionOnEndDrag(p1, this);
 		}
 	}
 
-	public void SetIndex(int _1)
+	public void SetIndex(int p1)
 	{
-		m_slotId = _1;
-		m_numStateCtrl.SetToUIStateExtra((_1 + 1).ToString());
+		m_slotId = p1;
+		m_numStateCtrl.SetToUIStateExtra((p1 + 1).ToString());
 	}
 
-	public void SetPlayer(TeamPlayerContext _1)
+	public void SetPlayer(TeamPlayerContext p1)
 	{
-		m_context = _1;
-		m_nameText.text = _1.playerName;
-		UIUtility.SetPlayerNameplate(m_nameTagDummy, _1.nameplateId);
-		m_levelText.text = _1.level.ToString();
-		UIUtility.SetPlayerHeadIcon(_1.headIconId, m_iconImage, m_bgImage, m_frameRoot.transform, _1: false, !_1.isHeadFrameSet);
-		if (_1.isLeader)
+		m_context = p1;
+		m_nameText.text = p1.playerName;
+		UIUtility.SetPlayerNameplate(m_nameTagDummy, p1.nameplateId);
+		m_levelText.text = p1.level.ToString();
+		UIUtility.SetPlayerHeadIcon(p1.headIconId, m_iconImage, m_bgImage, m_frameRoot.transform, p5: false, !p1.isHeadFrameSet);
+		if (p1.isLeader)
 		{
 			m_mainStateCtrl.SetToUIStateExtra("Captain");
 		}
-		else if (_1.isReady)
+		else if (p1.isReady)
 		{
 			m_mainStateCtrl.SetToUIStateExtra("TeammemReady");
 		}
@@ -125,16 +125,16 @@ public class TeamReadyPlayerUIController : UIControllerBase, IDragHandler, IEven
 		{
 			m_mainStateCtrl.SetToUIStateExtra("Teammember");
 		}
-		if (_1.secretBuffId > 0)
+		if (p1.secretBuffId > 0)
 		{
-			m_blessingGroup.SetActiveSafely(_1: true);
-			ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(_1.secretBuffId);
-			m_blessingTipsTitle.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.NameDescStrKey);
-			m_blessingTipsDesc.text = ConfigDataUtils._0024MGb(configDataActorBufInfo.BuffDescStrKey);
+			m_blessingGroup.SetActiveSafely(p2: true);
+			ConfigDataActorBufInfo configDataActorBufInfo = ConfigDataLoader.Instance.GetConfigDataActorBufInfo(p1.secretBuffId);
+			m_blessingTipsTitle.text = ConfigDataUtils._0024Shb(configDataActorBufInfo.NameDescStrKey);
+			m_blessingTipsDesc.text = ConfigDataUtils._0024Shb(configDataActorBufInfo.BuffDescStrKey);
 		}
 		else
 		{
-			m_blessingGroup.SetActiveSafely(_1: false);
+			m_blessingGroup.SetActiveSafely(p2: false);
 		}
 	}
 

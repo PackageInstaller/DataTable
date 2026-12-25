@@ -37,17 +37,17 @@ public class TianDiZhanJiChallengeSmallLevelUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void RefreshView(int _1, bool _1, bool _1)
+	public void RefreshView(int p1, bool p2, bool p3)
 	{
-		m_levelId = _1;
-		ConfigDataTianDiZhanJiChallengeLevelInfo configDataTianDiZhanJiChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataTianDiZhanJiChallengeLevelInfo(_1);
+		m_levelId = p1;
+		ConfigDataTianDiZhanJiChallengeLevelInfo configDataTianDiZhanJiChallengeLevelInfo = ConfigDataLoader.Instance.GetConfigDataTianDiZhanJiChallengeLevelInfo(p1);
 		m_nameText.text = configDataTianDiZhanJiChallengeLevelInfo.Name;
 		m_bgImg.sprite = AssetUtility.GetSprite(configDataTianDiZhanJiChallengeLevelInfo.Icon);
-		if (!_1)
+		if (!p2)
 		{
 			m_stateCtrl.SetToUIStateExtra("Lock");
 		}
-		else if (_1)
+		else if (p3)
 		{
 			m_stateCtrl.SetToUIStateExtra("Normal");
 		}
@@ -57,9 +57,9 @@ public class TianDiZhanJiChallengeSmallLevelUIController : UIControllerBase
 		}
 	}
 
-	public void SetSelected(bool _1)
+	public void SetSelected(bool p1)
 	{
-		m_selectedGroup.SetActiveSafely(_1);
+		m_selectedGroup.SetActiveSafely(p1);
 	}
 
 	public int GetLevelId()

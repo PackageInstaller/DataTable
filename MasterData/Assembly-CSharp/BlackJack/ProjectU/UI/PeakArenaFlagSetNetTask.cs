@@ -8,9 +8,9 @@ public class PeakArenaFlagSetNetTask : NetWorkTaskBase
 {
 	private PeakArenaFlag m_peakArenaFlag;
 
-	public PeakArenaFlagSetNetTask(PeakArenaFlag _1)
+	public PeakArenaFlagSetNetTask(PeakArenaFlag p1)
 	{
-		m_peakArenaFlag = _1;
+		m_peakArenaFlag = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -34,9 +34,9 @@ public class PeakArenaFlagSetNetTask : NetWorkTaskBase
 		return (GameManager.Instance.PlayerContext as ProjectUPlayerContext).SendPeakArenaFlagSetReq(m_peakArenaFlag);
 	}
 
-	protected void OnPetSetAck(int _1)
+	protected void OnPetSetAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

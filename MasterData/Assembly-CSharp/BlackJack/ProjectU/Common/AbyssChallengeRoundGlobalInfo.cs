@@ -7,55 +7,55 @@ namespace BlackJack.ProjectU.Common;
 public class AbyssChallengeRoundGlobalInfo
 {
 	[CompilerGenerated]
-	private int _0024mX;
+	private int _0024Cy;
 
 	[CompilerGenerated]
-	private bool _0024MX;
+	private bool _0024dy;
 
 	[CompilerGenerated]
-	private int _0024nX;
+	private int _0024Dy;
 
 	[CompilerGenerated]
-	private int _0024NX;
+	private int _0024ey;
 
 	[CompilerGenerated]
-	private List<int> _0024oX;
+	private List<int> _0024Ey;
 
 	[CompilerGenerated]
-	private Dictionary<int, int> _0024OX;
+	private Dictionary<int, int> _0024fy;
 
 	[CompilerGenerated]
-	private Dictionary<int, int> _0024pX;
+	private Dictionary<int, int> _0024Fy;
 
 	[CompilerGenerated]
-	private int _0024PX;
+	private int _0024gy;
 
 	[CompilerGenerated]
-	private int _0024qX;
+	private int _0024Gy;
 
 	[CompilerGenerated]
-	private List<AbyssChallengePosEffectInfo> _0024QX;
+	private List<AbyssChallengePosEffectInfo> _0024hy;
 
 	[CompilerGenerated]
-	private DateTime _0024rX;
+	private DateTime _0024Hy;
 
 	[CompilerGenerated]
-	private DateTime _0024RX;
+	private DateTime _0024iy;
 
 	[CompilerGenerated]
-	private int _0024sX;
+	private int _0024Iy;
 
 	public int Round
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024mX;
+			return _0024Cy;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mX = value;
+			_0024Cy = value;
 		}
 	}
 
@@ -64,12 +64,12 @@ public class AbyssChallengeRoundGlobalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024MX;
+			return _0024dy;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024MX = value;
+			_0024dy = value;
 		}
 	}
 
@@ -78,12 +78,12 @@ public class AbyssChallengeRoundGlobalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024nX;
+			return _0024Dy;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024nX = value;
+			_0024Dy = value;
 		}
 	}
 
@@ -92,12 +92,12 @@ public class AbyssChallengeRoundGlobalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024NX;
+			return _0024ey;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024NX = value;
+			_0024ey = value;
 		}
 	}
 
@@ -106,12 +106,12 @@ public class AbyssChallengeRoundGlobalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024oX;
+			return _0024Ey;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024oX = value;
+			_0024Ey = value;
 		}
 	}
 
@@ -120,12 +120,12 @@ public class AbyssChallengeRoundGlobalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024OX;
+			return _0024fy;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024OX = value;
+			_0024fy = value;
 		}
 	}
 
@@ -134,12 +134,12 @@ public class AbyssChallengeRoundGlobalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024pX;
+			return _0024Fy;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024pX = value;
+			_0024Fy = value;
 		}
 	}
 
@@ -148,12 +148,12 @@ public class AbyssChallengeRoundGlobalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024PX;
+			return _0024gy;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024PX = value;
+			_0024gy = value;
 		}
 	}
 
@@ -162,12 +162,12 @@ public class AbyssChallengeRoundGlobalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024qX;
+			return _0024Gy;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024qX = value;
+			_0024Gy = value;
 		}
 	}
 
@@ -176,12 +176,12 @@ public class AbyssChallengeRoundGlobalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024QX;
+			return _0024hy;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QX = value;
+			_0024hy = value;
 		}
 	}
 
@@ -190,12 +190,12 @@ public class AbyssChallengeRoundGlobalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024rX;
+			return _0024Hy;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rX = value;
+			_0024Hy = value;
 		}
 	}
 
@@ -204,12 +204,12 @@ public class AbyssChallengeRoundGlobalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024RX;
+			return _0024iy;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RX = value;
+			_0024iy = value;
 		}
 	}
 
@@ -218,12 +218,12 @@ public class AbyssChallengeRoundGlobalInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024sX;
+			return _0024Iy;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sX = value;
+			_0024Iy = value;
 		}
 	}
 
@@ -237,7 +237,7 @@ public class AbyssChallengeRoundGlobalInfo
 		EndTime = DateTime.MinValue;
 	}
 
-	public AbyssChallengeRoundGlobalInfo _0024Ydb()
+	public AbyssChallengeRoundGlobalInfo _0024eeb()
 	{
 		AbyssChallengeRoundGlobalInfo abyssChallengeRoundGlobalInfo = new AbyssChallengeRoundGlobalInfo
 		{
@@ -272,27 +272,27 @@ public class AbyssChallengeRoundGlobalInfo
 		return abyssChallengeRoundGlobalInfo;
 	}
 
-	public void _0024zdb(AbyssChallengeRoundGlobalInfo _1)
+	public void _0024Eeb(AbyssChallengeRoundGlobalInfo p1)
 	{
-		Round = _1.Round;
-		IsLoopReset = _1.IsLoopReset;
-		FirstHalfConfId = _1.FirstHalfConfId;
-		FirstBattlePoolId = _1.FirstBattlePoolId;
-		SecondHalfConfId = _1.SecondHalfConfId;
-		SecondBattleSceneId = _1.SecondBattleSceneId;
-		StartTime = _1.StartTime;
-		EndTime = _1.EndTime;
-		RankTypeP1 = _1.RankTypeP1;
-		FirstRandomEffectIds.AddRange(_1.FirstRandomEffectIds);
-		foreach (KeyValuePair<int, int> achievementRandomEffect in _1.AchievementRandomEffects)
+		Round = p1.Round;
+		IsLoopReset = p1.IsLoopReset;
+		FirstHalfConfId = p1.FirstHalfConfId;
+		FirstBattlePoolId = p1.FirstBattlePoolId;
+		SecondHalfConfId = p1.SecondHalfConfId;
+		SecondBattleSceneId = p1.SecondBattleSceneId;
+		StartTime = p1.StartTime;
+		EndTime = p1.EndTime;
+		RankTypeP1 = p1.RankTypeP1;
+		FirstRandomEffectIds.AddRange(p1.FirstRandomEffectIds);
+		foreach (KeyValuePair<int, int> achievementRandomEffect in p1.AchievementRandomEffects)
 		{
 			AchievementRandomEffects.set_Item(achievementRandomEffect.Key, achievementRandomEffect.Value);
 		}
-		foreach (KeyValuePair<int, int> firstHalfRandomEffect in _1.FirstHalfRandomEffects)
+		foreach (KeyValuePair<int, int> firstHalfRandomEffect in p1.FirstHalfRandomEffects)
 		{
 			FirstHalfRandomEffects.set_Item(firstHalfRandomEffect.Key, firstHalfRandomEffect.Value);
 		}
-		foreach (AbyssChallengePosEffectInfo secondPosEffect in _1.SecondPosEffects)
+		foreach (AbyssChallengePosEffectInfo secondPosEffect in p1.SecondPosEffects)
 		{
 			AbyssChallengePosEffectInfo item = new AbyssChallengePosEffectInfo
 			{

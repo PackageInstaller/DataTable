@@ -112,15 +112,15 @@ public sealed class ConfigDataSouShenCardGroupRuleInfo : IMessage<ConfigDataSouS
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSouShenCardGroupRuleInfo(ConfigDataSouShenCardGroupRuleInfo _1)
+	public ConfigDataSouShenCardGroupRuleInfo(ConfigDataSouShenCardGroupRuleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CardType_ = _1.CardType_;
-		TypeMaxCountInGroup_ = _1.TypeMaxCountInGroup_;
-		SingleMaxCountInGroup_ = _1.SingleMaxCountInGroup_;
-		OwnMaxLimit_ = _1.OwnMaxLimit_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CardType_ = p1.CardType_;
+		TypeMaxCountInGroup_ = p1.TypeMaxCountInGroup_;
+		SingleMaxCountInGroup_ = p1.SingleMaxCountInGroup_;
+		OwnMaxLimit_ = p1.OwnMaxLimit_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ConfigDataSouShenCardGroupRuleInfo : IMessage<ConfigDataSouS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSouShenCardGroupRuleInfo);
+		return Equals(p1 as ConfigDataSouShenCardGroupRuleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSouShenCardGroupRuleInfo _1)
+	public bool Equals(ConfigDataSouShenCardGroupRuleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CardType != _1.CardType)
+		if (CardType != p1.CardType)
 		{
 			return false;
 		}
-		if (TypeMaxCountInGroup != _1.TypeMaxCountInGroup)
+		if (TypeMaxCountInGroup != p1.TypeMaxCountInGroup)
 		{
 			return false;
 		}
-		if (SingleMaxCountInGroup != _1.SingleMaxCountInGroup)
+		if (SingleMaxCountInGroup != p1.SingleMaxCountInGroup)
 		{
 			return false;
 		}
-		if (OwnMaxLimit != _1.OwnMaxLimit)
+		if (OwnMaxLimit != p1.OwnMaxLimit)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ConfigDataSouShenCardGroupRuleInfo : IMessage<ConfigDataSouS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CardType != SouShenCardType.SouShenCardType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)CardType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)CardType);
 		}
 		if (TypeMaxCountInGroup != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(TypeMaxCountInGroup);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(TypeMaxCountInGroup);
 		}
 		if (SingleMaxCountInGroup != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(SingleMaxCountInGroup);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(SingleMaxCountInGroup);
 		}
 		if (OwnMaxLimit != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(OwnMaxLimit);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(OwnMaxLimit);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ConfigDataSouShenCardGroupRuleInfo : IMessage<ConfigDataSouS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSouShenCardGroupRuleInfo _1)
+	public void MergeFrom(ConfigDataSouShenCardGroupRuleInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.CardType != SouShenCardType.SouShenCardType_None)
+			if (p1.CardType != SouShenCardType.SouShenCardType_None)
 			{
-				CardType = _1.CardType;
+				CardType = p1.CardType;
 			}
-			if (_1.TypeMaxCountInGroup != 0)
+			if (p1.TypeMaxCountInGroup != 0)
 			{
-				TypeMaxCountInGroup = _1.TypeMaxCountInGroup;
+				TypeMaxCountInGroup = p1.TypeMaxCountInGroup;
 			}
-			if (_1.SingleMaxCountInGroup != 0)
+			if (p1.SingleMaxCountInGroup != 0)
 			{
-				SingleMaxCountInGroup = _1.SingleMaxCountInGroup;
+				SingleMaxCountInGroup = p1.SingleMaxCountInGroup;
 			}
-			if (_1.OwnMaxLimit != 0)
+			if (p1.OwnMaxLimit != 0)
 			{
-				OwnMaxLimit = _1.OwnMaxLimit;
+				OwnMaxLimit = p1.OwnMaxLimit;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CardType_ = (SouShenCardType)_1.ReadEnum();
+				CardType_ = (SouShenCardType)p1.ReadEnum();
 				break;
 			case 32u:
-				TypeMaxCountInGroup = _1.ReadInt32();
+				TypeMaxCountInGroup = p1.ReadInt32();
 				break;
 			case 40u:
-				SingleMaxCountInGroup = _1.ReadInt32();
+				SingleMaxCountInGroup = p1.ReadInt32();
 				break;
 			case 48u:
-				OwnMaxLimit = _1.ReadInt32();
+				OwnMaxLimit = p1.ReadInt32();
 				break;
 			}
 		}

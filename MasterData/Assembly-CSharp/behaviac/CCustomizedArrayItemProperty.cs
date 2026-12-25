@@ -6,32 +6,32 @@ public class CCustomizedArrayItemProperty<T> : CProperty<T>, ICustomizedProperty
 {
 	private uint _0024Ob;
 
-	public CCustomizedArrayItemProperty(uint _1, string _1)
-		: base(_1)
+	public CCustomizedArrayItemProperty(uint p1, string p2)
+		: base(p2)
 	{
-		_0024Ob = _1;
+		_0024Ob = p1;
 	}
 
-	public override T _0024vyc(Agent _1, int _1)
+	public override T _0024qzc(Agent p1, int p2)
 	{
-		List<T> variable = _1.GetVariable<List<T>>(_0024Ob);
+		List<T> variable = p1.GetVariable<List<T>>(_0024Ob);
 		if (variable != null)
 		{
-			return variable.get_Item(_1);
+			return variable.get_Item(p2);
 		}
 		return default;
 	}
 
-	public override void _0024uyc(Agent _1, T _1, int _1)
+	public override void _0024pzc(Agent p1, T p2, int p3)
 	{
-		List<T> variable = _1.GetVariable<List<T>>(_0024Ob);
+		List<T> variable = p1.GetVariable<List<T>>(_0024Ob);
 		if (variable != null)
 		{
-			variable.set_Item(_1, _1);
+			variable.set_Item(p3, p2);
 		}
 	}
 
-	public IInstantiatedVariable _0024Vyc()
+	public IInstantiatedVariable _0024Qzc()
 	{
 		return new CArrayItemVariable<T>(_0024Ob, Name);
 	}

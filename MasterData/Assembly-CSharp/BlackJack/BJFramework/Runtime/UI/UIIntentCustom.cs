@@ -4,146 +4,146 @@ using UnityEngine;
 
 namespace BlackJack.BJFramework.Runtime.UI;
 
-public class UIIntentCustom(string _1, string _1 = null) : UIIntent(_1, _1)
+public class UIIntentCustom(string p1, string p2 = null) : UIIntent(p1, p2)
 {
 	private readonly Dictionary<string, object> m_params = new Dictionary<string, object>();
 
-	public void SetParam(string _1, object _1)
+	public void SetParam(string p1, object p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
-			if (TryGetParam(_1, out var _))
+			if (TryGetParam(p1, out var _))
 			{
-				m_params.Remove(_1);
+				m_params.Remove(p1);
 			}
 		}
 		else
 		{
-			m_params.set_Item(_1, _1);
+			m_params.set_Item(p1, p2);
 		}
 	}
 
-	public void RemoveParam(string _1)
+	public void RemoveParam(string p1)
 	{
-		if (m_params.ContainsKey(_1))
+		if (m_params.ContainsKey(p1))
 		{
-			m_params.Remove(_1);
+			m_params.Remove(p1);
 		}
 	}
 
-	public void SetParam(string _1, int _1)
+	public void SetParam(string p1, int p2)
 	{
-		SetParam<int>(_1, _1);
+		SetParam<int>(p1, p2);
 	}
 
-	public void SetParam(string _1, long _1)
+	public void SetParam(string p1, long p2)
 	{
-		SetParam<long>(_1, _1);
+		SetParam<long>(p1, p2);
 	}
 
-	public void SetParam(string _1, uint _1)
+	public void SetParam(string p1, uint p2)
 	{
-		SetParam<uint>(_1, _1);
+		SetParam<uint>(p1, p2);
 	}
 
-	public void SetParam(string _1, ulong _1)
+	public void SetParam(string p1, ulong p2)
 	{
-		SetParam<ulong>(_1, _1);
+		SetParam<ulong>(p1, p2);
 	}
 
-	public void SetParam(string _1, short _1)
+	public void SetParam(string p1, short p2)
 	{
-		SetParam<short>(_1, _1);
+		SetParam<short>(p1, p2);
 	}
 
-	public void SetParam(string _1, ushort _1)
+	public void SetParam(string p1, ushort p2)
 	{
-		SetParam<ushort>(_1, _1);
+		SetParam<ushort>(p1, p2);
 	}
 
-	public void SetParam(string _1, char _1)
+	public void SetParam(string p1, char p2)
 	{
-		SetParam<char>(_1, _1);
+		SetParam<char>(p1, p2);
 	}
 
-	public void SetParam(string _1, byte _1)
+	public void SetParam(string p1, byte p2)
 	{
-		SetParam<byte>(_1, _1);
+		SetParam<byte>(p1, p2);
 	}
 
-	public void SetParam(string _1, sbyte _1)
+	public void SetParam(string p1, sbyte p2)
 	{
-		SetParam<sbyte>(_1, _1);
+		SetParam<sbyte>(p1, p2);
 	}
 
-	public void SetParam(string _1, float _1)
+	public void SetParam(string p1, float p2)
 	{
-		SetParam<float>(_1, _1);
+		SetParam<float>(p1, p2);
 	}
 
-	public void SetParam(string _1, double _1)
+	public void SetParam(string p1, double p2)
 	{
-		SetParam<double>(_1, _1);
+		SetParam<double>(p1, p2);
 	}
 
-	public void SetParam(string _1, decimal _1)
+	public void SetParam(string p1, decimal p2)
 	{
-		SetParam<decimal>(_1, _1);
+		SetParam<decimal>(p1, p2);
 	}
 
-	public void SetParam(string _1, DateTime _1)
+	public void SetParam(string p1, DateTime p2)
 	{
-		SetParam<DateTime>(_1, _1);
+		SetParam<DateTime>(p1, p2);
 	}
 
-	public void SetParam(string _1, TimeSpan _1)
+	public void SetParam(string p1, TimeSpan p2)
 	{
-		SetParam<TimeSpan>(_1, _1);
+		SetParam<TimeSpan>(p1, p2);
 	}
 
-	public void SetParam(string _1, Vector3 _1)
+	public void SetParam(string p1, Vector3 p2)
 	{
-		if (!TryGetParam(_1, out var _2) || (Vector3)_2 != _1)
+		if (!TryGetParam(p1, out var p3) || (Vector3)p3 != p2)
 		{
-			m_params.set_Item(_1, (object)_1);
+			m_params.set_Item(p1, (object)p2);
 		}
 	}
 
-	public void SetParam(string _1, Vector2 _1)
+	public void SetParam(string p1, Vector2 p2)
 	{
-		if (!TryGetParam(_1, out var _2) || (Vector2)_2 != _1)
+		if (!TryGetParam(p1, out var p3) || (Vector2)p3 != p2)
 		{
-			m_params.set_Item(_1, (object)_1);
+			m_params.set_Item(p1, (object)p2);
 		}
 	}
 
-	private void SetParam<T>(string _1, T _1) where T : struct, IEquatable<T>
+	private void SetParam<T>(string p1, T p2) where T : struct, IEquatable<T>
 	{
-		if (!TryGetParam(_1, out var _2) || !((T)_2/*cast due to constrained. prefix*/).Equals(_1))
+		if (!TryGetParam(p1, out var p3) || !((T)p3/*cast due to constrained. prefix*/).Equals(p2))
 		{
-			m_params.set_Item(_1, (object)_1);
+			m_params.set_Item(p1, (object)p2);
 		}
 	}
 
-	public bool TryGetParam(string _1, out object _1)
+	public bool TryGetParam(string p1, out object p2)
 	{
-		return m_params.TryGetValue(_1, out _1);
+		return m_params.TryGetValue(p1, out p2);
 	}
 
-	public T GetClassParam<T>(string _1) where T : class
+	public T GetClassParam<T>(string p1) where T : class
 	{
-		if (TryGetParam(_1, out var _2))
+		if (TryGetParam(p1, out var p2))
 		{
-			return _2 as T;
+			return p2 as T;
 		}
 		return null;
 	}
 
-	public T GetStructParam<T>(string _1) where T : struct
+	public T GetStructParam<T>(string p1) where T : struct
 	{
-		if (TryGetParam(_1, out var _2))
+		if (TryGetParam(p1, out var p2))
 		{
-			return (T)_2;
+			return (T)p2;
 		}
 		return default;
 	}

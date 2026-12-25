@@ -6,9 +6,9 @@ public class XiyouPackChooseCardNetTask : NetWorkTaskBase<XiyouPackChooseCardNet
 {
 	private readonly List<int> m_indexList;
 
-	public XiyouPackChooseCardNetTask(List<int> _1)
+	public XiyouPackChooseCardNetTask(List<int> p1)
 	{
-		m_indexList = _1;
+		m_indexList = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -28,9 +28,9 @@ public class XiyouPackChooseCardNetTask : NetWorkTaskBase<XiyouPackChooseCardNet
 		m_playerContext.EventOnXiyouPackChooseCardAck -= OnFinishAck;
 	}
 
-	private void OnFinishAck(int _1, List<int> _1)
+	private void OnFinishAck(int p1, List<int> p2)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

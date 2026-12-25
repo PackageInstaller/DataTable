@@ -16,7 +16,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask).Name)
+public sealed class SelectCardUITask(string p1) : UITask(typeof(SelectCardUITask).Name)
 {
 	public enum ShowState
 	{
@@ -146,11 +146,11 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 
 	public ProjectUPlayerContext PlayerContext => GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 
-	public static SelectCardUITask StartTask(UIIntent _1, Action _1, int _1 = 0)
+	public static SelectCardUITask StartTask(UIIntent p1, Action p2, int p3 = 0)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SelectCardUITask).Name);
-		uIIntentReturnable.SetParam("CardPoolID", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is SelectCardUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(SelectCardUITask).Name);
+		uIIntentReturnable.SetParam("CardPoolID", p3);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p2) is SelectCardUITask result))
 		{
 			Debug.LogError("start SelectCardUITask error! ");
 			return null;
@@ -163,25 +163,25 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 		return m_instance;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		if (CommonUITask.Instance != null)
 		{
 			CommonUITask.Instance.LockTeamInvite(ETeamInviteLockType.SelectCard);
 		}
 		m_instance = this;
-		InitParam(_1);
+		InitParam(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	public void InitParam(UIIntent _1)
+	public void InitParam(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
-			if (uIIntentCustom.TryGetParam("CardPoolID", out var _2))
+			if (uIIntentCustom.TryGetParam("CardPoolID", out var p2))
 			{
-				m_iPoolID = (int)_2;
+				m_iPoolID = (int)p2;
 				uIIntentCustom.RemoveParam("CardPoolID");
 				Debug.Log("UISelectCardTask" + m_iPoolID);
 			}
@@ -197,9 +197,9 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 		}
 	}
 
-	private static void LogVideoString(string _1)
+	private static void LogVideoString(string p1)
 	{
-		Debug.LogWarning(_1);
+		Debug.LogWarning(p1);
 	}
 
 	protected override void OnStop()
@@ -226,28 +226,28 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 		{
 			CommonUITask.Instance.UnLockTeamInvite(ETeamInviteLockType.SelectCard);
 		}
-		Singleton<EventManager>.Instance._0024vNb(EventID.SelectCard_Close);
+		Singleton<EventManager>.Instance._0024bOb(EventID.SelectCard_Close);
 		m_mainCtrl.StopAllVideo();
 		ResourceManager.Instance.UnloadUnusedAssets();
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		if (CommonUITask.Instance != null)
 		{
 			CommonUITask.Instance.LockTeamInvite(ETeamInviteLockType.SelectCard);
 		}
-		InitParam(_1);
+		InitParam(p1);
 		StateToShow = ShowState.SelectCard;
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -271,7 +271,7 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 		{
 			ConfigDataCardPoolInfo value = item.Value;
 			bool flag = true;
-			if (!PlayerContext.GamePlayer._0024ZWD(value.ID))
+			if (!PlayerContext.GamePlayer._0024ByD(value.ID))
 			{
 				flag = false;
 			}
@@ -344,7 +344,7 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 			m_mainCtrl.PreviewCharacterFunc = PreviewChar;
 			m_mainCtrl.SetButtonClickListener("m_btnRule", OnShowRule);
 			m_mainCtrl.SetBelongUITask(this);
-			m_mainCtrl.SetButtonClickListener("m_mainButton", delegate
+			m_mainCtrl.SetButtonClickListener("m_mainButton", (UIControllerBase p1) =>
 			{
 				QuickEnterUITask.SetBelongUITask(this);
 			});
@@ -370,11 +370,11 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 		m_wishSelCtrl.BelongTask = this;
 	}
 
-	private void ShowLayer(int _1)
+	private void ShowLayer(int p1)
 	{
 		for (int i = 0; i < m_layerArray.Length; i++)
 		{
-			if (i == _1)
+			if (i == p1)
 			{
 				if (m_layerArray[i].State != SceneLayerBase.LayerState.InStack)
 				{
@@ -388,9 +388,9 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 		}
 	}
 
-	public void ShowWishSel(bool _1)
+	public void ShowWishSel(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			if (m_layerArray[4].State != SceneLayerBase.LayerState.InStack)
 			{
@@ -401,15 +401,15 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 		{
 			SceneManager.Instance.PopLayer(m_layerArray[4]);
 		}
-		m_mainCtrl.OnWishSelShow(_1);
+		m_mainCtrl.OnWishSelShow(p1);
 	}
 
 	public static void UpdateRedPoint()
 	{
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_SELECTCARD, 0);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_SELECTCARD, 0);
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-		int  = 0;
-		if (!playerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_CharacterSelect, out ))
+		int p = 0;
+		if (!playerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_CharacterSelect, out p))
 		{
 			return;
 		}
@@ -420,37 +420,37 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 			int num2 = int.MaxValue;
 			if (value.SingleSelectTimesMax >= 0)
 			{
-				num = value.SingleSelectTimesMax - playerContext.GamePlayer._0024ZZd(value.ID, _1: true);
+				num = value.SingleSelectTimesMax - playerContext.GamePlayer._0024BbD(value.ID, p2: true);
 			}
 			if (value.TenSelectTimesMax >= 0)
 			{
-				num2 = value.TenSelectTimesMax - playerContext.GamePlayer._0024ZZd(value.ID, _1: false);
+				num2 = value.TenSelectTimesMax - playerContext.GamePlayer._0024BbD(value.ID, p2: false);
 			}
-			if ((num > 0 || num2 > 0) && playerContext.GamePlayer._0024ZWD(value.ID) && (HasFreeDraw(value) || HasMonthCardFreeDraw(value)))
+			if ((num > 0 || num2 > 0) && playerContext.GamePlayer._0024ByD(value.ID) && (HasFreeDraw(value) || HasMonthCardFreeDraw(value)))
 			{
-				Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_SELECTCARD, 1);
+				Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_SELECTCARD, 1);
 				break;
 			}
 		}
 	}
 
-	public static bool HasFreeDraw(ConfigDataCardPoolInfo _1)
+	public static bool HasFreeDraw(ConfigDataCardPoolInfo p1)
 	{
 		ProjectUPlayerContext playerContext = GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
-		int num = playerContext.GamePlayer._0024ZZd(_1.ID, _1: true);
-		if ((_1.SingleSelectTimesMax < 0 || num < _1.SingleSelectTimesMax) && _1.DailyFirstFree && !playerContext.GamePlayer._0024XWD(_1.ID))
+		int num = playerContext.GamePlayer._0024BbD(p1.ID, p2: true);
+		if ((p1.SingleSelectTimesMax < 0 || num < p1.SingleSelectTimesMax) && p1.DailyFirstFree && !playerContext.GamePlayer._0024ZXD(p1.ID))
 		{
 			return true;
 		}
 		return false;
 	}
 
-	public static bool HasMonthCardFreeDraw(ConfigDataCardPoolInfo _1)
+	public static bool HasMonthCardFreeDraw(ConfigDataCardPoolInfo p1)
 	{
-		return GameStaticVar.gamePlayer._0024xWD(_1.ID, _1: true, GameStaticVar.playerContext.GetCurrServerTime()).CostType == SelectCardCostType.MonthCardSingleSelectFree;
+		return GameStaticVar.gamePlayer._0024zXD(p1.ID, p2: true, GameStaticVar.playerContext.GetCurrServerTime()).CostType == SelectCardCostType.MonthCardSingleSelectFree;
 	}
 
-	public static int GetCardPoolIdByCharacterId(int _1)
+	public static int GetCardPoolIdByCharacterId(int p1)
 	{
 		Dictionary<int, ConfigDataCardPoolInfo> allConfigDataCardPoolInfo = ConfigDataLoader.Instance.GetAllConfigDataCardPoolInfo();
 		List<ConfigDataCardPoolInfo> list = new List<ConfigDataCardPoolInfo>();
@@ -461,13 +461,13 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 			int num2 = int.MaxValue;
 			if (value.SingleSelectTimesMax >= 0)
 			{
-				num = value.SingleSelectTimesMax - GameStaticVar.gamePlayer._0024ZZd(value.ID, _1: true);
+				num = value.SingleSelectTimesMax - GameStaticVar.gamePlayer._0024BbD(value.ID, p2: true);
 			}
 			if (value.TenSelectTimesMax >= 0)
 			{
-				num2 = value.TenSelectTimesMax - GameStaticVar.gamePlayer._0024ZZd(value.ID, _1: false);
+				num2 = value.TenSelectTimesMax - GameStaticVar.gamePlayer._0024BbD(value.ID, p2: false);
 			}
-			if ((num > 0 || num2 > 0) && GameStaticVar.gamePlayer._0024ZWD(value.ID) && (value.IsCustom || (value.PoolUpType == CardPoolUpType.CardPoolUpType_Choiceness && value.HeroPreview.Contains(_1)) || (value.PoolUpType == CardPoolUpType.CardPoolUpType_Double && value.HeroPreview.Contains(_1))))
+			if ((num > 0 || num2 > 0) && GameStaticVar.gamePlayer._0024ByD(value.ID) && (value.IsCustom || (value.PoolUpType == CardPoolUpType.CardPoolUpType_Choiceness && value.HeroPreview.Contains(p1)) || (value.PoolUpType == CardPoolUpType.CardPoolUpType_Double && value.HeroPreview.Contains(p1))))
 			{
 				list.Add(value);
 			}
@@ -485,7 +485,7 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 		UpdateShowLayer(m_currPipeLineCtx.m_isTaskResume);
 	}
 
-	private void UpdateShowLayer(bool _1 = false)
+	private void UpdateShowLayer(bool p1 = false)
 	{
 		switch (StateToShow)
 		{
@@ -502,7 +502,7 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 					}
 				}
 			}
-			m_mainCtrl.UpdateView(m_iPoolID, _1);
+			m_mainCtrl.UpdateView(m_iPoolID, p1);
 			PlayUIProcessSafe(m_mainCtrl.CreateShowUIProcess());
 			break;
 		case ShowState.DrawResultEffect:
@@ -514,7 +514,7 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 			ShowLayer(2);
 			m_resultCtrl.ClearItem();
 			m_resultCtrl.UpdateResultPanel(m_iPoolID);
-			PlayUIProcessSafe(m_resultCtrl.CreateShowUIProcess(m_isTenDraw, m_iPoolID), delegate
+			PlayUIProcessSafe(m_resultCtrl.CreateShowUIProcess(m_isTenDraw, m_iPoolID), (UIProcess uIProcess, bool flag) =>
 			{
 				m_resultCtrl.ShowResult(m_iPoolID, BagItems, ExtraItems);
 			});
@@ -531,7 +531,7 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 	{
 	}
 
-	private void OnQuitBtnCb(UIControllerBase _1)
+	private void OnQuitBtnCb(UIControllerBase p1)
 	{
 		Singleton<SDKProxy>.Instance.Event(128);
 		m_mainCtrl.OnQuit();
@@ -549,11 +549,11 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 		CommonUtility.FireWorldMapEnterEnd(m_currIntent);
 	}
 
-	public void PreviewChar(List<int> _1, int _1)
+	public void PreviewChar(List<int> p1, int p2)
 	{
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
-			CharacterListUITask.StartTask(m_currIntent, _1, _1, () =>
+			CharacterListUITask.StartTask(m_currIntent, p1, p2, () =>
 			{
 				Pause();
 				UIUtility.UITaskLoadAllResCompleted(typeof(CharacterListUITask));
@@ -561,12 +561,12 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 		});
 	}
 
-	private void OnShowRule(UIControllerBase _1)
+	private void OnShowRule(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_CharacterSelect);
 	}
 
-	private void OnResultConfirm(UIControllerBase _1)
+	private void OnResultConfirm(UIControllerBase p1)
 	{
 		AudioPlayUtility.StopAudio(BlackJack.BJFramework.Runtime.AudioType.Sound, "UI_Drawcard_ResultItemFrag_Gather");
 		Singleton<SDKProxy>.Instance.Event(127);
@@ -574,21 +574,21 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 		StartUpdatePipeLine();
 	}
 
-	private void SelectCardUIController_OnCardSelect(int _1, bool _1)
+	private void SelectCardUIController_OnCardSelect(int p1, bool p2)
 	{
-		m_isTenDraw = !_1;
-		m_iPoolID = _1;
+		m_isTenDraw = !p2;
+		m_iPoolID = p1;
 		Debug.Log("UISelectCardTask Start" + m_iPoolID);
 		ResourceManager.Instance.UnloadUnusedAssets();
 		ShowDrawCardTimeLine();
 	}
 
-	private void OnSkip(bool _1)
+	private void OnSkip(bool p1)
 	{
 		if (CharacterUtil.IndexURLCollectionInBagItems(BagItems) < 0)
 		{
-			m_skipShowEffect = _1;
-			OnWaitDrawCardTimeline(_1: true);
+			m_skipShowEffect = p1;
+			OnWaitDrawCardTimeline(p1: true);
 		}
 	}
 
@@ -602,42 +602,42 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 		BagItems.Clear();
 		ExtraItems.Clear();
 		SelectCardNetTask selectCardNetTask = new SelectCardNetTask(m_iPoolID, !m_isTenDraw);
-		selectCardNetTask.EventOnSelectCardAck += (int num, int num2, bool flag, List<BagItem> list, List<BagItem> list2, List<BagItem> list3, List<BagItem> list4) =>
+		selectCardNetTask.EventOnSelectCardAck += (int p1, int p2, bool p3, List<BagItem> p4, List<BagItem> p5, List<BagItem> p6, List<BagItem> p7) =>
 		{
-			if (num == 0)
+			if (p1 == 0)
 			{
-				if (list != null)
+				if (p4 != null)
 				{
-					BagItems.AddRange(list);
+					BagItems.AddRange(p4);
 				}
-				if (!list2.IsNullOrEmpty())
+				if (!p5.IsNullOrEmpty())
 				{
-					foreach (BagItem item in list2)
+					foreach (BagItem item in p5)
 					{
 						ExtraItems.Add(new RewardItem(item, RewardItemWithTagUIController.ERewardState.Plus));
 					}
 				}
-				if (!list3.IsNullOrEmpty())
+				if (!p6.IsNullOrEmpty())
 				{
-					foreach (BagItem item2 in list3)
+					foreach (BagItem item2 in p6)
 					{
-						RewardItemWithTagUIController.ERewardState eRewardState = RewardItemWithTagUIController.ERewardState.Plus | RewardItemWithTagUIController.ERewardState.LiXuZhaoYuan;
-						ExtraItems.Add(new RewardItem(item2, eRewardState));
+						RewardItemWithTagUIController.ERewardState p8 = RewardItemWithTagUIController.ERewardState.Plus | RewardItemWithTagUIController.ERewardState.LiXuZhaoYuan;
+						ExtraItems.Add(new RewardItem(item2, p8));
 					}
 				}
-				if (!list4.IsNullOrEmpty())
+				if (!p7.IsNullOrEmpty())
 				{
-					foreach (BagItem item3 in list4)
+					foreach (BagItem item3 in p7)
 					{
-						RewardItemWithTagUIController.ERewardState eRewardState2 = RewardItemWithTagUIController.ERewardState.Plus | RewardItemWithTagUIController.ERewardState.TeXuanFengLi;
-						ExtraItems.Add(new RewardItem(item3, eRewardState2));
+						RewardItemWithTagUIController.ERewardState p9 = RewardItemWithTagUIController.ERewardState.Plus | RewardItemWithTagUIController.ERewardState.TeXuanFengLi;
+						ExtraItems.Add(new RewardItem(item3, p9));
 					}
 				}
 				OnWaitDrawCardConfirm();
 			}
 			else
 			{
-				CommonUtility.ShowErrorCodeStringInfo(num);
+				CommonUtility.ShowErrorCodeStringInfo(p1);
 			}
 		};
 		selectCardNetTask.Start();
@@ -647,10 +647,10 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 	{
 		if (StateToShow != ShowState.TimeLine)
 		{
-			UIManager.Instance.GlobalUIInputEnable("SelectCard", _1: false);
+			UIManager.Instance.GlobalUIInputEnable("SelectCard", p2: false);
 			Debug.Log("ShowDrawCardTimeLine Start");
 			selectCardTimeScnTask = new TimelineSceneTask("CardDraw");
-			selectCardTimeScnTask._0024QPb(cardsceneResName);
+			selectCardTimeScnTask._0024yqb(cardsceneResName);
 			selectCardTimeScnTask.EventOnStop += OnDrawCardTimeLineStop;
 			selectCardTimeScnTask.EventOnResLoaded += () =>
 			{
@@ -660,13 +660,13 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 			selectCardTimeScnTask.Start();
 			AudioPlayUtility.PlaySoundIndependently("UI_Drawcard_Before");
 			WorldMapUtil.HideScene();
-			Singleton<EventManager>.Instance._0024QNb<bool>(EventID.DrawCard_Wait, OnWaitDrawCardTimeline);
+			Singleton<EventManager>.Instance._0024Wob<bool>(EventID.DrawCard_Wait, OnWaitDrawCardTimeline);
 			m_mainCtrl.StopAllVideo();
 			StateToShow = ShowState.TimeLine;
 		}
 	}
 
-	private void OnDrawCardTimeLineStop(Task _1)
+	private void OnDrawCardTimeLineStop(Task p1)
 	{
 		if (State == TaskState.Running)
 		{
@@ -683,16 +683,16 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 			WorldMapUtil.ShowScene();
 		}
 		Debug.Log("ShowDrawCardTimeLine End 2");
-		UIManager.Instance.GlobalUIInputEnable("SelectCard", _1: true);
-		Singleton<EventManager>.Instance._0024tNb<bool>(EventID.DrawCard_Wait, OnWaitDrawCardTimeline);
+		UIManager.Instance.GlobalUIInputEnable("SelectCard", p2: true);
+		Singleton<EventManager>.Instance._0024zob<bool>(EventID.DrawCard_Wait, OnWaitDrawCardTimeline);
 		selectCardTimeScnTask = null;
 	}
 
-	private void OnWaitDrawCardTimeline(bool _1)
+	private void OnWaitDrawCardTimeline(bool p1)
 	{
-		if (!_1)
+		if (!p1)
 		{
-			UIManager.Instance.GlobalUIInputEnable("SelectCard", _1: true);
+			UIManager.Instance.GlobalUIInputEnable("SelectCard", p2: true);
 			Debug.Log("ShowDrawCardTimeLine phase");
 			StateToShow = ShowState.SelectCardOpen;
 			UpdateShowLayer();
@@ -755,7 +755,7 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 				cardquality.Add(0);
 			}
 		}
-		Singleton<EventManager>.Instance._0024WNb(EventID.DrawCard_Ret, m_isTenDraw, num, cardquality);
+		Singleton<EventManager>.Instance._0024COb(EventID.DrawCard_Ret, m_isTenDraw, num, cardquality);
 	}
 
 	private void OnShowEffectEnd()
@@ -764,7 +764,7 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 		StartUpdatePipeLine();
 	}
 
-	private void ShowOrHideShareLayer(bool _1)
+	private void ShowOrHideShareLayer(bool p1)
 	{
 	}
 
@@ -773,28 +773,28 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 		OnDrawCard(m_iPoolID, !m_isTenDraw);
 	}
 
-	private void OnDrawCard(int _1, bool _1)
+	private void OnDrawCard(int p1, bool p2)
 	{
-		OnDrawCard(_1, _1, _1: false);
+		OnDrawCard(p1, p2, p3: false);
 	}
 
-	private void OnDrawCard(int _1, bool _1, bool _1)
+	private void OnDrawCard(int p1, bool p2, bool p3)
 	{
-		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_SelectCard, _1))
+		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_SelectCard, p1))
 		{
 			return;
 		}
-		int _2 = 0;
-		DateTime dateTime = PlayerContext.GamePlayer._0024NTd();
-		PlayerContext.GamePlayer._0024VWD(_1, _1, dateTime, out var _3, out _2);
-		if (!_1 && !_1 && ShowSpecialTicketWarning(_1, _3))
+		int p4 = 0;
+		DateTime p5 = PlayerContext.GamePlayer._0024PUd();
+		PlayerContext.GamePlayer._0024XXD(p1, p2, p5, out var p6, out p4);
+		if (!p3 && !p2 && ShowSpecialTicketWarning(p1, p6))
 		{
 			return;
 		}
-		switch (_2)
+		switch (p4)
 		{
 		case 3602:
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SelectCardCrystalLack), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_SelectCardCrystalLack), () =>
 			{
 				Pause();
 				StoreUITask.StartUITask(StoreId.StoreId_Recharge, null, m_currIntent);
@@ -803,13 +803,13 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 			});
 			break;
 		default:
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p4);
 			break;
 		case 0:
 		{
-			if (!_3.CanSelect)
+			if (!p6.CanSelect)
 			{
-				MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SelectCardCrystalLack), () =>
+				MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_SelectCardCrystalLack), () =>
 				{
 					Pause();
 					StoreUITask.StartUITask(StoreId.StoreId_Recharge, null, m_currIntent);
@@ -818,52 +818,52 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 				});
 				break;
 			}
-			bool flag = (_3.CostType == SelectCardCostType.ActivityFreeTen) & _1;
-			if (_3.CostType == SelectCardCostType.NormalTicketAndCrystal)
+			bool flag = (p6.CostType == SelectCardCostType.ActivityFreeTen) & p2;
+			if (p6.CostType == SelectCardCostType.NormalTicketAndCrystal)
 			{
-				string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SelectCardBuyTicket);
-				ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(_1);
-				int num = (_1 ? 1 : 10);
-				int num2 = PlayerContext.GamePlayer._0024Qtd(configDataCardPoolInfo.Ticket, ItemType.ItemType_Item);
+				string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_SelectCardBuyTicket);
+				ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(p1);
+				int num = (p2 ? 1 : 10);
+				int num2 = PlayerContext.GamePlayer._0024Sud(configDataCardPoolInfo.Ticket, ItemType.ItemType_Item);
 				int num3 = num - num2;
 				int ticketPrice = configDataCardPoolInfo.TicketPrice;
-				MessageBox.Show(string.Format(format, num3 * ticketPrice, num3, PlayerContext.GamePlayer._0024ajD(CurrencyType.CurrencyType_Crystal)), () =>
+				MessageBox.Show(string.Format(format, num3 * ticketPrice, num3, PlayerContext.GamePlayer._0024ckD(CurrencyType.CurrencyType_Crystal)), () =>
 				{
-					SelectCardUIController_OnCardSelect(_1, _1);
+					SelectCardUIController_OnCardSelect(p1, p2);
 				}, () =>
 				{
 				});
 			}
-			else if (flag || _3.CostType == SelectCardCostType.MonthCardSingleSelectFree)
+			else if (flag || p6.CostType == SelectCardCostType.MonthCardSingleSelectFree)
 			{
-				MessageBox.Show(ConfigDataUtils._0024nGb((_3.CostType == SelectCardCostType.MonthCardSingleSelectFree) ? StringTableId.StringTableId_FreeBlessOneDrawTip : StringTableId.StringTableId_FreeOneDrawTip), () =>
+				MessageBox.Show(ConfigDataUtils._0024thb((p6.CostType == SelectCardCostType.MonthCardSingleSelectFree) ? StringTableId.StringTableId_FreeBlessOneDrawTip : StringTableId.StringTableId_FreeOneDrawTip), () =>
 				{
-					SelectCardUIController_OnCardSelect(_1, _1);
+					SelectCardUIController_OnCardSelect(p1, p2);
 				}, () =>
 				{
 				});
 			}
 			else
 			{
-				SelectCardUIController_OnCardSelect(_1, _1);
+				SelectCardUIController_OnCardSelect(p1, p2);
 			}
 			break;
 		}
 		}
 	}
 
-	private bool ShowSpecialTicketWarning(int _1, SelectCardCostTypeResult _1)
+	private bool ShowSpecialTicketWarning(int p1, SelectCardCostTypeResult p2)
 	{
-		if (_1 != null && _1.CostType == SelectCardCostType.SpecialTicket)
+		if (p2 != null && p2.CostType == SelectCardCostType.SpecialTicket)
 		{
 			return false;
 		}
-		string key = $"SelectCardSpecialTicketWarning_{PlayerContext.GamePlayer._0024ojD()}_{_1}_{PlayerContext.GamePlayer._0024YWD(_1).Ticks}";
+		string key = $"SelectCardSpecialTicketWarning_{PlayerContext.GamePlayer._0024qkD()}_{p1}_{PlayerContext.GamePlayer._0024AyD(p1).Ticks}";
 		if (PlayerPrefs.HasKey(key))
 		{
 			return false;
 		}
-		ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(_1);
+		ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(p1);
 		if (configDataCardPoolInfo == null || configDataCardPoolInfo.SpecialTickets == null)
 		{
 			return false;
@@ -874,7 +874,7 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 			{
 				continue;
 			}
-			int num = PlayerContext.GamePlayer._0024Qtd(specialTicket.Ticket, ItemType.ItemType_Item);
+			int num = PlayerContext.GamePlayer._0024Sud(specialTicket.Ticket, ItemType.ItemType_Item);
 			if (num <= 0 || num >= 10)
 			{
 				continue;
@@ -882,13 +882,13 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(specialTicket.Ticket);
 			if (configDataItemInfo != null)
 			{
-				string arg = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
-				string text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_LottryWarnTip), arg);
+				string arg = ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey);
+				string p3 = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_LottryWarnTip), arg);
 				PlayerPrefs.SetInt(key, 1);
 				PlayerPrefs.Save();
-				MessageBox.Show(text, () =>
+				MessageBox.Show(p3, () =>
 				{
-					OnDrawCard(_1, false, true);
+					OnDrawCard(p1, p2: false, p3: true);
 				}, () =>
 				{
 				});
@@ -898,9 +898,9 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 		return false;
 	}
 
-	private void OnZhaoHuanLiBtnCb(UIControllerBase _1)
+	private void OnZhaoHuanLiBtnCb(UIControllerBase p1)
 	{
-		ILBOperationalActivityBase activityInfo = GameStaticVar.gamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_AccumulateSelectCard);
+		ILBOperationalActivityBase activityInfo = GameStaticVar.gamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_AccumulateSelectCard);
 		if (activityInfo != null)
 		{
 			CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
@@ -912,7 +912,7 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 		}
 	}
 
-	private void OnShiZhiChenBtnClick(UIControllerBase _1)
+	private void OnShiZhiChenBtnClick(UIControllerBase p1)
 	{
 		CommonActivityStoreUITask.StartUITask(CurrentIntent, StoreId.StoreId_DustOfTime, (bool flag) =>
 		{
@@ -923,17 +923,17 @@ public sealed class SelectCardUITask(string _1) : UITask(typeof(SelectCardUITask
 		});
 	}
 
-	private void PlayUIProcessSafe(UIProcess _1, Action<UIProcess, bool> _1 = null)
+	private void PlayUIProcessSafe(UIProcess p1, Action<UIProcess, bool> p2 = null)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			PlayUIProcess(_1, _1: true, _1);
+			PlayUIProcess(p1, p2: true, p2);
 		}
 	}
 
 	private void HandleUIAudio()
 	{
-		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024oGb(ConfigableConstId.ConfigableConstId_SelectCardBGM));
+		AudioPlayUtility.PlayBackGroundMusic(ConfigDataUtils._0024uhb(ConfigableConstId.ConfigableConstId_SelectCardBGM));
 		AudioPlayUtility.ExitCurrentUIAndResetEnvSound();
 		AudioPlayUtility.EnterCurrentUIAndMuteEnvSound();
 	}

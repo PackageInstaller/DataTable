@@ -185,7 +185,7 @@ public sealed class ConfigDataXiyouFacultyInfo : IMessage<ConfigDataXiyouFaculty
 		}
 	}
 
-	public string UnlockTip => ConfigDataUtils._0024MGb(UnlockTipStrKey);
+	public string UnlockTip => ConfigDataUtils._0024Shb(UnlockTipStrKey);
 
 	[DebuggerNonUserCode]
 	public string NameStrKey
@@ -200,7 +200,7 @@ public sealed class ConfigDataXiyouFacultyInfo : IMessage<ConfigDataXiyouFaculty
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public string DescStrKey
@@ -215,7 +215,7 @@ public sealed class ConfigDataXiyouFacultyInfo : IMessage<ConfigDataXiyouFaculty
 		}
 	}
 
-	public string Desc => ConfigDataUtils._0024MGb(DescStrKey);
+	public string Desc => ConfigDataUtils._0024Shb(DescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataXiyouFacultyInfo()
@@ -223,22 +223,22 @@ public sealed class ConfigDataXiyouFacultyInfo : IMessage<ConfigDataXiyouFaculty
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataXiyouFacultyInfo(ConfigDataXiyouFacultyInfo _1)
+	public ConfigDataXiyouFacultyInfo(ConfigDataXiyouFacultyInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnlockFacultyTotalLevel_ = _1.UnlockFacultyTotalLevel_;
-		UnlockConds_ = _1.UnlockConds_.Clone();
-		NeedItems_ = _1.NeedItems_.Clone();
-		FuncType_ = _1.FuncType_;
-		P1_ = _1.P1_;
-		Icon_ = _1.Icon_;
-		IconGray_ = _1.IconGray_;
-		GroupId_ = _1.GroupId_;
-		UnlockTipStrKey_ = _1.UnlockTipStrKey_;
-		NameStrKey_ = _1.NameStrKey_;
-		DescStrKey_ = _1.DescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnlockFacultyTotalLevel_ = p1.UnlockFacultyTotalLevel_;
+		UnlockConds_ = p1.UnlockConds_.Clone();
+		NeedItems_ = p1.NeedItems_.Clone();
+		FuncType_ = p1.FuncType_;
+		P1_ = p1.P1_;
+		Icon_ = p1.Icon_;
+		IconGray_ = p1.IconGray_;
+		GroupId_ = p1.GroupId_;
+		UnlockTipStrKey_ = p1.UnlockTipStrKey_;
+		NameStrKey_ = p1.NameStrKey_;
+		DescStrKey_ = p1.DescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -248,71 +248,71 @@ public sealed class ConfigDataXiyouFacultyInfo : IMessage<ConfigDataXiyouFaculty
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataXiyouFacultyInfo);
+		return Equals(p1 as ConfigDataXiyouFacultyInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataXiyouFacultyInfo _1)
+	public bool Equals(ConfigDataXiyouFacultyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (UnlockFacultyTotalLevel != _1.UnlockFacultyTotalLevel)
+		if (UnlockFacultyTotalLevel != p1.UnlockFacultyTotalLevel)
 		{
 			return false;
 		}
-		if (!UnlockConds_.Equals(_1.UnlockConds_))
+		if (!UnlockConds_.Equals(p1.UnlockConds_))
 		{
 			return false;
 		}
-		if (!NeedItems_.Equals(_1.NeedItems_))
+		if (!NeedItems_.Equals(p1.NeedItems_))
 		{
 			return false;
 		}
-		if (FuncType != _1.FuncType)
+		if (FuncType != p1.FuncType)
 		{
 			return false;
 		}
-		if (P1 != _1.P1)
+		if (P1 != p1.P1)
 		{
 			return false;
 		}
-		if (Icon != _1.Icon)
+		if (Icon != p1.Icon)
 		{
 			return false;
 		}
-		if (IconGray != _1.IconGray)
+		if (IconGray != p1.IconGray)
 		{
 			return false;
 		}
-		if (GroupId != _1.GroupId)
+		if (GroupId != p1.GroupId)
 		{
 			return false;
 		}
-		if (UnlockTipStrKey != _1.UnlockTipStrKey)
+		if (UnlockTipStrKey != p1.UnlockTipStrKey)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		if (DescStrKey != _1.DescStrKey)
+		if (DescStrKey != p1.DescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -375,63 +375,63 @@ public sealed class ConfigDataXiyouFacultyInfo : IMessage<ConfigDataXiyouFaculty
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (UnlockFacultyTotalLevel != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(UnlockFacultyTotalLevel);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(UnlockFacultyTotalLevel);
 		}
-		UnlockConds_.WriteTo(_1, _repeated_UnlockConds_codec);
-		NeedItems_.WriteTo(_1, _repeated_NeedItems_codec);
+		UnlockConds_.WriteTo(p1, _repeated_UnlockConds_codec);
+		NeedItems_.WriteTo(p1, _repeated_NeedItems_codec);
 		if (FuncType != XiyouFacultyType.XiyouFacultyType_None)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteEnum((int)FuncType);
+			p1.WriteRawTag(48);
+			p1.WriteEnum((int)FuncType);
 		}
 		if (P1 != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(P1);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(P1);
 		}
 		if (Icon.Length != 0)
 		{
-			_1.WriteRawTag(66);
-			_1.WriteString(Icon);
+			p1.WriteRawTag(66);
+			p1.WriteString(Icon);
 		}
 		if (IconGray.Length != 0)
 		{
-			_1.WriteRawTag(74);
-			_1.WriteString(IconGray);
+			p1.WriteRawTag(74);
+			p1.WriteString(IconGray);
 		}
 		if (GroupId != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(GroupId);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(GroupId);
 		}
 		if (UnlockTipStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(UnlockTipStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(UnlockTipStrKey);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(98);
+			p1.WriteString(NameStrKey);
 		}
 		if (DescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(106);
-			_1.WriteString(DescStrKey);
+			p1.WriteRawTag(106);
+			p1.WriteString(DescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -489,24 +489,24 @@ public sealed class ConfigDataXiyouFacultyInfo : IMessage<ConfigDataXiyouFaculty
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataXiyouFacultyInfo _1)
+	public void MergeFrom(ConfigDataXiyouFacultyInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.UnlockFacultyTotalLevel != 0)
+		if (p1.UnlockFacultyTotalLevel != 0)
 		{
-			UnlockFacultyTotalLevel = _1.UnlockFacultyTotalLevel;
+			UnlockFacultyTotalLevel = p1.UnlockFacultyTotalLevel;
 		}
 		if (UnlockConds_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockConds_ = CommonFields.TempConditionInfos;
-			UnlockConds_.Add(_1.UnlockConds_);
+			UnlockConds_.Add(p1.UnlockConds_);
 			if (UnlockConds_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -518,12 +518,12 @@ public sealed class ConfigDataXiyouFacultyInfo : IMessage<ConfigDataXiyouFaculty
 		}
 		else
 		{
-			UnlockConds_.Add(_1.UnlockConds_);
+			UnlockConds_.Add(p1.UnlockConds_);
 		}
 		if (NeedItems_ == CommonFields.DefaultItemInfos)
 		{
 			NeedItems_ = CommonFields.TempItemInfos;
-			NeedItems_.Add(_1.NeedItems_);
+			NeedItems_.Add(p1.NeedItems_);
 			if (NeedItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -535,65 +535,65 @@ public sealed class ConfigDataXiyouFacultyInfo : IMessage<ConfigDataXiyouFaculty
 		}
 		else
 		{
-			NeedItems_.Add(_1.NeedItems_);
+			NeedItems_.Add(p1.NeedItems_);
 		}
-		if (_1.FuncType != XiyouFacultyType.XiyouFacultyType_None)
+		if (p1.FuncType != XiyouFacultyType.XiyouFacultyType_None)
 		{
-			FuncType = _1.FuncType;
+			FuncType = p1.FuncType;
 		}
-		if (_1.P1 != 0)
+		if (p1.P1 != 0)
 		{
-			P1 = _1.P1;
+			P1 = p1.P1;
 		}
-		if (_1.Icon.Length != 0)
+		if (p1.Icon.Length != 0)
 		{
-			Icon = _1.Icon;
+			Icon = p1.Icon;
 		}
-		if (_1.IconGray.Length != 0)
+		if (p1.IconGray.Length != 0)
 		{
-			IconGray = _1.IconGray;
+			IconGray = p1.IconGray;
 		}
-		if (_1.GroupId != 0)
+		if (p1.GroupId != 0)
 		{
-			GroupId = _1.GroupId;
+			GroupId = p1.GroupId;
 		}
-		if (_1.UnlockTipStrKey.Length != 0)
+		if (p1.UnlockTipStrKey.Length != 0)
 		{
-			UnlockTipStrKey = _1.UnlockTipStrKey;
+			UnlockTipStrKey = p1.UnlockTipStrKey;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		if (_1.DescStrKey.Length != 0)
+		if (p1.DescStrKey.Length != 0)
 		{
-			DescStrKey = _1.DescStrKey;
+			DescStrKey = p1.DescStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				UnlockFacultyTotalLevel = _1.ReadInt32();
+				UnlockFacultyTotalLevel = p1.ReadInt32();
 				break;
 			case 34u:
 				if (UnlockConds_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockConds_ = CommonFields.TempConditionInfos;
-					UnlockConds_.AddEntriesFrom(_1, _repeated_UnlockConds_codec);
+					UnlockConds_.AddEntriesFrom(p1, _repeated_UnlockConds_codec);
 					if (UnlockConds_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -605,14 +605,14 @@ public sealed class ConfigDataXiyouFacultyInfo : IMessage<ConfigDataXiyouFaculty
 				}
 				else
 				{
-					UnlockConds_.AddEntriesFrom(_1, _repeated_UnlockConds_codec);
+					UnlockConds_.AddEntriesFrom(p1, _repeated_UnlockConds_codec);
 				}
 				break;
 			case 42u:
 				if (NeedItems_ == CommonFields.DefaultItemInfos)
 				{
 					NeedItems_ = CommonFields.TempItemInfos;
-					NeedItems_.AddEntriesFrom(_1, _repeated_NeedItems_codec);
+					NeedItems_.AddEntriesFrom(p1, _repeated_NeedItems_codec);
 					if (NeedItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -624,32 +624,32 @@ public sealed class ConfigDataXiyouFacultyInfo : IMessage<ConfigDataXiyouFaculty
 				}
 				else
 				{
-					NeedItems_.AddEntriesFrom(_1, _repeated_NeedItems_codec);
+					NeedItems_.AddEntriesFrom(p1, _repeated_NeedItems_codec);
 				}
 				break;
 			case 48u:
-				FuncType_ = (XiyouFacultyType)_1.ReadEnum();
+				FuncType_ = (XiyouFacultyType)p1.ReadEnum();
 				break;
 			case 56u:
-				P1 = _1.ReadInt32();
+				P1 = p1.ReadInt32();
 				break;
 			case 66u:
-				Icon = string.Intern(_1.ReadString());
+				Icon = string.Intern(p1.ReadString());
 				break;
 			case 74u:
-				IconGray = string.Intern(_1.ReadString());
+				IconGray = string.Intern(p1.ReadString());
 				break;
 			case 80u:
-				GroupId = _1.ReadInt32();
+				GroupId = p1.ReadInt32();
 				break;
 			case 90u:
-				UnlockTipStrKey = string.Intern(_1.ReadString());
+				UnlockTipStrKey = string.Intern(p1.ReadString());
 				break;
 			case 98u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 106u:
-				DescStrKey = string.Intern(_1.ReadString());
+				DescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -5,46 +5,46 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorSkillNonNormalWithFirstTargetPerLine : ActorSkillNonNormalAttackBase
 {
-	public ActorSkillNonNormalWithFirstTargetPerLine(ConfigDataSkillInfo _1, ISkillEnv _1)
-		: base(_1, _1)
+	public ActorSkillNonNormalWithFirstTargetPerLine(ConfigDataSkillInfo p1, ISkillEnv p2)
+		: base(p1, p2)
 	{
 	}
 
-	protected override BattleGrid _0024ltC(BattleGrid _1, BattleGrid _1)
+	protected override BattleGrid _0024luC(BattleGrid p1, BattleGrid p2)
 	{
-		return m_owner._0024SFC();
+		return m_owner._0024oGC();
 	}
 
-	protected override void _0024GDA(List<BattleGrid> _1, List<BattleActorBase> _1)
+	protected override void _0024STC(List<BattleGrid> p1, List<BattleActorBase> p2)
 	{
-		base._0024GDA(_1, _1);
-		List<BattleActorBase> collection = _0024AOA(_1, _1);
-		_1.Clear();
-		_1.AddRange(collection);
+		base._0024STC(p1, p2);
+		List<BattleActorBase> collection = _0024UFA(p1, p2);
+		p2.Clear();
+		p2.AddRange(collection);
 	}
 
-	public override void _0024NtC(List<BattleGridInfo4Attack> _1, BattleGrid _1, BattleGrid _1)
+	public override void _0024NuC(List<BattleGridInfo4Attack> p1, BattleGrid p2, BattleGrid p3)
 	{
 		List<BattleGrid> list = new List<BattleGrid>();
-		foreach (BattleGridInfo4Attack item in _1)
+		foreach (BattleGridInfo4Attack item in p1)
 		{
 			list.Add(item.m_battleGrid);
 		}
 		List<BattleActorBase> list2 = new List<BattleActorBase>();
-		_0024GDA(list, list2);
-		for (int i = 0; i < _1.Count; i++)
+		_0024STC(list, list2);
+		for (int i = 0; i < p1.Count; i++)
 		{
-			BattleGridInfo4Attack value = _1.get_Item(i);
+			BattleGridInfo4Attack value = p1.get_Item(i);
 			BattleActorBase battleActorBase = value.m_battleGrid._0024tH(m_conf.CanSelectFacilitie ? 2 : 0);
 			value.m_attackable = battleActorBase != null && list2.Contains(battleActorBase);
-			_1.set_Item(i, value);
+			p1.set_Item(i, value);
 		}
 	}
 
-	public override List<BattleActorChar> _0024mtC(BattleGrid _1, BattleGrid _1, BattleGrid _1 = null)
+	public override List<BattleActorChar> _0024muC(BattleGrid p1, BattleGrid p2, BattleGrid p3 = null)
 	{
 		List<BattleActorChar> list = new List<BattleActorChar>();
-		foreach (BattleGridInfo4Attack item in _0024HSC(_1, _1: false, _1: false, _1))
+		foreach (BattleGridInfo4Attack item in _0024gTC(p2, p2: false, p3: false, p3))
 		{
 			BattleActorChar battleActorChar = item.m_battleGrid._0024JH();
 			if (item.m_attackable && battleActorChar != null && !list.Contains(battleActorChar))
@@ -55,10 +55,10 @@ public class ActorSkillNonNormalWithFirstTargetPerLine : ActorSkillNonNormalAtta
 		return list;
 	}
 
-	private List<BattleActorBase> _0024AOA(List<BattleGrid> _1, List<BattleActorBase> _1)
+	private List<BattleActorBase> _0024UFA(List<BattleGrid> p1, List<BattleActorBase> p2)
 	{
 		List<BattleActorBase> list = new List<BattleActorBase>();
-		Grid2D grid2D = m_owner._0024lFC();
+		Grid2D p3 = m_owner._0024GGC();
 		int num = ((m_charOwner == null || !m_charOwner._0024LI()) ? 1 : 2);
 		for (int i = 0; i < 4; i++)
 		{
@@ -78,14 +78,14 @@ public class ActorSkillNonNormalWithFirstTargetPerLine : ActorSkillNonNormalAtta
 			{
 				BattleActorBase battleActorBase = null;
 				int num4 = int.MaxValue;
-				foreach (BattleGrid item in _1)
+				foreach (BattleGrid item in p1)
 				{
-					Grid2D grid2D2 = Grid2D._0024Efb(item._0024DH(), grid2D);
-					int num5 = grid2D2.X * num2 + grid2D2.Y * num3;
-					if (grid2D2.Y * num2 - grid2D2.X * num3 == j && num5 >= num && num5 < num4)
+					Grid2D grid2D = Grid2D._0024KFb(item._0024DH(), p3);
+					int num5 = grid2D.X * num2 + grid2D.Y * num3;
+					if (grid2D.Y * num2 - grid2D.X * num3 == j && num5 >= num && num5 < num4)
 					{
 						BattleActorBase battleActorBase2 = item._0024tH(m_conf.CanSelectFacilitie ? 2 : 0);
-						if (battleActorBase2 != null && battleActorBase2 != m_owner && _1.Contains(battleActorBase2))
+						if (battleActorBase2 != null && battleActorBase2 != m_owner && p2.Contains(battleActorBase2))
 						{
 							battleActorBase = battleActorBase2;
 							num4 = num5;

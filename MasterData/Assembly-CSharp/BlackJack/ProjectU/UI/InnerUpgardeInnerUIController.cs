@@ -30,38 +30,38 @@ public class InnerUpgardeInnerUIController : MonoBehaviour
 		m_levelTxt = transform.Find("ItemButton/Nums").GetComponent<Text>();
 	}
 
-	public void UpdateView(InnerPowerBranch _1, InnerPowerType _1, int _1, InnerPowerBranch _1)
+	public void UpdateView(InnerPowerBranch p1, InnerPowerType p2, int p3, InnerPowerBranch p4)
 	{
-		Branch = _1;
-		PowerType = _1;
+		Branch = p1;
+		PowerType = p2;
 		m_stateCtrl.SetToUIStateExtra(CharacterInnerUIUtil.TypeStateNames[(int)(PowerType - 1)]);
-		int curInnerLevel = CharacterInnerUIUtil.GetCurInnerLevel(_1, _1);
+		int curInnerLevel = CharacterInnerUIUtil.GetCurInnerLevel(p3, p1);
 		UIGraphicGrayComponent component = transform.GetComponent<UIGraphicGrayComponent>();
 		m_levelTxt.text = ((curInnerLevel > 0) ? UIUtility.GetComplexChineseNumber(curInnerLevel) : string.Empty);
 		if (null != component)
 		{
-			component.SetGrayState(CharacterInnerUIUtil.IsInnerBranchLock(_1, _1));
+			component.SetGrayState(CharacterInnerUIUtil.IsInnerBranchLock(p3, p1));
 		}
 		AddBranchClickListner(m_branchBtn.transform);
 	}
 
-	public void FadeInOut(bool _1)
+	public void FadeInOut(bool p1)
 	{
 		if (PowerType != InnerPowerType.InnerPowerType_Unknow)
 		{
 			string text = CharacterInnerUIUtil.TypeStateNames[(int)(PowerType - 1)];
 			string text2 = TypeStateAlphaNames[(int)(PowerType - 1)];
-			m_stateCtrl.SetToUIStateExtra(_1 ? text : text2);
+			m_stateCtrl.SetToUIStateExtra(p1 ? text : text2);
 		}
 	}
 
-	private void AddBranchClickListner(Transform _1)
+	private void AddBranchClickListner(Transform p1)
 	{
-		if (null == _1)
+		if (null == p1)
 		{
 			return;
 		}
-		Button component = _1.GetComponent<Button>();
+		Button component = p1.GetComponent<Button>();
 		if (null == component)
 		{
 			return;

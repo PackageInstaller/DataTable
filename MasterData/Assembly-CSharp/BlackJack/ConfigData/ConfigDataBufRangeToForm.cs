@@ -61,12 +61,12 @@ public sealed class ConfigDataBufRangeToForm : IMessage<ConfigDataBufRangeToForm
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBufRangeToForm(ConfigDataBufRangeToForm _1)
+	public ConfigDataBufRangeToForm(ConfigDataBufRangeToForm p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		FormType_ = _1.FormType_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		FormType_ = p1.FormType_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ConfigDataBufRangeToForm : IMessage<ConfigDataBufRangeToForm
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBufRangeToForm);
+		return Equals(p1 as ConfigDataBufRangeToForm);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBufRangeToForm _1)
+	public bool Equals(ConfigDataBufRangeToForm p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (FormType != _1.FormType)
+		if (FormType != p1.FormType)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ConfigDataBufRangeToForm : IMessage<ConfigDataBufRangeToForm
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (FormType != SkillFormType.SkillFormType_None)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteEnum((int)FormType);
+			p1.WriteRawTag(24);
+			p1.WriteEnum((int)FormType);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ConfigDataBufRangeToForm : IMessage<ConfigDataBufRangeToForm
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBufRangeToForm _1)
+	public void MergeFrom(ConfigDataBufRangeToForm p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.FormType != SkillFormType.SkillFormType_None)
+			if (p1.FormType != SkillFormType.SkillFormType_None)
 			{
-				FormType = _1.FormType;
+				FormType = p1.FormType;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				FormType_ = (SkillFormType)_1.ReadEnum();
+				FormType_ = (SkillFormType)p1.ReadEnum();
 				break;
 			}
 		}

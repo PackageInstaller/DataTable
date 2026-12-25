@@ -225,23 +225,23 @@ public sealed class ProPeakArenaBattleDataInfo : IMessage<ProPeakArenaBattleData
 	}
 
 	[DebuggerNonUserCode]
-	public ProPeakArenaBattleDataInfo(ProPeakArenaBattleDataInfo _1)
+	public ProPeakArenaBattleDataInfo(ProPeakArenaBattleDataInfo p1)
 		: this()
 	{
-		CharDatas_ = _1.CharDatas_.Clone();
-		ReportId_ = _1.ReportId_;
-		SeasonId_ = _1.SeasonId_;
-		IsWin_ = _1.IsWin_;
-		IsPlayOff_ = _1.IsPlayOff_;
-		MapId_ = _1.MapId_;
-		OldGrade_ = _1.OldGrade_;
-		TurnRound_ = _1.TurnRound_;
-		AliveChars_ = _1.AliveChars_;
-		ArenaInfo_ = ((_1.ArenaInfo_ != null) ? _1.ArenaInfo_.Clone() : null);
-		MvpInfo_ = ((_1.MvpInfo_ != null) ? _1.MvpInfo_.Clone() : null);
-		TeamCharInfos_ = _1.TeamCharInfos_.Clone();
-		SideDetailInfos_ = _1.SideDetailInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharDatas_ = p1.CharDatas_.Clone();
+		ReportId_ = p1.ReportId_;
+		SeasonId_ = p1.SeasonId_;
+		IsWin_ = p1.IsWin_;
+		IsPlayOff_ = p1.IsPlayOff_;
+		MapId_ = p1.MapId_;
+		OldGrade_ = p1.OldGrade_;
+		TurnRound_ = p1.TurnRound_;
+		AliveChars_ = p1.AliveChars_;
+		ArenaInfo_ = ((p1.ArenaInfo_ != null) ? p1.ArenaInfo_.Clone() : null);
+		MvpInfo_ = ((p1.MvpInfo_ != null) ? p1.MvpInfo_.Clone() : null);
+		TeamCharInfos_ = p1.TeamCharInfos_.Clone();
+		SideDetailInfos_ = p1.SideDetailInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -251,75 +251,75 @@ public sealed class ProPeakArenaBattleDataInfo : IMessage<ProPeakArenaBattleData
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPeakArenaBattleDataInfo);
+		return Equals(p1 as ProPeakArenaBattleDataInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPeakArenaBattleDataInfo _1)
+	public bool Equals(ProPeakArenaBattleDataInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!CharDatas_.Equals(_1.CharDatas_))
+		if (!CharDatas_.Equals(p1.CharDatas_))
 		{
 			return false;
 		}
-		if (ReportId != _1.ReportId)
+		if (ReportId != p1.ReportId)
 		{
 			return false;
 		}
-		if (SeasonId != _1.SeasonId)
+		if (SeasonId != p1.SeasonId)
 		{
 			return false;
 		}
-		if (IsWin != _1.IsWin)
+		if (IsWin != p1.IsWin)
 		{
 			return false;
 		}
-		if (IsPlayOff != _1.IsPlayOff)
+		if (IsPlayOff != p1.IsPlayOff)
 		{
 			return false;
 		}
-		if (MapId != _1.MapId)
+		if (MapId != p1.MapId)
 		{
 			return false;
 		}
-		if (OldGrade != _1.OldGrade)
+		if (OldGrade != p1.OldGrade)
 		{
 			return false;
 		}
-		if (TurnRound != _1.TurnRound)
+		if (TurnRound != p1.TurnRound)
 		{
 			return false;
 		}
-		if (AliveChars != _1.AliveChars)
+		if (AliveChars != p1.AliveChars)
 		{
 			return false;
 		}
-		if (!object.Equals(ArenaInfo, _1.ArenaInfo))
+		if (!object.Equals(ArenaInfo, p1.ArenaInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(MvpInfo, _1.MvpInfo))
+		if (!object.Equals(MvpInfo, p1.MvpInfo))
 		{
 			return false;
 		}
-		if (!TeamCharInfos_.Equals(_1.TeamCharInfos_))
+		if (!TeamCharInfos_.Equals(p1.TeamCharInfos_))
 		{
 			return false;
 		}
-		if (!SideDetailInfos_.Equals(_1.SideDetailInfos_))
+		if (!SideDetailInfos_.Equals(p1.SideDetailInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -383,64 +383,64 @@ public sealed class ProPeakArenaBattleDataInfo : IMessage<ProPeakArenaBattleData
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		CharDatas_.WriteTo(_1, _repeated_CharDatas_codec);
+		CharDatas_.WriteTo(p1, _repeated_CharDatas_codec);
 		if (ReportId != 0L)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteUInt64(ReportId);
+			p1.WriteRawTag(16);
+			p1.WriteUInt64(ReportId);
 		}
 		if (SeasonId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SeasonId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SeasonId);
 		}
 		if (IsWin)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteBool(IsWin);
+			p1.WriteRawTag(32);
+			p1.WriteBool(IsWin);
 		}
 		if (IsPlayOff)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(IsPlayOff);
+			p1.WriteRawTag(40);
+			p1.WriteBool(IsPlayOff);
 		}
 		if (MapId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(MapId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(MapId);
 		}
 		if (OldGrade != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(OldGrade);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(OldGrade);
 		}
 		if (TurnRound != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(TurnRound);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(TurnRound);
 		}
 		if (AliveChars != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(AliveChars);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(AliveChars);
 		}
 		if (ArenaInfo_ != null)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteMessage(ArenaInfo);
+			p1.WriteRawTag(82);
+			p1.WriteMessage(ArenaInfo);
 		}
 		if (MvpInfo_ != null)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteMessage(MvpInfo);
+			p1.WriteRawTag(90);
+			p1.WriteMessage(MvpInfo);
 		}
-		TeamCharInfos_.WriteTo(_1, _repeated_TeamCharInfos_codec);
-		SideDetailInfos_.WriteTo(_1, _repeated_SideDetailInfos_codec);
+		TeamCharInfos_.WriteTo(p1, _repeated_TeamCharInfos_codec);
+		SideDetailInfos_.WriteTo(p1, _repeated_SideDetailInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -499,123 +499,123 @@ public sealed class ProPeakArenaBattleDataInfo : IMessage<ProPeakArenaBattleData
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPeakArenaBattleDataInfo _1)
+	public void MergeFrom(ProPeakArenaBattleDataInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		CharDatas_.Add(_1.CharDatas_);
-		if (_1.ReportId != 0L)
+		CharDatas_.Add(p1.CharDatas_);
+		if (p1.ReportId != 0L)
 		{
-			ReportId = _1.ReportId;
+			ReportId = p1.ReportId;
 		}
-		if (_1.SeasonId != 0)
+		if (p1.SeasonId != 0)
 		{
-			SeasonId = _1.SeasonId;
+			SeasonId = p1.SeasonId;
 		}
-		if (_1.IsWin)
+		if (p1.IsWin)
 		{
-			IsWin = _1.IsWin;
+			IsWin = p1.IsWin;
 		}
-		if (_1.IsPlayOff)
+		if (p1.IsPlayOff)
 		{
-			IsPlayOff = _1.IsPlayOff;
+			IsPlayOff = p1.IsPlayOff;
 		}
-		if (_1.MapId != 0)
+		if (p1.MapId != 0)
 		{
-			MapId = _1.MapId;
+			MapId = p1.MapId;
 		}
-		if (_1.OldGrade != 0)
+		if (p1.OldGrade != 0)
 		{
-			OldGrade = _1.OldGrade;
+			OldGrade = p1.OldGrade;
 		}
-		if (_1.TurnRound != 0)
+		if (p1.TurnRound != 0)
 		{
-			TurnRound = _1.TurnRound;
+			TurnRound = p1.TurnRound;
 		}
-		if (_1.AliveChars != 0)
+		if (p1.AliveChars != 0)
 		{
-			AliveChars = _1.AliveChars;
+			AliveChars = p1.AliveChars;
 		}
-		if (_1.ArenaInfo_ != null)
+		if (p1.ArenaInfo_ != null)
 		{
 			if (ArenaInfo_ == null)
 			{
 				ArenaInfo_ = new ProPeakArenaInfo();
 			}
-			ArenaInfo.MergeFrom(_1.ArenaInfo);
+			ArenaInfo.MergeFrom(p1.ArenaInfo);
 		}
-		if (_1.MvpInfo_ != null)
+		if (p1.MvpInfo_ != null)
 		{
 			if (MvpInfo_ == null)
 			{
 				MvpInfo_ = new ProPeakArenaMvpInfo();
 			}
-			MvpInfo.MergeFrom(_1.MvpInfo);
+			MvpInfo.MergeFrom(p1.MvpInfo);
 		}
-		TeamCharInfos_.Add(_1.TeamCharInfos_);
-		SideDetailInfos_.Add(_1.SideDetailInfos_);
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		TeamCharInfos_.Add(p1.TeamCharInfos_);
+		SideDetailInfos_.Add(p1.SideDetailInfos_);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				CharDatas_.AddEntriesFrom(_1, _repeated_CharDatas_codec);
+				CharDatas_.AddEntriesFrom(p1, _repeated_CharDatas_codec);
 				break;
 			case 16u:
-				ReportId = _1.ReadUInt64();
+				ReportId = p1.ReadUInt64();
 				break;
 			case 24u:
-				SeasonId = _1.ReadInt32();
+				SeasonId = p1.ReadInt32();
 				break;
 			case 32u:
-				IsWin = _1.ReadBool();
+				IsWin = p1.ReadBool();
 				break;
 			case 40u:
-				IsPlayOff = _1.ReadBool();
+				IsPlayOff = p1.ReadBool();
 				break;
 			case 48u:
-				MapId = _1.ReadInt32();
+				MapId = p1.ReadInt32();
 				break;
 			case 56u:
-				OldGrade = _1.ReadInt32();
+				OldGrade = p1.ReadInt32();
 				break;
 			case 64u:
-				TurnRound = _1.ReadInt32();
+				TurnRound = p1.ReadInt32();
 				break;
 			case 72u:
-				AliveChars = _1.ReadInt32();
+				AliveChars = p1.ReadInt32();
 				break;
 			case 82u:
 				if (ArenaInfo_ == null)
 				{
 					ArenaInfo_ = new ProPeakArenaInfo();
 				}
-				_1.ReadMessage(ArenaInfo_);
+				p1.ReadMessage(ArenaInfo_);
 				break;
 			case 90u:
 				if (MvpInfo_ == null)
 				{
 					MvpInfo_ = new ProPeakArenaMvpInfo();
 				}
-				_1.ReadMessage(MvpInfo_);
+				p1.ReadMessage(MvpInfo_);
 				break;
 			case 98u:
-				TeamCharInfos_.AddEntriesFrom(_1, _repeated_TeamCharInfos_codec);
+				TeamCharInfos_.AddEntriesFrom(p1, _repeated_TeamCharInfos_codec);
 				break;
 			case 106u:
-				SideDetailInfos_.AddEntriesFrom(_1, _repeated_SideDetailInfos_codec);
+				SideDetailInfos_.AddEntriesFrom(p1, _repeated_SideDetailInfos_codec);
 				break;
 			}
 		}

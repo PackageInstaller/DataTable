@@ -52,35 +52,35 @@ public class ChasmIntelligenceItemUIController : MonoBehaviour, ChasmBossPanelIt
 		m_confirmBtn.onClick.AddListener(OnConfirmBtnClick);
 	}
 
-	public void UpdateNode(ConfigDataChasmNodeInfo _1, Action<ConfigDataChasmNodeInfo> _1)
+	public void UpdateNode(ConfigDataChasmNodeInfo p1, Action<ConfigDataChasmNodeInfo> p2)
 	{
-		m_eventOnConfirmBtnClick = _1;
-		m_nodeConfig = _1;
-		IChasmNodeBase nodeInfo = ChasmUIUtil.GetNodeInfo(_1?.ID ?? 0);
+		m_eventOnConfirmBtnClick = p2;
+		m_nodeConfig = p1;
+		IChasmNodeBase nodeInfo = ChasmUIUtil.GetNodeInfo(p1?.ID ?? 0);
 		IGlobalEventOfChasm chasm = ChasmUIUtil.GetChasm();
 		_ = GameManager.Instance.PlayerContext;
-		m_stateCtrl.SetToUIStateExtra((nodeInfo != null && nodeInfo._0024Shd()) ? "Normal" : "Locked");
-		if (_1 != null && nodeInfo != null && chasm != null)
+		m_stateCtrl.SetToUIStateExtra((nodeInfo != null && nodeInfo._0024Uid()) ? "Normal" : "Locked");
+		if (p1 != null && nodeInfo != null && chasm != null)
 		{
-			int _2 = 0;
-			m_confirmBtnStateCtrl.SetToUIStateExtra(ChasmUIUtil.CanNodeGetReward(nodeInfo._0024shd(), out _2) ? "Normal" : "Collect");
-			m_descTxt.text = $"<color=#FFFFFF00>jayw</color>{ConfigDataUtils._0024MGb(_1.DescStrKey)}";
-			m_titleTxt.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
+			int p3 = 0;
+			m_confirmBtnStateCtrl.SetToUIStateExtra(ChasmUIUtil.CanNodeGetReward(nodeInfo._0024uid(), out p3) ? "Normal" : "Collect");
+			m_descTxt.text = $"<color=#FFFFFF00>jayw</color>{ConfigDataUtils._0024Shb(p1.DescStrKey)}";
+			m_titleTxt.text = ConfigDataUtils._0024Shb(p1.NameStrKey);
 			if (null != m_lockTitleTxt)
 			{
 				m_lockTitleTxt.text = m_titleTxt.text;
 			}
-			m_lockTxt.text = ChasmUIUtil.GetChasmNodeUnlockHint(_1);
-			CommonLogicUtil.ConvertDropIdToBagItemBase(_1.DropId, out var _3);
-			if (_3 != null && _3.Count > 0)
+			m_lockTxt.text = ChasmUIUtil.GetChasmNodeUnlockHint(p1);
+			CommonLogicUtil.ConvertDropIdToBagItemBase(p1.DropId, out var p4);
+			if (p4 != null && p4.Count > 0)
 			{
-				m_confirmBtnStateCtrl.SetActiveSafely(_1: true);
-				m_icon.sprite = AssetUtility.GetSprite(_3.get_Item(0).ItemConfig.ItemIcon);
-				m_numTxt.text = _3.get_Item(0).m_count.ToString();
+				m_confirmBtnStateCtrl.SetActiveSafely(p2: true);
+				m_icon.sprite = AssetUtility.GetSprite(p4.get_Item(0).ItemConfig.ItemIcon);
+				m_numTxt.text = p4.get_Item(0).m_count.ToString();
 			}
 			else
 			{
-				m_confirmBtnStateCtrl.SetActiveSafely(_1: false);
+				m_confirmBtnStateCtrl.SetActiveSafely(p2: false);
 			}
 		}
 	}

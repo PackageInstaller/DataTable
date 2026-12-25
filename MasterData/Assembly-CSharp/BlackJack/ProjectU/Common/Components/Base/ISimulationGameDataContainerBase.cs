@@ -4,43 +4,43 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface ISimulationGameDataContainerBase
 {
-	SimulationGameInfo _0024mhE(int _1);
+	SimulationGameInfo _0024CIE(int p1);
 
-	IEnumerable<int> _0024MhE(int _1);
+	IEnumerable<int> _0024dIE(int p1);
 
-	IEnumerable<int> _0024nhE(int _1);
+	IEnumerable<int> _0024DIE(int p1);
 
-	IEnumerable<int> _0024NhE(int _1);
+	IEnumerable<int> _0024eIE(int p1);
 
-	IEnumerable<int> _0024ohE(int _1, int _1);
+	IEnumerable<int> _0024EIE(int p1, int p2);
 
-	void _0024OhE(int _1, SimulationGameInfo _1);
+	void _0024fIE(int p1, SimulationGameInfo p2);
 
-	void _0024phE(int _1, int _1, List<int> _1, bool _1);
+	void _0024FIE(int p1, int p2, List<int> p3, bool p4);
 
-	void _0024PhE(int _1, int _1, int _1);
+	void _0024gIE(int p1, int p2, int p3);
 
-	void _0024qhE(int _1, int _1, int _1, int _1);
+	void _0024GIE(int p1, int p2, int p3, int p4);
 
-	void _0024QhE(int _1, int _1, bool _1, int _1);
+	void _0024hIE(int p1, int p2, bool p3, int p4);
 
-	void _0024rhE(int _1, int _1, int _1);
+	void _0024HIE(int p1, int p2, int p3);
 
-	void _0024RhE(int _1, int _1, int _1);
+	void _0024iIE(int p1, int p2, int p3);
 
-	void _0024shE(int _1, SimulationGameTuneTitleInfo _1);
+	void _0024IIE(int p1, SimulationGameTuneTitleInfo p2);
 
-	void _0024ShE(int _1, List<int> _1);
+	void _0024jIE(int p1, List<int> p2);
 
-	void _0024thE(int _1, int _1);
+	void _0024JIE(int p1, int p2);
 
-	void _0024ThE(int _1, List<int> _1);
+	void _0024kIE(int p1, List<int> p2);
 
-	void _0024uhE(int _1, int _1);
+	void _0024KIE(int p1, int p2);
 
-	void _0024UhE(int _1, int _1);
+	void _0024lIE(int p1, int p2);
 
-	void _0024vhE(int _1);
+	void _0024LIE(int p1);
 
-	void _0024VhE();
+	void _0024mIE();
 }

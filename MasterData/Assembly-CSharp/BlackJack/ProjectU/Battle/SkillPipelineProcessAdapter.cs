@@ -60,7 +60,7 @@ public class SkillPipelineProcessAdapter : WrapProcessAdapter
 		{
 			m_sequenceClip.Add(GetProtectStartClip());
 		}
-		if (m_skillHeadProcss.m_owner._0024GFC()._0024uub())
+		if (m_skillHeadProcss.m_owner._0024cGC()._0024Bvb())
 		{
 			m_sequenceClip.Add(GetSkillBloadCastProcess());
 		}
@@ -74,7 +74,7 @@ public class SkillPipelineProcessAdapter : WrapProcessAdapter
 	private void HandleSkill()
 	{
 		m_sequenceClip.Add(m_skillAdapter.GetClip());
-		m_sequenceClip.Add(ExecuteDeadActorProcessClip.Create(_1: true));
+		m_sequenceClip.Add(ExecuteDeadActorProcessClip.Create(p1: true));
 	}
 
 	private void TransferLastProcess()
@@ -100,7 +100,7 @@ public class SkillPipelineProcessAdapter : WrapProcessAdapter
 		{
 			m_sequenceClip.Add(GetProtectEndClip());
 		}
-		m_sequenceClip.Add(DelayProcessClip.Create(BattlePipelineTimeSetting.Instance.m_waitTimeBeforeFinish, _1: true));
+		m_sequenceClip.Add(DelayProcessClip.Create(BattlePipelineTimeSetting.Instance.m_waitTimeBeforeFinish, p2: true));
 		for (int i = m_skillAdapterIndex + 1; i < childList.Count; i++)
 		{
 			m_sequenceClip.Add(childList.get_Item(i).GetClip());
@@ -114,7 +114,7 @@ public class SkillPipelineProcessAdapter : WrapProcessAdapter
 		CastSkillBroadcastProcessClip castSkillBroadcastProcessClip = null;
 		castSkillBroadcastProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<CastSkillBroadcastProcessClip>();
 		castSkillBroadcastProcessClip.isBegin = true;
-		castSkillBroadcastProcessClip.srcId = m_skillHeadProcss.m_owner._0024AFC();
+		castSkillBroadcastProcessClip.srcId = m_skillHeadProcss.m_owner._0024wgC();
 		castSkillBroadcastProcessClip.destLocation = m_skillHeadProcss.m_destLocation;
 		sequenceProcessClip.Add(castSkillBroadcastProcessClip);
 		DelayProcessClip delayProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<DelayProcessClip>();
@@ -131,17 +131,17 @@ public class SkillPipelineProcessAdapter : WrapProcessAdapter
 	{
 		SequenceProcessClip sequenceProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<SequenceProcessClip>();
 		BackwardProcessClip backwardProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<BackwardProcessClip>();
-		backwardProcessClip.attackerId = m_skillHeadProcss.m_owner._0024AFC();
+		backwardProcessClip.attackerId = m_skillHeadProcss.m_owner._0024wgC();
 		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(m_skillHeadProcss.m_destLocation, ActorType.Actor);
 		backwardProcessClip.actorId = ((sceneActor != null) ? sceneActor.ActorId : 0);
 		sequenceProcessClip.Add(backwardProcessClip);
 		ProtectProcessClip protectProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<ProtectProcessClip>();
-		protectProcessClip.attackerId = m_skillHeadProcss.m_owner._0024AFC();
+		protectProcessClip.attackerId = m_skillHeadProcss.m_owner._0024wgC();
 		protectProcessClip.protecterId = m_skillHeadProcss.m_cooperateDefenderId;
 		protectProcessClip.targetGridPos = m_skillHeadProcss.m_destLocation;
 		sequenceProcessClip.Add(protectProcessClip);
 		SceneActorBase sceneActor2 = BattleSceneActorManager.Instance.GetSceneActor(m_skillHeadProcss.m_cooperateDefenderId);
-		sequenceProcessClip.Add(BattleHelper._0024xub(sceneActor2, m_skillHeadProcss.m_cooperateDefendBufId));
+		sequenceProcessClip.Add(BattleHelper._0024Evb(sceneActor2, m_skillHeadProcss.m_cooperateDefendBufId));
 		return sequenceProcessClip;
 	}
 
@@ -166,7 +166,7 @@ public class SkillPipelineProcessAdapter : WrapProcessAdapter
 			return null;
 		}
 		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(m_skillHeadProcss.m_skillId);
-		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(m_skillHeadProcss.m_owner._0024AFC());
+		SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(m_skillHeadProcss.m_owner._0024wgC());
 		if (sceneActor == null)
 		{
 			return null;
@@ -189,18 +189,18 @@ public class SkillPipelineProcessAdapter : WrapProcessAdapter
 		if (sceneActor.canRotate)
 		{
 			turnDirProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<TurnDirProcessClip>();
-			turnDirProcessClip.actorId = m_skillHeadProcss.m_owner._0024AFC();
+			turnDirProcessClip.actorId = m_skillHeadProcss.m_owner._0024wgC();
 			turnDirProcessClip.targetGrid = m_skillHeadProcss.m_destLocation;
 			parallelProcessClip.Add(turnDirProcessClip);
 		}
 		if (configDataSkillInfo != null && (configDataSkillInfo.SkillFlag & 0x800) != 0)
 		{
-			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(m_skillHeadProcss.m_destLocation, _1: true);
-			if (actor != null && actor.BattleActor != null && !actor.BattleActor._0024vGC())
+			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(m_skillHeadProcss.m_destLocation, p2: true);
+			if (actor != null && actor.BattleActor != null && !actor.BattleActor._0024rHC())
 			{
 				turnDirProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<TurnDirProcessClip>();
 				turnDirProcessClip.actorId = actor.ActorId;
-				turnDirProcessClip.targetActorId = m_skillHeadProcss.m_owner._0024AFC();
+				turnDirProcessClip.targetActorId = m_skillHeadProcss.m_owner._0024wgC();
 				parallelProcessClip.Add(turnDirProcessClip);
 			}
 		}
@@ -217,8 +217,8 @@ public class SkillPipelineProcessAdapter : WrapProcessAdapter
 		Grid2D? grid2D = null;
 		if (configDataSkillInfo.CameraFocusType == CameraFocusType.CameraFocusType_Self)
 		{
-			int num = m_skillHeadProcss.m_owner._0024AFC();
-			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(num);
+			int p = m_skillHeadProcss.m_owner._0024wgC();
+			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(p);
 			if (sceneActor != null)
 			{
 				grid2D = sceneActor.BattleActorInfo.RawLocation;
@@ -239,7 +239,7 @@ public class SkillPipelineProcessAdapter : WrapProcessAdapter
 
 	private void BroadCastCombatFlow()
 	{
-		Singleton<EventManager>.Instance._0024VNb(EventID.CombatFlow_OnPipelineBegin, m_hasOtherAttackInPreSkill);
+		Singleton<EventManager>.Instance._0024BOb(EventID.CombatFlow_OnPipelineBegin, m_hasOtherAttackInPreSkill);
 	}
 
 	private bool HasOtherAttackInPreSkill()
@@ -255,7 +255,7 @@ public class SkillPipelineProcessAdapter : WrapProcessAdapter
 				return true;
 			}
 			ActionProcessBufTriggerAnnounce actionProcessBufTriggerAnnounce = childList.get_Item(i).FindActionProcess<ActionProcessBufTriggerAnnounce>();
-			if (actionProcessBufTriggerAnnounce != null && BattleHelper._0024Wub(actionProcessBufTriggerAnnounce.m_triggerBufId))
+			if (actionProcessBufTriggerAnnounce != null && BattleHelper._0024evb(actionProcessBufTriggerAnnounce.m_triggerBufId))
 			{
 				return true;
 			}

@@ -7,50 +7,50 @@ public abstract class ActorBufDamageBySelfByShieldBase : ActorBufTriggerable
 {
 	protected IActorBufEffectTargetsCollector m_bufEffectTargetsCollector;
 
-	protected ActorBufDamageBySelfByShieldBase(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	protected ActorBufDamageBySelfByShieldBase(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
 		m_bufEffectTargetsCollector = new ActorBufEffectTargetsCollectorBySelf(this, _0024Dn(), _0024en(), _0024En());
 	}
 
-	protected override void _0024ikC()
+	protected override void _0024FlC()
 	{
-		int num = _0024dn();
-		ActorBufTriggerHelper._0024cU(m_owner, _0024JkC(), m_srcSkill, num);
+		int p = _0024dn();
+		ActorBufTriggerHelper._0024DU(m_owner, _0024hlC(), m_srcSkill, p);
 	}
 
-	public override List<BattleActorBase> _0024JkC()
+	public override List<BattleActorBase> _0024hlC()
 	{
-		return m_bufEffectTargetsCollector._0024vlC();
+		return m_bufEffectTargetsCollector._0024SmC();
 	}
 
-	protected override List<Grid2D> _0024kkC()
+	protected override List<Grid2D> _0024HlC()
 	{
-		return m_bufEffectTargetsCollector._0024ZkC();
+		return m_bufEffectTargetsCollector._0024xlC();
 	}
 
-	protected override void _0024KkC()
+	protected override void _0024ilC()
 	{
-		m_bufEffectTargetsCollector._0024RkC();
-		m_bufEffectTargetsCollector._0024UlC();
+		m_bufEffectTargetsCollector._0024plC();
+		m_bufEffectTargetsCollector._0024smC();
 	}
 
-	protected override bool _0024jkC()
+	protected override bool _0024GlC()
 	{
 		if (_0024dn() > 0)
 		{
-			return base._0024jkC();
+			return base._0024GlC();
 		}
 		return false;
 	}
 
 	private int _0024dn()
 	{
-		return (int)((long)m_owner._0024XjC() * (long)_0024fn() / 10000);
+		return (int)((long)m_owner._0024VkC() * (long)_0024fn() / 10000);
 	}
 
 	private int _0024Dn()

@@ -18,8 +18,8 @@ public class PeakArenaPlusBpBannedHeroUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void UpdateHeroItem(int _1)
+	public void UpdateHeroItem(int p1)
 	{
-		UIUtility.SetSmallHeadIcon(m_heroImg, m_heroQulityImg, _1);
+		UIUtility.SetSmallHeadIcon(m_heroImg, m_heroQulityImg, p1);
 	}
 }

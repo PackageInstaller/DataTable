@@ -34,15 +34,15 @@ public class SoulSuSuccessUIController : UIControllerBase
 	[AutoBind("./Pattern/TitleGroup/NameText", AutoBindAttribute.InitState.NotInit, false)]
 	private Text m_nameText;
 
-	public UIProcess GetSuccessUIProcess(SoulItemInfo _1, List<int> _1)
+	public UIProcess GetSuccessUIProcess(SoulItemInfo p1, List<int> p2)
 	{
-		UpdatePanel(_1, _1);
+		UpdatePanel(p1, p2);
 		List<UIPlayingEffectInfo> list = new List<UIPlayingEffectInfo>();
 		list.Add(new UIPlayingEffectInfo(m_mainStateController, "Show"));
-		for (int i = 0; i < _1.AdvanceProperties.Count && i < m_itemPool.GetList().Count; i++)
+		for (int i = 0; i < p1.AdvanceProperties.Count && i < m_itemPool.GetList().Count; i++)
 		{
 			SoulSuSuccessPropUICtrl soulSuSuccessPropUICtrl = m_itemPool.GetList().get_Item(i);
-			if (_1 == null || !_1.Contains((int)soulSuSuccessPropUICtrl.PropId))
+			if (p2 == null || !p2.Contains((int)soulSuSuccessPropUICtrl.PropId))
 			{
 				list.Add(new UIPlayingEffectInfo(soulSuSuccessPropUICtrl.m_stateCtrl, "ShowUnLocked"));
 			}
@@ -50,31 +50,31 @@ public class SoulSuSuccessUIController : UIControllerBase
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, list.ToArray());
 	}
 
-	private void UpdatePanel(SoulItemInfo _1, List<int> _1)
+	private void UpdatePanel(SoulItemInfo p1, List<int> p2)
 	{
-		m_nameText.text = _1.ItemConfig.ItemName;
-		m_itemCtrl.SetItemInfo(_1, false);
+		m_nameText.text = p1.ItemConfig.ItemName;
+		m_itemCtrl.SetItemInfo(p1, p2: false);
 		Dictionary<int, ConfigDataSoulLevelInfo> allConfigDataSoulLevelInfo = ConfigDataLoader.Instance.GetAllConfigDataSoulLevelInfo();
-		ConfigDataLoader.Instance.GetConfigDataSoulLevelInfo(_1.Level);
+		ConfigDataLoader.Instance.GetConfigDataSoulLevelInfo(p1.Level);
 		IOrderedEnumerable<KeyValuePair<int, ConfigDataSoulLevelInfo>> source = allConfigDataSoulLevelInfo.OrderBy((KeyValuePair<int, ConfigDataSoulLevelInfo> keyValuePair2) => keyValuePair2.Key);
 		int i;
-		for (i = 0; i < _1.AdvanceProperties.Count; i++)
+		for (i = 0; i < p1.AdvanceProperties.Count; i++)
 		{
 			SoulSuSuccessPropUICtrl soulSuSuccessPropUICtrl = m_itemPool.Refresh(i, out var _);
-			CommonPropertyInfo commonPropertyInfo = _1.AdvanceProperties.get_Item(i);
+			CommonPropertyInfo commonPropertyInfo = p1.AdvanceProperties.get_Item(i);
 			KeyValuePair<int, ConfigDataSoulLevelInfo> keyValuePair = source.FirstOrDefault((KeyValuePair<int, ConfigDataSoulLevelInfo> keyValuePair2) => keyValuePair2.Value.UnlockCount > i);
-			GameStaticVar.gamePlayer._0024BiD(_1, (int)commonPropertyInfo.Id);
-			bool flag = _1?.Contains((int)commonPropertyInfo.Id) ?? false;
+			GameStaticVar.gamePlayer._0024DjD(p1, (int)commonPropertyInfo.Id);
+			bool p4 = p2?.Contains((int)commonPropertyInfo.Id) ?? false;
 			if (keyValuePair.Value != null)
 			{
-				soulSuSuccessPropUICtrl.ShowProp(commonPropertyInfo.Id, flag, keyValuePair.Value.ID);
+				soulSuSuccessPropUICtrl.ShowProp(commonPropertyInfo.Id, p4, keyValuePair.Value.ID);
 			}
 			else
 			{
-				soulSuSuccessPropUICtrl.ShowProp(commonPropertyInfo.Id, flag);
+				soulSuSuccessPropUICtrl.ShowProp(commonPropertyInfo.Id, p4);
 			}
 		}
-		m_itemPool.DeactiveFrom(_1.AdvanceProperties.Count);
+		m_itemPool.DeactiveFrom(p1.AdvanceProperties.Count);
 	}
 
 	protected override void OnBindFiledsCompleted()

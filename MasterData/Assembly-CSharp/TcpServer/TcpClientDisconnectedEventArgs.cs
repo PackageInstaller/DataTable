@@ -7,12 +7,12 @@ public class TcpClientDisconnectedEventArgs : EventArgs
 {
 	public TcpClient TcpClient { get; private set; }
 
-	public TcpClientDisconnectedEventArgs(TcpClient _1)
+	public TcpClientDisconnectedEventArgs(TcpClient p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("tcpClient");
 		}
-		TcpClient = _1;
+		TcpClient = p1;
 	}
 }

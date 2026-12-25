@@ -96,9 +96,9 @@ public class SoulItemListFilterController : UIControllerBase
 	[AutoBind("./Panel/Detail/SimpleOrDetailButton", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_simpleOrDetailCtrl;
 
-	public static SoulItemListFilterController CreateCtrl(Transform _1)
+	public static SoulItemListFilterController CreateCtrl(Transform p1)
 	{
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_soulItemListFilterPrefab), _1, _1: false);
+		GameObject gameObject = GameObjectInstanteUtil.Instantiate(AssetUtility.GetAsset<GameObject>(ConstDefine.m_soulItemListFilterPrefab), p1, p3: false);
 		gameObject.transform.localScale = Vector3.one;
 		gameObject.transform.localPosition = Vector3.zero;
 		SoulItemListFilterController soulItemListFilterController = GameObjectUtility.AddControllerToGameObject<SoulItemListFilterController>(gameObject);
@@ -106,25 +106,25 @@ public class SoulItemListFilterController : UIControllerBase
 		return soulItemListFilterController;
 	}
 
-	public static bool IsMatchSoulName(SoulItemInfo _1, ConfigDataSoulSuitInfo _1)
+	public static bool IsMatchSoulName(SoulItemInfo p1, ConfigDataSoulSuitInfo p2)
 	{
-		if (_1 != null && _1.Config != null && _1 != null)
+		if (p1 != null && p1.Config != null && p2 != null)
 		{
-			return _1.Config.SoulNameId == _1.ID;
+			return p1.Config.SoulNameId == p2.ID;
 		}
 		return false;
 	}
 
-	public static int GetSoulNameCount(IEnumerable<SoulItemInfo> _1, ConfigDataSoulSuitInfo _1)
+	public static int GetSoulNameCount(IEnumerable<SoulItemInfo> p1, ConfigDataSoulSuitInfo p2)
 	{
-		return _1?.Count((SoulItemInfo soulItemInfo) => IsMatchSoulName(soulItemInfo, _1)) ?? 0;
+		return p1?.Count((SoulItemInfo p3) => IsMatchSoulName(p3, p2)) ?? 0;
 	}
 
-	public void Show(WeaponInfo _1, List<SoulItemInfo> _1)
+	public void Show(WeaponInfo p1, List<SoulItemInfo> p2)
 	{
 		mbDirty = false;
-		m_wpInfo = _1;
-		m_totalItems = _1;
+		m_wpInfo = p1;
+		m_totalItems = p2;
 		m_soulSuitLst.Clear();
 		m_soulSuitLst.AddRange(SoulUIUtil.SoulSuitFilterLst());
 		m_soulSuitLst.Sort(ItemCompare);
@@ -139,14 +139,14 @@ public class SoulItemListFilterController : UIControllerBase
 		mbShow = true;
 	}
 
-	public void Show(WeaponInfo _1, List<SoulItemInfo> _1, List<int> _1 = null)
+	public void Show(WeaponInfo p1, List<SoulItemInfo> p2, List<int> p3 = null)
 	{
 		m_confirmedSelectedIdSet.Clear();
-		if (_1 != null)
+		if (p3 != null)
 		{
-			m_confirmedSelectedIdSet.AddRange(_1);
+			m_confirmedSelectedIdSet.AddRange(p3);
 		}
-		Show(_1, _1);
+		Show(p1, p2);
 	}
 
 	public void Init()
@@ -162,7 +162,7 @@ public class SoulItemListFilterController : UIControllerBase
 
 	private void ShowDetailList()
 	{
-		m_ScrollRc.SetActiveSafely(_1: true);
+		m_ScrollRc.SetActiveSafely(p2: true);
 		m_itemList.ClearItem();
 		m_mapInfo.Clear();
 		foreach (ConfigDataSoulSuitInfo item in m_soulSuitLst)
@@ -176,13 +176,13 @@ public class SoulItemListFilterController : UIControllerBase
 		SetContent(m_wpInfo, m_totalItems);
 	}
 
-	public int ItemCompare(ConfigDataSoulSuitInfo _1, ConfigDataSoulSuitInfo _1)
+	public int ItemCompare(ConfigDataSoulSuitInfo p1, ConfigDataSoulSuitInfo p2)
 	{
-		int soulItemState = (int)SoulUIUtil.GetSoulItemState(m_wpInfo, _1);
-		int soulItemState2 = (int)SoulUIUtil.GetSoulItemState(m_wpInfo, _1);
-		int num = (CheckIsSelected(_1.ID) ? 1 : 0);
-		int num2 = (CheckIsSelected(_1.ID) ? 1 : 0);
-		int num3 = _1.SortPriority - _1.SortPriority;
+		int soulItemState = (int)SoulUIUtil.GetSoulItemState(m_wpInfo, p1);
+		int soulItemState2 = (int)SoulUIUtil.GetSoulItemState(m_wpInfo, p2);
+		int num = (CheckIsSelected(p1.ID) ? 1 : 0);
+		int num2 = (CheckIsSelected(p2.ID) ? 1 : 0);
+		int num3 = p1.SortPriority - p2.SortPriority;
 		int num4 = soulItemState2 - soulItemState;
 		int num5 = num2 - num;
 		if (num5 != 0)
@@ -197,18 +197,18 @@ public class SoulItemListFilterController : UIControllerBase
 		{
 			return num3;
 		}
-		return _1.ID - _1.ID;
+		return p1.ID - p2.ID;
 	}
 
-	public void RefreshContent(List<SoulItemInfo> _1 = null)
+	public void RefreshContent(List<SoulItemInfo> p1 = null)
 	{
 		if (!mbShow)
 		{
 			return;
 		}
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_totalItems = _1;
+			m_totalItems = p1;
 		}
 		if (m_curShowType == ShowType.Detail)
 		{
@@ -218,7 +218,7 @@ public class SoulItemListFilterController : UIControllerBase
 				item.Select(CheckIsSelected(item.Cfg.ID), CheckCurrentIsSelected(item.Cfg.ID));
 				if (item.m_iCount == 0 && !IsShowAll)
 				{
-					item.SetActiveSafely(_1: false);
+					item.SetActiveSafely(p2: false);
 				}
 				else
 				{
@@ -226,7 +226,7 @@ public class SoulItemListFilterController : UIControllerBase
 					{
 						item.ShowSuhunReplaceMaterial();
 					}
-					item.SetActiveSafely(_1: true);
+					item.SetActiveSafely(p2: true);
 				}
 			}
 			return;
@@ -239,7 +239,7 @@ public class SoulItemListFilterController : UIControllerBase
 		}
 	}
 
-	private void SetContent(WeaponInfo _1, List<SoulItemInfo> _1)
+	private void SetContent(WeaponInfo p1, List<SoulItemInfo> p2)
 	{
 		float num = 0f;
 		float num2 = 0f;
@@ -247,18 +247,18 @@ public class SoulItemListFilterController : UIControllerBase
 		int num4 = -1;
 		foreach (SoulFilterItemCtrl item in m_itemList.m_ItemList)
 		{
-			item.Show(_1, item.Cfg, _1);
+			item.Show(p1, item.Cfg, p2);
 			item.Select(CheckIsSelected(item.Cfg.ID), CheckCurrentIsSelected(item.Cfg.ID));
 			if (item.m_iCount == 0 && !IsShowAll)
 			{
-				item.SetActiveSafely(_1: false);
+				item.SetActiveSafely(p2: false);
 				continue;
 			}
 			if (IsShowSuhunGroup)
 			{
 				item.ShowSuhunReplaceMaterial();
 			}
-			item.SetActiveSafely(_1: true);
+			item.SetActiveSafely(p2: true);
 			if (num4 < 0 && CheckIsSelected(item.Cfg.ID))
 			{
 				num4 = num3;
@@ -278,7 +278,7 @@ public class SoulItemListFilterController : UIControllerBase
 
 	private void ShowSimpleList()
 	{
-		m_simScrollView.SetActiveSafely(_1: true);
+		m_simScrollView.SetActiveSafely(p2: true);
 		m_simpleItemList.ClearItem();
 		foreach (ConfigDataSoulSuitInfo item in m_soulSuitLst)
 		{
@@ -295,25 +295,25 @@ public class SoulItemListFilterController : UIControllerBase
 		}
 	}
 
-	public void SelectCfg(ConfigDataSoulSuitInfo _1)
+	public void SelectCfg(ConfigDataSoulSuitInfo p1)
 	{
-		if (m_selectedIdSet.Contains(_1.ID))
+		if (m_selectedIdSet.Contains(p1.ID))
 		{
-			m_selectedIdSet.Remove(_1.ID);
+			m_selectedIdSet.Remove(p1.ID);
 		}
 		else
 		{
-			m_selectedIdSet.Add(_1.ID);
+			m_selectedIdSet.Add(p1.ID);
 		}
 		mbDirty = true;
 		UpdateSelections();
 	}
 
-	private void OnWatchButtonClick(ConfigDataSoulSuitInfo _1)
+	private void OnWatchButtonClick(ConfigDataSoulSuitInfo p1)
 	{
 		if (OnWatch != null)
 		{
-			OnWatch(_1, m_totalItems);
+			OnWatch(p1, m_totalItems);
 		}
 	}
 
@@ -324,11 +324,11 @@ public class SoulItemListFilterController : UIControllerBase
 		m_simpleItemList.Create(m_content, m_content.transform, m_soulItem.gameObject, 15);
 		m_closeBtn.OnClick.AddListener(() =>
 		{
-			Close(_1: false);
+			Close(p1: false);
 		});
 		m_backBtn.AddClickListener(() =>
 		{
-			Close(_1: false);
+			Close(p1: false);
 		});
 		m_confirmBtn.AddClickListener(ConfirmAndClose);
 		m_cancelBtn.OnClick.AddListener(OnCancel);
@@ -354,10 +354,10 @@ public class SoulItemListFilterController : UIControllerBase
 		m_cancelBtnStateCtrl.SetToUIStateExtra(CheckCurrentIsEmpty() ? "Grey" : "Normal");
 	}
 
-	public void Close(bool _1)
+	public void Close(bool p1)
 	{
-		m_stateCtrl.SetToUIStateExtra("Close", _1);
-		if (OnClose != null && !_1)
+		m_stateCtrl.SetToUIStateExtra("Close", p1);
+		if (OnClose != null && !p1)
 		{
 			OnClose(obj: false);
 		}
@@ -395,16 +395,16 @@ public class SoulItemListFilterController : UIControllerBase
 
 	private void OnSimpleOrDetailCb()
 	{
-		ShowType showType = ((m_curShowType == ShowType.Detail) ? ShowType.Simple : ShowType.Detail);
-		ChgShowType(showType);
+		ShowType p = ((m_curShowType == ShowType.Detail) ? ShowType.Simple : ShowType.Detail);
+		ChgShowType(p);
 	}
 
-	private void ChgShowType(ShowType _1)
+	private void ChgShowType(ShowType p1)
 	{
-		m_curShowType = _1;
+		m_curShowType = p1;
 		SaveShowType();
-		m_ScrollRc.SetActiveSafely(_1: false);
-		m_simScrollView.SetActiveSafely(_1: false);
+		m_ScrollRc.SetActiveSafely(p2: false);
+		m_simScrollView.SetActiveSafely(p2: false);
 		if (m_curShowType == ShowType.Detail)
 		{
 			ShowDetailList();
@@ -421,9 +421,9 @@ public class SoulItemListFilterController : UIControllerBase
 		return m_selectedIdSet.Count == 0;
 	}
 
-	private bool CheckCurrentIsSelected(int _1)
+	private bool CheckCurrentIsSelected(int p1)
 	{
-		return m_selectedIdSet.Contains(_1);
+		return m_selectedIdSet.Contains(p1);
 	}
 
 	public void ClearSelections()
@@ -432,9 +432,9 @@ public class SoulItemListFilterController : UIControllerBase
 		m_selectedIdSet.Clear();
 	}
 
-	public bool CheckIsSelected(int _1)
+	public bool CheckIsSelected(int p1)
 	{
-		return m_confirmedSelectedIdSet.Contains(_1);
+		return m_confirmedSelectedIdSet.Contains(p1);
 	}
 
 	public IEnumerable<int> GetSelectIds()
@@ -442,12 +442,12 @@ public class SoulItemListFilterController : UIControllerBase
 		return m_confirmedSelectedIdSet;
 	}
 
-	public void SetSelectIds(IEnumerable<int> _1)
+	public void SetSelectIds(IEnumerable<int> p1)
 	{
 		m_confirmedSelectedIdSet.Clear();
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_confirmedSelectedIdSet.AddRange(_1);
+			m_confirmedSelectedIdSet.AddRange(p1);
 		}
 	}
 
@@ -455,7 +455,7 @@ public class SoulItemListFilterController : UIControllerBase
 	{
 		if (m_confirmedSelectedIdSet.Count > 1)
 		{
-			return ConfigDataUtils._0024nGb(StringTableId.StringTableId_SoulStoneMultipleChoose);
+			return ConfigDataUtils._0024thb(StringTableId.StringTableId_SoulStoneMultipleChoose);
 		}
 		if (m_confirmedSelectedIdSet.Count == 1)
 		{

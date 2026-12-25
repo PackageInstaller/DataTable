@@ -46,15 +46,15 @@ public sealed class HomeBuildingLevelUpUIController : UIControllerBase
 	[AutoBind("./ShowEndButton", AutoBindAttribute.InitState.Inactive, false)]
 	public Button m_showEndButton;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(HomeBuildingType _1)
+	public void UpdateView(HomeBuildingType p1)
 	{
-		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024zAe<HomeBuilding>(_1);
+		HomeBuilding homeBuilding = GameStaticVar.gamePlayer._0024bce<HomeBuilding>(p1);
 		if (homeBuilding == null)
 		{
 			Debug.LogError("===================HomeBuildingLevelUpUIController , get HomeBuilding error !!!");
@@ -62,7 +62,7 @@ public sealed class HomeBuildingLevelUpUIController : UIControllerBase
 		}
 		m_beforeCtrl.ShowItem((homeBuilding.GetLevel() - 1 >= 0) ? (homeBuilding.GetLevel() - 1) : 0, homeBuilding.GetConfig());
 		m_afterCtrl.ShowItem((homeBuilding.GetLevel() >= 0) ? homeBuilding.GetLevel() : 0, homeBuilding.GetConfig());
-		m_titleText.text = homeBuilding.GetConfig().BuildingName + ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTip4);
+		m_titleText.text = homeBuilding.GetConfig().BuildingName + ConfigDataUtils._0024thb(StringTableId.StringTableId_HomeTip4);
 		RepeatedField<int> buildingDescGroupPerLevel = homeBuilding.GetConfig().GetLevelConfInfo(homeBuilding.GetLevel()).BuildingDescGroupPerLevel;
 		SetSingleFunDes(m_unlockFunctionGroup1, (buildingDescGroupPerLevel.Count > 0) ? buildingDescGroupPerLevel.get_Item(0) : 0);
 		SetSingleFunDes(m_unlockFunctionGroup2, (buildingDescGroupPerLevel.Count > 1) ? buildingDescGroupPerLevel.get_Item(1) : 0);
@@ -74,27 +74,27 @@ public sealed class HomeBuildingLevelUpUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_beforeCtrl = GameObjectUtility.AddControllerToGameObject<HomeBuildingLevelUpItemUIController>(m_before);
 		m_afterCtrl = GameObjectUtility.AddControllerToGameObject<HomeBuildingLevelUpItemUIController>(m_after);
-		m_showEndButton.SetActiveSafely(_1: false);
+		m_showEndButton.SetActiveSafely(p2: false);
 	}
 
-	private void SetSingleFunDes(GameObject _1, int _1)
+	private void SetSingleFunDes(GameObject p1, int p2)
 	{
-		ConfigDataHomeBuildingDescInfo configDataHomeBuildingDescInfo = ConfigDataLoader.Instance.GetConfigDataHomeBuildingDescInfo(_1);
+		ConfigDataHomeBuildingDescInfo configDataHomeBuildingDescInfo = ConfigDataLoader.Instance.GetConfigDataHomeBuildingDescInfo(p2);
 		if (configDataHomeBuildingDescInfo == null)
 		{
-			_1.SetActiveSafely(_1: false);
+			p1.SetActiveSafely(p2: false);
 			return;
 		}
-		_1.SetActiveSafely(_1: true);
-		Text text = GameObjectUtility.FindChildComponent<Text>(_1, "TitleGroup/TitleText", _1: false);
-		Text text2 = GameObjectUtility.FindChildComponent<Text>(_1, "TextGroup/Text", _1: false);
+		p1.SetActiveSafely(p2: true);
+		Text text = GameObjectUtility.FindChildComponent<Text>(p1, "TitleGroup/TitleText", p3: false);
+		Text text2 = GameObjectUtility.FindChildComponent<Text>(p1, "TextGroup/Text", p3: false);
 		if (text != null)
 		{
-			text.text = ConfigDataUtils._0024MGb(configDataHomeBuildingDescInfo.TitleStrKey);
+			text.text = ConfigDataUtils._0024Shb(configDataHomeBuildingDescInfo.TitleStrKey);
 		}
 		if (text2 != null)
 		{
-			text2.text = ConfigDataUtils._0024MGb(configDataHomeBuildingDescInfo.DescriptionStrKey);
+			text2.text = ConfigDataUtils._0024Shb(configDataHomeBuildingDescInfo.DescriptionStrKey);
 		}
 	}
 }

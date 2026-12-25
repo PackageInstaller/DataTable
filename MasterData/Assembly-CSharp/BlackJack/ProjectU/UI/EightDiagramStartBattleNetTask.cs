@@ -9,10 +9,10 @@ public class EightDiagramStartBattleNetTask : NetWorkTaskBase
 
 	public bool m_isHard;
 
-	public EightDiagramStartBattleNetTask(int _1, bool _1)
+	public EightDiagramStartBattleNetTask(int p1, bool p2)
 	{
-		m_levelId = _1;
-		m_isHard = _1;
+		m_levelId = p1;
+		m_isHard = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -30,9 +30,9 @@ public class EightDiagramStartBattleNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnEightDiagramBattleStartAck(int _1)
+	protected void OnEightDiagramBattleStartAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 

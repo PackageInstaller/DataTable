@@ -19,9 +19,9 @@ public class BattleResultAbyssChallengeNewHard : BattleResultLocal
 
 	protected override void OnInit()
 	{
-		m_levelId = GameStaticVar.gamePlayer._0024NSd();
-		m_roundId = GameStaticVar.gamePlayer._0024oSd();
-		m_isFirstHalf = GameStaticVar.gamePlayer._0024OSd();
+		m_levelId = GameStaticVar.gamePlayer._0024PTd();
+		m_roundId = GameStaticVar.gamePlayer._0024qTd();
+		m_isFirstHalf = GameStaticVar.gamePlayer._0024QTd();
 	}
 
 	protected override void OnStartResult()
@@ -35,10 +35,10 @@ public class BattleResultAbyssChallengeNewHard : BattleResultLocal
 		return new SoulAbyssNewHardBattleFinishNetTask(m_roundId, m_isFirstHalf, m_record);
 	}
 
-	protected override void OnBattleFinishNetTaskStop(Task _1)
+	protected override void OnBattleFinishNetTaskStop(Task p1)
 	{
-		base.OnBattleFinishNetTaskStop(_1);
-		if (_1 is SoulAbyssNewHardBattleFinishNetTask soulAbyssNewHardBattleFinishNetTask)
+		base.OnBattleFinishNetTaskStop(p1);
+		if (p1 is SoulAbyssNewHardBattleFinishNetTask soulAbyssNewHardBattleFinishNetTask)
 		{
 			m_battleEndStepParamMap.Add("rewards", soulAbyssNewHardBattleFinishNetTask.CompletedRewards);
 		}
@@ -59,14 +59,14 @@ public class BattleResultAbyssChallengeNewHard : BattleResultLocal
 		return true;
 	}
 
-	protected virtual void OnNetTaskEnd(Task _1)
+	protected virtual void OnNetTaskEnd(Task p1)
 	{
-		SoulAbyssNewHardBattleStartNetTask soulAbyssNewHardBattleStartNetTask = _1 as SoulAbyssNewHardBattleStartNetTask;
+		SoulAbyssNewHardBattleStartNetTask soulAbyssNewHardBattleStartNetTask = p1 as SoulAbyssNewHardBattleStartNetTask;
 		HandleRestartBattleNetTask(soulAbyssNewHardBattleStartNetTask.IsNetworkError, soulAbyssNewHardBattleStartNetTask.Result);
 	}
 
-	public static void RegisterReturnUIOnBattleFinish(UIIntent _1)
+	public static void RegisterReturnUIOnBattleFinish(UIIntent p1)
 	{
-		m_returnUIIntent = _1;
+		m_returnUIIntent = p1;
 	}
 }

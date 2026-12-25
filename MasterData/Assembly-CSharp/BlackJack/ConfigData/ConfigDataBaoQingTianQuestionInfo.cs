@@ -156,7 +156,7 @@ public sealed class ConfigDataBaoQingTianQuestionInfo : IMessage<ConfigDataBaoQi
 		}
 	}
 
-	public string Content => ConfigDataUtils._0024MGb(ContentStrKey);
+	public string Content => ConfigDataUtils._0024Shb(ContentStrKey);
 
 	[DebuggerNonUserCode]
 	public string SuccessedStrKey
@@ -171,7 +171,7 @@ public sealed class ConfigDataBaoQingTianQuestionInfo : IMessage<ConfigDataBaoQi
 		}
 	}
 
-	public string SuccessedContent => ConfigDataUtils._0024MGb(SuccessedStrKey);
+	public string SuccessedContent => ConfigDataUtils._0024Shb(SuccessedStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataBaoQingTianQuestionInfo()
@@ -179,20 +179,20 @@ public sealed class ConfigDataBaoQingTianQuestionInfo : IMessage<ConfigDataBaoQi
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataBaoQingTianQuestionInfo(ConfigDataBaoQingTianQuestionInfo _1)
+	public ConfigDataBaoQingTianQuestionInfo(ConfigDataBaoQingTianQuestionInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CaseId_ = _1.CaseId_;
-		PerQuestionList_ = _1.PerQuestionList_.Clone();
-		UnlockCond_ = _1.UnlockCond_.Clone();
-		AnswerList_ = _1.AnswerList_.Clone();
-		SuccessedDialogueId_ = _1.SuccessedDialogueId_;
-		FailedOnceDialogueId_ = _1.FailedOnceDialogueId_;
-		FailedThriceTimesDialogueId_ = _1.FailedThriceTimesDialogueId_;
-		ContentStrKey_ = _1.ContentStrKey_;
-		SuccessedStrKey_ = _1.SuccessedStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CaseId_ = p1.CaseId_;
+		PerQuestionList_ = p1.PerQuestionList_.Clone();
+		UnlockCond_ = p1.UnlockCond_.Clone();
+		AnswerList_ = p1.AnswerList_.Clone();
+		SuccessedDialogueId_ = p1.SuccessedDialogueId_;
+		FailedOnceDialogueId_ = p1.FailedOnceDialogueId_;
+		FailedThriceTimesDialogueId_ = p1.FailedThriceTimesDialogueId_;
+		ContentStrKey_ = p1.ContentStrKey_;
+		SuccessedStrKey_ = p1.SuccessedStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -202,63 +202,63 @@ public sealed class ConfigDataBaoQingTianQuestionInfo : IMessage<ConfigDataBaoQi
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataBaoQingTianQuestionInfo);
+		return Equals(p1 as ConfigDataBaoQingTianQuestionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataBaoQingTianQuestionInfo _1)
+	public bool Equals(ConfigDataBaoQingTianQuestionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (CaseId != _1.CaseId)
+		if (CaseId != p1.CaseId)
 		{
 			return false;
 		}
-		if (!PerQuestionList_.Equals(_1.PerQuestionList_))
+		if (!PerQuestionList_.Equals(p1.PerQuestionList_))
 		{
 			return false;
 		}
-		if (!UnlockCond_.Equals(_1.UnlockCond_))
+		if (!UnlockCond_.Equals(p1.UnlockCond_))
 		{
 			return false;
 		}
-		if (!AnswerList_.Equals(_1.AnswerList_))
+		if (!AnswerList_.Equals(p1.AnswerList_))
 		{
 			return false;
 		}
-		if (SuccessedDialogueId != _1.SuccessedDialogueId)
+		if (SuccessedDialogueId != p1.SuccessedDialogueId)
 		{
 			return false;
 		}
-		if (FailedOnceDialogueId != _1.FailedOnceDialogueId)
+		if (FailedOnceDialogueId != p1.FailedOnceDialogueId)
 		{
 			return false;
 		}
-		if (FailedThriceTimesDialogueId != _1.FailedThriceTimesDialogueId)
+		if (FailedThriceTimesDialogueId != p1.FailedThriceTimesDialogueId)
 		{
 			return false;
 		}
-		if (ContentStrKey != _1.ContentStrKey)
+		if (ContentStrKey != p1.ContentStrKey)
 		{
 			return false;
 		}
-		if (SuccessedStrKey != _1.SuccessedStrKey)
+		if (SuccessedStrKey != p1.SuccessedStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -310,49 +310,49 @@ public sealed class ConfigDataBaoQingTianQuestionInfo : IMessage<ConfigDataBaoQi
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (CaseId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(CaseId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(CaseId);
 		}
-		PerQuestionList_.WriteTo(_1, _repeated_PerQuestionList_codec);
-		UnlockCond_.WriteTo(_1, _repeated_UnlockCond_codec);
-		AnswerList_.WriteTo(_1, _repeated_AnswerList_codec);
+		PerQuestionList_.WriteTo(p1, _repeated_PerQuestionList_codec);
+		UnlockCond_.WriteTo(p1, _repeated_UnlockCond_codec);
+		AnswerList_.WriteTo(p1, _repeated_AnswerList_codec);
 		if (SuccessedDialogueId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(SuccessedDialogueId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(SuccessedDialogueId);
 		}
 		if (FailedOnceDialogueId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(FailedOnceDialogueId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(FailedOnceDialogueId);
 		}
 		if (FailedThriceTimesDialogueId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(FailedThriceTimesDialogueId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(FailedThriceTimesDialogueId);
 		}
 		if (ContentStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(ContentStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(ContentStrKey);
 		}
 		if (SuccessedStrKey.Length != 0)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteString(SuccessedStrKey);
+			p1.WriteRawTag(90);
+			p1.WriteString(SuccessedStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -399,24 +399,24 @@ public sealed class ConfigDataBaoQingTianQuestionInfo : IMessage<ConfigDataBaoQi
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataBaoQingTianQuestionInfo _1)
+	public void MergeFrom(ConfigDataBaoQingTianQuestionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.CaseId != 0)
+		if (p1.CaseId != 0)
 		{
-			CaseId = _1.CaseId;
+			CaseId = p1.CaseId;
 		}
 		if (PerQuestionList_ == CommonFields.DefaultInts)
 		{
 			PerQuestionList_ = CommonFields.TempInts;
-			PerQuestionList_.Add(_1.PerQuestionList_);
+			PerQuestionList_.Add(p1.PerQuestionList_);
 			if (PerQuestionList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -428,12 +428,12 @@ public sealed class ConfigDataBaoQingTianQuestionInfo : IMessage<ConfigDataBaoQi
 		}
 		else
 		{
-			PerQuestionList_.Add(_1.PerQuestionList_);
+			PerQuestionList_.Add(p1.PerQuestionList_);
 		}
 		if (UnlockCond_ == CommonFields.DefaultConditionInfos)
 		{
 			UnlockCond_ = CommonFields.TempConditionInfos;
-			UnlockCond_.Add(_1.UnlockCond_);
+			UnlockCond_.Add(p1.UnlockCond_);
 			if (UnlockCond_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -445,12 +445,12 @@ public sealed class ConfigDataBaoQingTianQuestionInfo : IMessage<ConfigDataBaoQi
 		}
 		else
 		{
-			UnlockCond_.Add(_1.UnlockCond_);
+			UnlockCond_.Add(p1.UnlockCond_);
 		}
 		if (AnswerList_ == CommonFields.DefaultInts)
 		{
 			AnswerList_ = CommonFields.TempInts;
-			AnswerList_.Add(_1.AnswerList_);
+			AnswerList_.Add(p1.AnswerList_);
 			if (AnswerList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -462,54 +462,54 @@ public sealed class ConfigDataBaoQingTianQuestionInfo : IMessage<ConfigDataBaoQi
 		}
 		else
 		{
-			AnswerList_.Add(_1.AnswerList_);
+			AnswerList_.Add(p1.AnswerList_);
 		}
-		if (_1.SuccessedDialogueId != 0)
+		if (p1.SuccessedDialogueId != 0)
 		{
-			SuccessedDialogueId = _1.SuccessedDialogueId;
+			SuccessedDialogueId = p1.SuccessedDialogueId;
 		}
-		if (_1.FailedOnceDialogueId != 0)
+		if (p1.FailedOnceDialogueId != 0)
 		{
-			FailedOnceDialogueId = _1.FailedOnceDialogueId;
+			FailedOnceDialogueId = p1.FailedOnceDialogueId;
 		}
-		if (_1.FailedThriceTimesDialogueId != 0)
+		if (p1.FailedThriceTimesDialogueId != 0)
 		{
-			FailedThriceTimesDialogueId = _1.FailedThriceTimesDialogueId;
+			FailedThriceTimesDialogueId = p1.FailedThriceTimesDialogueId;
 		}
-		if (_1.ContentStrKey.Length != 0)
+		if (p1.ContentStrKey.Length != 0)
 		{
-			ContentStrKey = _1.ContentStrKey;
+			ContentStrKey = p1.ContentStrKey;
 		}
-		if (_1.SuccessedStrKey.Length != 0)
+		if (p1.SuccessedStrKey.Length != 0)
 		{
-			SuccessedStrKey = _1.SuccessedStrKey;
+			SuccessedStrKey = p1.SuccessedStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				CaseId = _1.ReadInt32();
+				CaseId = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (PerQuestionList_ == CommonFields.DefaultInts)
 				{
 					PerQuestionList_ = CommonFields.TempInts;
-					PerQuestionList_.AddEntriesFrom(_1, _repeated_PerQuestionList_codec);
+					PerQuestionList_.AddEntriesFrom(p1, _repeated_PerQuestionList_codec);
 					if (PerQuestionList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -521,14 +521,14 @@ public sealed class ConfigDataBaoQingTianQuestionInfo : IMessage<ConfigDataBaoQi
 				}
 				else
 				{
-					PerQuestionList_.AddEntriesFrom(_1, _repeated_PerQuestionList_codec);
+					PerQuestionList_.AddEntriesFrom(p1, _repeated_PerQuestionList_codec);
 				}
 				break;
 			case 42u:
 				if (UnlockCond_ == CommonFields.DefaultConditionInfos)
 				{
 					UnlockCond_ = CommonFields.TempConditionInfos;
-					UnlockCond_.AddEntriesFrom(_1, _repeated_UnlockCond_codec);
+					UnlockCond_.AddEntriesFrom(p1, _repeated_UnlockCond_codec);
 					if (UnlockCond_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -540,7 +540,7 @@ public sealed class ConfigDataBaoQingTianQuestionInfo : IMessage<ConfigDataBaoQi
 				}
 				else
 				{
-					UnlockCond_.AddEntriesFrom(_1, _repeated_UnlockCond_codec);
+					UnlockCond_.AddEntriesFrom(p1, _repeated_UnlockCond_codec);
 				}
 				break;
 			case 48u:
@@ -548,7 +548,7 @@ public sealed class ConfigDataBaoQingTianQuestionInfo : IMessage<ConfigDataBaoQi
 				if (AnswerList_ == CommonFields.DefaultInts)
 				{
 					AnswerList_ = CommonFields.TempInts;
-					AnswerList_.AddEntriesFrom(_1, _repeated_AnswerList_codec);
+					AnswerList_.AddEntriesFrom(p1, _repeated_AnswerList_codec);
 					if (AnswerList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -560,23 +560,23 @@ public sealed class ConfigDataBaoQingTianQuestionInfo : IMessage<ConfigDataBaoQi
 				}
 				else
 				{
-					AnswerList_.AddEntriesFrom(_1, _repeated_AnswerList_codec);
+					AnswerList_.AddEntriesFrom(p1, _repeated_AnswerList_codec);
 				}
 				break;
 			case 56u:
-				SuccessedDialogueId = _1.ReadInt32();
+				SuccessedDialogueId = p1.ReadInt32();
 				break;
 			case 64u:
-				FailedOnceDialogueId = _1.ReadInt32();
+				FailedOnceDialogueId = p1.ReadInt32();
 				break;
 			case 72u:
-				FailedThriceTimesDialogueId = _1.ReadInt32();
+				FailedThriceTimesDialogueId = p1.ReadInt32();
 				break;
 			case 82u:
-				ContentStrKey = string.Intern(_1.ReadString());
+				ContentStrKey = string.Intern(p1.ReadString());
 				break;
 			case 90u:
-				SuccessedStrKey = string.Intern(_1.ReadString());
+				SuccessedStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

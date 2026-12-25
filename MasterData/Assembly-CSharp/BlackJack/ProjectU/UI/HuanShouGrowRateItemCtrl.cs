@@ -18,16 +18,16 @@ public class HuanShouGrowRateItemCtrl : UIControllerBase
 	[AutoBind("./NumText", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_numText;
 
-	public void ShowProp(PropertiesId _1, int _1)
+	public void ShowProp(PropertiesId p1, int p2)
 	{
-		gameObject.SetActiveSafely(_1: true);
-		string propertyValueById = CharacterUtil.GetPropertyValueById((int)_1, _1);
+		gameObject.SetActiveSafely(p2: true);
+		string propertyValueById = CharacterUtil.GetPropertyValueById((int)p1, p2);
 		m_numText.text = propertyValueById;
-		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1);
+		ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)p1);
 		if (configDataPropertiesInfo != null)
 		{
 			m_iconImage.sprite = AssetUtility.GetSprite(configDataPropertiesInfo.SmallIconImage);
-			m_titleText.text = ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey);
+			m_titleText.text = ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey);
 		}
 	}
 }

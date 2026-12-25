@@ -180,19 +180,19 @@ public sealed class ProTearlessGateGridInfo : IMessage<ProTearlessGateGridInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public ProTearlessGateGridInfo(ProTearlessGateGridInfo _1)
+	public ProTearlessGateGridInfo(ProTearlessGateGridInfo p1)
 		: this()
 	{
-		Pos_ = ((_1.Pos_ != null) ? _1.Pos_.Clone() : null);
-		EventId_ = _1.EventId_;
-		GridState_ = _1.GridState_;
-		StateParam_ = _1.StateParam_;
-		GridType_ = _1.GridType_;
-		GridFlag_ = _1.GridFlag_;
-		BattleGridInfo_ = ((_1.BattleGridInfo_ != null) ? _1.BattleGridInfo_.Clone() : null);
-		ShopGridInfo_ = ((_1.ShopGridInfo_ != null) ? _1.ShopGridInfo_.Clone() : null);
-		ChooseGridInfo_ = ((_1.ChooseGridInfo_ != null) ? _1.ChooseGridInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Pos_ = ((p1.Pos_ != null) ? p1.Pos_.Clone() : null);
+		EventId_ = p1.EventId_;
+		GridState_ = p1.GridState_;
+		StateParam_ = p1.StateParam_;
+		GridType_ = p1.GridType_;
+		GridFlag_ = p1.GridFlag_;
+		BattleGridInfo_ = ((p1.BattleGridInfo_ != null) ? p1.BattleGridInfo_.Clone() : null);
+		ShopGridInfo_ = ((p1.ShopGridInfo_ != null) ? p1.ShopGridInfo_.Clone() : null);
+		ChooseGridInfo_ = ((p1.ChooseGridInfo_ != null) ? p1.ChooseGridInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -202,59 +202,59 @@ public sealed class ProTearlessGateGridInfo : IMessage<ProTearlessGateGridInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProTearlessGateGridInfo);
+		return Equals(p1 as ProTearlessGateGridInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProTearlessGateGridInfo _1)
+	public bool Equals(ProTearlessGateGridInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!object.Equals(Pos, _1.Pos))
+		if (!object.Equals(Pos, p1.Pos))
 		{
 			return false;
 		}
-		if (EventId != _1.EventId)
+		if (EventId != p1.EventId)
 		{
 			return false;
 		}
-		if (GridState != _1.GridState)
+		if (GridState != p1.GridState)
 		{
 			return false;
 		}
-		if (StateParam != _1.StateParam)
+		if (StateParam != p1.StateParam)
 		{
 			return false;
 		}
-		if (GridType != _1.GridType)
+		if (GridType != p1.GridType)
 		{
 			return false;
 		}
-		if (GridFlag != _1.GridFlag)
+		if (GridFlag != p1.GridFlag)
 		{
 			return false;
 		}
-		if (!object.Equals(BattleGridInfo, _1.BattleGridInfo))
+		if (!object.Equals(BattleGridInfo, p1.BattleGridInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(ShopGridInfo, _1.ShopGridInfo))
+		if (!object.Equals(ShopGridInfo, p1.ShopGridInfo))
 		{
 			return false;
 		}
-		if (!object.Equals(ChooseGridInfo, _1.ChooseGridInfo))
+		if (!object.Equals(ChooseGridInfo, p1.ChooseGridInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -311,56 +311,56 @@ public sealed class ProTearlessGateGridInfo : IMessage<ProTearlessGateGridInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Pos_ != null)
 		{
-			_1.WriteRawTag(10);
-			_1.WriteMessage(Pos);
+			p1.WriteRawTag(10);
+			p1.WriteMessage(Pos);
 		}
 		if (EventId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(EventId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(EventId);
 		}
 		if (GridState != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(GridState);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(GridState);
 		}
 		if (StateParam != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(StateParam);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(StateParam);
 		}
 		if (GridType != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(GridType);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(GridType);
 		}
 		if (GridFlag != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(GridFlag);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(GridFlag);
 		}
 		if (BattleGridInfo_ != null)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteMessage(BattleGridInfo);
+			p1.WriteRawTag(82);
+			p1.WriteMessage(BattleGridInfo);
 		}
 		if (ShopGridInfo_ != null)
 		{
-			_1.WriteRawTag(90);
-			_1.WriteMessage(ShopGridInfo);
+			p1.WriteRawTag(90);
+			p1.WriteMessage(ShopGridInfo);
 		}
 		if (ChooseGridInfo_ != null)
 		{
-			_1.WriteRawTag(98);
-			_1.WriteMessage(ChooseGridInfo);
+			p1.WriteRawTag(98);
+			p1.WriteMessage(ChooseGridInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -412,120 +412,120 @@ public sealed class ProTearlessGateGridInfo : IMessage<ProTearlessGateGridInfo>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProTearlessGateGridInfo _1)
+	public void MergeFrom(ProTearlessGateGridInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Pos_ != null)
+		if (p1.Pos_ != null)
 		{
 			if (Pos_ == null)
 			{
 				Pos_ = new ProGrid2D();
 			}
-			Pos.MergeFrom(_1.Pos);
+			Pos.MergeFrom(p1.Pos);
 		}
-		if (_1.EventId != 0)
+		if (p1.EventId != 0)
 		{
-			EventId = _1.EventId;
+			EventId = p1.EventId;
 		}
-		if (_1.GridState != 0)
+		if (p1.GridState != 0)
 		{
-			GridState = _1.GridState;
+			GridState = p1.GridState;
 		}
-		if (_1.StateParam != 0)
+		if (p1.StateParam != 0)
 		{
-			StateParam = _1.StateParam;
+			StateParam = p1.StateParam;
 		}
-		if (_1.GridType != 0)
+		if (p1.GridType != 0)
 		{
-			GridType = _1.GridType;
+			GridType = p1.GridType;
 		}
-		if (_1.GridFlag != 0)
+		if (p1.GridFlag != 0)
 		{
-			GridFlag = _1.GridFlag;
+			GridFlag = p1.GridFlag;
 		}
-		if (_1.BattleGridInfo_ != null)
+		if (p1.BattleGridInfo_ != null)
 		{
 			if (BattleGridInfo_ == null)
 			{
 				BattleGridInfo_ = new ProTearlessGateBattleGridInfo();
 			}
-			BattleGridInfo.MergeFrom(_1.BattleGridInfo);
+			BattleGridInfo.MergeFrom(p1.BattleGridInfo);
 		}
-		if (_1.ShopGridInfo_ != null)
+		if (p1.ShopGridInfo_ != null)
 		{
 			if (ShopGridInfo_ == null)
 			{
 				ShopGridInfo_ = new ProTearlessGateRandomShopGridInfo();
 			}
-			ShopGridInfo.MergeFrom(_1.ShopGridInfo);
+			ShopGridInfo.MergeFrom(p1.ShopGridInfo);
 		}
-		if (_1.ChooseGridInfo_ != null)
+		if (p1.ChooseGridInfo_ != null)
 		{
 			if (ChooseGridInfo_ == null)
 			{
 				ChooseGridInfo_ = new ProTearlessGateChooseGridInfo();
 			}
-			ChooseGridInfo.MergeFrom(_1.ChooseGridInfo);
+			ChooseGridInfo.MergeFrom(p1.ChooseGridInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
 				if (Pos_ == null)
 				{
 					Pos_ = new ProGrid2D();
 				}
-				_1.ReadMessage(Pos_);
+				p1.ReadMessage(Pos_);
 				break;
 			case 16u:
-				EventId = _1.ReadInt32();
+				EventId = p1.ReadInt32();
 				break;
 			case 24u:
-				GridState = _1.ReadInt32();
+				GridState = p1.ReadInt32();
 				break;
 			case 32u:
-				StateParam = _1.ReadInt32();
+				StateParam = p1.ReadInt32();
 				break;
 			case 40u:
-				GridType = _1.ReadInt32();
+				GridType = p1.ReadInt32();
 				break;
 			case 48u:
-				GridFlag = _1.ReadInt32();
+				GridFlag = p1.ReadInt32();
 				break;
 			case 82u:
 				if (BattleGridInfo_ == null)
 				{
 					BattleGridInfo_ = new ProTearlessGateBattleGridInfo();
 				}
-				_1.ReadMessage(BattleGridInfo_);
+				p1.ReadMessage(BattleGridInfo_);
 				break;
 			case 90u:
 				if (ShopGridInfo_ == null)
 				{
 					ShopGridInfo_ = new ProTearlessGateRandomShopGridInfo();
 				}
-				_1.ReadMessage(ShopGridInfo_);
+				p1.ReadMessage(ShopGridInfo_);
 				break;
 			case 98u:
 				if (ChooseGridInfo_ == null)
 				{
 					ChooseGridInfo_ = new ProTearlessGateChooseGridInfo();
 				}
-				_1.ReadMessage(ChooseGridInfo_);
+				p1.ReadMessage(ChooseGridInfo_);
 				break;
 			}
 		}

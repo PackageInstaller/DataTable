@@ -29,7 +29,7 @@ public class CampMapState : MapBaseState
 		base.OnEnter();
 	}
 
-	private IEnumerator OnEnterCampCortine(Func<bool> _1)
+	private IEnumerator OnEnterCampCortine(Func<bool> p1)
 	{
 		int campId = CommonLogicUtil.GetCurCampId();
 		if (CommonUITask.s_itestCampID > 0)
@@ -45,7 +45,7 @@ public class CampMapState : MapBaseState
 			}
 		}
 		yield return CommonUITask.Instance.OnReleaseAssetWhenEnterCamp();
-		CampMapTask campTask = CampMapTask.StartTask(campId, _1);
+		CampMapTask campTask = CampMapTask.StartTask(campId, p1);
 		while (!campTask.HasReady)
 		{
 			yield return 0;
@@ -56,8 +56,8 @@ public class CampMapState : MapBaseState
 			yield return 0;
 		}
 		CommonUITask.Instance.InitWhenEnterMap();
-		GuideUITask guideUITask = GuideUITask.StartTask(null);
-		yield return WaitUITask._0024Etb(guideUITask, WaitUITaskNtfType.LoadComplete);
+		GuideUITask p2 = GuideUITask.StartTask(null);
+		yield return WaitUITask._0024mTb(p2, WaitUITaskNtfType.LoadComplete);
 		WorldMapUITask wldtask = campTask.StartWorldUITask();
 		while (!wldtask.IsLayerInStack())
 		{
@@ -85,7 +85,7 @@ public class CampMapState : MapBaseState
 			UITaskBase initShowSubTask = CommonUITask.Instance.InitShowSubTask;
 			if (initShowSubTask != null)
 			{
-				yield return WaitUITask._0024Etb(initShowSubTask, WaitUITaskNtfType.LoadComplete);
+				yield return WaitUITask._0024mTb(initShowSubTask, WaitUITaskNtfType.LoadComplete);
 			}
 			CommonUITask.Instance.InitShowSubTask = null;
 		}

@@ -12,7 +12,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public class CrosswordLevelUITask(string _1) : UITask(typeof(CrosswordLevelUITask).Name)
+public class CrosswordLevelUITask(string p1) : UITask(typeof(CrosswordLevelUITask).Name)
 {
 	private static string ParamKey_MapId = "MapId";
 
@@ -68,12 +68,12 @@ public class CrosswordLevelUITask(string _1) : UITask(typeof(CrosswordLevelUITas
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static CrosswordLevelUITask StartUITask(UIIntent _1, int _1, int _1 = 0)
+	public static CrosswordLevelUITask StartUITask(UIIntent p1, int p2, int p3 = 0)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(CrosswordLevelUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_MapId, _1);
-		uIIntentReturnable.SetParam(ParamKey_LevelId, _1);
-		CrosswordLevelUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as CrosswordLevelUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(CrosswordLevelUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_MapId, p2);
+		uIIntentReturnable.SetParam(ParamKey_LevelId, p3);
+		CrosswordLevelUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as CrosswordLevelUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start CrosswordLevelUITask failed.");
@@ -81,22 +81,22 @@ public class CrosswordLevelUITask(string _1) : UITask(typeof(CrosswordLevelUITas
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -169,7 +169,7 @@ public class CrosswordLevelUITask(string _1) : UITask(typeof(CrosswordLevelUITas
 		m_mainCtrl.UpdatePanel(m_levelIdList);
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 			if (m_levelIdList.Contains(m_initLevelId))
 			{
 				OnLevelItemClick(m_initLevelId);
@@ -177,27 +177,27 @@ public class CrosswordLevelUITask(string _1) : UITask(typeof(CrosswordLevelUITas
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("CrosswordLevelUITask.OnBackButtonClick");
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("CrosswordLevelUITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_Crossword);
 	}
 
-	private void OnLevelDetailCloseButtonClick(UIControllerBase _1)
+	private void OnLevelDetailCloseButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("CrosswordLevelUITask.OnLevelDetailCloseButtonClick");
 		m_selectedLevelId = 0;
-		PlayUIProcess(m_detailPanelCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_detailPanelCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			SceneLayerBase sceneLayerBase = ((m_layerArray.Length > 1) ? m_layerArray[1] : null);
 			if (sceneLayerBase != null && sceneLayerBase.State == SceneLayerBase.LayerState.InStack)
@@ -208,40 +208,40 @@ public class CrosswordLevelUITask(string _1) : UITask(typeof(CrosswordLevelUITas
 		});
 	}
 
-	private void OnLevelItemClick(int _1)
+	private void OnLevelItemClick(int p1)
 	{
 		Debug.Log("CrosswordLevelUITask.OnLevelItemClick");
-		if (!CrosswordUtil.IsLevelUnlock(_1))
+		if (!CrosswordUtil.IsLevelUnlock(p1))
 		{
-			DateTime levelUnlockDateTime = CrosswordUtil.GetLevelUnlockDateTime(_1);
+			DateTime levelUnlockDateTime = CrosswordUtil.GetLevelUnlockDateTime(p1);
 			DateTime currServerTime = GameStaticVar.playerContext.GetCurrServerTime();
-			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MoziUnlockTimeInfo), UIUtility.TimeSpanToString(levelUnlockDateTime - currServerTime)));
+			TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_MoziUnlockTimeInfo), UIUtility.TimeSpanToString(levelUnlockDateTime - currServerTime)));
 			return;
 		}
-		m_selectedLevelId = _1;
-		int num = m_levelIdList.IndexOf(_1);
-		m_detailPanelCtrl.UpdatePanel(_1, num);
+		m_selectedLevelId = p1;
+		int p2 = m_levelIdList.IndexOf(p1);
+		m_detailPanelCtrl.UpdatePanel(p1, p2);
 		SceneLayerBase sceneLayerBase = ((m_layerArray.Length > 1) ? m_layerArray[1] : null);
 		if (sceneLayerBase != null && sceneLayerBase.State != SceneLayerBase.LayerState.InStack)
 		{
 			SceneManager.Instance.PushLayer(sceneLayerBase);
 		}
-		PlayUIProcess(m_detailPanelCtrl.GetShowOrCloseUIProcess(_1: true));
-		List<int> _2 = null;
-		GameStaticVar.gamePlayer._0024BZd(GameFunctionType.GameFunctionType_Crossword, 0, out _2);
-		if (_2 == null)
+		PlayUIProcess(m_detailPanelCtrl.GetShowOrCloseUIProcess(p1: true));
+		List<int> p3 = null;
+		GameStaticVar.gamePlayer._0024DAD(GameFunctionType.GameFunctionType_Crossword, 0, out p3);
+		if (p3 == null)
 		{
-			_2 = new List<int>();
+			p3 = new List<int>();
 		}
-		if (!_2.Contains(_1))
+		if (!p3.Contains(p1))
 		{
-			_2.Add(_1);
+			p3.Add(p1);
 		}
-		GameStaticVar.gamePlayer._0024bZd(GameFunctionType.GameFunctionType_Crossword, 0);
-		GameStaticVar.gamePlayer._0024AZd(GameFunctionType.GameFunctionType_Crossword, 0, _2);
+		GameStaticVar.gamePlayer._0024dAD(GameFunctionType.GameFunctionType_Crossword, 0);
+		GameStaticVar.gamePlayer._0024CAD(GameFunctionType.GameFunctionType_Crossword, 0, p3);
 	}
 
-	private void OnBattleButtonClick(UIControllerBase _1)
+	private void OnBattleButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("CrosswordLevelUITask.OnBattleButtonClick");
 		ConfigDataCrosswordLevelInfo levelInfo = ConfigDataLoader.Instance.GetConfigDataCrosswordLevelInfo(m_selectedLevelId);
@@ -268,9 +268,9 @@ public class CrosswordLevelUITask(string _1) : UITask(typeof(CrosswordLevelUITas
 		crosswordBattleNetTask.Start();
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_mapId = uIIntentCustom.GetStructParam<int>(ParamKey_MapId);
 			m_initLevelId = uIIntentCustom.GetStructParam<int>(ParamKey_LevelId);
@@ -288,10 +288,10 @@ public class CrosswordLevelUITask(string _1) : UITask(typeof(CrosswordLevelUITas
 		m_playerContext.EventOnCrosswordBattleStartAck -= OnBattleStart;
 	}
 
-	private void OnBattleStart(int _1, int _1)
+	private void OnBattleStart(int p1, int p2)
 	{
-		int[] array = GameStaticVar.gamePlayer._0024jJd();
+		int[] array = GameStaticVar.gamePlayer._0024lKd();
 		array[1] = ((WorldMapTask.Instance() == null && CampMapTask.Instance == null) ? 1 : 0);
-		GameStaticVar.gamePlayer._0024JJd(BattleType.BattleType_Crossword, array);
+		GameStaticVar.gamePlayer._0024LKd(BattleType.BattleType_Crossword, array);
 	}
 }

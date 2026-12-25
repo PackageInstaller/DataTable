@@ -5,15 +5,15 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IStaticActorEquipDataContainer
 {
-	CharacterEquipInfo _0024and(CharacterEquipType _1);
+	CharacterEquipInfo _0024cod(CharacterEquipType p1);
 
-	InstanceBagItem _0024And(CharacterEquipType _1);
+	InstanceBagItem _0024Cod(CharacterEquipType p1);
 
-	IEnumerable<CharacterEquipInfo> _0024bnd();
+	IEnumerable<CharacterEquipInfo> _0024dod();
 
-	void _0024ZMd(CharacterEquipType _1, InstanceBagItem _1);
+	void _0024Bod(CharacterEquipType p1, InstanceBagItem p2);
 
-	void _0024IRC(CharacterEquipType _1, InstanceBagItem _1);
+	void _0024hSC(CharacterEquipType p1, InstanceBagItem p2);
 
-	void _0024jRC(CharacterEquipType _1);
+	void _0024HSC(CharacterEquipType p1);
 }

@@ -4,7 +4,7 @@ using BlackJack.BJFramework.Runtime.UI;
 
 namespace BlackJack.ProjectU.UI;
 
-public class XuanYuanEventChoiceCurseUITask(string _1) : XuanYuanEventChoiceTreasureUITask(_1)
+public class XuanYuanEventChoiceCurseUITask(string p1) : XuanYuanEventChoiceTreasureUITask(p1)
 {
 	private LayerDesc[] m_layers = new LayerDesc[1]
 	{
@@ -31,12 +31,12 @@ public class XuanYuanEventChoiceCurseUITask(string _1) : XuanYuanEventChoiceTrea
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_ctrls;
 
-	public new static void StartTask(int _1, int _1, List<int> _1)
+	public new static void StartTask(int p1, int p2, List<int> p3)
 	{
 		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(null, "XuanYuanEventChoiceCurseUITask");
-		uIIntentReturnable.SetParam("towerid", _1);
-		uIIntentReturnable.SetParam("eventid", _1);
-		uIIntentReturnable.SetParam("treasureid", _1);
-		UIManager.Instance.StartUITask(uIIntentReturnable, true);
+		uIIntentReturnable.SetParam("towerid", p1);
+		uIIntentReturnable.SetParam("eventid", p2);
+		uIIntentReturnable.SetParam("treasureid", p3);
+		UIManager.Instance.StartUITask(uIIntentReturnable, p2: true);
 	}
 }

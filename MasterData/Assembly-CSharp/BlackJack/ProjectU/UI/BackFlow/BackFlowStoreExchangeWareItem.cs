@@ -51,21 +51,21 @@ public class BackFlowStoreExchangeWareItem : StoreItem<ExchangeStoreItem>
 		m_buyBtn.AddClickListener(OnBuyBtnClick);
 	}
 
-	public override void FillItem(ExchangeStoreItem _1)
+	public override void FillItem(ExchangeStoreItem p1)
 	{
-		base.FillItem(_1);
-		FillGoods(_1);
-		FillLimit(_1);
+		base.FillItem(p1);
+		FillGoods(p1);
+		FillLimit(p1);
 	}
 
-	private void FillGoods(ExchangeStoreItem _1)
+	private void FillGoods(ExchangeStoreItem p1)
 	{
-		m_exchangeItem = _1;
-		ConfigDataExchangeStoreItemInfo configDataExchangeStoreItemInfo = _1._0024Hhb();
+		m_exchangeItem = p1;
+		ConfigDataExchangeStoreItemInfo configDataExchangeStoreItemInfo = p1._0024NHb();
 		UIUtility.SetItemIcon(m_goodsItemIconImage, configDataExchangeStoreItemInfo.ItemId);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataExchangeStoreItemInfo.ItemId);
 		UIUtility.SetRareImg(m_goodsItemQulity, configDataItemInfo.Rarity);
-		m_goodsItemName.SetTextSafely(ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey));
+		m_goodsItemName.SetTextSafely(ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey));
 		if (configDataExchangeStoreItemInfo.NeedItems.Count > 0)
 		{
 			m_itemPrice.SetTextSafely(configDataExchangeStoreItemInfo.NeedItems.get_Item(0).Count);
@@ -75,23 +75,23 @@ public class BackFlowStoreExchangeWareItem : StoreItem<ExchangeStoreItem>
 			m_itemPrice.SetTextSafely(string.Empty);
 		}
 		m_goodsNum.SetTextSafely(configDataExchangeStoreItemInfo.Count);
-		m_stateCtrl.SetToUIStateExtra(_1._0024Lhb() ? "Seldout" : "Normal");
+		m_stateCtrl.SetToUIStateExtra(p1._0024RHb() ? "Seldout" : "Normal");
 	}
 
-	private void FillLimit(ExchangeStoreItem _1)
+	private void FillLimit(ExchangeStoreItem p1)
 	{
-		m_limitGroup.SetActiveSafely(_1._0024Jhb() > 0);
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_BuyLimit);
+		m_limitGroup.SetActiveSafely(p1._0024PHb() > 0);
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Store_BuyLimit);
 		if (!string.IsNullOrEmpty(text))
 		{
-			m_limitTitleText.SetTextSafely(string.Format(text, _1._0024Jhb()));
-			m_limitValueText.SetTextSafely($"({_1._0024jhb()}/{_1._0024Jhb()})");
+			m_limitTitleText.SetTextSafely(string.Format(text, p1._0024PHb()));
+			m_limitValueText.SetTextSafely($"({p1._0024pHb()}/{p1._0024PHb()})");
 		}
 	}
 
 	private void OnBuyBtnClick()
 	{
-		if (!m_exchangeItem._0024Lhb() && ActionOnItemClick != null)
+		if (!m_exchangeItem._0024RHb() && ActionOnItemClick != null)
 		{
 			ActionOnItemClick(m_data);
 		}

@@ -12,21 +12,21 @@ public class JsonObject : IDictionary<string, object>, ICollection<KeyValuePair<
 {
 	private readonly Dictionary<string, object> _members;
 
-	public object this[int _1] => GetAtIndex(_members, _1);
+	public object this[int p1] => GetAtIndex(_members, p1);
 
 	public ICollection<string> Keys => _members.Keys;
 
 	public ICollection<object> Values => _members.Values;
 
-	public object this[string _1]
+	public object this[string p1]
 	{
 		get
 		{
-			return _members.get_Item(_1);
+			return _members.get_Item(p1);
 		}
 		set
 		{
-			_members.set_Item(_1, value);
+			_members.set_Item(p1, value);
 		}
 	}
 
@@ -39,25 +39,25 @@ public class JsonObject : IDictionary<string, object>, ICollection<KeyValuePair<
 		_members = new Dictionary<string, object>();
 	}
 
-	public JsonObject(IEqualityComparer<string> _1)
+	public JsonObject(IEqualityComparer<string> p1)
 	{
-		_members = new Dictionary<string, object>(_1);
+		_members = new Dictionary<string, object>(p1);
 	}
 
-	internal static object GetAtIndex(IDictionary<string, object> _1, int _1)
+	internal static object GetAtIndex(IDictionary<string, object> p1, int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("obj");
 		}
-		if (_1 >= _1.Count)
+		if (p2 >= p1.Count)
 		{
 			throw new ArgumentOutOfRangeException("index");
 		}
 		int num = 0;
-		foreach (KeyValuePair<string, object> item in _1)
+		foreach (KeyValuePair<string, object> item in p1)
 		{
-			if (num++ == _1)
+			if (num++ == p2)
 			{
 				return item.Value;
 			}
@@ -65,29 +65,29 @@ public class JsonObject : IDictionary<string, object>, ICollection<KeyValuePair<
 		return null;
 	}
 
-	public void Add(string _1, object _1)
+	public void Add(string p1, object p2)
 	{
-		_members.Add(_1, _1);
+		_members.Add(p1, p2);
 	}
 
-	public bool ContainsKey(string _1)
+	public bool ContainsKey(string p1)
 	{
-		return _members.ContainsKey(_1);
+		return _members.ContainsKey(p1);
 	}
 
-	public bool Remove(string _1)
+	public bool Remove(string p1)
 	{
-		return _members.Remove(_1);
+		return _members.Remove(p1);
 	}
 
-	public bool TryGetValue(string _1, out object _1)
+	public bool TryGetValue(string p1, out object p2)
 	{
-		return _members.TryGetValue(_1, out _1);
+		return _members.TryGetValue(p1, out p2);
 	}
 
-	public void Add(KeyValuePair<string, object> _1)
+	public void Add(KeyValuePair<string, object> p1)
 	{
-		_members.Add(_1.Key, _1.Value);
+		_members.Add(p1.Key, p1.Value);
 	}
 
 	public void Clear()
@@ -95,18 +95,18 @@ public class JsonObject : IDictionary<string, object>, ICollection<KeyValuePair<
 		_members.Clear();
 	}
 
-	public bool Contains(KeyValuePair<string, object> _1)
+	public bool Contains(KeyValuePair<string, object> p1)
 	{
-		if (_members.ContainsKey(_1.Key))
+		if (_members.ContainsKey(p1.Key))
 		{
-			return _members.get_Item(_1.Key) == _1.Value;
+			return _members.get_Item(p1.Key) == p1.Value;
 		}
 		return false;
 	}
 
-	public void CopyTo(KeyValuePair<string, object>[] _1, int _1)
+	public void CopyTo(KeyValuePair<string, object>[] p1, int p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			throw new ArgumentNullException("array");
 		}
@@ -115,7 +115,7 @@ public class JsonObject : IDictionary<string, object>, ICollection<KeyValuePair<
 		while (enumerator.MoveNext())
 		{
 			KeyValuePair<string, object> current = enumerator.Current;
-			_1[_1++] = current;
+			p1[p2++] = current;
 			if (--num <= 0)
 			{
 				break;
@@ -123,9 +123,9 @@ public class JsonObject : IDictionary<string, object>, ICollection<KeyValuePair<
 		}
 	}
 
-	public bool Remove(KeyValuePair<string, object> _1)
+	public bool Remove(KeyValuePair<string, object> p1)
 	{
-		return _members.Remove(_1.Key);
+		return _members.Remove(p1.Key);
 	}
 
 	public IEnumerator<KeyValuePair<string, object>> GetEnumerator()

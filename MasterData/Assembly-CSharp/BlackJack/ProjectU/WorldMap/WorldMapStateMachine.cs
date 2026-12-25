@@ -52,9 +52,9 @@ public class WorldMapStateMachine : EasyStateMachine
 
 	protected ProjectUPlayerContext m_playerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	public void Initialize(WorldMapTaskBase _1)
+	public void Initialize(WorldMapTaskBase p1)
 	{
-		m_mapTask = _1;
+		m_mapTask = p1;
 		m_playStandState = CreateState(E_WorldMap_STATE.E_PLAYER_STAND) as WorldMapPlayerStandState;
 		m_movePathState = CreateState(E_WorldMap_STATE.E_PLAYER_MOVE_PATH) as WorldMapMovePathState;
 		m_monsterShowState = CreateState(E_WorldMap_STATE.E_STAGE_MONSTER_SHOW) as WorldMapMonsterShowState;
@@ -71,7 +71,7 @@ public class WorldMapStateMachine : EasyStateMachine
 	{
 		if (CurrentState == m_playStandState)
 		{
-			MonoSingleton<WorldMapCameraManager>.Instance.LockCamera(_1: false);
+			MonoSingleton<WorldMapCameraManager>.Instance.LockCamera(p1: false);
 			m_stageCtrl.SetPlayerStandState();
 		}
 		else
@@ -102,10 +102,10 @@ public class WorldMapStateMachine : EasyStateMachine
 	{
 	}
 
-	private WorldMapHappenStateBase CreateState(E_WorldMap_STATE _1)
+	private WorldMapHappenStateBase CreateState(E_WorldMap_STATE p1)
 	{
 		WorldMapHappenStateBase worldMapHappenStateBase = null;
-		switch (_1)
+		switch (p1)
 		{
 		case E_WorldMap_STATE.E_PLAYER_STAND:
 			worldMapHappenStateBase = new WorldMapPlayerStandState();
@@ -162,43 +162,43 @@ public class WorldMapStateMachine : EasyStateMachine
 		ChangeStateTo(m_happenedState);
 	}
 
-	public void ChangeMapChange(int _1, WorldMapPipeType _1 = WorldMapPipeType.MapChange, int _1 = 0, Action _1 = null)
+	public void ChangeMapChange(int p1, WorldMapPipeType p2 = WorldMapPipeType.MapChange, int p3 = 0, Action p4 = null)
 	{
-		m_changeMapState.SetChangeMapParam(_1, _1, _1, _1);
+		m_changeMapState.SetChangeMapParam(p1, p2, p3, p4);
 		ChangeStateTo(m_changeMapState);
 	}
 
-	public void PlayerStartMove(WayPointInfo _1, WayPointInfo _1, List<int> _1, int _1)
+	public void PlayerStartMove(WayPointInfo p1, WayPointInfo p2, List<int> p3, int p4)
 	{
-		m_wayPointInfo = _1;
-		m_preWayPointInfo = _1;
-		m_movePathState.SetShowStayPoint(_1, _1);
-		m_movePathState.SetWayPointInfo(_1, _1);
+		m_wayPointInfo = p1;
+		m_preWayPointInfo = p2;
+		m_movePathState.SetShowStayPoint(p3, p4);
+		m_movePathState.SetWayPointInfo(p1, p2);
 		ChangeStateTo(m_movePathState);
 	}
 
-	public void PlayerArrivedDescPath(WayPointInfo _1, WayPointInfo _1)
+	public void PlayerArrivedDescPath(WayPointInfo p1, WayPointInfo p2)
 	{
-		m_wayPointInfo = _1;
-		m_preWayPointInfo = _1;
-		m_stageCtrl.OnPlayerState_ArrivedEnd(_1.m_id);
+		m_wayPointInfo = p1;
+		m_preWayPointInfo = p2;
+		m_stageCtrl.OnPlayerState_ArrivedEnd(p1.m_id);
 		m_dialogEventState.SetWayPointInfo(m_wayPointInfo, m_preWayPointInfo);
 		m_groundOutState.SetWayPointInfo(m_wayPointInfo, m_preWayPointInfo);
 		m_monsterShowState.SetWayPointInfo(m_wayPointInfo, m_preWayPointInfo);
 		m_happenedState.SetWayPointInfo(m_wayPointInfo, m_preWayPointInfo);
-		m_mirrorState.SetWayPointInfo(_1, m_preWayPointInfo);
-		IPointNode pointNode = m_playerContext.GamePlayer._0024jWD(_1.m_id);
-		WorldMapUtil.GetHappeningEventCountOnWayPoint(_1.m_id);
-		Singleton<HappeningManager>.Instance.Happening.m_preWayPointInfo = _1;
-		if (_1.Config.WayPointType == WayPointType.WayPointType_Mirror && CurWayPointEventConf != null)
+		m_mirrorState.SetWayPointInfo(p1, m_preWayPointInfo);
+		IPointNode p3 = m_playerContext.GamePlayer._0024lXD(p1.m_id);
+		WorldMapUtil.GetHappeningEventCountOnWayPoint(p1.m_id);
+		Singleton<HappeningManager>.Instance.Happening.m_preWayPointInfo = p2;
+		if (p1.Config.WayPointType == WayPointType.WayPointType_Mirror && CurWayPointEventConf != null)
 		{
 			ChangeStateTo(m_monsterShowState);
 		}
-		else if (CanShowEventList(_1))
+		else if (CanShowEventList(p1))
 		{
-			IPointNode pointNode2 = m_playerContext.GamePlayer._0024jWD(_1.m_id);
+			IPointNode p4 = m_playerContext.GamePlayer._0024lXD(p2.m_id);
 			UpdateToDefault();
-			WorldMapEventListUITask.StartTask(pointNode, pointNode2);
+			WorldMapEventListUITask.StartTask(p3, p4);
 		}
 		else if (CurWayPointEventConf != null)
 		{
@@ -210,21 +210,21 @@ public class WorldMapStateMachine : EasyStateMachine
 		}
 	}
 
-	private bool CanShowEventList(WayPointInfo _1)
+	private bool CanShowEventList(WayPointInfo p1)
 	{
-		if (WorldMapUtil.GetHappeningEventCountOnWayPoint(_1.m_id) > 1)
+		if (WorldMapUtil.GetHappeningEventCountOnWayPoint(p1.m_id) > 1)
 		{
 			return true;
 		}
-		IPointNode pointNode = m_playerContext.GamePlayer._0024jWD(_1.m_id);
+		IPointNode pointNode = m_playerContext.GamePlayer._0024lXD(p1.m_id);
 		if (pointNode == null)
 		{
 			return false;
 		}
-		foreach (IPointEvent item in pointNode._0024wME())
+		foreach (IPointEvent item in pointNode._0024NoE())
 		{
-			ConfigDataWayPointEventLogicFuncInfo configDataWayPointEventLogicFuncInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(item._0024LME().EventId);
-			if (configDataWayPointEventLogicFuncInfo != null && configDataWayPointEventLogicFuncInfo.IsSweep && item._0024jME(out var _))
+			ConfigDataWayPointEventLogicFuncInfo configDataWayPointEventLogicFuncInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventLogicFuncInfo(item._0024doE().EventId);
+			if (configDataWayPointEventLogicFuncInfo != null && configDataWayPointEventLogicFuncInfo.IsSweep && item._0024AoE(out var _))
 			{
 				return true;
 			}

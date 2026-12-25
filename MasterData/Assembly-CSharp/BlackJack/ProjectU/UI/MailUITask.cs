@@ -11,7 +11,7 @@ using BlackJack.ProjectU.WorldMap;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
+public sealed class MailUITask(string p1) : UITask(typeof(MailUITask).Name)
 {
 	public enum PipeLineStateMaskType
 	{
@@ -51,10 +51,10 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static MailUITask StartTask(UIIntent _1, Action _1 = null)
+	public static MailUITask StartTask(UIIntent p1, Action p2 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(MailUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is MailUITask result))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(MailUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) is MailUITask result))
 		{
 			Debug.LogError("start MailUITask error! ");
 			return null;
@@ -62,9 +62,9 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		bool result = base.OnStart(_1, _1);
+		bool result = base.OnStart(p1, p2);
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
 		if (CampMapTask.IsActive)
 		{
@@ -89,7 +89,7 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		m_currentSelectedMail = null;
 		EnablePipelineStateMask(PipeLineStateMaskType.AllRefresh);
@@ -102,10 +102,10 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 		{
 			WorldMapTask.Instance().PlayBgMusic();
 		}
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		AudioPlayUtility.EnterCurrentUIAndLowerEnvSound();
 		if (CampMapTask.IsActive)
@@ -116,12 +116,12 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 		{
 			WorldMapTask.Instance().PlayBgMusic();
 		}
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	public override void PrepareForStartOrResume(UIIntent _1, Action<bool> _1)
+	public override void PrepareForStartOrResume(UIIntent p1, Action<bool> p2)
 	{
-		_1(obj: true);
+		p2(obj: true);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -141,9 +141,9 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 		}
 		List<Mail> list = new List<Mail>();
 		List<Mail> list2 = new List<Mail>();
-		foreach (Mail item in m_playerContext.GamePlayer._0024fxD())
+		foreach (Mail item in m_playerContext.GamePlayer._0024hyD())
 		{
-			if (item._0024mjb())
+			if (item._0024sJb())
 			{
 				list.Add(item);
 			}
@@ -169,7 +169,7 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 		List<string> list = new List<string>();
 		foreach (Mail item in m_mailInfoCache)
 		{
-			List<ItemInfo> list2 = item._0024sHd();
+			List<ItemInfo> list2 = item._0024uId();
 			if (list2 == null || list2.Count <= 0)
 			{
 				continue;
@@ -208,7 +208,7 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 			m_mailListUICtrl.m_mailDetailUICtrl.EventOnGetAttachmentButtonClick += MailDetailUIController_OnGetAttachmentButtonClick;
 			m_mailListUICtrl.m_mailDetailUICtrl.EventOnGotoButtonClick += MailDetailUIController_GotoButtonClick;
 			m_playerContext.EventOnMailReadAck += OnMailReadAck;
-			m_playerContext.GamePlayer._0024jOd(OnMailRemoved);
+			m_playerContext.GamePlayer._0024lPd(OnMailRemoved);
 		}
 		else
 		{
@@ -226,7 +226,7 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 		m_mailListUICtrl.m_mailDetailUICtrl.EventOnGetAttachmentButtonClick -= MailDetailUIController_OnGetAttachmentButtonClick;
 		m_mailListUICtrl.m_mailDetailUICtrl.EventOnGotoButtonClick -= MailDetailUIController_GotoButtonClick;
 		m_playerContext.EventOnMailReadAck -= OnMailReadAck;
-		m_playerContext.GamePlayer._0024JOd(OnMailRemoved);
+		m_playerContext.GamePlayer._0024LPd(OnMailRemoved);
 	}
 
 	protected override void UpdateView()
@@ -249,11 +249,11 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 	{
 	}
 
-	private void MailListUIController_OnMailItemButtonClick(Mail _1)
+	private void MailListUIController_OnMailItemButtonClick(Mail p1)
 	{
-		m_currentSelectedMail = _1;
+		m_currentSelectedMail = p1;
 		EnablePipelineStateMask(PipeLineStateMaskType.ForUIClick);
-		if (!_1._0024mjb())
+		if (!p1._0024sJb())
 		{
 			MailReadNetTask mailReadNetTask = new MailReadNetTask(m_currentSelectedMail.InstanceId);
 			mailReadNetTask.EventOnStop += (Task task) =>
@@ -265,7 +265,7 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 				}
 				else
 				{
-					m_currentSelectedMail._0024Mjb();
+					m_currentSelectedMail._0024SJb();
 				}
 			};
 			mailReadNetTask.Start();
@@ -275,9 +275,9 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 
 	private void MailListUIController_OnGetAllAttachments()
 	{
-		int  = 0;
-		m_playerContext.GamePlayer._0024uXd(out );
-		if ( == 0)
+		int p = 0;
+		m_playerContext.GamePlayer._0024wYd(out p);
+		if (p == 0)
 		{
 			MailAttachmentsAutoGetNetTask mailAttachmentsAutoGetNetTask = new MailAttachmentsAutoGetNetTask();
 			mailAttachmentsAutoGetNetTask.EventOnStop += (Task task) =>
@@ -286,7 +286,7 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 				if (mailAttachmentsAutoGetNetTask2.Result == 0)
 				{
 					ShowRewardUITask.StartUITask(mailAttachmentsAutoGetNetTask2.Reward);
-					if (m_currentSelectedMail != null && m_currentSelectedMail._0024tHd())
+					if (m_currentSelectedMail != null && m_currentSelectedMail._0024vId())
 					{
 						m_currentSelectedMail = null;
 					}
@@ -302,7 +302,7 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 		}
 		else
 		{
-			HandleGetMailError();
+			HandleGetMailError(p);
 		}
 	}
 
@@ -310,7 +310,7 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 	{
 		if (HasUnReadMail(m_mailInfoCache))
 		{
-			MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MailDelete), () =>
+			MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_MailDelete), () =>
 			{
 				MailListUIController_OnRemoveAllReadNet();
 			}, null);
@@ -321,9 +321,9 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 		}
 	}
 
-	private bool HasUnReadMail(List<Mail> _1)
+	private bool HasUnReadMail(List<Mail> p1)
 	{
-		if (_1 == null || _1.Count == 0)
+		if (p1 == null || p1.Count == 0)
 		{
 			return false;
 		}
@@ -333,12 +333,12 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 	private void MailListUIController_OnRemoveAllReadNet()
 	{
 		MaildRemoveAllReadMailNetTask maildRemoveAllReadMailNetTask = new MaildRemoveAllReadMailNetTask();
-		maildRemoveAllReadMailNetTask.EventOnStop += (Task task) =>
+		maildRemoveAllReadMailNetTask.EventOnStop += (Task p1) =>
 		{
-			MaildRemoveAllReadMailNetTask maildRemoveAllReadMailNetTask2 = task as MaildRemoveAllReadMailNetTask;
+			MaildRemoveAllReadMailNetTask maildRemoveAllReadMailNetTask2 = p1 as MaildRemoveAllReadMailNetTask;
 			if (maildRemoveAllReadMailNetTask2.Result == 0)
 			{
-				if (m_currentSelectedMail != null && m_currentSelectedMail._0024tHd())
+				if (m_currentSelectedMail != null && m_currentSelectedMail._0024vId())
 				{
 					m_currentSelectedMail = null;
 				}
@@ -355,8 +355,8 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 
 	private void MailListUIController_OnCloseButtonClick()
 	{
-		UIProcess uIProcess = m_mailListUICtrl.CreateUIProcess(_1: false);
-		PlayUIProcess(uIProcess, _1: true, delegate
+		UIProcess p = m_mailListUICtrl.CreateUIProcess(p1: false);
+		PlayUIProcess(p, p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			MailListUIController_OnClose();
 		});
@@ -369,30 +369,30 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 		ReturnPrevUITask();
 	}
 
-	private void HandleGetMailError(int _1)
+	private void HandleGetMailError(int p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case 3801:
 		case 3802:
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Mail_IsExpired));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_Mail_IsExpired));
 			break;
 		case 3804:
-			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Mail_IsExpired));
+			TipWindowUITask.ShowTipWindow(ConfigDataUtils._0024thb(StringTableId.StringTableId_Mail_IsExpired));
 			break;
 		default:
-			CommonUtility.ShowErrorCodeStringInfo(_1);
+			CommonUtility.ShowErrorCodeStringInfo(p1);
 			break;
 		case 0:
 			break;
 		}
 	}
 
-	private void MailDetailUIController_OnGetAttachmentButtonClick(Mail _1)
+	private void MailDetailUIController_OnGetAttachmentButtonClick(Mail p1)
 	{
-		int _2 = 0;
-		m_playerContext.GamePlayer._0024GxD(_1.InstanceId, out _2);
-		if (_2 == 0)
+		int p2 = 0;
+		m_playerContext.GamePlayer._0024IyD(p1.InstanceId, out p2);
+		if (p2 == 0)
 		{
 			MailAttachmentsGetNetTask mailAttachmentsGetNetTask = new MailAttachmentsGetNetTask(m_currentSelectedMail.InstanceId);
 			mailAttachmentsGetNetTask.EventOnStop += (Task task) =>
@@ -401,10 +401,10 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 				if (mailAttachmentsGetNetTask2.Result == 0)
 				{
 					ShowRewardUITask.StartUITask(mailAttachmentsGetNetTask2.Reward);
-					m_currentSelectedMail._0024Ljb();
-					if (_1._0024tHd())
+					m_currentSelectedMail._0024RJb();
+					if (p1._0024vId())
 					{
-						Mail mail = m_mailInfoCache.Find((Mail mail2) => mail2 == _1);
+						Mail mail = m_mailInfoCache.Find((Mail mail2) => mail2 == p1);
 						if (mail != null)
 						{
 							m_mailInfoCache.Remove(mail);
@@ -423,13 +423,13 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 		}
 		else
 		{
-			HandleGetMailError(_2);
+			HandleGetMailError(p2);
 		}
 	}
 
-	private void MailDetailUIController_GotoButtonClick(Mail _1)
+	private void MailDetailUIController_GotoButtonClick(Mail p1)
 	{
-		GameFunctionType gameFunctionType = _1._0024uHd();
+		GameFunctionType gameFunctionType = p1._0024wId();
 		switch (gameFunctionType)
 		{
 		case GameFunctionType.GameFunctionType_None:
@@ -442,44 +442,44 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 			return;
 		}
 		}
-		if (WindowJump.CanOpenJumpFunction(gameFunctionType, 0, 0, _1: true))
+		if (WindowJump.CanOpenJumpFunction(gameFunctionType, 0, 0, p4: true))
 		{
 			UIIntentReturnable prevIntent = m_currIntent as UIIntentReturnable;
 			Pause();
-			WindowJumpIntent windowJumpIntent2 = new WindowJumpIntent
+			WindowJumpIntent p2 = new WindowJumpIntent
 			{
 				m_prevIntent = prevIntent
 			};
-			WindowJump.JumpTo(gameFunctionType, windowJumpIntent2, true);
+			WindowJump.JumpTo(gameFunctionType, p2, p3: true);
 		}
 	}
 
-	private void OnMailRemoved(List<ulong> _1)
+	private void OnMailRemoved(List<ulong> p1)
 	{
 		EnablePipelineStateMask(PipeLineStateMaskType.AllRefresh);
 		StartUpdatePipeLine();
 	}
 
-	private void OnMailReadAck(int _1)
+	private void OnMailReadAck(int p1)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			EnablePipelineStateMask(PipeLineStateMaskType.IsReadGetMailAttachment);
 			StartUpdatePipeLine();
 		}
 		else
 		{
-			Debug.LogError("OnMailReadAck Result:" + _1);
+			Debug.LogError("OnMailReadAck Result:" + p1);
 		}
 	}
 
-	private int MailCompare(Mail _1, Mail _1)
+	private int MailCompare(Mail p1, Mail p2)
 	{
-		bool flag = _1._0024sHd() != null && _1._0024sHd().Count > 0;
-		bool flag2 = _1._0024sHd() != null && _1._0024sHd().Count > 0;
+		bool flag = p1._0024uId() != null && p1._0024uId().Count > 0;
+		bool flag2 = p2._0024uId() != null && p2._0024uId().Count > 0;
 		if ((!flag && !flag2) || (flag & flag2))
 		{
-			long ticks = (_1.SendTime - _1.SendTime).Ticks;
+			long ticks = (p2.SendTime - p1.SendTime).Ticks;
 			if (ticks == 0L)
 			{
 				return 0;
@@ -507,13 +507,13 @@ public sealed class MailUITask(string _1) : UITask(typeof(MailUITask).Name)
 		return 0;
 	}
 
-	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	private bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	private void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	private void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		m_currPipeLineCtx.AddUpdateMask((int)_1);
+		m_currPipeLineCtx.AddUpdateMask((int)p1);
 	}
 }

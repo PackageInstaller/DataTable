@@ -11,8 +11,8 @@ public class ActionProcessSixXuanXuTalismanShow : ActionProcess
 
 	public int m_finalDamageRate;
 
-	public ActionProcessSixXuanXuTalismanShow(int _1)
-		: base(_1)
+	public ActionProcessSixXuanXuTalismanShow(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_SixXuanXuTalismanShow;
 	}

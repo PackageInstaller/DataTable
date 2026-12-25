@@ -122,16 +122,16 @@ public sealed class ConfigDataCTriditionalStyleEntryExtInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCTriditionalStyleEntryExtInfo(ConfigDataCTriditionalStyleEntryExtInfo _1)
+	public ConfigDataCTriditionalStyleEntryExtInfo(ConfigDataCTriditionalStyleEntryExtInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		InitAssistIds_ = _1.InitAssistIds_.Clone();
-		CharGroupId_ = _1.CharGroupId_;
-		RankRewardGroupId_ = _1.RankRewardGroupId_;
-		CharBufGroupLimit_ = _1.CharBufGroupLimit_;
-		InitBufCount_ = _1.InitBufCount_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		InitAssistIds_ = p1.InitAssistIds_.Clone();
+		CharGroupId_ = p1.CharGroupId_;
+		RankRewardGroupId_ = p1.RankRewardGroupId_;
+		CharBufGroupLimit_ = p1.CharBufGroupLimit_;
+		InitBufCount_ = p1.InitBufCount_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -141,47 +141,47 @@ public sealed class ConfigDataCTriditionalStyleEntryExtInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCTriditionalStyleEntryExtInfo);
+		return Equals(p1 as ConfigDataCTriditionalStyleEntryExtInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCTriditionalStyleEntryExtInfo _1)
+	public bool Equals(ConfigDataCTriditionalStyleEntryExtInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!InitAssistIds_.Equals(_1.InitAssistIds_))
+		if (!InitAssistIds_.Equals(p1.InitAssistIds_))
 		{
 			return false;
 		}
-		if (CharGroupId != _1.CharGroupId)
+		if (CharGroupId != p1.CharGroupId)
 		{
 			return false;
 		}
-		if (RankRewardGroupId != _1.RankRewardGroupId)
+		if (RankRewardGroupId != p1.RankRewardGroupId)
 		{
 			return false;
 		}
-		if (CharBufGroupLimit != _1.CharBufGroupLimit)
+		if (CharBufGroupLimit != p1.CharBufGroupLimit)
 		{
 			return false;
 		}
-		if (InitBufCount != _1.InitBufCount)
+		if (InitBufCount != p1.InitBufCount)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -223,37 +223,37 @@ public sealed class ConfigDataCTriditionalStyleEntryExtInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		InitAssistIds_.WriteTo(_1, _repeated_InitAssistIds_codec);
+		InitAssistIds_.WriteTo(p1, _repeated_InitAssistIds_codec);
 		if (CharGroupId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CharGroupId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CharGroupId);
 		}
 		if (RankRewardGroupId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(RankRewardGroupId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(RankRewardGroupId);
 		}
 		if (CharBufGroupLimit != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(CharBufGroupLimit);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(CharBufGroupLimit);
 		}
 		if (InitBufCount != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(InitBufCount);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(InitBufCount);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -290,20 +290,20 @@ public sealed class ConfigDataCTriditionalStyleEntryExtInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCTriditionalStyleEntryExtInfo _1)
+	public void MergeFrom(ConfigDataCTriditionalStyleEntryExtInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (InitAssistIds_ == CommonFields.DefaultInts)
 		{
 			InitAssistIds_ = CommonFields.TempInts;
-			InitAssistIds_.Add(_1.InitAssistIds_);
+			InitAssistIds_.Add(p1.InitAssistIds_);
 			if (InitAssistIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -315,47 +315,47 @@ public sealed class ConfigDataCTriditionalStyleEntryExtInfo : IMessage<ConfigDat
 		}
 		else
 		{
-			InitAssistIds_.Add(_1.InitAssistIds_);
+			InitAssistIds_.Add(p1.InitAssistIds_);
 		}
-		if (_1.CharGroupId != 0)
+		if (p1.CharGroupId != 0)
 		{
-			CharGroupId = _1.CharGroupId;
+			CharGroupId = p1.CharGroupId;
 		}
-		if (_1.RankRewardGroupId != 0)
+		if (p1.RankRewardGroupId != 0)
 		{
-			RankRewardGroupId = _1.RankRewardGroupId;
+			RankRewardGroupId = p1.RankRewardGroupId;
 		}
-		if (_1.CharBufGroupLimit != 0)
+		if (p1.CharBufGroupLimit != 0)
 		{
-			CharBufGroupLimit = _1.CharBufGroupLimit;
+			CharBufGroupLimit = p1.CharBufGroupLimit;
 		}
-		if (_1.InitBufCount != 0)
+		if (p1.InitBufCount != 0)
 		{
-			InitBufCount = _1.InitBufCount;
+			InitBufCount = p1.InitBufCount;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (InitAssistIds_ == CommonFields.DefaultInts)
 				{
 					InitAssistIds_ = CommonFields.TempInts;
-					InitAssistIds_.AddEntriesFrom(_1, _repeated_InitAssistIds_codec);
+					InitAssistIds_.AddEntriesFrom(p1, _repeated_InitAssistIds_codec);
 					if (InitAssistIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -367,20 +367,20 @@ public sealed class ConfigDataCTriditionalStyleEntryExtInfo : IMessage<ConfigDat
 				}
 				else
 				{
-					InitAssistIds_.AddEntriesFrom(_1, _repeated_InitAssistIds_codec);
+					InitAssistIds_.AddEntriesFrom(p1, _repeated_InitAssistIds_codec);
 				}
 				break;
 			case 32u:
-				CharGroupId = _1.ReadInt32();
+				CharGroupId = p1.ReadInt32();
 				break;
 			case 40u:
-				RankRewardGroupId = _1.ReadInt32();
+				RankRewardGroupId = p1.ReadInt32();
 				break;
 			case 48u:
-				CharBufGroupLimit = _1.ReadInt32();
+				CharBufGroupLimit = p1.ReadInt32();
 				break;
 			case 56u:
-				InitBufCount = _1.ReadInt32();
+				InitBufCount = p1.ReadInt32();
 				break;
 			}
 		}

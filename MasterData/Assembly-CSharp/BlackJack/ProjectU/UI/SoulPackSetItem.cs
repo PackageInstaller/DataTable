@@ -61,17 +61,17 @@ public class SoulPackSetItem : ScrollItemBaseUIController
 	{
 		PlanInfo = null;
 		m_goState.SetToUIStateExtra("New");
-		SetSelect(_1: false);
+		SetSelect(p1: false);
 		m_goCur.SetActive(value: false);
 	}
 
-	public void Show(SoulPlanInfo _1, bool _1, CharacterDetailDataType _1)
+	public void Show(SoulPlanInfo p1, bool p2, CharacterDetailDataType p3)
 	{
-		PlanInfo = _1;
-		m_goUpGrey.SetActiveSafely(!_1.m_isTop);
-		m_goCur.SetActiveSafely(_1);
-		m_txtName.text = _1.m_name;
-		if (_1.m_instanceId == 0)
+		PlanInfo = p1;
+		m_goUpGrey.SetActiveSafely(!p1.m_isTop);
+		m_goCur.SetActiveSafely(p2);
+		m_txtName.text = p1.m_name;
+		if (p1.m_instanceId == 0)
 		{
 			m_goState.SetToUIStateExtra("Present");
 		}
@@ -105,10 +105,10 @@ public class SoulPackSetItem : ScrollItemBaseUIController
 			}
 			if (m_slotSoulCtrl[i] != null)
 			{
-				SoulItemInfo soulItemInfo = projectUPlayerContext.GamePlayer._0024JhD<SoulItemInfo>(PlanInfo.m_soulInstanceIds[i]);
+				SoulItemInfo soulItemInfo = projectUPlayerContext.GamePlayer._0024LiD<SoulItemInfo>(PlanInfo.m_soulInstanceIds[i]);
 				if (soulItemInfo != null)
 				{
-					m_slotSoulCtrl[i].SetItemInfo(soulItemInfo, _1: false, _1);
+					m_slotSoulCtrl[i].SetItemInfo(soulItemInfo, p2: false, p3);
 				}
 				else
 				{
@@ -138,12 +138,12 @@ public class SoulPackSetItem : ScrollItemBaseUIController
 		m_btnUp.OnClick.AddListener(OnTopFlag);
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_goSel.SetActiveSafely(_1);
+		m_goSel.SetActiveSafely(p1);
 		if (PlanInfo != null && PlanInfo.m_instanceId > 0)
 		{
-			m_btnUp.SetActiveSafely(PlanInfo.m_isTop | _1);
+			m_btnUp.SetActiveSafely(PlanInfo.m_isTop | p1);
 		}
 	}
 
@@ -159,10 +159,10 @@ public class SoulPackSetItem : ScrollItemBaseUIController
 			return;
 		}
 		ProjectUPlayerContext obj = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		int  = 0;
-		if (!obj.GamePlayer._0024Vae(PlanInfo.m_instanceId, !PlanInfo.m_isTop, out ))
+		int p = 0;
+		if (!obj.GamePlayer._0024Xbe(PlanInfo.m_instanceId, !PlanInfo.m_isTop, out p))
 		{
-			TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p, TipWindowUITask.TipType.Normal);
 			return;
 		}
 		SoulStonePlanTopSetNetTask soulStonePlanTopSetNetTask = new SoulStonePlanTopSetNetTask(PlanInfo.m_instanceId, !PlanInfo.m_isTop);

@@ -22,9 +22,9 @@ public class FlopGameEntryRwdBoxUIController : UIControllerBase
 	[AutoBind("./Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_numText;
 
-	public void ShowView(ConfigDataTearlessGateWeeklyRewardRuleInfo _1)
+	public void ShowView(ConfigDataTearlessGateWeeklyRewardRuleInfo p1)
 	{
-		m_rewardRuleInfo = _1;
+		m_rewardRuleInfo = p1;
 		ShowInternal();
 	}
 
@@ -37,22 +37,22 @@ public class FlopGameEntryRwdBoxUIController : UIControllerBase
 	private void ShowInternal()
 	{
 		m_numText.text = m_rewardRuleInfo.MinScore.ToString();
-		bool flag = GameStaticVar.gamePlayer._0024Ece() >= m_rewardRuleInfo.MinScore;
-		bool flag2 = GameStaticVar.gamePlayer._0024QCD().Contains(m_rewardRuleInfo.ID);
+		bool flag = GameStaticVar.gamePlayer._0024Gde() >= m_rewardRuleInfo.MinScore;
+		bool flag2 = GameStaticVar.gamePlayer._0024SDD().Contains(m_rewardRuleInfo.ID);
 		bool flag3 = flag && !flag2;
 		if (m_stateCtrl != null)
 		{
 			CommonUIStateController stateCtrl = m_stateCtrl;
-			string text;
+			string p;
 			if (flag3)
 			{
-				text = "CanOpen";
+				p = "CanOpen";
 			}
 			else
 			{
-				text = (flag2 ? "Open" : "Normal");
+				p = (flag2 ? "Open" : "Normal");
 			}
-			stateCtrl.SetToUIStateExtra(text);
+			stateCtrl.SetToUIStateExtra(p);
 		}
 	}
 

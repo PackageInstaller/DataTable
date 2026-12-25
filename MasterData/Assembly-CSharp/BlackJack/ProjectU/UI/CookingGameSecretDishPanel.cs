@@ -61,9 +61,9 @@ public class CookingGameSecretDishPanel : UIControllerBase
 		m_imageList.Add(m_spicesImage4);
 	}
 
-	public void UpdateView(ConfigDataFoodInfo _1, CookingHomeBuilding _1)
+	public void UpdateView(ConfigDataFoodInfo p1, CookingHomeBuilding p2)
 	{
-		if (_1.IsPreciousUnlockedDelicious(_1.ID))
+		if (p2.IsPreciousUnlockedDelicious(p1.ID))
 		{
 			m_state.SetToUIStateExtra("ShowTips");
 		}
@@ -71,24 +71,24 @@ public class CookingGameSecretDishPanel : UIControllerBase
 		{
 			m_state.SetToUIStateExtra("ShowUnKnow");
 		}
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1.DeliciousFoodId);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1.DeliciousFoodId);
 		m_tipsIcon.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
-		m_iconText.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
-		string text = ConfigDataUtils._0024MGb(_1.SecretDishDescriptionStrKey);
+		m_iconText.text = ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey);
+		string text = ConfigDataUtils._0024Shb(p1.SecretDishDescriptionStrKey);
 		m_tipsDescText.text = text;
 		m_unknowDescText.text = text;
-		RepeatedField<HomeCookingSeasoningType> needSeasoningSequqnce = _1.NeedSeasoningSequqnce;
+		RepeatedField<HomeCookingSeasoningType> needSeasoningSequqnce = p1.NeedSeasoningSequqnce;
 		for (int i = 0; i < m_imageList.Count; i++)
 		{
 			Image image = m_imageList.get_Item(i);
 			if (i > needSeasoningSequqnce.Count)
 			{
-				image.SetActiveSafely(_1: false);
+				image.SetActiveSafely(p2: false);
 				continue;
 			}
-			HomeCookingSeasoningType homeCookingSeasoningType = _1.NeedSeasoningSequqnce.get_Item(i);
-			ConfigDataCookingSeasoningInfo configDataCookingSeasoningInfo = ConfigDataLoader.Instance.GetConfigDataCookingSeasoningInfo((int)homeCookingSeasoningType);
-			image.SetActiveSafely(_1: true);
+			HomeCookingSeasoningType p3 = p1.NeedSeasoningSequqnce.get_Item(i);
+			ConfigDataCookingSeasoningInfo configDataCookingSeasoningInfo = ConfigDataLoader.Instance.GetConfigDataCookingSeasoningInfo((int)p3);
+			image.SetActiveSafely(p2: true);
 			image.sprite = AssetUtility.GetSprite(configDataCookingSeasoningInfo.SeasoningImagePath);
 		}
 	}

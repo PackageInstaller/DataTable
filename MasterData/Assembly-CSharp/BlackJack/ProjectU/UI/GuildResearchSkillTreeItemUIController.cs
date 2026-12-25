@@ -66,9 +66,9 @@ internal class GuildResearchSkillTreeItemUIController : UIControllerBase
 		}
 	}
 
-	public void SetToSelect(bool _1)
+	public void SetToSelect(bool p1)
 	{
-		m_itemSelectCommonUIStateController.SetToUIStateExtra(_1 ? "Selected" : "Normal");
+		m_itemSelectCommonUIStateController.SetToUIStateExtra(p1 ? "Selected" : "Normal");
 	}
 
 	public UIProcess ActivateEffectUIProcess()
@@ -86,16 +86,16 @@ internal class GuildResearchSkillTreeItemUIController : UIControllerBase
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, list.ToArray());
 	}
 
-	public void UpdateItem(GuildResearchNodeInfo _1)
+	public void UpdateItem(GuildResearchNodeInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_nodeInfo = _1;
-			m_itemId = _1.m_nodeId;
-			m_iconImage.sprite = AssetUtility.GetSprite(_1.m_configDataInfo.IconPath);
-			m_LevelText.text = ((_1.m_statusType == GuildResearchNodeInfo.GuildResearchSkillTreeItemStateType.FullLevel) ? _1.MaxLevel.ToString() : (_1.CurrentLevel + "/" + _1.MaxLevel));
-			m_circleImage.fillAmount = (float)_1.CurrentExp / (float)_1.CurrentLevelMaxExp;
-			switch (_1.m_statusType)
+			m_nodeInfo = p1;
+			m_itemId = p1.m_nodeId;
+			m_iconImage.sprite = AssetUtility.GetSprite(p1.m_configDataInfo.IconPath);
+			m_LevelText.text = ((p1.m_statusType == GuildResearchNodeInfo.GuildResearchSkillTreeItemStateType.FullLevel) ? p1.MaxLevel.ToString() : (p1.CurrentLevel + "/" + p1.MaxLevel));
+			m_circleImage.fillAmount = (float)p1.CurrentExp / (float)p1.CurrentLevelMaxExp;
+			switch (p1.m_statusType)
 			{
 			case GuildResearchNodeInfo.GuildResearchSkillTreeItemStateType.NotOpen:
 				SetIconNotOpen();
@@ -108,7 +108,7 @@ internal class GuildResearchSkillTreeItemUIController : UIControllerBase
 				SetIconCanResearch();
 				break;
 			}
-			m_recommendText.SetActiveSafely(_1.m_isRecommend);
+			m_recommendText.SetActiveSafely(p1.m_isRecommend);
 		}
 	}
 

@@ -46,31 +46,31 @@ public class JianghuSweepRewardItemUIController : UIControllerBase
 		}
 	}
 
-	public void Init(Action<UIControllerBase> _1)
+	public void Init(Action<UIControllerBase> p1)
 	{
 		m_button.OnClick.AddListener(OnButtonClick);
-		EventOnButtonClick = _1;
+		EventOnButtonClick = p1;
 	}
 
-	public void UpdateItem(int _1, int _1, int _1)
+	public void UpdateItem(int p1, int p2, int p3)
 	{
-		ItemId = _1;
-		ItemCount = _1;
-		Index = _1;
+		ItemId = p2;
+		ItemCount = p3;
+		Index = p1;
 		if (m_stateCtrl != null)
 		{
-			m_stateCtrl.SetToUIStateExtra((_1 > 0) ? "Normal" : "Gray");
+			m_stateCtrl.SetToUIStateExtra((p3 > 0) ? "Normal" : "Gray");
 		}
-		m_text.text = ((_1 > 0) ? _1.ToString() : string.Empty);
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		m_text.text = ((p3 > 0) ? p3.ToString() : string.Empty);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p2);
 		m_image.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 		if (m_nameText != null)
 		{
-			m_nameText.text = ConfigDataUtils._0024MGb(configDataItemInfo.ItemNameStrKey);
+			m_nameText.text = ConfigDataUtils._0024Shb(configDataItemInfo.ItemNameStrKey);
 		}
 		if (m_ownCountText != null)
 		{
-			m_ownCountText.SetTextSafely(GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType));
+			m_ownCountText.SetTextSafely(GameStaticVar.gamePlayer._0024Sud(configDataItemInfo.ID, configDataItemInfo.ItemType));
 		}
 		RefreshItem();
 	}
@@ -80,13 +80,13 @@ public class JianghuSweepRewardItemUIController : UIControllerBase
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(ItemId);
 		if (m_ownCountText != null && configDataItemInfo != null)
 		{
-			m_ownCountText.SetTextSafely(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OwnTextTip), GameStaticVar.gamePlayer._0024Qtd(configDataItemInfo.ID, configDataItemInfo.ItemType)));
+			m_ownCountText.SetTextSafely(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_OwnTextTip), GameStaticVar.gamePlayer._0024Sud(configDataItemInfo.ID, configDataItemInfo.ItemType)));
 		}
 	}
 
-	public void SetItemSelected(int _1)
+	public void SetItemSelected(int p1)
 	{
-		if (_1 == Index && m_stateCtrl != null && ItemCount > 0)
+		if (p1 == Index && m_stateCtrl != null && ItemCount > 0)
 		{
 			m_stateCtrl.SetToUIStateExtra("Selected");
 		}

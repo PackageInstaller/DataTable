@@ -17,11 +17,11 @@ public class GetRechargeSignActivityRewardsNetTask : NetWorkTaskBase
 
 	public int m_rewardId { get; private set; }
 
-	public GetRechargeSignActivityRewardsNetTask(ulong _1, int _1, int _1)
+	public GetRechargeSignActivityRewardsNetTask(ulong p1, int p2, int p3)
 	{
-		m_instanceId = _1;
-		m_weekCnfId = _1;
-		m_dayId = _1;
+		m_instanceId = p1;
+		m_weekCnfId = p2;
+		m_dayId = p3;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -52,10 +52,10 @@ public class GetRechargeSignActivityRewardsNetTask : NetWorkTaskBase
 		return flag;
 	}
 
-	private void OnGetRechargeSignActivityRewardsAck(int _1, ulong _1, int _1, int _1, List<BagItem> _1)
+	private void OnGetRechargeSignActivityRewardsAck(int p1, ulong p2, int p3, int p4, List<BagItem> p5)
 	{
-		m_rewardList = _1;
-		Result = _1;
+		m_rewardList = p5;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

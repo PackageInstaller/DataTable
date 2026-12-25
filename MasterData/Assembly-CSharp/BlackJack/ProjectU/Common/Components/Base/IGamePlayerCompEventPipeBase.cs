@@ -2,9 +2,9 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCompEventPipeBase : IGameEventPipeBase, IGamePlayerComp
 {
-	void _0024PsD(IGameEventPipeListener _1);
+	void _0024RtD(IGameEventPipeListener p1);
 
-	void _0024qsD(IGameEventPipeListener _1);
+	void _0024stD(IGameEventPipeListener p1);
 
-	void _0024QsD(GameEvent _1);
+	void _0024StD(GameEvent p1);
 }

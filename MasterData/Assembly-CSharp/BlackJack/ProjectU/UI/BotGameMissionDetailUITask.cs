@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class BotGameMissionDetailUITask(string _1) : UITask(typeof(BotGameMissionDetailUITask).Name)
+public sealed class BotGameMissionDetailUITask(string p1) : UITask(typeof(BotGameMissionDetailUITask).Name)
 {
 	private int m_missionId;
 
@@ -48,31 +48,31 @@ public sealed class BotGameMissionDetailUITask(string _1) : UITask(typeof(BotGam
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static BotGameMissionDetailUITask StartUITask(int _1, List<string> _1, int _1, bool _1 = true, UIIntent _1 = null)
+	public static BotGameMissionDetailUITask StartUITask(int p1, List<string> p2, int p3, bool p4 = true, UIIntent p5 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "BotGameMissionDetailUITask");
-		uIIntentReturnable.SetParam("missionId", _1);
-		uIIntentReturnable.SetParam("userIds", _1);
-		uIIntentReturnable.SetParam("totalCompleteCount", _1);
-		uIIntentReturnable.SetParam("beforeBotGameStage", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, true) as BotGameMissionDetailUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p5, "BotGameMissionDetailUITask");
+		uIIntentReturnable.SetParam("missionId", p1);
+		uIIntentReturnable.SetParam("userIds", p2);
+		uIIntentReturnable.SetParam("totalCompleteCount", p3);
+		uIIntentReturnable.SetParam("beforeBotGameStage", p4);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as BotGameMissionDetailUITask;
 	}
 
-	private void ExtractIntentParam(UIIntentCustom _1)
+	private void ExtractIntentParam(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_missionId = _1.GetStructParam<int>("missionId");
-			m_userIds = _1.GetClassParam<List<string>>("userIds");
-			m_totalCompleteCount = _1.GetStructParam<int>("totalCompleteCount");
-			m_beforeBotGameStage = _1.GetStructParam<bool>("beforeBotGameStage");
+			m_missionId = p1.GetStructParam<int>("missionId");
+			m_userIds = p1.GetClassParam<List<string>>("userIds");
+			m_totalCompleteCount = p1.GetStructParam<int>("totalCompleteCount");
+			m_beforeBotGameStage = p1.GetStructParam<bool>("beforeBotGameStage");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ExtractIntentParam(_1 as UIIntentCustom);
-		return base.OnStart(_1, _1);
+		ExtractIntentParam(p1 as UIIntentCustom);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -85,10 +85,10 @@ public sealed class BotGameMissionDetailUITask(string _1) : UITask(typeof(BotGam
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ExtractIntentParam(_1 as UIIntentCustom);
-		return base.OnResume(_1, _1);
+		ExtractIntentParam(p1 as UIIntentCustom);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -98,11 +98,11 @@ public sealed class BotGameMissionDetailUITask(string _1) : UITask(typeof(BotGam
 
 	protected override void UpdateDataCache()
 	{
-		new GetUserSummaryNetTask(m_userIds).Send((GetUserSummaryNetTask getUserSummaryNetTask) =>
+		new GetUserSummaryNetTask(m_userIds).Send((GetUserSummaryNetTask p1) =>
 		{
-			if (getUserSummaryNetTask.Result == 0)
+			if (p1.Result == 0)
 			{
-				m_userSummaries = getUserSummaryNetTask.m_summaries;
+				m_userSummaries = p1.m_summaries;
 				if (m_missionDetailCtrl != null)
 				{
 					ActionOnUserSummaryUpdate?.Invoke(m_userSummaries);
@@ -146,9 +146,9 @@ public sealed class BotGameMissionDetailUITask(string _1) : UITask(typeof(BotGam
 	{
 		if (m_userSummaries == null)
 		{
-			ActionOnUserSummaryUpdate = (List<UserSummary> list) =>
+			ActionOnUserSummaryUpdate = (List<UserSummary> p1) =>
 			{
-				m_missionDetailCtrl.ShowUI(m_beforeBotGameStage, m_missionId, list, m_totalCompleteCount);
+				m_missionDetailCtrl.ShowUI(m_beforeBotGameStage, m_missionId, p1, m_totalCompleteCount);
 			};
 		}
 		m_missionDetailCtrl.ShowUI(m_beforeBotGameStage, m_missionId, m_userSummaries, m_totalCompleteCount);
@@ -164,12 +164,12 @@ public sealed class BotGameMissionDetailUITask(string _1) : UITask(typeof(BotGam
 		m_missionDetailCtrl.Close(Stop);
 	}
 
-	private void OnPlayerItemBtnClick(UserSummary _1)
+	private void OnPlayerItemBtnClick(UserSummary p1)
 	{
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
 			List<string> list = new List<string>();
-			list.Add(_1.UserId);
+			list.Add(p1.UserId);
 			new BotGameGetPlayerInfoNetTask(list).Send((BotGameGetPlayerInfoNetTask botGameGetPlayerInfoNetTask) =>
 			{
 				if (botGameGetPlayerInfoNetTask.Result != 0 || botGameGetPlayerInfoNetTask.DisplayInfos.Count == 0)
@@ -182,7 +182,7 @@ public sealed class BotGameMissionDetailUITask(string _1) : UITask(typeof(BotGam
 					uIIntentCustom?.SetParam("ShowMissionId", m_missionId);
 					if (m_beforeBotGameStage)
 					{
-						BotGameFormationShowUITask.StartUITask(uIIntentCustom, _1, botGameGetPlayerInfoNetTask.DisplayInfos.get_Item(0), () =>
+						BotGameFormationShowUITask.StartUITask(uIIntentCustom, p1, botGameGetPlayerInfoNetTask.DisplayInfos.get_Item(0), () =>
 						{
 							Pause();
 							UIUtility.UITaskLoadAllResCompleted(typeof(BotGameFormationShowUITask));
@@ -190,7 +190,7 @@ public sealed class BotGameMissionDetailUITask(string _1) : UITask(typeof(BotGam
 					}
 					else
 					{
-						BotGameRecordFormationUITask.StartUITask(uIIntentCustom, _1, null, null, () =>
+						BotGameRecordFormationUITask.StartUITask(uIIntentCustom, p1, null, null, () =>
 						{
 							Pause();
 							UIUtility.UITaskLoadAllResCompleted(typeof(BotGameRecordFormationUITask));

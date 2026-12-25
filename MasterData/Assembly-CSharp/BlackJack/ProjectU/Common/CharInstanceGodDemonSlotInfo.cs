@@ -5,28 +5,28 @@ namespace BlackJack.ProjectU.Common;
 public class CharInstanceGodDemonSlotInfo
 {
 	[CompilerGenerated]
-	private int _0024ZBA;
+	private int _0024RcA;
 
 	[CompilerGenerated]
-	private int _0024acA;
+	private int _0024scA;
 
 	[CompilerGenerated]
-	private int _0024AcA;
+	private int _0024ScA;
 
 	[CompilerGenerated]
-	private int _0024bcA;
+	private int _0024tcA;
 
 	public int SlotId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZBA;
+			return _0024RcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZBA = value;
+			_0024RcA = value;
 		}
 	}
 
@@ -35,12 +35,12 @@ public class CharInstanceGodDemonSlotInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024acA;
+			return _0024scA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024acA = value;
+			_0024scA = value;
 		}
 	}
 
@@ -49,12 +49,12 @@ public class CharInstanceGodDemonSlotInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024AcA;
+			return _0024ScA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024AcA = value;
+			_0024ScA = value;
 		}
 	}
 
@@ -63,16 +63,16 @@ public class CharInstanceGodDemonSlotInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024bcA;
+			return _0024tcA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bcA = value;
+			_0024tcA = value;
 		}
 	}
 
-	public CharInstanceGodDemonSlotInfo _0024Agb()
+	public CharInstanceGodDemonSlotInfo _0024GGb()
 	{
 		return new CharInstanceGodDemonSlotInfo
 		{
@@ -83,9 +83,9 @@ public class CharInstanceGodDemonSlotInfo
 		};
 	}
 
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		if (!(_1 is CharInstanceGodDemonSlotInfo charInstanceGodDemonSlotInfo))
+		if (!(p1 is CharInstanceGodDemonSlotInfo charInstanceGodDemonSlotInfo))
 		{
 			return false;
 		}

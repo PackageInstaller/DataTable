@@ -4,19 +4,19 @@ public class SingeChildTask : BranchTask
 {
 	protected BehaviorTask m_root;
 
-	public override void _0024wYc(bool _1, NodeHandler_t _1, Agent _1, object _1)
+	public override void _0024rZc(bool p1, NodeHandler_t p2, Agent p3, object p4)
 	{
-		if (_1)
+		if (p1)
 		{
 			if (m_root != null)
 			{
-				m_root._0024wYc(_1, _1, _1, _1);
+				m_root._0024rZc(p1, p2, p3, p4);
 			}
-			_1(this, _1, _1);
+			p2(this, p3, p4);
 		}
-		else if (_1(this, _1, _1) && m_root != null)
+		else if (p2(this, p3, p4) && m_root != null)
 		{
-			m_root._0024wYc(_1, _1, _1, _1);
+			m_root._0024rZc(p1, p2, p3, p4);
 		}
 	}
 
@@ -25,24 +25,24 @@ public class SingeChildTask : BranchTask
 		m_root = null;
 	}
 
-	public override void _0024SYc(BehaviorNode _1)
+	public override void _0024NZc(BehaviorNode p1)
 	{
-		base._0024SYc(_1);
-		if (_1._0024Qd() == 1)
+		base._0024NZc(p1);
+		if (p1._0024Qd() == 1)
 		{
-			BehaviorNode behaviorNode = _1._0024rd(0);
+			BehaviorNode behaviorNode = p1._0024rd(0);
 			if (behaviorNode != null)
 			{
-				BehaviorTask behaviorTask = behaviorNode._0024pd();
-				_0024Azc(behaviorTask);
+				BehaviorTask p2 = behaviorNode._0024pd();
+				_0024VZc(p2);
 			}
 		}
 	}
 
-	public override void _0024TYc(BehaviorTask _1)
+	public override void _0024OZc(BehaviorTask p1)
 	{
-		base._0024TYc(_1);
-		SingeChildTask singeChildTask = _1 as SingeChildTask;
+		base._0024OZc(p1);
+		SingeChildTask singeChildTask = p1 as SingeChildTask;
 		if (m_root == null || singeChildTask == null)
 		{
 			return;
@@ -57,33 +57,33 @@ public class SingeChildTask : BranchTask
 		}
 		if (singeChildTask.m_root != null)
 		{
-			m_root._0024TYc(singeChildTask.m_root);
+			m_root._0024OZc(singeChildTask.m_root);
 		}
 	}
 
-	public override void _0024uYc(ISerializableNode _1)
+	public override void _0024pZc(ISerializableNode p1)
 	{
-		base._0024uYc(_1);
+		base._0024pZc(p1);
 		_ = m_root;
 	}
 
-	public override void _0024UYc(ISerializableNode _1)
+	public override void _0024PZc(ISerializableNode p1)
 	{
-		base._0024UYc(_1);
+		base._0024PZc(p1);
 	}
 
-	protected override EBTStatus _0024yYc(Agent _1, EBTStatus _1)
+	protected override EBTStatus _0024tZc(Agent p1, EBTStatus p2)
 	{
 		if (m_root != null)
 		{
-			return m_root._0024lD(_1, _1);
+			return m_root._0024lD(p1, p2);
 		}
 		return EBTStatus.BT_FAILURE;
 	}
 
-	protected override void _0024Azc(BehaviorTask _1)
+	protected override void _0024VZc(BehaviorTask p1)
 	{
-		_1._0024RD(this);
-		m_root = _1;
+		p1._0024RD(this);
+		m_root = p1;
 	}
 }

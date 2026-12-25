@@ -14,7 +14,7 @@ using UnityEngine.SceneManagement;
 
 namespace BlackJack.ProjectU.UI;
 
-public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
+public class SouShenMapUITask(string p1) : UITask(typeof(SouShenMapUITask).Name)
 {
 	private const string ParamKeyAreaId = "AreaId";
 
@@ -75,29 +75,29 @@ public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static UITaskBase StartUITask(UIIntent _1, int _1, Action _1 = null)
+	public static UITaskBase StartUITask(UIIntent p1, int p2, Action p3 = null)
 	{
-		return StartUITask(_1, _1, _1: false, _1: false, -1, _1);
+		return StartUITask(p1, p2, p3: false, p4: false, -1, p3);
 	}
 
-	public static UITaskBase StartUITaskFromBattle(UIIntent _1, int _1, bool _1, Action _1 = null)
+	public static UITaskBase StartUITaskFromBattle(UIIntent p1, int p2, bool p3, Action p4 = null)
 	{
-		return StartUITask(_1, _1, _1: true, _1, -1, _1);
+		return StartUITask(p1, p2, p3: true, p3, -1, p4);
 	}
 
-	public static UITaskBase StartUITaskForTransfer(UIIntent _1, int _1, int _1, Action _1 = null)
+	public static UITaskBase StartUITaskForTransfer(UIIntent p1, int p2, int p3, Action p4 = null)
 	{
-		return StartUITask(_1, _1, _1: true, _1: false, _1, _1);
+		return StartUITask(p1, p2, p3: true, p4: false, p3, p4);
 	}
 
-	private static UITaskBase StartUITask(UIIntent _1, int _1, bool _1, bool _1, int _1, Action _1 = null)
+	private static UITaskBase StartUITask(UIIntent p1, int p2, bool p3, bool p4, int p5, Action p6 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(SouShenMapUITask).Name);
-		uIIntentReturnable.SetParam("AreaId", _1);
-		uIIntentReturnable.SetParam("IsFromBattle", _1);
-		uIIntentReturnable.SetParam("IsRespawn", _1);
-		uIIntentReturnable.SetParam("TransferIndex", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(SouShenMapUITask).Name);
+		uIIntentReturnable.SetParam("AreaId", p2);
+		uIIntentReturnable.SetParam("IsFromBattle", p3);
+		uIIntentReturnable.SetParam("IsRespawn", p4);
+		uIIntentReturnable.SetParam("TransferIndex", p5);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p6);
 	}
 
 	public static void StopUITask()
@@ -138,9 +138,9 @@ public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
 			WorldMapUtil.HideScene();
 			InitHeroActor();
 			m_mainCtrl.InitState(m_areaId);
-			CheckDayNightChange(_1: true, !m_isFromBattle);
+			CheckDayNightChange(p1: true, !m_isFromBattle);
 			OnEnterAreaPlace(m_sceneCtrl.CurrentAreaPlaceId);
-			PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: true), _1: true, delegate
+			PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: true), p2: true, (UIProcess p1, bool p2) =>
 			{
 				if (SouShenUIUtility.HaveProcessBlock())
 				{
@@ -152,7 +152,7 @@ public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
 		m_mainCtrl.UpdateView(m_areaId, m_currPipeLineCtx.m_isInitPipeLine);
 		if (!m_currPipeLineCtx.m_isInitPipeLine)
 		{
-			CheckDayNightChange(false, false);
+			CheckDayNightChange(p1: false, p2: false);
 			m_sceneCtrl.UpdateAllEvent();
 		}
 		SouShenUIUtility.UpdateRedPoint();
@@ -168,7 +168,7 @@ public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
 	{
 		if (m_isRespawn)
 		{
-			m_sceneCtrl.SpawnHeroActor(_1: true);
+			m_sceneCtrl.SpawnHeroActor(p1: true);
 		}
 		else if (m_transferIndex >= 0)
 		{
@@ -176,21 +176,21 @@ public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
 		}
 		else
 		{
-			m_sceneCtrl.SpawnHeroActor(_1: false);
+			m_sceneCtrl.SpawnHeroActor(p1: false);
 		}
 		m_sceneCtrl.TickAreaPlaceCheck();
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1);
+		InitFromIntent(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitFromIntent(_1);
+		InitFromIntent(p1);
 		if (m_unitySceneLayer != null)
 		{
 			UnityEngine.SceneManagement.SceneManager.SetActiveScene(m_unitySceneLayer.Scene);
@@ -199,27 +199,27 @@ public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
 			{
 				if (gameObject != null)
 				{
-					gameObject.SetActiveSafely(_1: true);
+					gameObject.SetActiveSafely(p2: true);
 				}
 			}
 		}
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		if (m_sceneCtrl != null)
 		{
 			m_sceneCtrl.ResumeAll("StartNewTask");
 		}
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
 	{
 		if (m_sceneCtrl != null)
 		{
-			m_sceneCtrl.SaveHeroPosition(_1: true);
+			m_sceneCtrl.SaveHeroPosition(p1: true);
 			m_sceneCtrl.SaveHeroPositionToServer();
 			m_sceneCtrl.ClearCache();
 		}
@@ -236,7 +236,7 @@ public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
 		if (m_sceneCtrl != null)
 		{
 			m_sceneCtrl.PauseAll("OnPause");
-			m_sceneCtrl.SaveHeroPosition(_1: true);
+			m_sceneCtrl.SaveHeroPosition(p1: true);
 			m_sceneCtrl.SaveHeroPositionToServer();
 		}
 		if (!(m_unitySceneLayer != null))
@@ -248,7 +248,7 @@ public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
 		{
 			if (gameObject != null)
 			{
-				gameObject.SetActiveSafely(_1: false);
+				gameObject.SetActiveSafely(p2: false);
 			}
 		}
 	}
@@ -308,9 +308,9 @@ public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
 		Singleton<SouShenLocalDataManager>.Instance.Tick();
 	}
 
-	private void InitFromIntent(UIIntent _1)
+	private void InitFromIntent(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_areaId = uIIntentCustom.GetStructParam<int>("AreaId");
 			m_isFromBattle = uIIntentCustom.GetStructParam<bool>("IsFromBattle");
@@ -336,13 +336,13 @@ public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
 		if (State == TaskState.Running)
 		{
 			m_mainCtrl.ResetJoystickState();
-			Singleton<EventManager>.Instance._0024vNb(EventID.SouShenEventEnd);
+			Singleton<EventManager>.Instance._0024bOb(EventID.SouShenEventEnd);
 		}
 	}
 
-	private void OnEnterAreaPlace(int _1)
+	private void OnEnterAreaPlace(int p1)
 	{
-		ConfigDataSouShenAreaPlaceInfo configDataSouShenAreaPlaceInfo = ConfigDataLoader.Instance.GetConfigDataSouShenAreaPlaceInfo(_1);
+		ConfigDataSouShenAreaPlaceInfo configDataSouShenAreaPlaceInfo = ConfigDataLoader.Instance.GetConfigDataSouShenAreaPlaceInfo(p1);
 		if (configDataSouShenAreaPlaceInfo != null)
 		{
 			string name = configDataSouShenAreaPlaceInfo.Name;
@@ -351,9 +351,9 @@ public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
 		}
 	}
 
-	private void OnHandleEvent(int _1)
+	private void OnHandleEvent(int p1)
 	{
-		ConfigDataSouShenExploreEventInfo eventInfo = ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(_1);
+		ConfigDataSouShenExploreEventInfo eventInfo = ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(p1);
 		if (eventInfo != null)
 		{
 			if (eventInfo.TriggerType == SouShenExploreEventTriggerType.SouShenExploreEventTriggerType_BattleNormal || eventInfo.TriggerType == SouShenExploreEventTriggerType.SouShenExploreEventTriggerType_BattleBoss || eventInfo.TriggerType == SouShenExploreEventTriggerType.SouShenExploreEventTriggerType_BattleMonsterRefiner)
@@ -370,11 +370,11 @@ public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
 					m_sceneCtrl.ResumeAll("HandleEvent");
 					if (eventInfo.Param2 == 0 || eventInfo.Param2 == num)
 					{
-						OnEventActionFinished(_1);
+						OnEventActionFinished(p1);
 					}
 					else
 					{
-						OnEventActionFailed(_1);
+						OnEventActionFailed(p1);
 					}
 				});
 			}
@@ -398,11 +398,11 @@ public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
 					m_sceneCtrl.ResumeAll("HandleEvent");
 					if (flag)
 					{
-						OnEventActionFinished(_1);
+						OnEventActionFinished(p1);
 					}
 					else
 					{
-						OnEventActionFailed(_1);
+						OnEventActionFailed(p1);
 					}
 				});
 			}
@@ -411,7 +411,7 @@ public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
 				GotoHall(() =>
 				{
 					m_sceneCtrl.ResumeAll("HandleEvent");
-					OnEventActionFinished(_1);
+					OnEventActionFinished(p1);
 				});
 			}
 			else
@@ -426,10 +426,10 @@ public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
 					ConfigDataDialogueInfo configDataDialogueInfo = ConfigDataLoader.Instance.GetConfigDataDialogueInfo(eventInfo.DialogBeforeId);
 					if (configDataDialogueInfo != null)
 					{
-						DialogUITask.StartDialogUITask(configDataDialogueInfo.ID, DialogCallType.Normal, delegate
+						DialogUITask.StartDialogUITask(configDataDialogueInfo.ID, DialogCallType.Normal, (int num) =>
 						{
 							m_sceneCtrl.ResumeAll("HandleEvent");
-							OnEventActionFinished(_1);
+							OnEventActionFinished(p1);
 							m_sceneCtrl.TickAreaPlaceCheck();
 						});
 					}
@@ -437,7 +437,7 @@ public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
 					if (configDataDialogueInfo == null)
 					{
 						m_sceneCtrl.ResumeAll("HandleEvent");
-						OnEventActionFinished(_1);
+						OnEventActionFinished(p1);
 						m_sceneCtrl.TickAreaPlaceCheck();
 					}
 					return;
@@ -446,29 +446,29 @@ public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
 				ConfigDataDialogueInfo configDataDialogueInfo2 = ConfigDataLoader.Instance.GetConfigDataDialogueInfo(eventInfo.DialogBeforeId);
 				if (configDataDialogueInfo2 != null)
 				{
-					DialogUITask.StartDialogUITask(configDataDialogueInfo2.ID, DialogCallType.Normal, delegate
+					DialogUITask.StartDialogUITask(configDataDialogueInfo2.ID, DialogCallType.Normal, (int num) =>
 					{
 						TransferMapArea(preIntent, eventInfo.Param1, eventInfo.Param2, eventInfo.Param3);
-						OnEventActionFinished(_1);
+						OnEventActionFinished(p1);
 					});
 				}
 				else
 				{
 					TransferMapArea(preIntent, eventInfo.Param1, eventInfo.Param2, eventInfo.Param3);
-					OnEventActionFinished(_1);
+					OnEventActionFinished(p1);
 				}
 			}
 		}
 		else
 		{
-			Debug.LogError("[SouShenMapUITask] OnHandleEvent eventId = " + _1 + ", eventInfo == null or Param == 0");
+			Debug.LogError("[SouShenMapUITask] OnHandleEvent eventId = " + p1 + ", eventInfo == null or Param == 0");
 			m_sceneCtrl.ResumeAll("HandleEvent");
 		}
 	}
 
-	private void TransferMapArea(UIIntent _1, int _1, int _1, int _1)
+	private void TransferMapArea(UIIntent p1, int p2, int p3, int p4)
 	{
-		ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(_1);
+		ConfigDataCutInVideo configDataCutInVideo = ConfigDataLoader.Instance.GetConfigDataCutInVideo(p4);
 		if (configDataCutInVideo != null)
 		{
 			bool resPrepare = false;
@@ -485,7 +485,7 @@ public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
 			ExecAfterTicks(() =>
 			{
 				UIManager.Instance.FindUITaskWithName(typeof(SouShenMapUITask).Name)?.Stop();
-				StartUITaskForTransfer(_1, _1, _1, () =>
+				StartUITaskForTransfer(p1, p2, p3, () =>
 				{
 					resPrepare = true;
 					if (pvEnd)
@@ -494,7 +494,7 @@ public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
 					}
 					else
 					{
-						EnableUIInput(true, true);
+						EnableUIInput(p1: true, p2: true);
 					}
 				});
 			}, 60uL);
@@ -503,17 +503,17 @@ public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
 			UIManager.Instance.FindUITaskWithName(typeof(SouShenMapUITask).Name)?.Stop();
-			StartUITask(_1, _1, () =>
+			StartUITask(p1, p2, () =>
 			{
 				UIUtility.UITaskLoadAllResCompleted(typeof(SouShenMapUITask));
 			});
 		});
 	}
 
-	private void OnFinishEvent(int _1)
+	private void OnFinishEvent(int p1)
 	{
 		m_sceneCtrl.PauseAll("OnFinishEvent");
-		new SouShenEventFinishNetTask(_1).Send((SouShenEventFinishNetTask souShenEventFinishNetTask) =>
+		new SouShenEventFinishNetTask(p1).Send((SouShenEventFinishNetTask souShenEventFinishNetTask) =>
 		{
 			if (souShenEventFinishNetTask.Result == 0)
 			{
@@ -535,65 +535,65 @@ public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
 					}
 					if (m_tempRewardCards.Count > 0)
 					{
-						SouShenLotteryUITask.StartTask(m_tempRewardCards, m_tempRewardCards, false).EventOnStop += delegate
+						SouShenLotteryUITask.StartTask(m_tempRewardCards, m_tempRewardCards, p3: false).EventOnStop += (Task task) =>
 						{
-							ShowTempRewardItems(_1);
+							ShowTempRewardItems(p1);
 						};
 					}
 					else
 					{
-						ShowTempRewardItems(_1);
+						ShowTempRewardItems(p1);
 					}
 				}
 				else
 				{
-					OnEventFinishedEnd(_1);
+					OnEventFinishedEnd(p1);
 				}
 			}
 			m_sceneCtrl.ResumeAll("OnFinishEvent");
 		});
 	}
 
-	private void ShowTempRewardItems(int _1)
+	private void ShowTempRewardItems(int p1)
 	{
 		if (m_tempRewardItems.Count > 0)
 		{
-			ShowRewardUITask.StartUITask(m_tempRewardItems, _1: false, () =>
+			ShowRewardUITask.StartUITask(m_tempRewardItems, p2: false, () =>
 			{
 				m_tempRewardItems.Clear();
 				m_sceneCtrl.ResumeAll("GetEventReward");
-				OnEventFinishedEnd(_1);
+				OnEventFinishedEnd(p1);
 			});
 		}
 		else
 		{
 			m_sceneCtrl.ResumeAll("GetEventReward");
-			OnEventFinishedEnd(_1);
+			OnEventFinishedEnd(p1);
 		}
 	}
 
-	private void OnEventActionFinished(int _1)
+	private void OnEventActionFinished(int p1)
 	{
-		if (!SouShenUIUtility.CheckEventFinished(_1) && (!ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(_1).IsFinishAfterFixedTime || GameStaticVar.gamePlayer._0024nEe(_1, out var _)))
+		if (!SouShenUIUtility.CheckEventFinished(p1) && (!ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(p1).IsFinishAfterFixedTime || GameStaticVar.gamePlayer._0024VFe(p1, out var _)))
 		{
-			OnFinishEvent(_1);
+			OnFinishEvent(p1);
 		}
 	}
 
-	private void OnEventActionFailed(int _1)
+	private void OnEventActionFailed(int p1)
 	{
-		ConfigDataSouShenExploreEventInfo configDataSouShenExploreEventInfo = ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(_1);
+		ConfigDataSouShenExploreEventInfo configDataSouShenExploreEventInfo = ConfigDataLoader.Instance.GetConfigDataSouShenExploreEventInfo(p1);
 		if (configDataSouShenExploreEventInfo != null && configDataSouShenExploreEventInfo.TriggerType == SouShenExploreEventTriggerType.SouShenExploreEventTriggerType_Puzzle)
 		{
-			Singleton<SouShenLocalDataManager>.Instance.SetNextPuzzleFreezeTime(_1, configDataSouShenExploreEventInfo.Param2);
+			Singleton<SouShenLocalDataManager>.Instance.SetNextPuzzleFreezeTime(p1, configDataSouShenExploreEventInfo.Param2);
 		}
-		if (SouShenUIUtility.ResetEventRandomValue(_1))
+		if (SouShenUIUtility.ResetEventRandomValue(p1))
 		{
 			m_sceneCtrl.UpdateAllEvent();
 		}
 	}
 
-	private void OnEventFinishedEnd(int _1)
+	private void OnEventFinishedEnd(int p1)
 	{
 		if (State == TaskState.Running)
 		{
@@ -620,28 +620,28 @@ public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
 		{
 			Stop();
 			WorldMapUtil.ShowScene();
-			ReturnPrevUITask((Action<bool>)delegate
+			ReturnPrevUITask((bool p1) =>
 			{
 				CommonUITask.Instance.HideFadeOutLoadingFadeIn();
 			});
 		});
 	}
 
-	private void CheckDayNightChange(bool _1, bool _1)
+	private void CheckDayNightChange(bool p1, bool p2)
 	{
 		if (m_areaConfig.HideTimeChange)
 		{
 			return;
 		}
-		SouShenTimeInfo souShenTimeInfo = GameStaticVar.gamePlayer._0024Uee();
+		SouShenTimeInfo souShenTimeInfo = GameStaticVar.gamePlayer._0024dFe();
 		if (souShenTimeInfo == null)
 		{
 			return;
 		}
 		bool flag = souShenTimeInfo.DayPeriod.IsNight();
-		if (_1)
+		if (p1)
 		{
-			m_sceneCtrl.ChangeDayNight(souShenTimeInfo.DayPeriod.IsNight(), _1);
+			m_sceneCtrl.ChangeDayNight(souShenTimeInfo.DayPeriod.IsNight(), p2);
 			Singleton<SouShenLocalDataManager>.Instance.SaveDayPeriod((int)souShenTimeInfo.DayPeriod);
 			return;
 		}
@@ -650,22 +650,22 @@ public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
 		{
 			if (dayPeriod.IsNight() ^ flag)
 			{
-				m_sceneCtrl.ChangeDayNight(souShenTimeInfo.DayPeriod.IsNight(), _1);
+				m_sceneCtrl.ChangeDayNight(souShenTimeInfo.DayPeriod.IsNight(), p2);
 			}
 			Singleton<SouShenLocalDataManager>.Instance.SaveDayPeriod((int)souShenTimeInfo.DayPeriod);
 		}
 	}
 
-	private void OnClickClose(UIControllerBase _1)
+	private void OnClickClose(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			OnHandleReturn();
 		});
 		m_mainCtrl.UpdateFunOpen();
 	}
 
-	private void OnClickHall(UIControllerBase _1)
+	private void OnClickHall(UIControllerBase p1)
 	{
 		if (HallUtils.IsHallOpen())
 		{
@@ -680,25 +680,25 @@ public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
 		}
 	}
 
-	private void GotoHall(Action _1)
+	private void GotoHall(Action p1)
 	{
 		ClearCurrentIntent();
-		UIIntent uIIntent = CurrentIntent;
+		UIIntent p2 = CurrentIntent;
 		if (CurrentIntent is UIIntentReturnable)
 		{
-			uIIntent = (CurrentIntent as UIIntentReturnable).PrevTaskIntent;
+			p2 = (CurrentIntent as UIIntentReturnable).PrevTaskIntent;
 		}
-		HallUITask.StartMapTask(uIIntent, () =>
+		HallUITask.StartMapTask(p2, () =>
 		{
-			if (_1 != null)
+			if (p1 != null)
 			{
-				_1();
+				p1();
 			}
 			Pause();
 		});
 	}
 
-	private void OnClickMiniMap(UIControllerBase _1)
+	private void OnClickMiniMap(UIControllerBase p1)
 	{
 		if (m_sceneCtrl != null)
 		{
@@ -707,7 +707,7 @@ public class SouShenMapUITask(string _1) : UITask(typeof(SouShenMapUITask).Name)
 		SouShenMiniMapUITask.StartUITask(CurrentIntent, m_areaId, m_sceneCtrl.GetMiniMapPosition());
 	}
 
-	private void OnClickBook(UIControllerBase _1)
+	private void OnClickBook(UIControllerBase p1)
 	{
 		if (m_sceneCtrl != null)
 		{

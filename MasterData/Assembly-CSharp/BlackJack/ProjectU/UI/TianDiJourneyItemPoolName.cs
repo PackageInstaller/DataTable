@@ -32,9 +32,9 @@ public class TianDiJourneyItemPoolName
 
 	public const string ItemUpXiaZhu = "ItemUpXiaZhu";
 
-	public static string Type2PoolName(TianDiJourneyMilestoneType _1)
+	public static string Type2PoolName(TianDiJourneyMilestoneType p1)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_Activity_Join:
 		case TianDiJourneyMilestoneType.TianDiJourneyMilestoneType_Activity_Open:

@@ -34,10 +34,10 @@ public class ManualSimpleSceneTask : Task
 
 	protected Action<bool> m_sceneCb;
 
-	public ManualSimpleSceneTask(string _1, string _1)
-		: base(_1)
+	public ManualSimpleSceneTask(string p1, string p2)
+		: base(p1)
 	{
-		m_scenePath = _1;
+		m_scenePath = p2;
 		m_loadState = ENManualSimpleSceneTaskState.None;
 	}
 
@@ -69,42 +69,42 @@ public class ManualSimpleSceneTask : Task
 		base.OnPause();
 	}
 
-	protected override bool OnResume(object _1 = null, Action<bool> _1 = null)
+	protected override bool OnResume(object p1 = null, Action<bool> p2 = null)
 	{
 		if (null != m_sceneLayer)
 		{
 			BlackJack.BJFramework.Runtime.Scene.SceneManager.Instance.PushLayer(m_sceneLayer);
 		}
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public static ManualSimpleSceneTask GetTask(string _1)
+	public static ManualSimpleSceneTask GetTask(string p1)
 	{
-		return TaskManager.Instance.FindTaskByName<ManualSimpleSceneTask>(_1);
+		return TaskManager.Instance.FindTaskByName<ManualSimpleSceneTask>(p1);
 	}
 
-	public static void StopTask(string _1)
+	public static void StopTask(string p1)
 	{
-		GetTask(_1)?.Stop();
+		GetTask(p1)?.Stop();
 	}
 
-	public static void PauseTask(string _1)
+	public static void PauseTask(string p1)
 	{
-		GetTask(_1)?.Pause();
+		GetTask(p1)?.Pause();
 	}
 
-	public static void UpdateTask(string _1, string _1 = "", Action<bool> _1 = null)
+	public static void UpdateTask(string p1, string p2 = "", Action<bool> p3 = null)
 	{
-		ManualSimpleSceneTask manualSimpleSceneTask = GetTask(_1);
+		ManualSimpleSceneTask manualSimpleSceneTask = GetTask(p1);
 		if (manualSimpleSceneTask == null)
 		{
-			manualSimpleSceneTask = new ManualSimpleSceneTask(_1, _1);
+			manualSimpleSceneTask = new ManualSimpleSceneTask(p1, p2);
 			manualSimpleSceneTask.Start();
 		}
-		manualSimpleSceneTask.ActiveScene(_1);
+		manualSimpleSceneTask.ActiveScene(p3);
 	}
 
-	public void SetCameraToSameHorizontal(float _1, float _1, float _1 = 1920f, float _1 = 1080f)
+	public void SetCameraToSameHorizontal(float p1, float p2, float p3 = 1920f, float p4 = 1080f)
 	{
 		if (null == m_sceneLayer)
 		{
@@ -120,8 +120,8 @@ public class ManualSimpleSceneTask : Task
 		{
 			return;
 		}
-		float num = _1 / _1;
-		float num2 = _1 * ((float)Math.PI / 180f);
+		float num = p3 / p4;
+		float num2 = p1 * ((float)Math.PI / 180f);
 		float num3 = 2f * Mathf.Atan(Mathf.Tan(num2 / 2f) * num);
 		float num4 = (float)Screen.width / (float)Screen.height;
 		float num5 = Mathf.Tan(num3 / 2f);
@@ -137,12 +137,12 @@ public class ManualSimpleSceneTask : Task
 		}
 		foreach (CinemachineVirtualCamera item in list)
 		{
-			item.m_Lens.FieldOfView = Mathf.Max(_1, b);
+			item.m_Lens.FieldOfView = Mathf.Max(p2, b);
 		}
-		layerCamera.fieldOfView = Mathf.Max(_1, b);
+		layerCamera.fieldOfView = Mathf.Max(p2, b);
 	}
 
-	public T GetOrAddCtrl<T>(string _1) where T : UIControllerBase
+	public T GetOrAddCtrl<T>(string p1) where T : UIControllerBase
 	{
 		if (null == m_sceneLayer)
 		{
@@ -150,7 +150,7 @@ public class ManualSimpleSceneTask : Task
 		}
 		foreach (GameObject unitySceneRootObj in m_sceneLayer.UnitySceneRootObjs)
 		{
-			if (unitySceneRootObj.name == _1)
+			if (unitySceneRootObj.name == p1)
 			{
 				T val = GameObjectUtility.AddControllerToGameObject<T>(unitySceneRootObj);
 				if (!m_controllers.Contains(val))
@@ -163,15 +163,15 @@ public class ManualSimpleSceneTask : Task
 		return null;
 	}
 
-	protected void ActiveScene(Action<bool> _1 = null)
+	protected void ActiveScene(Action<bool> p1 = null)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			if (m_sceneCb != null)
 			{
-				m_sceneCb = (Action<bool>)Delegate.Remove(m_sceneCb, _1);
+				m_sceneCb = (Action<bool>)Delegate.Remove(m_sceneCb, p1);
 			}
-			m_sceneCb = (Action<bool>)Delegate.Combine(m_sceneCb, _1);
+			m_sceneCb = (Action<bool>)Delegate.Combine(m_sceneCb, p1);
 		}
 		if (m_loadState == ENManualSimpleSceneTaskState.ActiveEnd)
 		{
@@ -193,10 +193,10 @@ public class ManualSimpleSceneTask : Task
 		bool isLoading = m_scenePath.EndsWith(".unity");
 		if (m_scenePath.EndsWith(".unity"))
 		{
-			BlackJack.BJFramework.Runtime.Scene.SceneManager.Instance.CreateLayer(typeof(UnitySceneLayer), Name, m_scenePath, (SceneLayerBase sceneLayerBase) =>
+			BlackJack.BJFramework.Runtime.Scene.SceneManager.Instance.CreateLayer(typeof(UnitySceneLayer), Name, m_scenePath, (SceneLayerBase p1) =>
 			{
 				isLoading = false;
-				m_sceneLayer = sceneLayerBase as UnitySceneLayer;
+				m_sceneLayer = p1 as UnitySceneLayer;
 			});
 		}
 		while (isLoading)
@@ -259,9 +259,9 @@ public class ManualSimpleSceneTask : Task
 		base.OnTick();
 	}
 
-	protected void SetState(ENManualSimpleSceneTaskState _1)
+	protected void SetState(ENManualSimpleSceneTaskState p1)
 	{
-		m_loadState = _1;
+		m_loadState = p1;
 		Action<bool> sceneCb = m_sceneCb;
 		if (m_loadState >= ENManualSimpleSceneTaskState.Errored)
 		{

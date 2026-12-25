@@ -17,11 +17,11 @@ public class OPATPanelJinDanZengliUIController : OPATPanelBaseUIController
 
 	private ActivityParam m_param = new ActivityParam();
 
-	public override void UpdateInfo(ILBOperationalActivityBase _1)
+	public override void UpdateInfo(ILBOperationalActivityBase p1)
 	{
-		base.UpdateInfo(_1);
+		base.UpdateInfo(p1);
 		IGamePlayer gamePlayer = GameStaticVar.gamePlayer;
-		if (!(_1 is ILBJinDanZengLiOperationalActivityBase iLBJinDanZengLiOperationalActivityBase) || gamePlayer == null)
+		if (!(p1 is ILBJinDanZengLiOperationalActivityBase iLBJinDanZengLiOperationalActivityBase) || gamePlayer == null)
 		{
 			return;
 		}
@@ -29,7 +29,7 @@ public class OPATPanelJinDanZengliUIController : OPATPanelBaseUIController
 		foreach (KeyValuePair<int, ConfigDataJinDanZengLiInfo> item in ConfigDataLoader.Instance.GetAllConfigDataJinDanZengLiInfo())
 		{
 			ConfigDataJinDanZengLiInfo value = item.Value;
-			if (value.RelatedActivityId == iLBJinDanZengLiOperationalActivityBase._0024pIe())
+			if (value.RelatedActivityId == iLBJinDanZengLiOperationalActivityBase._0024eke())
 			{
 				m_jinDanConfigs.Add(value);
 			}
@@ -37,8 +37,8 @@ public class OPATPanelJinDanZengliUIController : OPATPanelBaseUIController
 		m_jinDanConfigs.Sort(JinDanSortFun);
 		for (int i = 0; i < m_jinDanConfigs.Count; i++)
 		{
-			OPATPanelJinDanZengliMissionItem oPATPanelJinDanZengliMissionItem = m_pool.Refresh(i, out var _2);
-			if (_2)
+			OPATPanelJinDanZengliMissionItem oPATPanelJinDanZengliMissionItem = m_pool.Refresh(i, out var p2);
+			if (p2)
 			{
 				oPATPanelJinDanZengliMissionItem.ButtonClickCallBack = OnMissionItemClick;
 			}
@@ -52,25 +52,25 @@ public class OPATPanelJinDanZengliUIController : OPATPanelBaseUIController
 		base.OnInit();
 		ScrollRect component = base.transform.Find("ListScrollView").GetComponent<ScrollRect>();
 		Transform transform = base.transform.Find("ListScrollView/Viewport/Content/ListItem");
-		transform.SetActiveSafely(_1: false);
+		transform.SetActiveSafely(p2: false);
 		m_pool.Setup(transform.gameObject, component.content.gameObject);
 	}
 
-	private void OnMissionItemClick(int _1)
+	private void OnMissionItemClick(int p1)
 	{
 		if (m_onPanelItemClickCb != null)
 		{
-			m_param.P1 = _1;
+			m_param.P1 = p1;
 			m_onPanelItemClickCb(ActivityInfo, m_param);
 		}
 	}
 
-	private int JinDanSortFun(ConfigDataJinDanZengLiInfo _1, ConfigDataJinDanZengLiInfo _1)
+	private int JinDanSortFun(ConfigDataJinDanZengLiInfo p1, ConfigDataJinDanZengLiInfo p2)
 	{
-		int num = (GameStaticVar.gamePlayer._0024rxD(_1.MissionId) ? 1 : 0);
-		int num2 = (GameStaticVar.gamePlayer._0024rxD(_1.MissionId) ? 1 : 0);
-		int num3 = (GameStaticVar.gamePlayer._0024RxD(_1.MissionId) ? 1 : 0);
-		int num4 = (GameStaticVar.gamePlayer._0024RxD(_1.MissionId) ? 1 : 0);
+		int num = (GameStaticVar.gamePlayer._0024tyD(p1.MissionId) ? 1 : 0);
+		int num2 = (GameStaticVar.gamePlayer._0024tyD(p2.MissionId) ? 1 : 0);
+		int num3 = (GameStaticVar.gamePlayer._0024TyD(p1.MissionId) ? 1 : 0);
+		int num4 = (GameStaticVar.gamePlayer._0024TyD(p2.MissionId) ? 1 : 0);
 		if (num != num2)
 		{
 			return num - num2;
@@ -79,6 +79,6 @@ public class OPATPanelJinDanZengliUIController : OPATPanelBaseUIController
 		{
 			return num4 - num3;
 		}
-		return _1.ID - _1.ID;
+		return p1.ID - p2.ID;
 	}
 }

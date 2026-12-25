@@ -6,957 +6,964 @@ namespace BlackJack.ProjectU.Common;
 
 public static class ProcessPushHelper
 {
-	public static void _0024RZA(this IProcessQueue _1, BattleActorBase _1, float _1 = 0f)
+	public static void _0024wab(this IProcessQueue p1, BattleActorBase p2, float p3 = 0f)
 	{
-		ActionProcessWait actionProcessWait = ProcessFactory._0024QZA<ActionProcessWait>(ProcessType.ProcessType_Wait);
-		actionProcessWait.m_owner = _1;
-		actionProcessWait.m_duration = _1;
-		_1._0024YDC(actionProcessWait);
+		ActionProcessWait actionProcessWait = ProcessFactory._0024vab<ActionProcessWait>(ProcessType.ProcessType_Wait);
+		actionProcessWait.m_owner = p2;
+		actionProcessWait.m_duration = p3;
+		p1._0024uEC(actionProcessWait);
 	}
 
-	public static void _0024sZA(this IProcessQueue _1, BattleActorBase _1, Grid2D _1)
+	public static void _0024Wab(this IProcessQueue p1, BattleActorBase p2, Grid2D p3)
 	{
-		ActionProcessResetPose actionProcessResetPose = ProcessFactory._0024QZA<ActionProcessResetPose>(ProcessType.ProcessType_ResetPose);
-		actionProcessResetPose.m_owner = _1;
+		ActionProcessResetPose actionProcessResetPose = ProcessFactory._0024vab<ActionProcessResetPose>(ProcessType.ProcessType_ResetPose);
+		actionProcessResetPose.m_owner = p2;
 		actionProcessResetPose.m_trigerByProcessId = 0;
-		actionProcessResetPose.Location = _1;
-		_1._0024YDC(actionProcessResetPose);
+		actionProcessResetPose.Location = p3;
+		p1._0024uEC(actionProcessResetPose);
 	}
 
-	public static void _0024SZA(this IProcessQueue _1, BattleActorBase _1, DeadType _1, bool _1, int _1, int _1, int _1 = 0, int _1 = 0)
+	public static void _0024xab(this IProcessQueue p1, BattleActorBase p2, DeadType p3, bool p4, int p5, int p6, int p7 = 0, int p8 = 0)
 	{
-		ActionProcessDead actionProcessDead = ProcessFactory._0024QZA<ActionProcessDead>(ProcessType.ProcessType_Dead);
-		actionProcessDead.m_owner = _1;
-		actionProcessDead.m_deadType = _1;
-		actionProcessDead.m_finalDead = _1;
-		actionProcessDead.m_trigerByProcessId = _1;
-		actionProcessDead.m_trigerIndex = _1;
-		actionProcessDead.m_killerActorId = _1;
-		actionProcessDead.m_killEffectId = _1;
-		_1._0024YDC(actionProcessDead);
+		ActionProcessDead actionProcessDead = ProcessFactory._0024vab<ActionProcessDead>(ProcessType.ProcessType_Dead);
+		actionProcessDead.m_owner = p2;
+		actionProcessDead.m_deadType = p3;
+		actionProcessDead.m_finalDead = p4;
+		actionProcessDead.m_trigerByProcessId = p5;
+		actionProcessDead.m_trigerIndex = p6;
+		actionProcessDead.m_killerActorId = p7;
+		actionProcessDead.m_killEffectId = p8;
+		p1._0024uEC(actionProcessDead);
 	}
 
-	public static void _0024tZA(this IProcessQueue _1, BattleActorBase _1, int _1, int _1)
+	public static void _0024Xab(this IProcessQueue p1, BattleActorBase p2, int p3, int p4)
 	{
-		ActionProcessRevive actionProcessRevive = ProcessFactory._0024QZA<ActionProcessRevive>(ProcessType.ProcessType_Revive);
-		actionProcessRevive.m_owner = _1;
-		actionProcessRevive.m_trigerByProcessId = _1;
-		actionProcessRevive.m_trigerIndex = _1;
-		_1._0024YDC(actionProcessRevive);
+		ActionProcessRevive actionProcessRevive = ProcessFactory._0024vab<ActionProcessRevive>(ProcessType.ProcessType_Revive);
+		actionProcessRevive.m_owner = p2;
+		actionProcessRevive.m_trigerByProcessId = p3;
+		actionProcessRevive.m_trigerIndex = p4;
+		p1._0024uEC(actionProcessRevive);
 	}
 
-	public static ActionProcess _0024TZA(this IProcessQueue _1, BattleActorBase _1, DamageInfo _1, int _1, int _1)
+	public static ActionProcess _0024yab(this IProcessQueue p1, BattleActorBase p2, DamageInfo p3, int p4, int p5)
 	{
-		ActionProcessOnHit actionProcessOnHit = ProcessFactory._0024QZA<ActionProcessOnHit>(ProcessType.ProcessType_OnHit);
-		actionProcessOnHit.m_owner = _1;
-		actionProcessOnHit.m_damageInfo = _1._0024JyA();
-		actionProcessOnHit.m_trigerByProcessId = _1;
-		actionProcessOnHit.m_trigerIndex = _1;
-		if (_1.m_sourceInfo != null && _1.m_sourceInfo.m_srcType == DamageSourceType.Buff)
+		ActionProcessOnHit actionProcessOnHit = ProcessFactory._0024vab<ActionProcessOnHit>(ProcessType.ProcessType_OnHit);
+		actionProcessOnHit.m_owner = p2;
+		actionProcessOnHit.m_damageInfo = p3._0024DYA();
+		actionProcessOnHit.m_trigerByProcessId = p4;
+		actionProcessOnHit.m_trigerIndex = p5;
+		if (p3.m_sourceInfo != null && p3.m_sourceInfo.m_srcType == DamageSourceType.Buff)
 		{
-			BattleActorBase srcActor = _1.m_srcActor;
+			BattleActorBase srcActor = p3.m_srcActor;
 			if (srcActor != null)
 			{
-				ActorBufBase actorBufBase = srcActor._0024mgC(_1.m_sourceInfo.m_srcParam1);
+				ActorBufBase actorBufBase = srcActor._0024ihC(p3.m_sourceInfo.m_srcParam1);
 				if (actorBufBase is IActorBufWithDir actorBufWithDir)
 				{
-					actionProcessOnHit.m_bufDir = actorBufWithDir._0024IlC();
+					actionProcessOnHit.m_bufDir = actorBufWithDir._0024gmC();
 				}
 				if (actorBufBase is IActorBufWithSpecialTarget actorBufWithSpecialTarget)
 				{
-					BattleActorChar battleActorChar = actorBufWithSpecialTarget._0024jlC();
-					actionProcessOnHit.m_skipOnHit = battleActorChar != _1;
-					if (actionProcessOnHit.m_skipOnHit && battleActorChar != null && battleActorChar._0024di() && Grid2D._0024bfb(_1._0024lFC(), battleActorChar._0024lFC()))
+					BattleActorChar battleActorChar = actorBufWithSpecialTarget._0024GmC();
+					actionProcessOnHit.m_skipOnHit = battleActorChar != p2;
+					if (actionProcessOnHit.m_skipOnHit && battleActorChar != null && battleActorChar._0024di() && Grid2D._0024hFb(p2._0024GGC(), battleActorChar._0024GGC()))
 					{
 						actionProcessOnHit.m_skipOnHit = false;
 					}
 				}
 			}
 		}
-		_1._0024YDC(actionProcessOnHit);
+		p1._0024uEC(actionProcessOnHit);
 		return actionProcessOnHit;
 	}
 
-	public static void _0024uZA(this IProcessQueue _1, BattleActorBase _1)
+	public static void _0024Yab(this IProcessQueue p1, BattleActorBase p2)
 	{
-		ActionProcessShieldRestore actionProcessShieldRestore = ProcessFactory._0024QZA<ActionProcessShieldRestore>(ProcessType.ProcessType_ShieldRestore);
-		actionProcessShieldRestore.m_owner = _1;
-		_1._0024YDC(actionProcessShieldRestore);
+		ActionProcessShieldRestore actionProcessShieldRestore = ProcessFactory._0024vab<ActionProcessShieldRestore>(ProcessType.ProcessType_ShieldRestore);
+		actionProcessShieldRestore.m_owner = p2;
+		p1._0024uEC(actionProcessShieldRestore);
 	}
 
-	public static void _0024UZA(this IProcessQueue _1, BattleActorBase _1, int _1 = 0, int _1 = 0)
+	public static void _0024zab(this IProcessQueue p1, BattleActorBase p2, int p3 = 0, int p4 = 0)
 	{
-		ActionProcessShieldBroken actionProcessShieldBroken = ProcessFactory._0024QZA<ActionProcessShieldBroken>(ProcessType.ProcessType_ShieldBroken);
-		actionProcessShieldBroken.m_owner = _1;
-		actionProcessShieldBroken.m_brokenStage = _1;
-		actionProcessShieldBroken.m_hpChange = _1;
-		_1._0024YDC(actionProcessShieldBroken);
+		ActionProcessShieldBroken actionProcessShieldBroken = ProcessFactory._0024vab<ActionProcessShieldBroken>(ProcessType.ProcessType_ShieldBroken);
+		actionProcessShieldBroken.m_owner = p2;
+		actionProcessShieldBroken.m_brokenStage = p3;
+		actionProcessShieldBroken.m_hpChange = p4;
+		p1._0024uEC(actionProcessShieldBroken);
 	}
 
-	public static void _0024vZA(this IProcessQueue _1, BattleActorBase _1)
+	public static void _0024Zab(this IProcessQueue p1, BattleActorBase p2)
 	{
-		ActionProcessShieldLifeTimeUpdate actionProcessShieldLifeTimeUpdate = ProcessFactory._0024QZA<ActionProcessShieldLifeTimeUpdate>(ProcessType.ProcessType_ShieldLifeTimeUpdate);
-		actionProcessShieldLifeTimeUpdate.m_owner = _1;
-		actionProcessShieldLifeTimeUpdate.m_curShieldHp = _1._0024AgC();
-		_1._0024YDC(actionProcessShieldLifeTimeUpdate);
+		ActionProcessShieldLifeTimeUpdate actionProcessShieldLifeTimeUpdate = ProcessFactory._0024vab<ActionProcessShieldLifeTimeUpdate>(ProcessType.ProcessType_ShieldLifeTimeUpdate);
+		actionProcessShieldLifeTimeUpdate.m_owner = p2;
+		actionProcessShieldLifeTimeUpdate.m_curShieldHp = p2._0024wGC();
+		p1._0024uEC(actionProcessShieldLifeTimeUpdate);
 	}
 
-	public static void _0024VZA(this IProcessQueue _1, long _1)
+	public static void _0024aAb(this IProcessQueue p1, long p2)
 	{
-		ActionProcessSkillPredictBreak actionProcessSkillPredictBreak = ProcessFactory._0024QZA<ActionProcessSkillPredictBreak>(ProcessType.ProcessType_SkillPredictBreak);
-		actionProcessSkillPredictBreak.m_skillPredictInfoId = _1;
-		_1._0024YDC(actionProcessSkillPredictBreak);
+		ActionProcessSkillPredictBreak actionProcessSkillPredictBreak = ProcessFactory._0024vab<ActionProcessSkillPredictBreak>(ProcessType.ProcessType_SkillPredictBreak);
+		actionProcessSkillPredictBreak.m_skillPredictInfoId = p2;
+		p1._0024uEC(actionProcessSkillPredictBreak);
 	}
 
-	public static void _0024wZA(this IProcessQueue _1, SkillPredictInfo _1)
+	public static void _0024AAb(this IProcessQueue p1, SkillPredictInfo p2)
 	{
-		ActionProcessSkillPredictStart actionProcessSkillPredictStart = ProcessFactory._0024QZA<ActionProcessSkillPredictStart>(ProcessType.ProcessType_SkillPredictStart);
-		actionProcessSkillPredictStart.m_skillPredictInfo = _1;
-		_1._0024YDC(actionProcessSkillPredictStart);
+		ActionProcessSkillPredictStart actionProcessSkillPredictStart = ProcessFactory._0024vab<ActionProcessSkillPredictStart>(ProcessType.ProcessType_SkillPredictStart);
+		actionProcessSkillPredictStart.m_skillPredictInfo = p2;
+		p1._0024uEC(actionProcessSkillPredictStart);
 	}
 
-	public static void _0024WZA(this IProcessQueue _1, long _1)
+	public static void _0024bAb(this IProcessQueue p1, long p2)
 	{
-		ActionProcessSkillPredictEnd actionProcessSkillPredictEnd = ProcessFactory._0024QZA<ActionProcessSkillPredictEnd>(ProcessType.ProcessType_SkillPredictEnd);
-		actionProcessSkillPredictEnd.m_skillPredictInfoId = _1;
-		_1._0024YDC(actionProcessSkillPredictEnd);
+		ActionProcessSkillPredictEnd actionProcessSkillPredictEnd = ProcessFactory._0024vab<ActionProcessSkillPredictEnd>(ProcessType.ProcessType_SkillPredictEnd);
+		actionProcessSkillPredictEnd.m_skillPredictInfoId = p2;
+		p1._0024uEC(actionProcessSkillPredictEnd);
 	}
 
-	public static ActionProcess _0024xZA(this IProcessQueue _1, BattleActorBase _1, HealInfo _1, int _1, int _1)
+	public static ActionProcess _0024BAb(this IProcessQueue p1, BattleActorBase p2, HealInfo p3, int p4, int p5)
 	{
-		ActionProcessHeal actionProcessHeal = ProcessFactory._0024QZA<ActionProcessHeal>(ProcessType.ProcessType_Heal);
-		actionProcessHeal.m_owner = _1;
-		actionProcessHeal.m_heal = _1.m_heal;
-		actionProcessHeal.m_shieldHeal = _1.m_shieldHeal;
-		actionProcessHeal.m_showHeal = _1.m_showHeal;
-		actionProcessHeal.m_showShieldHeal = _1.m_showShieldHeal;
-		actionProcessHeal.m_srcActorId = _1.m_srcActor._0024AFC();
-		actionProcessHeal.m_trigerByProcessId = _1;
-		actionProcessHeal.m_trigerIndex = _1;
-		_1._0024YDC(actionProcessHeal);
+		ActionProcessHeal actionProcessHeal = ProcessFactory._0024vab<ActionProcessHeal>(ProcessType.ProcessType_Heal);
+		actionProcessHeal.m_owner = p2;
+		actionProcessHeal.m_heal = p3.m_heal;
+		actionProcessHeal.m_shieldHeal = p3.m_shieldHeal;
+		actionProcessHeal.m_showHeal = p3.m_showHeal;
+		actionProcessHeal.m_showShieldHeal = p3.m_showShieldHeal;
+		actionProcessHeal.m_srcActorId = p3.m_srcActor._0024wgC();
+		actionProcessHeal.m_trigerByProcessId = p4;
+		actionProcessHeal.m_trigerIndex = p5;
+		p1._0024uEC(actionProcessHeal);
 		return actionProcessHeal;
 	}
 
-	public static ActionProcess _0024XZA(this IProcessQueue _1, BattleActorBase _1, Grid2D _1, bool _1, int _1, int _1, bool _1 = false)
+	public static ActionProcess _0024cAb(this IProcessQueue p1, BattleActorBase p2, Grid2D p3, bool p4, int p5, int p6, bool p7 = false)
 	{
-		ActionProcessPassiveMove actionProcessPassiveMove = ProcessFactory._0024QZA<ActionProcessPassiveMove>(ProcessType.ProcessType_PassiveMove);
-		actionProcessPassiveMove.m_owner = _1;
-		actionProcessPassiveMove.m_location = _1;
-		actionProcessPassiveMove.m_isFront = _1;
-		actionProcessPassiveMove.m_trigerByProcessId = _1;
-		actionProcessPassiveMove.m_trigerIndex = _1;
-		actionProcessPassiveMove.m_hideInMoveProcess = _1;
-		_1._0024YDC(actionProcessPassiveMove);
+		ActionProcessPassiveMove actionProcessPassiveMove = ProcessFactory._0024vab<ActionProcessPassiveMove>(ProcessType.ProcessType_PassiveMove);
+		actionProcessPassiveMove.m_owner = p2;
+		actionProcessPassiveMove.m_location = p3;
+		actionProcessPassiveMove.m_isFront = p4;
+		actionProcessPassiveMove.m_trigerByProcessId = p5;
+		actionProcessPassiveMove.m_trigerIndex = p6;
+		actionProcessPassiveMove.m_hideInMoveProcess = p7;
+		p1._0024uEC(actionProcessPassiveMove);
 		return actionProcessPassiveMove;
 	}
 
-	public static void _0024yZA(this IProcessQueue _1, BattleActorBase _1, int _1, int _1)
+	public static void _0024CAb(this IProcessQueue p1, BattleActorBase p2, int p3, int p4)
 	{
-		ActionProcessExtraMove actionProcessExtraMove = ProcessFactory._0024QZA<ActionProcessExtraMove>(ProcessType.ProcessType_ExtraMove);
-		actionProcessExtraMove.m_owner = _1;
-		actionProcessExtraMove.m_trigerByProcessId = _1;
-		actionProcessExtraMove.m_trigerIndex = _1;
-		_1._0024YDC(actionProcessExtraMove);
+		ActionProcessExtraMove actionProcessExtraMove = ProcessFactory._0024vab<ActionProcessExtraMove>(ProcessType.ProcessType_ExtraMove);
+		actionProcessExtraMove.m_owner = p2;
+		actionProcessExtraMove.m_trigerByProcessId = p3;
+		actionProcessExtraMove.m_trigerIndex = p4;
+		p1._0024uEC(actionProcessExtraMove);
 	}
 
-	public static void _0024YZA(this IProcessQueue _1, BattleActorBase _1, int _1, int _1)
+	public static void _0024dAb(this IProcessQueue p1, BattleActorBase p2, int p3, int p4)
 	{
-		ActionProcessExtraAction actionProcessExtraAction = ProcessFactory._0024QZA<ActionProcessExtraAction>(ProcessType.ProcessType_ExtraAction);
-		actionProcessExtraAction.m_owner = _1;
-		actionProcessExtraAction.m_trigerByProcessId = _1;
-		actionProcessExtraAction.m_trigerIndex = _1;
-		_1._0024YDC(actionProcessExtraAction);
+		ActionProcessExtraAction actionProcessExtraAction = ProcessFactory._0024vab<ActionProcessExtraAction>(ProcessType.ProcessType_ExtraAction);
+		actionProcessExtraAction.m_owner = p2;
+		actionProcessExtraAction.m_trigerByProcessId = p3;
+		actionProcessExtraAction.m_trigerIndex = p4;
+		p1._0024uEC(actionProcessExtraAction);
 	}
 
-	public static void _0024zZA(this IProcessQueue _1, BattleActorBase _1, BattleActorChar _1, int _1, int _1)
+	public static void _0024DAb(this IProcessQueue p1, BattleActorBase p2, BattleActorChar p3, int p4, int p5)
 	{
-		ActionProcessExtraActive actionProcessExtraActive = ProcessFactory._0024QZA<ActionProcessExtraActive>(ProcessType.ProcessType_ExtraActive);
-		actionProcessExtraActive.m_owner = _1;
-		actionProcessExtraActive.m_trigerByProcessId = _1;
-		actionProcessExtraActive.m_trigerIndex = _1;
-		_1._0024YDC(actionProcessExtraActive);
+		ActionProcessExtraActive actionProcessExtraActive = ProcessFactory._0024vab<ActionProcessExtraActive>(ProcessType.ProcessType_ExtraActive);
+		actionProcessExtraActive.m_owner = p3;
+		actionProcessExtraActive.m_trigerByProcessId = p4;
+		actionProcessExtraActive.m_trigerIndex = p5;
+		p1._0024uEC(actionProcessExtraActive);
 	}
 
-	public static void _0024ZZA(this IProcessQueue _1, BattleActorBase _1, int _1, int _1, Grid2D _1, BattleActorChar _1, Grid2D _1)
+	public static void _0024eAb(this IProcessQueue p1, BattleActorBase p2, int p3, int p4, Grid2D p5, BattleActorChar p6, Grid2D p7)
 	{
-		ActionProcessExchangePosition actionProcessExchangePosition = ProcessFactory._0024QZA<ActionProcessExchangePosition>(ProcessType.ProcessType_ExchangePosition);
-		actionProcessExchangePosition.m_owner = _1;
-		actionProcessExchangePosition.m_trigerByProcessId = _1;
-		actionProcessExchangePosition.m_trigerIndex = _1;
-		actionProcessExchangePosition.Location = _1;
-		actionProcessExchangePosition.TargetActor = _1;
-		actionProcessExchangePosition.TargetActorLocation = _1;
-		if (_1 != null)
+		ActionProcessExchangePosition actionProcessExchangePosition = ProcessFactory._0024vab<ActionProcessExchangePosition>(ProcessType.ProcessType_ExchangePosition);
+		actionProcessExchangePosition.m_owner = p2;
+		actionProcessExchangePosition.m_trigerByProcessId = p3;
+		actionProcessExchangePosition.m_trigerIndex = p4;
+		actionProcessExchangePosition.Location = p5;
+		actionProcessExchangePosition.TargetActor = p6;
+		actionProcessExchangePosition.TargetActorLocation = p7;
+		if (p6 != null)
 		{
-			actionProcessExchangePosition.CanInteraction1 = _1._0024lIC();
+			actionProcessExchangePosition.CanInteraction1 = p6._0024hJC();
 		}
-		_1._0024YDC(actionProcessExchangePosition);
+		p1._0024uEC(actionProcessExchangePosition);
 	}
 
-	public static void _0024aab(this IProcessQueue _1, BattleActorBase _1)
+	public static void _0024EAb(this IProcessQueue p1, BattleActorBase p2)
 	{
-		ActionProcessActionEnd actionProcessActionEnd = ProcessFactory._0024QZA<ActionProcessActionEnd>(ProcessType.ProcessType_ActionEnd);
-		actionProcessActionEnd.m_owner = _1;
-		_1._0024YDC(actionProcessActionEnd);
+		ActionProcessActionEnd actionProcessActionEnd = ProcessFactory._0024vab<ActionProcessActionEnd>(ProcessType.ProcessType_ActionEnd);
+		actionProcessActionEnd.m_owner = p2;
+		p1._0024uEC(actionProcessActionEnd);
 	}
 
-	public static ActionProcess _0024Aab(this IProcessQueue _1, BattleActorBase _1, Grid2D _1, bool _1, int _1, int _1)
+	public static ActionProcess _0024fAb(this IProcessQueue p1, BattleActorBase p2, Grid2D p3, bool p4, int p5, int p6)
 	{
-		ActionProcessTeleport actionProcessTeleport = ProcessFactory._0024QZA<ActionProcessTeleport>(ProcessType.ProcessType_Teleport);
-		actionProcessTeleport.m_owner = _1;
-		actionProcessTeleport.m_destLocation = _1;
-		actionProcessTeleport.m_trigerByProcessId = _1;
-		actionProcessTeleport.m_trigerIndex = _1;
-		actionProcessTeleport.m_cameraFocus = _1;
-		_1._0024YDC(actionProcessTeleport);
+		ActionProcessTeleport actionProcessTeleport = ProcessFactory._0024vab<ActionProcessTeleport>(ProcessType.ProcessType_Teleport);
+		actionProcessTeleport.m_owner = p2;
+		actionProcessTeleport.m_destLocation = p3;
+		actionProcessTeleport.m_trigerByProcessId = p5;
+		actionProcessTeleport.m_trigerIndex = p6;
+		actionProcessTeleport.m_cameraFocus = p4;
+		p1._0024uEC(actionProcessTeleport);
 		return actionProcessTeleport;
 	}
 
-	public static ActionProcess _0024bab(this IProcessQueue _1, BattleActorBase _1, Grid2D _1, bool _1, int _1, int _1)
+	public static ActionProcess _0024FAb(this IProcessQueue p1, BattleActorBase p2, Grid2D p3, bool p4, int p5, int p6)
 	{
-		ActionProcessJump actionProcessJump = ProcessFactory._0024QZA<ActionProcessJump>(ProcessType.ProcessType_Jump);
-		actionProcessJump.m_owner = _1;
-		actionProcessJump.m_destLocation = _1;
-		actionProcessJump.m_trigerByProcessId = _1;
-		actionProcessJump.m_trigerIndex = _1;
-		actionProcessJump.m_cameraFocus = _1;
-		_1._0024YDC(actionProcessJump);
+		ActionProcessJump actionProcessJump = ProcessFactory._0024vab<ActionProcessJump>(ProcessType.ProcessType_Jump);
+		actionProcessJump.m_owner = p2;
+		actionProcessJump.m_destLocation = p3;
+		actionProcessJump.m_trigerByProcessId = p5;
+		actionProcessJump.m_trigerIndex = p6;
+		actionProcessJump.m_cameraFocus = p4;
+		p1._0024uEC(actionProcessJump);
 		return actionProcessJump;
 	}
 
-	public static void _0024Bab(this IProcessQueue _1, BattleActorBase _1)
+	public static void _0024gAb(this IProcessQueue p1, BattleActorBase p2)
 	{
-		ActionProcessSceneActionBegin actionProcessSceneActionBegin = ProcessFactory._0024QZA<ActionProcessSceneActionBegin>(ProcessType.ProcessType_SceneActionBegin);
-		_1._0024YDC(actionProcessSceneActionBegin);
+		ActionProcessSceneActionBegin p3 = ProcessFactory._0024vab<ActionProcessSceneActionBegin>(ProcessType.ProcessType_SceneActionBegin);
+		p1._0024uEC(p3);
 	}
 
-	public static void _0024cab(this IProcessQueue _1)
+	public static void _0024GAb(this IProcessQueue p1)
 	{
-		ActionProcessSceneActionEnd actionProcessSceneActionEnd = ProcessFactory._0024QZA<ActionProcessSceneActionEnd>(ProcessType.ProcessType_SceneActionEnd);
-		_1._0024YDC(actionProcessSceneActionEnd);
+		ActionProcessSceneActionEnd p2 = ProcessFactory._0024vab<ActionProcessSceneActionEnd>(ProcessType.ProcessType_SceneActionEnd);
+		p1._0024uEC(p2);
 	}
 
-	public static void _0024Cab(this IProcessQueue _1)
+	public static void _0024hAb(this IProcessQueue p1)
 	{
-		_1._0024YDC(ProcessFactory._0024qZA(ProcessType.ProcessType_BlockBar));
+		p1._0024uEC(ProcessFactory._0024Uab(ProcessType.ProcessType_BlockBar));
 	}
 
-	public static ActionProcessSkillHead _0024dab(this IProcessQueue _1, BattleActorBase _1, int _1, Grid2D _1, Grid2D _1, int _1 = 0, bool _1 = false)
+	public static ActionProcessSkillHead _0024HAb(this IProcessQueue p1, BattleActorBase p2, int p3, Grid2D p4, Grid2D p5, int p6 = 0, bool p7 = false)
 	{
-		_1._0024Cab();
-		ActionProcessSkillHead actionProcessSkillHead = ProcessFactory._0024QZA<ActionProcessSkillHead>(ProcessType.ProcessType_SkillHead);
-		actionProcessSkillHead.m_owner = _1;
-		actionProcessSkillHead.m_skillId = _1;
-		actionProcessSkillHead.m_destLocation = _1;
-		actionProcessSkillHead.m_destLocation2 = _1;
-		actionProcessSkillHead.m_destActorId = _1;
-		actionProcessSkillHead.m_isInnerSkill = _1;
-		_1._0024YDC(actionProcessSkillHead);
-		_1._0024Cab();
+		p1._0024hAb();
+		ActionProcessSkillHead actionProcessSkillHead = ProcessFactory._0024vab<ActionProcessSkillHead>(ProcessType.ProcessType_SkillHead);
+		actionProcessSkillHead.m_owner = p2;
+		actionProcessSkillHead.m_skillId = p3;
+		actionProcessSkillHead.m_destLocation = p4;
+		actionProcessSkillHead.m_destLocation2 = p5;
+		actionProcessSkillHead.m_destActorId = p6;
+		actionProcessSkillHead.m_isInnerSkill = p7;
+		p1._0024uEC(actionProcessSkillHead);
+		p1._0024hAb();
 		return actionProcessSkillHead;
 	}
 
-	public static void _0024Dab(this IProcessQueue _1, BattleActorBase _1)
+	public static void _0024iAb(this IProcessQueue p1, BattleActorBase p2)
 	{
-		_1._0024Cab();
-		ActionProcessSkillTail actionProcessSkillTail = ProcessFactory._0024QZA<ActionProcessSkillTail>(ProcessType.ProcessType_SkillTail);
-		actionProcessSkillTail.m_owner = _1;
-		_1._0024YDC(actionProcessSkillTail);
-		_1._0024Cab();
+		p1._0024hAb();
+		ActionProcessSkillTail actionProcessSkillTail = ProcessFactory._0024vab<ActionProcessSkillTail>(ProcessType.ProcessType_SkillTail);
+		actionProcessSkillTail.m_owner = p2;
+		p1._0024uEC(actionProcessSkillTail);
+		p1._0024hAb();
 	}
 
-	public static ActionProcessInnerSkillHead _0024eab(this IProcessQueue _1, BattleActorBase _1, int _1, int? _1)
+	public static ActionProcessInnerSkillHead _0024IAb(this IProcessQueue p1, BattleActorBase p2, int p3, int? p4)
 	{
-		_1._0024Cab();
-		ActionProcessInnerSkillHead actionProcessInnerSkillHead = ProcessFactory._0024QZA<ActionProcessInnerSkillHead>(ProcessType.ProcessType_InnerSkillHead);
-		actionProcessInnerSkillHead.m_owner = _1;
-		actionProcessInnerSkillHead.m_skillId = _1;
-		actionProcessInnerSkillHead.m_srcBufId = _1;
-		_1._0024YDC(actionProcessInnerSkillHead);
-		_1._0024Cab();
+		p1._0024hAb();
+		ActionProcessInnerSkillHead actionProcessInnerSkillHead = ProcessFactory._0024vab<ActionProcessInnerSkillHead>(ProcessType.ProcessType_InnerSkillHead);
+		actionProcessInnerSkillHead.m_owner = p2;
+		actionProcessInnerSkillHead.m_skillId = p3;
+		actionProcessInnerSkillHead.m_srcBufId = p4;
+		p1._0024uEC(actionProcessInnerSkillHead);
+		p1._0024hAb();
 		return actionProcessInnerSkillHead;
 	}
 
-	public static void _0024Eab(this IProcessQueue _1, int _1, int? _1)
+	public static void _0024jAb(this IProcessQueue p1, int p2, int? p3)
 	{
-		_1._0024Cab();
-		ActionProcessInnerSkillTail actionProcessInnerSkillTail = ProcessFactory._0024QZA<ActionProcessInnerSkillTail>(ProcessType.ProcessType_InnerSkillTail);
-		actionProcessInnerSkillTail.m_skillId = _1;
-		actionProcessInnerSkillTail.m_srcBufId = _1;
-		_1._0024YDC(actionProcessInnerSkillTail);
-		_1._0024Cab();
+		p1._0024hAb();
+		ActionProcessInnerSkillTail actionProcessInnerSkillTail = ProcessFactory._0024vab<ActionProcessInnerSkillTail>(ProcessType.ProcessType_InnerSkillTail);
+		actionProcessInnerSkillTail.m_skillId = p2;
+		actionProcessInnerSkillTail.m_srcBufId = p3;
+		p1._0024uEC(actionProcessInnerSkillTail);
+		p1._0024hAb();
 	}
 
-	public static ActionProcessSkillPipeLineBegin _0024fab(this IProcessQueue _1, BattleActorBase _1)
+	public static ActionProcessSkillPipeLineBegin _0024JAb(this IProcessQueue p1, BattleActorBase p2)
 	{
-		_1._0024Cab();
-		ActionProcessSkillPipeLineBegin actionProcessSkillPipeLineBegin = ProcessFactory._0024QZA<ActionProcessSkillPipeLineBegin>(ProcessType.ProcessType_SkillPipelineBegin);
-		actionProcessSkillPipeLineBegin.m_owner = _1;
-		_1._0024YDC(actionProcessSkillPipeLineBegin);
-		_1._0024Cab();
+		p1._0024hAb();
+		ActionProcessSkillPipeLineBegin actionProcessSkillPipeLineBegin = ProcessFactory._0024vab<ActionProcessSkillPipeLineBegin>(ProcessType.ProcessType_SkillPipelineBegin);
+		actionProcessSkillPipeLineBegin.m_owner = p2;
+		p1._0024uEC(actionProcessSkillPipeLineBegin);
+		p1._0024hAb();
 		return actionProcessSkillPipeLineBegin;
 	}
 
-	public static void _0024Fab(this IProcessQueue _1, BattleActorBase _1)
+	public static void _0024kAb(this IProcessQueue p1, BattleActorBase p2)
 	{
-		_1._0024Cab();
-		ActionProcessSkillPipeLineEnd actionProcessSkillPipeLineEnd = ProcessFactory._0024QZA<ActionProcessSkillPipeLineEnd>(ProcessType.ProcessType_SkillPipelineEnd);
-		actionProcessSkillPipeLineEnd.m_owner = _1;
-		_1._0024YDC(actionProcessSkillPipeLineEnd);
-		_1._0024Cab();
+		p1._0024hAb();
+		ActionProcessSkillPipeLineEnd actionProcessSkillPipeLineEnd = ProcessFactory._0024vab<ActionProcessSkillPipeLineEnd>(ProcessType.ProcessType_SkillPipelineEnd);
+		actionProcessSkillPipeLineEnd.m_owner = p2;
+		p1._0024uEC(actionProcessSkillPipeLineEnd);
+		p1._0024hAb();
 	}
 
-	public static void _0024gab(this IProcessQueue _1, BattleActorBase _1)
+	public static void _0024KAb(this IProcessQueue p1, BattleActorBase p2)
 	{
-		_1._0024Cab();
-		ActionProcessBufTriggerAroundAttackBegin actionProcessBufTriggerAroundAttackBegin = ProcessFactory._0024QZA<ActionProcessBufTriggerAroundAttackBegin>(ProcessType.ProcessType_BufTriggerAroundAttackBegin);
-		actionProcessBufTriggerAroundAttackBegin.m_owner = _1;
-		_1._0024YDC(actionProcessBufTriggerAroundAttackBegin);
-		_1._0024Cab();
+		p1._0024hAb();
+		ActionProcessBufTriggerAroundAttackBegin actionProcessBufTriggerAroundAttackBegin = ProcessFactory._0024vab<ActionProcessBufTriggerAroundAttackBegin>(ProcessType.ProcessType_BufTriggerAroundAttackBegin);
+		actionProcessBufTriggerAroundAttackBegin.m_owner = p2;
+		p1._0024uEC(actionProcessBufTriggerAroundAttackBegin);
+		p1._0024hAb();
 	}
 
-	public static void _0024Gab(this IProcessQueue _1, BattleActorBase _1)
+	public static void _0024lAb(this IProcessQueue p1, BattleActorBase p2)
 	{
-		_1._0024Cab();
-		ActionProcessBufTriggerAroundAttackEnd actionProcessBufTriggerAroundAttackEnd = ProcessFactory._0024QZA<ActionProcessBufTriggerAroundAttackEnd>(ProcessType.ProcessType_BufTriggerAroundAttackEnd);
-		actionProcessBufTriggerAroundAttackEnd.m_owner = _1;
-		_1._0024YDC(actionProcessBufTriggerAroundAttackEnd);
-		_1._0024Cab();
+		p1._0024hAb();
+		ActionProcessBufTriggerAroundAttackEnd actionProcessBufTriggerAroundAttackEnd = ProcessFactory._0024vab<ActionProcessBufTriggerAroundAttackEnd>(ProcessType.ProcessType_BufTriggerAroundAttackEnd);
+		actionProcessBufTriggerAroundAttackEnd.m_owner = p2;
+		p1._0024uEC(actionProcessBufTriggerAroundAttackEnd);
+		p1._0024hAb();
 	}
 
-	public static void _0024hab(this IProcessQueue _1)
+	public static void _0024LAb(this IProcessQueue p1)
 	{
-		_1._0024Cab();
-		ActionProcessBufTriggerAnnounceGroupBegin actionProcessBufTriggerAnnounceGroupBegin = ProcessFactory._0024QZA<ActionProcessBufTriggerAnnounceGroupBegin>(ProcessType.ProcessType_BufTriggerAnnounceGroupBegin);
-		_1._0024YDC(actionProcessBufTriggerAnnounceGroupBegin);
-		_1._0024Cab();
+		p1._0024hAb();
+		ActionProcessBufTriggerAnnounceGroupBegin p2 = ProcessFactory._0024vab<ActionProcessBufTriggerAnnounceGroupBegin>(ProcessType.ProcessType_BufTriggerAnnounceGroupBegin);
+		p1._0024uEC(p2);
+		p1._0024hAb();
 	}
 
-	public static void _0024Hab(this IProcessQueue _1)
+	public static void _0024mAb(this IProcessQueue p1)
 	{
-		_1._0024Cab();
-		ActionProcessBufTriggerAnnounceGroupEnd actionProcessBufTriggerAnnounceGroupEnd = ProcessFactory._0024QZA<ActionProcessBufTriggerAnnounceGroupEnd>(ProcessType.ProcessType_BufTriggerAnnounceGroupEnd);
-		_1._0024YDC(actionProcessBufTriggerAnnounceGroupEnd);
-		_1._0024Cab();
+		p1._0024hAb();
+		ActionProcessBufTriggerAnnounceGroupEnd p2 = ProcessFactory._0024vab<ActionProcessBufTriggerAnnounceGroupEnd>(ProcessType.ProcessType_BufTriggerAnnounceGroupEnd);
+		p1._0024uEC(p2);
+		p1._0024hAb();
 	}
 
-	public static void _0024iab(this IProcessQueue _1, BattleActorBase _1, bool _1 = false)
+	public static void _0024MAb(this IProcessQueue p1, BattleActorBase p2, bool p3 = false)
 	{
-		_1._0024Cab();
-		ActionProcessAttackBegin actionProcessAttackBegin = ProcessFactory._0024QZA<ActionProcessAttackBegin>(ProcessType.ProcessType_AttackBegin);
-		actionProcessAttackBegin.m_owner = _1;
-		actionProcessAttackBegin.m_ignoreCastProcess = _1;
-		_1._0024YDC(actionProcessAttackBegin);
-		_1._0024Cab();
+		p1._0024hAb();
+		ActionProcessAttackBegin actionProcessAttackBegin = ProcessFactory._0024vab<ActionProcessAttackBegin>(ProcessType.ProcessType_AttackBegin);
+		actionProcessAttackBegin.m_owner = p2;
+		actionProcessAttackBegin.m_ignoreCastProcess = p3;
+		p1._0024uEC(actionProcessAttackBegin);
+		p1._0024hAb();
 	}
 
-	public static void _0024Iab(this IProcessQueue _1, BattleActorBase _1)
+	public static void _0024nAb(this IProcessQueue p1, BattleActorBase p2)
 	{
-		_1._0024Cab();
-		ActionProcessAttackEnd actionProcessAttackEnd = ProcessFactory._0024QZA<ActionProcessAttackEnd>(ProcessType.ProcessType_AttackEnd);
-		actionProcessAttackEnd.m_owner = _1;
-		_1._0024YDC(actionProcessAttackEnd);
-		_1._0024Cab();
+		p1._0024hAb();
+		ActionProcessAttackEnd actionProcessAttackEnd = ProcessFactory._0024vab<ActionProcessAttackEnd>(ProcessType.ProcessType_AttackEnd);
+		actionProcessAttackEnd.m_owner = p2;
+		p1._0024uEC(actionProcessAttackEnd);
+		p1._0024hAb();
 	}
 
-	public static void _0024jab(this IProcessQueue _1, BattleActorChar _1, Grid2D _1, bool _1 = true, int _1 = 0, bool _1 = false, int _1 = 0, int _1 = 0)
+	public static void _0024NAb(this IProcessQueue p1, BattleActorChar p2, Grid2D p3, bool p4 = true, int p5 = 0, bool p6 = false, int p7 = 0, int p8 = 0)
 	{
-		ActionProcessTurnDir actionProcessTurnDir = ProcessFactory._0024QZA<ActionProcessTurnDir>(ProcessType.ProcessType_TurnDir);
-		actionProcessTurnDir.m_owner = _1;
-		actionProcessTurnDir.m_grid = _1;
-		actionProcessTurnDir.m_isNeedTurnDirAnimation = _1;
-		actionProcessTurnDir.m_duration = _1;
-		actionProcessTurnDir.m_trigerByProcessId = _1;
-		actionProcessTurnDir.m_trigerIndex = _1;
-		actionProcessTurnDir.m_immediatelyEnd = _1;
-		_1._0024YDC(actionProcessTurnDir);
+		ActionProcessTurnDir actionProcessTurnDir = ProcessFactory._0024vab<ActionProcessTurnDir>(ProcessType.ProcessType_TurnDir);
+		actionProcessTurnDir.m_owner = p2;
+		actionProcessTurnDir.m_grid = p3;
+		actionProcessTurnDir.m_isNeedTurnDirAnimation = p4;
+		actionProcessTurnDir.m_duration = p5;
+		actionProcessTurnDir.m_trigerByProcessId = p7;
+		actionProcessTurnDir.m_trigerIndex = p8;
+		actionProcessTurnDir.m_immediatelyEnd = p6;
+		p1._0024uEC(actionProcessTurnDir);
 	}
 
-	public static void _0024Jab(this IProcessQueue _1, BattleActorBase _1, ProcessImmuneType _1)
+	public static void _0024oAb(this IProcessQueue p1, BattleActorBase p2, ProcessImmuneType p3)
 	{
-		ActionProcessImmune actionProcessImmune = ProcessFactory._0024QZA<ActionProcessImmune>(ProcessType.ProcessType_Immune);
-		actionProcessImmune.m_owner = _1;
-		actionProcessImmune.m_immuneType = _1;
-		_1._0024YDC(actionProcessImmune);
+		ActionProcessImmune actionProcessImmune = ProcessFactory._0024vab<ActionProcessImmune>(ProcessType.ProcessType_Immune);
+		actionProcessImmune.m_owner = p2;
+		actionProcessImmune.m_immuneType = p3;
+		p1._0024uEC(actionProcessImmune);
 	}
 
-	public static void _0024kab(this IProcessQueue _1, BattleActorBase _1, ActorBufBase _1, int _1 = 0, int _1 = 0, bool _1 = false, bool _1 = true)
+	public static void _0024OAb(this IProcessQueue p1, BattleActorBase p2, ActorBufBase p3, int p4 = 0, int p5 = 0, bool p6 = false, bool p7 = true)
 	{
-		_1._0024Al(_1 as BattleActorChar);
-		ActionProcessAttachBuf actionProcessAttachBuf = ProcessFactory._0024QZA<ActionProcessAttachBuf>(ProcessType.ProcessType_AttachBuf);
-		actionProcessAttachBuf.m_owner = _1;
-		actionProcessAttachBuf.m_srcActor = _1;
-		actionProcessAttachBuf.m_bufInstanceId = _1._0024WK();
-		actionProcessAttachBuf.m_bufId = _1._0024wK();
-		actionProcessAttachBuf.m_bufLevel = _1._0024xK();
-		actionProcessAttachBuf.m_lifeTime = _1._0024Fl();
-		actionProcessAttachBuf.m_trigerByProcessId = _1;
-		actionProcessAttachBuf.m_trigerIndex = _1;
-		actionProcessAttachBuf.m_processImm = _1;
-		actionProcessAttachBuf.m_isShowInScene = _1;
-		actionProcessAttachBuf.m_disabledByNoSensationBufInstanceIdList = _1._0024dI();
-		_1._0024YDC(actionProcessAttachBuf);
+		p3._0024Al(p2 as BattleActorChar);
+		ActionProcessAttachBuf actionProcessAttachBuf = ProcessFactory._0024vab<ActionProcessAttachBuf>(ProcessType.ProcessType_AttachBuf);
+		actionProcessAttachBuf.m_owner = p2;
+		actionProcessAttachBuf.m_srcActor = p2;
+		actionProcessAttachBuf.m_bufInstanceId = p3._0024WK();
+		actionProcessAttachBuf.m_bufId = p3._0024wK();
+		actionProcessAttachBuf.m_bufLevel = p3._0024xK();
+		actionProcessAttachBuf.m_lifeTime = p3._0024Fl();
+		actionProcessAttachBuf.m_trigerByProcessId = p4;
+		actionProcessAttachBuf.m_trigerIndex = p5;
+		actionProcessAttachBuf.m_processImm = p6;
+		actionProcessAttachBuf.m_isShowInScene = p7;
+		actionProcessAttachBuf.m_disabledByNoSensationBufInstanceIdList = p2._0024dI();
+		p1._0024uEC(actionProcessAttachBuf);
 	}
 
-	public static void _0024Kab(this IProcessQueue _1, BattleActorBase _1, ActorBufBase _1, int _1 = 0, int _1 = 0)
+	public static void _0024pAb(this IProcessQueue p1, BattleActorBase p2, ActorBufBase p3, int p4 = 0, int p5 = 0)
 	{
-		ActionProcessDetachBuf actionProcessDetachBuf = ProcessFactory._0024QZA<ActionProcessDetachBuf>(ProcessType.ProcessType_DetachBuf);
-		actionProcessDetachBuf.m_owner = _1;
-		actionProcessDetachBuf.m_bufInstanceId = _1._0024WK();
-		actionProcessDetachBuf.m_bufId = _1._0024wK();
-		actionProcessDetachBuf.m_trigerByProcessId = _1;
-		actionProcessDetachBuf.m_trigerIndex = _1;
-		actionProcessDetachBuf.m_disabledByNoSensationBufInstanceIdList = _1._0024dI();
-		_1._0024YDC(actionProcessDetachBuf);
+		ActionProcessDetachBuf actionProcessDetachBuf = ProcessFactory._0024vab<ActionProcessDetachBuf>(ProcessType.ProcessType_DetachBuf);
+		actionProcessDetachBuf.m_owner = p2;
+		actionProcessDetachBuf.m_bufInstanceId = p3._0024WK();
+		actionProcessDetachBuf.m_bufId = p3._0024wK();
+		actionProcessDetachBuf.m_trigerByProcessId = p4;
+		actionProcessDetachBuf.m_trigerIndex = p5;
+		actionProcessDetachBuf.m_disabledByNoSensationBufInstanceIdList = p2._0024dI();
+		p1._0024uEC(actionProcessDetachBuf);
 	}
 
-	public static void _0024lab(this IProcessQueue _1, BattleActorBase _1, ActorBufBase _1)
+	public static void _0024PAb(this IProcessQueue p1, BattleActorBase p2, ActorBufBase p3)
 	{
-		ActionProcessBufLevel actionProcessBufLevel = ProcessFactory._0024QZA<ActionProcessBufLevel>(ProcessType.ProcessType_BuffLevel);
-		actionProcessBufLevel.m_owner = _1;
-		actionProcessBufLevel.m_bufInstanceId = _1._0024WK();
-		actionProcessBufLevel.m_bufId = _1._0024wK();
-		actionProcessBufLevel.m_bufLevel = _1._0024xK();
-		actionProcessBufLevel.m_lifeTime = _1._0024Fl();
-		_1._0024YDC(actionProcessBufLevel);
+		ActionProcessBufLevel actionProcessBufLevel = ProcessFactory._0024vab<ActionProcessBufLevel>(ProcessType.ProcessType_BuffLevel);
+		actionProcessBufLevel.m_owner = p2;
+		actionProcessBufLevel.m_bufInstanceId = p3._0024WK();
+		actionProcessBufLevel.m_bufId = p3._0024wK();
+		actionProcessBufLevel.m_bufLevel = p3._0024xK();
+		actionProcessBufLevel.m_lifeTime = p3._0024Fl();
+		p1._0024uEC(actionProcessBufLevel);
 	}
 
-	public static ActionProcess _0024Lab(this IProcessQueue _1, BattleActorBase _1, int _1, int _1 = 0, int _1 = 0)
+	public static ActionProcess _0024qAb(this IProcessQueue p1, BattleActorBase p2, int p3, int p4 = 0, int p5 = 0)
 	{
-		ActionProcessBufTriggerAnnounce actionProcessBufTriggerAnnounce = ProcessFactory._0024QZA<ActionProcessBufTriggerAnnounce>(ProcessType.ProcessType_BufTriggerAnnounce);
-		actionProcessBufTriggerAnnounce.m_owner = _1;
-		actionProcessBufTriggerAnnounce.m_triggerBufId = _1;
-		actionProcessBufTriggerAnnounce.m_trigerByProcessId = _1;
-		actionProcessBufTriggerAnnounce.m_trigerIndex = _1;
-		_1._0024YDC(actionProcessBufTriggerAnnounce);
+		ActionProcessBufTriggerAnnounce actionProcessBufTriggerAnnounce = ProcessFactory._0024vab<ActionProcessBufTriggerAnnounce>(ProcessType.ProcessType_BufTriggerAnnounce);
+		actionProcessBufTriggerAnnounce.m_owner = p2;
+		actionProcessBufTriggerAnnounce.m_triggerBufId = p3;
+		actionProcessBufTriggerAnnounce.m_trigerByProcessId = p4;
+		actionProcessBufTriggerAnnounce.m_trigerIndex = p5;
+		p1._0024uEC(actionProcessBufTriggerAnnounce);
 		return actionProcessBufTriggerAnnounce;
 	}
 
-	public static void _0024mab(this IProcessQueue _1, BattleActorBase _1, BattleActorBase _1, int _1 = 0, int _1 = 0, Grid2D? _1 = null, int? _1 = null, Grid2D? _1 = null, Grid2D? _1 = null, Grid2D? _1 = null)
+	public static void _0024QAb(this IProcessQueue p1, BattleActorBase p2, BattleActorBase p3, int p4 = 0, int p5 = 0, Grid2D? p6 = null, int? p7 = null, Grid2D? p8 = null, Grid2D? p9 = null, Grid2D? p10 = null)
 	{
-		ActionProcessSummon actionProcessSummon = ProcessFactory._0024QZA<ActionProcessSummon>(ProcessType.ProcessType_Summon);
-		actionProcessSummon.m_owner = _1;
-		actionProcessSummon.m_trigerByProcessId = _1;
-		actionProcessSummon.m_trigerIndex = _1;
-		actionProcessSummon.m_actor = _1;
-		actionProcessSummon.m_faced = _1;
-		actionProcessSummon.m_fadeInEffectId = _1;
-		actionProcessSummon.m_fixedDir = _1;
-		actionProcessSummon.m_rushStartLocation = _1;
-		actionProcessSummon.m_rushTargetLocation = _1;
-		actionProcessSummon.m_rushDestLocation = (_1.HasValue ? new Grid2D?(_1._0024lFC()) : ((Grid2D?)null));
-		_1._0024YDC(actionProcessSummon);
+		ActionProcessSummon actionProcessSummon = ProcessFactory._0024vab<ActionProcessSummon>(ProcessType.ProcessType_Summon);
+		actionProcessSummon.m_owner = p2;
+		actionProcessSummon.m_trigerByProcessId = p4;
+		actionProcessSummon.m_trigerIndex = p5;
+		actionProcessSummon.m_actor = p3;
+		actionProcessSummon.m_faced = p6;
+		actionProcessSummon.m_fadeInEffectId = p7;
+		actionProcessSummon.m_fixedDir = p8;
+		actionProcessSummon.m_rushStartLocation = p9;
+		actionProcessSummon.m_rushTargetLocation = p10;
+		actionProcessSummon.m_rushDestLocation = (p9.HasValue ? new Grid2D?(p3._0024GGC()) : ((Grid2D?)null));
+		p1._0024uEC(actionProcessSummon);
 	}
 
-	public static void _0024Mab(this IProcessQueue _1, BattleCamp _1)
+	public static void _0024rAb(this IProcessQueue p1, BattleCamp p2)
 	{
-		ActionProcessBattleCampActionStart actionProcessBattleCampActionStart = ProcessFactory._0024QZA<ActionProcessBattleCampActionStart>(ProcessType.ProcessType_BattleCampActionStart);
-		actionProcessBattleCampActionStart.m_battleCamp = _1;
-		_1._0024YDC(actionProcessBattleCampActionStart);
+		ActionProcessBattleCampActionStart actionProcessBattleCampActionStart = ProcessFactory._0024vab<ActionProcessBattleCampActionStart>(ProcessType.ProcessType_BattleCampActionStart);
+		actionProcessBattleCampActionStart.m_battleCamp = p2;
+		p1._0024uEC(actionProcessBattleCampActionStart);
 	}
 
-	public static void _0024nab(this IProcessQueue _1, BattleTeamBase _1)
+	public static void _0024RAb(this IProcessQueue p1, BattleTeamBase p2)
 	{
-		ActionProcessTeamActive actionProcessTeamActive = ProcessFactory._0024QZA<ActionProcessTeamActive>(ProcessType.ProcessType_TeamActive);
-		actionProcessTeamActive.m_team = _1;
-		_1._0024YDC(actionProcessTeamActive);
+		ActionProcessTeamActive actionProcessTeamActive = ProcessFactory._0024vab<ActionProcessTeamActive>(ProcessType.ProcessType_TeamActive);
+		actionProcessTeamActive.m_team = p2;
+		p1._0024uEC(actionProcessTeamActive);
 	}
 
-	public static void _0024Nab(this IProcessQueue _1, BattleActorChar _1, bool _1 = false)
+	public static void _0024sAb(this IProcessQueue p1, BattleActorChar p2, bool p3 = false)
 	{
-		ActionProcessDefaultActionActorActive actionProcessDefaultActionActorActive = ProcessFactory._0024QZA<ActionProcessDefaultActionActorActive>(ProcessType.ProcessType_DefaultActionActorActive);
-		actionProcessDefaultActionActorActive.m_actor = _1;
-		actionProcessDefaultActionActorActive.m_isForce = _1;
-		_1._0024YDC(actionProcessDefaultActionActorActive);
+		ActionProcessDefaultActionActorActive actionProcessDefaultActionActorActive = ProcessFactory._0024vab<ActionProcessDefaultActionActorActive>(ProcessType.ProcessType_DefaultActionActorActive);
+		actionProcessDefaultActionActorActive.m_actor = p2;
+		actionProcessDefaultActionActorActive.m_isForce = p3;
+		p1._0024uEC(actionProcessDefaultActionActorActive);
 	}
 
-	public static void _0024oab(this IProcessQueue _1, List<ActionProcessBattleActorPropSnapshot.BattleActorPropSnapshot> _1, int _1)
+	public static void _0024SAb(this IProcessQueue p1, List<ActionProcessBattleActorPropSnapshot.BattleActorPropSnapshot> p2, int p3)
 	{
-		ActionProcessBattleActorPropSnapshot actionProcessBattleActorPropSnapshot = ProcessFactory._0024QZA<ActionProcessBattleActorPropSnapshot>(ProcessType.ProcessType_BattleActorPropSnapshot);
-		actionProcessBattleActorPropSnapshot.m_actorPropSnapshots = _1;
-		actionProcessBattleActorPropSnapshot.m_step = _1;
-		_1._0024YDC(actionProcessBattleActorPropSnapshot);
+		ActionProcessBattleActorPropSnapshot actionProcessBattleActorPropSnapshot = ProcessFactory._0024vab<ActionProcessBattleActorPropSnapshot>(ProcessType.ProcessType_BattleActorPropSnapshot);
+		actionProcessBattleActorPropSnapshot.m_actorPropSnapshots = p2;
+		actionProcessBattleActorPropSnapshot.m_step = p3;
+		p1._0024uEC(actionProcessBattleActorPropSnapshot);
 	}
 
-	public static void _0024Oab(this IProcessQueue _1, BattleActorBase _1, ProcessType _1)
+	public static void _0024tAb(this IProcessQueue p1, BattleActorBase p2, ProcessType p3)
 	{
-		ActionProcess actionProcess = ProcessFactory._0024qZA(_1);
-		actionProcess.m_owner = _1;
-		_1._0024YDC(actionProcess);
+		ActionProcess actionProcess = ProcessFactory._0024Uab(p3);
+		actionProcess.m_owner = p2;
+		p1._0024uEC(actionProcess);
 	}
 
-	public static void _0024pab(this IProcessQueue _1, BattleActorBase _1, BattleActorBase _1, int? _1, bool _1 = false, bool _1 = false, bool _1 = false)
+	public static void _0024TAb(this IProcessQueue p1, BattleActorBase p2, BattleActorBase p3, int? p4, bool p5 = false, bool p6 = false, bool p7 = false)
 	{
-		ActionProcessReplace actionProcessReplace = ProcessFactory._0024QZA<ActionProcessReplace>(ProcessType.ProcessType_Replace);
-		actionProcessReplace.m_owner = _1;
-		actionProcessReplace.m_replaceactor = _1;
-		actionProcessReplace.m_fadeInEffectId = _1;
-		actionProcessReplace.m_actorSnapshot.m_hp = _1?.GetCurrHp() ?? 0;
-		actionProcessReplace.m_isNeedAttachBuffsInClient = _1;
-		actionProcessReplace.m_playImmediatelyInSkillPipeline = _1;
-		actionProcessReplace.m_skipReplacePerformance = _1;
-		actionProcessReplace.m_replaceActorLocation = _1?._0024lFC() ?? Grid2D.Null;
-		actionProcessReplace.m_disabledByNoSensationBufInstanceIdList = _1._0024dI();
-		_1._0024YDC(actionProcessReplace);
+		ActionProcessReplace actionProcessReplace = ProcessFactory._0024vab<ActionProcessReplace>(ProcessType.ProcessType_Replace);
+		actionProcessReplace.m_owner = p2;
+		actionProcessReplace.m_replaceactor = p3;
+		actionProcessReplace.m_fadeInEffectId = p4;
+		actionProcessReplace.m_actorSnapshot.m_hp = p3?.GetCurrHp() ?? 0;
+		actionProcessReplace.m_isNeedAttachBuffsInClient = p5;
+		actionProcessReplace.m_playImmediatelyInSkillPipeline = p6;
+		actionProcessReplace.m_skipReplacePerformance = p7;
+		actionProcessReplace.m_replaceActorLocation = p3?._0024GGC() ?? Grid2D.Null;
+		actionProcessReplace.m_disabledByNoSensationBufInstanceIdList = p3._0024dI();
+		p1._0024uEC(actionProcessReplace);
 	}
 
-	public static void _0024Pab(this IProcessQueue _1, BattleActorBase _1, bool _1, int _1 = 0)
+	public static void _0024uAb(this IProcessQueue p1, BattleActorBase p2, bool p3, int p4 = 0)
 	{
-		ActionProcessRetreat actionProcessRetreat = ProcessFactory._0024QZA<ActionProcessRetreat>(ProcessType.ProcessType_Retreat);
-		actionProcessRetreat.m_owner = _1;
-		actionProcessRetreat.m_isHaveEffect = _1;
-		actionProcessRetreat.m_effectId = _1;
-		_1._0024YDC(actionProcessRetreat);
+		ActionProcessRetreat actionProcessRetreat = ProcessFactory._0024vab<ActionProcessRetreat>(ProcessType.ProcessType_Retreat);
+		actionProcessRetreat.m_owner = p2;
+		actionProcessRetreat.m_isHaveEffect = p3;
+		actionProcessRetreat.m_effectId = p4;
+		p1._0024uEC(actionProcessRetreat);
 	}
 
-	public static void _0024qab(this IProcessQueue _1, BattleActorChar _1, int _1, int _1 = 0, int _1 = 0)
+	public static void _0024UAb(this IProcessQueue p1, BattleActorChar p2, int p3, int p4 = 0, int p5 = 0)
 	{
-		ActionProcessMetamorphosis actionProcessMetamorphosis = ProcessFactory._0024QZA<ActionProcessMetamorphosis>(ProcessType.ProcessType_Metamorphosis);
-		actionProcessMetamorphosis.m_owner = _1;
-		actionProcessMetamorphosis.Morph = _1;
-		actionProcessMetamorphosis.m_trigerByProcessId = _1;
-		actionProcessMetamorphosis.m_trigerIndex = _1;
-		_1._0024YDC(actionProcessMetamorphosis);
+		ActionProcessMetamorphosis actionProcessMetamorphosis = ProcessFactory._0024vab<ActionProcessMetamorphosis>(ProcessType.ProcessType_Metamorphosis);
+		actionProcessMetamorphosis.m_owner = p2;
+		actionProcessMetamorphosis.Morph = p3;
+		actionProcessMetamorphosis.m_trigerByProcessId = p4;
+		actionProcessMetamorphosis.m_trigerIndex = p5;
+		p1._0024uEC(actionProcessMetamorphosis);
 	}
 
-	public static void _0024Qab(this IProcessQueue _1, BattleActorBase _1, int _1, int _1, bool _1 = false)
+	public static void _0024vAb(this IProcessQueue p1, BattleActorBase p2, int p3, int p4, bool p5 = false)
 	{
-		if (_1 || _1._0024Di())
+		if (p5 || p2._0024Di())
 		{
 			int hpShieldMax = 0;
 			int hpShieldCur = 0;
-			if (_1 is BattleActorChar battleActorChar)
+			if (p2 is BattleActorChar battleActorChar)
 			{
-				hpShieldMax = battleActorChar._0024zjC();
-				hpShieldCur = battleActorChar._0024XjC();
+				hpShieldMax = battleActorChar._0024xkC();
+				hpShieldCur = battleActorChar._0024VkC();
 			}
-			ActionProcessHpMaxUpdate actionProcessHpMaxUpdate = ProcessFactory._0024QZA<ActionProcessHpMaxUpdate>(ProcessType.ProcessType_HpMaxUpdate);
-			actionProcessHpMaxUpdate.m_owner = _1;
-			actionProcessHpMaxUpdate.m_hpMax = _1;
-			actionProcessHpMaxUpdate.m_hpCur = _1;
+			ActionProcessHpMaxUpdate actionProcessHpMaxUpdate = ProcessFactory._0024vab<ActionProcessHpMaxUpdate>(ProcessType.ProcessType_HpMaxUpdate);
+			actionProcessHpMaxUpdate.m_owner = p2;
+			actionProcessHpMaxUpdate.m_hpMax = p3;
+			actionProcessHpMaxUpdate.m_hpCur = p4;
 			actionProcessHpMaxUpdate.m_hpShieldMax = hpShieldMax;
 			actionProcessHpMaxUpdate.m_hpShieldCur = hpShieldCur;
-			_1._0024YDC(actionProcessHpMaxUpdate);
+			p1._0024uEC(actionProcessHpMaxUpdate);
 		}
 	}
 
-	public static void _0024rab(this IProcessQueue _1, BattleActorBase _1, ActorBufBase _1, ActorBufStoreValue _1)
+	public static void _0024VAb(this IProcessQueue p1, BattleActorBase p2, ActorBufBase p3, ActorBufStoreValue p4)
 	{
-		ActionProcessActorBuffStoreValueChange actionProcessActorBuffStoreValueChange = ProcessFactory._0024QZA<ActionProcessActorBuffStoreValueChange>(ProcessType.ProcessType_ActorBuffStoreValueChange);
-		actionProcessActorBuffStoreValueChange.m_owner = _1;
-		actionProcessActorBuffStoreValueChange.m_bufInstanceId = _1._0024WK();
-		actionProcessActorBuffStoreValueChange.m_bufId = _1._0024wK();
-		actionProcessActorBuffStoreValueChange.m_storeValue1 = _1.m_storeValue1;
-		actionProcessActorBuffStoreValueChange.m_storeValue2 = _1.m_storeValue2;
-		actionProcessActorBuffStoreValueChange.m_storeValue3 = _1.m_storeValue3;
-		actionProcessActorBuffStoreValueChange.m_storeValue4 = _1.m_storeValue4;
-		actionProcessActorBuffStoreValueChange.m_storeValue5 = _1.m_storeValue5;
-		_1._0024YDC(actionProcessActorBuffStoreValueChange);
+		ActionProcessActorBuffStoreValueChange actionProcessActorBuffStoreValueChange = ProcessFactory._0024vab<ActionProcessActorBuffStoreValueChange>(ProcessType.ProcessType_ActorBuffStoreValueChange);
+		actionProcessActorBuffStoreValueChange.m_owner = p2;
+		actionProcessActorBuffStoreValueChange.m_bufInstanceId = p3._0024WK();
+		actionProcessActorBuffStoreValueChange.m_bufId = p3._0024wK();
+		actionProcessActorBuffStoreValueChange.m_storeValue1 = p4.m_storeValue1;
+		actionProcessActorBuffStoreValueChange.m_storeValue2 = p4.m_storeValue2;
+		actionProcessActorBuffStoreValueChange.m_storeValue3 = p4.m_storeValue3;
+		actionProcessActorBuffStoreValueChange.m_storeValue4 = p4.m_storeValue4;
+		actionProcessActorBuffStoreValueChange.m_storeValue5 = p4.m_storeValue5;
+		p1._0024uEC(actionProcessActorBuffStoreValueChange);
 	}
 
-	public static void _0024Rab(this IProcessQueue _1, List<BattleGrid> _1, List<BattleGrid> _1, List<BattleGrid> _1, bool _1, BattleGrid _1, BattleGrid _1)
+	public static void _0024wAb(this IProcessQueue p1, List<BattleGrid> p2, List<BattleGrid> p3, List<BattleGrid> p4, bool p5, BattleGrid p6, BattleGrid p7)
 	{
-		if (_1)
+		if (p5)
 		{
-			ActionProcessPveWarFog actionProcessPveWarFog = ProcessFactory._0024QZA<ActionProcessPveWarFog>(ProcessType.ProcessType_PveWarFog);
-			actionProcessPveWarFog._0024NZA(_1);
-			actionProcessPveWarFog._0024oZA(_1);
-			actionProcessPveWarFog._0024pZA(_1);
-			actionProcessPveWarFog._0024PZA(_1);
-			actionProcessPveWarFog._0024OZA();
+			ActionProcessPveWarFog actionProcessPveWarFog = ProcessFactory._0024vab<ActionProcessPveWarFog>(ProcessType.ProcessType_PveWarFog);
+			actionProcessPveWarFog._0024sab(p2);
+			actionProcessPveWarFog._0024Sab(p3);
+			actionProcessPveWarFog._0024Tab(p4);
+			actionProcessPveWarFog._0024uab(p4);
+			actionProcessPveWarFog._0024tab();
 			actionProcessPveWarFog.m_flagPveWarFog = true;
-			actionProcessPveWarFog.m_actorFromPos = _1;
-			actionProcessPveWarFog.m_actorToPos = _1;
-			_1._0024YDC(actionProcessPveWarFog);
+			actionProcessPveWarFog.m_actorFromPos = p6;
+			actionProcessPveWarFog.m_actorToPos = p7;
+			p1._0024uEC(actionProcessPveWarFog);
 		}
 		else
 		{
-			ActionProcessPveWarFog actionProcessPveWarFog2 = ProcessFactory._0024QZA<ActionProcessPveWarFog>(ProcessType.ProcessType_PveWarFog);
+			ActionProcessPveWarFog actionProcessPveWarFog2 = ProcessFactory._0024vab<ActionProcessPveWarFog>(ProcessType.ProcessType_PveWarFog);
 			actionProcessPveWarFog2.m_flagPveWarFog = false;
-			_1._0024YDC(actionProcessPveWarFog2);
+			p1._0024uEC(actionProcessPveWarFog2);
 		}
 	}
 
-	public static void _0024sab(this IProcessQueue _1, int _1, int _1)
+	public static void _0024WAb(this IProcessQueue p1, int p2, int p3)
 	{
-		ActionProcessOnlyForwardBackward actionProcessOnlyForwardBackward = ProcessFactory._0024QZA<ActionProcessOnlyForwardBackward>(ProcessType.ProcessType_OnlyForwardBackward);
-		actionProcessOnlyForwardBackward.m_posX = _1;
-		actionProcessOnlyForwardBackward.m_posY = _1;
-		_1._0024YDC(actionProcessOnlyForwardBackward);
+		ActionProcessOnlyForwardBackward actionProcessOnlyForwardBackward = ProcessFactory._0024vab<ActionProcessOnlyForwardBackward>(ProcessType.ProcessType_OnlyForwardBackward);
+		actionProcessOnlyForwardBackward.m_posX = p2;
+		actionProcessOnlyForwardBackward.m_posY = p3;
+		p1._0024uEC(actionProcessOnlyForwardBackward);
 	}
 
-	public static void _0024Sab(this IProcessQueue _1, int _1, ActorSign? _1)
+	public static void _0024xAb(this IProcessQueue p1, int p2, ActorSign? p3)
 	{
-		ActionProcessBattleActorSignChange actionProcessBattleActorSignChange = ProcessFactory._0024QZA<ActionProcessBattleActorSignChange>(ProcessType.ProcessType_BattleActorSignChange);
-		actionProcessBattleActorSignChange.m_actorId = _1;
-		actionProcessBattleActorSignChange.m_changeedSign = _1;
-		_1._0024YDC(actionProcessBattleActorSignChange);
+		ActionProcessBattleActorSignChange actionProcessBattleActorSignChange = ProcessFactory._0024vab<ActionProcessBattleActorSignChange>(ProcessType.ProcessType_BattleActorSignChange);
+		actionProcessBattleActorSignChange.m_actorId = p2;
+		actionProcessBattleActorSignChange.m_changeedSign = p3;
+		p1._0024uEC(actionProcessBattleActorSignChange);
 	}
 
-	public static void _0024tab(this IProcessQueue _1, BattleActorBase _1, BattleActorBase _1, bool _1, ActorBufBase _1)
+	public static void _0024XAb(this IProcessQueue p1, BattleActorBase p2, BattleActorBase p3, bool p4, ActorBufBase p5)
 	{
-		ActionProcessLoopEffect actionProcessLoopEffect = ProcessFactory._0024QZA<ActionProcessLoopEffect>(ProcessType.ProcessType_LoopEffect);
-		actionProcessLoopEffect.m_owner = _1;
-		actionProcessLoopEffect.m_srcActor = _1;
-		actionProcessLoopEffect.m_bufInstanceId = _1._0024WK();
-		actionProcessLoopEffect.m_bufId = _1._0024wK();
-		actionProcessLoopEffect.m_tgtActor = _1;
-		actionProcessLoopEffect.m_isAdd = _1;
-		_1._0024YDC(actionProcessLoopEffect);
+		ActionProcessLoopEffect actionProcessLoopEffect = ProcessFactory._0024vab<ActionProcessLoopEffect>(ProcessType.ProcessType_LoopEffect);
+		actionProcessLoopEffect.m_owner = p2;
+		actionProcessLoopEffect.m_srcActor = p2;
+		actionProcessLoopEffect.m_bufInstanceId = p5._0024WK();
+		actionProcessLoopEffect.m_bufId = p5._0024wK();
+		actionProcessLoopEffect.m_tgtActor = p3;
+		actionProcessLoopEffect.m_isAdd = p4;
+		p1._0024uEC(actionProcessLoopEffect);
 	}
 
-	public static void _0024Tab(this IProcessQueue _1, BattleActorBase _1, int _1)
+	public static void _0024yAb(this IProcessQueue p1, BattleActorBase p2, int p3)
 	{
-		ActionProcessActionPointUpdate actionProcessActionPointUpdate = ProcessFactory._0024QZA<ActionProcessActionPointUpdate>(ProcessType.ProcessType_ActionPointUpdate);
-		actionProcessActionPointUpdate.m_owner = _1;
-		actionProcessActionPointUpdate.m_actionPoint = _1;
-		_1._0024YDC(actionProcessActionPointUpdate);
+		ActionProcessActionPointUpdate actionProcessActionPointUpdate = ProcessFactory._0024vab<ActionProcessActionPointUpdate>(ProcessType.ProcessType_ActionPointUpdate);
+		actionProcessActionPointUpdate.m_owner = p2;
+		actionProcessActionPointUpdate.m_actionPoint = p3;
+		p1._0024uEC(actionProcessActionPointUpdate);
 	}
 
-	public static void _0024uab(this IProcessQueue _1, ControllerId _1, BattleSouShenCard _1, SouShenCardSrcType _1)
+	public static void _0024YAb(this IProcessQueue p1, ControllerId p2, BattleSouShenCard p3, SouShenCardSrcType p4)
 	{
-		ActionProcessPutCardIntoHand actionProcessPutCardIntoHand = ProcessFactory._0024QZA<ActionProcessPutCardIntoHand>(ProcessType.ProcessType_PutCardIntoHand);
-		actionProcessPutCardIntoHand.m_card = _1;
-		actionProcessPutCardIntoHand.m_controllerId = _1;
-		actionProcessPutCardIntoHand.m_src = _1;
-		_1._0024YDC(actionProcessPutCardIntoHand);
+		ActionProcessPutCardIntoHand actionProcessPutCardIntoHand = ProcessFactory._0024vab<ActionProcessPutCardIntoHand>(ProcessType.ProcessType_PutCardIntoHand);
+		actionProcessPutCardIntoHand.m_card = p3;
+		actionProcessPutCardIntoHand.m_controllerId = p2;
+		actionProcessPutCardIntoHand.m_src = p4;
+		p1._0024uEC(actionProcessPutCardIntoHand);
 	}
 
-	public static void _0024Uab(this IProcessQueue _1, ControllerId _1, int _1, int _1)
+	public static void _0024zAb(this IProcessQueue p1, ControllerId p2, int p3, int p4)
 	{
-		ActionProcessCardDiscard actionProcessCardDiscard = ProcessFactory._0024QZA<ActionProcessCardDiscard>(ProcessType.ProcessType_CardDiscard);
-		actionProcessCardDiscard.m_cardInstanceId = _1;
-		actionProcessCardDiscard.m_cardId = _1;
-		actionProcessCardDiscard.m_controllerId = _1;
-		_1._0024YDC(actionProcessCardDiscard);
+		ActionProcessCardDiscard actionProcessCardDiscard = ProcessFactory._0024vab<ActionProcessCardDiscard>(ProcessType.ProcessType_CardDiscard);
+		actionProcessCardDiscard.m_cardInstanceId = p3;
+		actionProcessCardDiscard.m_cardId = p4;
+		actionProcessCardDiscard.m_controllerId = p2;
+		p1._0024uEC(actionProcessCardDiscard);
 	}
 
-	public static void _0024vab(this IProcessQueue _1, ControllerId _1, CardRecord _1)
+	public static void _0024ZAb(this IProcessQueue p1, ControllerId p2, CardRecord p3)
 	{
-		ActionProcessPlayCard actionProcessPlayCard = ProcessFactory._0024QZA<ActionProcessPlayCard>(ProcessType.ProcessType_PlayCard);
-		actionProcessPlayCard.m_cardInstanceId = _1.Card._0024sLA();
-		actionProcessPlayCard.m_cardId = _1.Card._0024rLA();
-		actionProcessPlayCard.m_record = _1;
-		actionProcessPlayCard.m_controllerId = _1;
-		_1._0024YDC(actionProcessPlayCard);
+		ActionProcessPlayCard actionProcessPlayCard = ProcessFactory._0024vab<ActionProcessPlayCard>(ProcessType.ProcessType_PlayCard);
+		actionProcessPlayCard.m_cardInstanceId = p3.Card._0024imA();
+		actionProcessPlayCard.m_cardId = p3.Card._0024hmA();
+		actionProcessPlayCard.m_record = p3;
+		actionProcessPlayCard.m_controllerId = p2;
+		p1._0024uEC(actionProcessPlayCard);
 	}
 
-	public static void _0024Vab(this IProcessQueue _1, ControllerId _1, BattleSouShenCard _1)
+	public static void _0024abb(this IProcessQueue p1, ControllerId p2, BattleSouShenCard p3)
 	{
-		ActionProcessPlayCardEnd actionProcessPlayCardEnd = ProcessFactory._0024QZA<ActionProcessPlayCardEnd>(ProcessType.ProcessType_PlayCardEnd);
-		actionProcessPlayCardEnd.m_controllerId = _1;
-		actionProcessPlayCardEnd.m_card = _1;
-		_1._0024YDC(actionProcessPlayCardEnd);
+		ActionProcessPlayCardEnd actionProcessPlayCardEnd = ProcessFactory._0024vab<ActionProcessPlayCardEnd>(ProcessType.ProcessType_PlayCardEnd);
+		actionProcessPlayCardEnd.m_controllerId = p2;
+		actionProcessPlayCardEnd.m_card = p3;
+		p1._0024uEC(actionProcessPlayCardEnd);
 	}
 
-	public static void _0024wab(this IProcessQueue _1, bool _1)
+	public static void _0024Abb(this IProcessQueue p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
-			ActionProcessParallelBegin actionProcessParallelBegin = ProcessFactory._0024QZA<ActionProcessParallelBegin>(ProcessType.ProcessType_ProcessParallelBegin);
-			_1._0024YDC(actionProcessParallelBegin);
+			ActionProcessParallelBegin p3 = ProcessFactory._0024vab<ActionProcessParallelBegin>(ProcessType.ProcessType_ProcessParallelBegin);
+			p1._0024uEC(p3);
 		}
 		else
 		{
-			ActionProcessParallelEnd actionProcessParallelEnd = ProcessFactory._0024QZA<ActionProcessParallelEnd>(ProcessType.ProcessType_ProcessParallelEnd);
-			_1._0024YDC(actionProcessParallelEnd);
+			ActionProcessParallelEnd p4 = ProcessFactory._0024vab<ActionProcessParallelEnd>(ProcessType.ProcessType_ProcessParallelEnd);
+			p1._0024uEC(p4);
 		}
 	}
 
-	public static void _0024Wab(this IProcessQueue _1, ControllerId _1, SouShenCardRemoveSrcType _1, List<BattleSouShenCard> _1)
+	public static void _0024bbb(this IProcessQueue p1, ControllerId p2, SouShenCardRemoveSrcType p3, List<BattleSouShenCard> p4)
 	{
-		ActionProcessHandCardRemove actionProcessHandCardRemove = ProcessFactory._0024QZA<ActionProcessHandCardRemove>(ProcessType.ProcessType_HandCardRemove);
-		actionProcessHandCardRemove.m_controllerId = _1;
-		actionProcessHandCardRemove.m_srcType = _1;
-		actionProcessHandCardRemove.m_cards.AddRange(_1);
-		_1._0024YDC(actionProcessHandCardRemove);
+		ActionProcessHandCardRemove actionProcessHandCardRemove = ProcessFactory._0024vab<ActionProcessHandCardRemove>(ProcessType.ProcessType_HandCardRemove);
+		actionProcessHandCardRemove.m_controllerId = p2;
+		actionProcessHandCardRemove.m_srcType = p3;
+		actionProcessHandCardRemove.m_cards.AddRange(p4);
+		p1._0024uEC(actionProcessHandCardRemove);
 	}
 
-	public static void _0024xab(this IProcessQueue _1, ControllerId _1, BattleSouShenCard _1, int _1)
+	public static void _0024Bbb(this IProcessQueue p1, ControllerId p2, BattleSouShenCard p3, int p4)
 	{
-		ActionProcessCardManaCostUpdate actionProcessCardManaCostUpdate = ProcessFactory._0024QZA<ActionProcessCardManaCostUpdate>(ProcessType.ProcessType_CardManaCostUpdate);
-		actionProcessCardManaCostUpdate.m_controllerId = _1;
-		actionProcessCardManaCostUpdate.m_card = _1;
-		actionProcessCardManaCostUpdate.m_cost = _1;
-		_1._0024YDC(actionProcessCardManaCostUpdate);
+		ActionProcessCardManaCostUpdate actionProcessCardManaCostUpdate = ProcessFactory._0024vab<ActionProcessCardManaCostUpdate>(ProcessType.ProcessType_CardManaCostUpdate);
+		actionProcessCardManaCostUpdate.m_controllerId = p2;
+		actionProcessCardManaCostUpdate.m_card = p3;
+		actionProcessCardManaCostUpdate.m_cost = p4;
+		p1._0024uEC(actionProcessCardManaCostUpdate);
 	}
 
-	public static void _0024Xab(this IProcessQueue _1, ControllerId _1, int _1, int _1)
+	public static void _0024cbb(this IProcessQueue p1, ControllerId p2, int p3, int p4)
 	{
-		ActionProcessMonsterRefinerManaUpdate actionProcessMonsterRefinerManaUpdate = ProcessFactory._0024QZA<ActionProcessMonsterRefinerManaUpdate>(ProcessType.ProcessType_MonsterRefinerManaUpdate);
-		actionProcessMonsterRefinerManaUpdate.m_controllerId = _1;
-		actionProcessMonsterRefinerManaUpdate.m_curMana = _1;
-		actionProcessMonsterRefinerManaUpdate.m_maxMana = _1;
-		_1._0024YDC(actionProcessMonsterRefinerManaUpdate);
+		ActionProcessMonsterRefinerManaUpdate actionProcessMonsterRefinerManaUpdate = ProcessFactory._0024vab<ActionProcessMonsterRefinerManaUpdate>(ProcessType.ProcessType_MonsterRefinerManaUpdate);
+		actionProcessMonsterRefinerManaUpdate.m_controllerId = p2;
+		actionProcessMonsterRefinerManaUpdate.m_curMana = p3;
+		actionProcessMonsterRefinerManaUpdate.m_maxMana = p4;
+		p1._0024uEC(actionProcessMonsterRefinerManaUpdate);
 	}
 
-	public static void _0024yab(this IProcessQueue _1, ControllerId _1, CardRecord _1)
+	public static void _0024Cbb(this IProcessQueue p1, ControllerId p2, CardRecord p3)
 	{
-		ActionProcessMonsterRefinerUseSpell actionProcessMonsterRefinerUseSpell = ProcessFactory._0024QZA<ActionProcessMonsterRefinerUseSpell>(ProcessType.ProcessType_MonsterRefinerUseSpell);
-		actionProcessMonsterRefinerUseSpell.m_controllerId = _1;
-		actionProcessMonsterRefinerUseSpell.m_record = _1;
-		_1._0024YDC(actionProcessMonsterRefinerUseSpell);
+		ActionProcessMonsterRefinerUseSpell actionProcessMonsterRefinerUseSpell = ProcessFactory._0024vab<ActionProcessMonsterRefinerUseSpell>(ProcessType.ProcessType_MonsterRefinerUseSpell);
+		actionProcessMonsterRefinerUseSpell.m_controllerId = p2;
+		actionProcessMonsterRefinerUseSpell.m_record = p3;
+		p1._0024uEC(actionProcessMonsterRefinerUseSpell);
 	}
 
-	public static void _0024Yab(this IProcessQueue _1, ControllerId _1)
+	public static void _0024dbb(this IProcessQueue p1, ControllerId p2)
 	{
-		ActionProcessMonsterRefinerUseSpellEnd actionProcessMonsterRefinerUseSpellEnd = ProcessFactory._0024QZA<ActionProcessMonsterRefinerUseSpellEnd>(ProcessType.ProcessType_MonsterRefinerUseSpellEnd);
-		actionProcessMonsterRefinerUseSpellEnd.m_controllerId = _1;
-		_1._0024YDC(actionProcessMonsterRefinerUseSpellEnd);
+		ActionProcessMonsterRefinerUseSpellEnd actionProcessMonsterRefinerUseSpellEnd = ProcessFactory._0024vab<ActionProcessMonsterRefinerUseSpellEnd>(ProcessType.ProcessType_MonsterRefinerUseSpellEnd);
+		actionProcessMonsterRefinerUseSpellEnd.m_controllerId = p2;
+		p1._0024uEC(actionProcessMonsterRefinerUseSpellEnd);
 	}
 
-	public static void _0024zab(this IProcessQueue _1, ControllerId _1, IEnumerable<BattleSouShenCard> _1)
+	public static void _0024Dbb(this IProcessQueue p1, ControllerId p2, IEnumerable<BattleSouShenCard> p3)
 	{
-		ActionProcessPutCardIntoLib actionProcessPutCardIntoLib = ProcessFactory._0024QZA<ActionProcessPutCardIntoLib>(ProcessType.ProcessType_PutCardIntoLib);
-		actionProcessPutCardIntoLib.m_controllerId = _1;
-		actionProcessPutCardIntoLib.m_cards.AddRange(_1);
-		_1._0024YDC(actionProcessPutCardIntoLib);
+		ActionProcessPutCardIntoLib actionProcessPutCardIntoLib = ProcessFactory._0024vab<ActionProcessPutCardIntoLib>(ProcessType.ProcessType_PutCardIntoLib);
+		actionProcessPutCardIntoLib.m_controllerId = p2;
+		actionProcessPutCardIntoLib.m_cards.AddRange(p3);
+		p1._0024uEC(actionProcessPutCardIntoLib);
 	}
 
-	public static void _0024Zab(this IProcessQueue _1, ControllerId _1, IEnumerable<int> _1)
+	public static void _0024ebb(this IProcessQueue p1, ControllerId p2, IEnumerable<int> p3)
 	{
-		ActionProcessPutHandCardIntoLib actionProcessPutHandCardIntoLib = ProcessFactory._0024QZA<ActionProcessPutHandCardIntoLib>(ProcessType.ProcessType_PutHandCardIntoLib);
-		actionProcessPutHandCardIntoLib.m_controllerId = _1;
-		actionProcessPutHandCardIntoLib.m_cardInsIds.AddRange(_1);
-		_1._0024YDC(actionProcessPutHandCardIntoLib);
+		ActionProcessPutHandCardIntoLib actionProcessPutHandCardIntoLib = ProcessFactory._0024vab<ActionProcessPutHandCardIntoLib>(ProcessType.ProcessType_PutHandCardIntoLib);
+		actionProcessPutHandCardIntoLib.m_controllerId = p2;
+		actionProcessPutHandCardIntoLib.m_cardInsIds.AddRange(p3);
+		p1._0024uEC(actionProcessPutHandCardIntoLib);
 	}
 
-	public static void _0024aAb(this IProcessQueue _1, ControllerId _1, IEnumerable<BattleSouShenCard> _1, IEnumerable<BattleSouShenCard> _1)
+	public static void _0024Ebb(this IProcessQueue p1, ControllerId p2, IEnumerable<BattleSouShenCard> p3, IEnumerable<BattleSouShenCard> p4)
 	{
-		ActionProcessBatchReplaceHandCard actionProcessBatchReplaceHandCard = ProcessFactory._0024QZA<ActionProcessBatchReplaceHandCard>(ProcessType.ProcessType_BatchReplaceHandCard);
-		actionProcessBatchReplaceHandCard.m_controllerId = _1;
-		actionProcessBatchReplaceHandCard.m_removedCards.AddRange(_1);
-		actionProcessBatchReplaceHandCard.m_addedCards.AddRange(_1);
-		_1._0024YDC(actionProcessBatchReplaceHandCard);
+		ActionProcessBatchReplaceHandCard actionProcessBatchReplaceHandCard = ProcessFactory._0024vab<ActionProcessBatchReplaceHandCard>(ProcessType.ProcessType_BatchReplaceHandCard);
+		actionProcessBatchReplaceHandCard.m_controllerId = p2;
+		actionProcessBatchReplaceHandCard.m_removedCards.AddRange(p3);
+		actionProcessBatchReplaceHandCard.m_addedCards.AddRange(p4);
+		p1._0024uEC(actionProcessBatchReplaceHandCard);
 	}
 
-	public static void _0024AAb(this IProcessQueue _1, ControllerId _1, DiscoverTargetType _1, List<int> _1, int _1)
+	public static void _0024fbb(this IProcessQueue p1, ControllerId p2, DiscoverTargetType p3, List<int> p4, int p5)
 	{
-		ActionProcessCardDiscover actionProcessCardDiscover = ProcessFactory._0024QZA<ActionProcessCardDiscover>(ProcessType.ProcessType_CardDiscover);
-		actionProcessCardDiscover.m_controllerId = _1;
-		actionProcessCardDiscover.m_targetType = _1;
-		if (_1 != null)
+		ActionProcessCardDiscover actionProcessCardDiscover = ProcessFactory._0024vab<ActionProcessCardDiscover>(ProcessType.ProcessType_CardDiscover);
+		actionProcessCardDiscover.m_controllerId = p2;
+		actionProcessCardDiscover.m_targetType = p3;
+		if (p4 != null)
 		{
-			actionProcessCardDiscover.m_candidateCardIdList.AddRange(_1);
+			actionProcessCardDiscover.m_candidateCardIdList.AddRange(p4);
 		}
-		actionProcessCardDiscover.m_selectCardId = _1;
-		_1._0024YDC(actionProcessCardDiscover);
+		actionProcessCardDiscover.m_selectCardId = p5;
+		p1._0024uEC(actionProcessCardDiscover);
 	}
 
-	public static void _0024bAb(this IProcessQueue _1, ControllerId _1, int _1)
+	public static void _0024Fbb(this IProcessQueue p1, ControllerId p2, int p3)
 	{
-		ActionProcessDamageToMonsterRefiner actionProcessDamageToMonsterRefiner = ProcessFactory._0024QZA<ActionProcessDamageToMonsterRefiner>(ProcessType.ProcessType_DamageToMonsterRefiner);
-		actionProcessDamageToMonsterRefiner.m_controllerId = _1;
-		actionProcessDamageToMonsterRefiner.m_effectId = _1;
-		_1._0024YDC(actionProcessDamageToMonsterRefiner);
+		ActionProcessDamageToMonsterRefiner actionProcessDamageToMonsterRefiner = ProcessFactory._0024vab<ActionProcessDamageToMonsterRefiner>(ProcessType.ProcessType_DamageToMonsterRefiner);
+		actionProcessDamageToMonsterRefiner.m_controllerId = p2;
+		actionProcessDamageToMonsterRefiner.m_effectId = p3;
+		p1._0024uEC(actionProcessDamageToMonsterRefiner);
 	}
 
-	public static void _0024BAb(this IProcessQueue _1, int _1, int _1, int _1, float _1 = 0f)
+	public static void _0024gbb(this IProcessQueue p1, int p2, int p3, int p4, float p5 = 0f)
 	{
-		ActionProcessProjectile actionProcessProjectile = ProcessFactory._0024QZA<ActionProcessProjectile>(ProcessType.ProcessType_Projectile);
-		actionProcessProjectile.m_sourceActorId = _1;
-		actionProcessProjectile.m_targetActorId = _1;
-		actionProcessProjectile.m_flyObjectId = _1;
-		actionProcessProjectile.m_delayTime = _1;
-		_1._0024YDC(actionProcessProjectile);
+		ActionProcessProjectile actionProcessProjectile = ProcessFactory._0024vab<ActionProcessProjectile>(ProcessType.ProcessType_Projectile);
+		actionProcessProjectile.m_sourceActorId = p2;
+		actionProcessProjectile.m_targetActorId = p3;
+		actionProcessProjectile.m_flyObjectId = p4;
+		actionProcessProjectile.m_delayTime = p5;
+		p1._0024uEC(actionProcessProjectile);
 	}
 
-	public static void _0024cAb(this IProcessQueue _1, ControllerId _1, int _1)
+	public static void _0024Gbb(this IProcessQueue p1, ControllerId p2, int p3)
 	{
-		ActionProcessSouShenFatigueDamage actionProcessSouShenFatigueDamage = ProcessFactory._0024QZA<ActionProcessSouShenFatigueDamage>(ProcessType.ProcessType_SouShen_FatigueDamage);
-		actionProcessSouShenFatigueDamage.m_controllerId = _1;
-		actionProcessSouShenFatigueDamage.m_factor = _1;
-		_1._0024YDC(actionProcessSouShenFatigueDamage);
+		ActionProcessSouShenFatigueDamage actionProcessSouShenFatigueDamage = ProcessFactory._0024vab<ActionProcessSouShenFatigueDamage>(ProcessType.ProcessType_SouShen_FatigueDamage);
+		actionProcessSouShenFatigueDamage.m_controllerId = p2;
+		actionProcessSouShenFatigueDamage.m_factor = p3;
+		p1._0024uEC(actionProcessSouShenFatigueDamage);
 	}
 
-	public static void _0024CAb(this IProcessQueue _1, int _1, int _1, bool _1 = false)
+	public static void _0024hbb(this IProcessQueue p1, int p2, int p3, bool p4 = false)
 	{
-		ActionProcessPlayDrama actionProcessPlayDrama = ProcessFactory._0024QZA<ActionProcessPlayDrama>(ProcessType.ProcessType_PlayDrama);
-		actionProcessPlayDrama.m_actorId = _1;
-		actionProcessPlayDrama.m_dramaId = _1;
-		actionProcessPlayDrama.m_isWithMove = _1;
-		_1._0024YDC(actionProcessPlayDrama);
+		ActionProcessPlayDrama actionProcessPlayDrama = ProcessFactory._0024vab<ActionProcessPlayDrama>(ProcessType.ProcessType_PlayDrama);
+		actionProcessPlayDrama.m_actorId = p2;
+		actionProcessPlayDrama.m_dramaId = p3;
+		actionProcessPlayDrama.m_isWithMove = p4;
+		p1._0024uEC(actionProcessPlayDrama);
 	}
 
-	public static void _0024dAb(this IProcessQueue _1, int _1)
+	public static void _0024Hbb(this IProcessQueue p1, int p2)
 	{
-		ActionProcessInMainBattleScene actionProcessInMainBattleScene = ProcessFactory._0024QZA<ActionProcessInMainBattleScene>(ProcessType.ProcessType_ProcessInMainBattleScene);
-		_1._0024YDC(actionProcessInMainBattleScene);
+		ActionProcessInMainBattleScene p3 = ProcessFactory._0024vab<ActionProcessInMainBattleScene>(ProcessType.ProcessType_ProcessInMainBattleScene);
+		p1._0024uEC(p3);
 	}
 
-	public static void _0024DAb(this IProcessQueue _1, int _1, int _1)
+	public static void _0024ibb(this IProcessQueue p1, int p2, int p3)
 	{
-		ActionProcessChangeMap actionProcessChangeMap = ProcessFactory._0024QZA<ActionProcessChangeMap>(ProcessType.ProcessType_ChangeMap);
-		actionProcessChangeMap.m_mapResIndex = _1;
-		actionProcessChangeMap.m_mapResId = _1;
-		_1._0024YDC(actionProcessChangeMap);
+		ActionProcessChangeMap actionProcessChangeMap = ProcessFactory._0024vab<ActionProcessChangeMap>(ProcessType.ProcessType_ChangeMap);
+		actionProcessChangeMap.m_mapResIndex = p2;
+		actionProcessChangeMap.m_mapResId = p3;
+		p1._0024uEC(actionProcessChangeMap);
 	}
 
-	public static void _0024eAb(this IProcessQueue _1, int _1, int _1, int _1)
+	public static void _0024Ibb(this IProcessQueue p1, int p2, int p3, int p4)
 	{
-		ActionProcessChangeMoralePoint actionProcessChangeMoralePoint = ProcessFactory._0024QZA<ActionProcessChangeMoralePoint>(ProcessType.ProcessType_ChangeMoralePoint);
-		actionProcessChangeMoralePoint.m_oldValue = _1;
-		actionProcessChangeMoralePoint.m_newValue = _1;
-		actionProcessChangeMoralePoint.m_delta = _1;
-		_1._0024YDC(actionProcessChangeMoralePoint);
+		ActionProcessChangeMoralePoint actionProcessChangeMoralePoint = ProcessFactory._0024vab<ActionProcessChangeMoralePoint>(ProcessType.ProcessType_ChangeMoralePoint);
+		actionProcessChangeMoralePoint.m_oldValue = p2;
+		actionProcessChangeMoralePoint.m_newValue = p3;
+		actionProcessChangeMoralePoint.m_delta = p4;
+		p1._0024uEC(actionProcessChangeMoralePoint);
 	}
 
-	public static void _0024EAb(this IProcessQueue _1, int _1, int _1)
+	public static void _0024jbb(this IProcessQueue p1, int p2)
 	{
-		ActionProcessChangeMoraleBar actionProcessChangeMoraleBar = ProcessFactory._0024QZA<ActionProcessChangeMoraleBar>(ProcessType.ProcessType_ChangeMoraleBar);
-		actionProcessChangeMoraleBar.m_moralConfId = _1;
-		actionProcessChangeMoraleBar.m_value = _1;
-		_1._0024YDC(actionProcessChangeMoraleBar);
+		ActionProcessSupplyCountUpdate actionProcessSupplyCountUpdate = ProcessFactory._0024vab<ActionProcessSupplyCountUpdate>(ProcessType.ProcessType_SupplyCountUpdate);
+		actionProcessSupplyCountUpdate.m_supplyCount = p2;
+		p1._0024uEC(actionProcessSupplyCountUpdate);
 	}
 
-	public static void _0024fAb(this IProcessQueue _1, bool _1)
+	public static void _0024Jbb(this IProcessQueue p1, int p2, int p3)
 	{
-		ActionProcessShowExtraHpBarEfx actionProcessShowExtraHpBarEfx = ProcessFactory._0024QZA<ActionProcessShowExtraHpBarEfx>(ProcessType.ProcessType_ShowExtraHpBarEfx);
-		actionProcessShowExtraHpBarEfx.m_isShow = _1;
-		_1._0024YDC(actionProcessShowExtraHpBarEfx);
+		ActionProcessChangeMoraleBar actionProcessChangeMoraleBar = ProcessFactory._0024vab<ActionProcessChangeMoraleBar>(ProcessType.ProcessType_ChangeMoraleBar);
+		actionProcessChangeMoraleBar.m_moralConfId = p2;
+		actionProcessChangeMoraleBar.m_value = p3;
+		p1._0024uEC(actionProcessChangeMoraleBar);
 	}
 
-	public static void _0024FAb(this IProcessQueue _1, BattleActorBase _1, int _1, int _1)
+	public static void _0024kbb(this IProcessQueue p1, bool p2)
 	{
-		ActionProcessExtraHpBarMaxUpdate actionProcessExtraHpBarMaxUpdate = ProcessFactory._0024QZA<ActionProcessExtraHpBarMaxUpdate>(ProcessType.ProcessType_ExtraHpBarMaxUpdate);
-		actionProcessExtraHpBarMaxUpdate.m_owner = _1;
-		actionProcessExtraHpBarMaxUpdate.m_hpMax = _1;
-		actionProcessExtraHpBarMaxUpdate.m_hpCur = _1;
-		_1._0024YDC(actionProcessExtraHpBarMaxUpdate);
+		ActionProcessShowExtraHpBarEfx actionProcessShowExtraHpBarEfx = ProcessFactory._0024vab<ActionProcessShowExtraHpBarEfx>(ProcessType.ProcessType_ShowExtraHpBarEfx);
+		actionProcessShowExtraHpBarEfx.m_isShow = p2;
+		p1._0024uEC(actionProcessShowExtraHpBarEfx);
 	}
 
-	public static void _0024gAb(this IProcessQueue _1, int _1, bool _1)
+	public static void _0024Kbb(this IProcessQueue p1, BattleActorBase p2, int p3, int p4)
 	{
-		ActionProcessShowExtraHpBarExtraSkill actionProcessShowExtraHpBarExtraSkill = ProcessFactory._0024QZA<ActionProcessShowExtraHpBarExtraSkill>(ProcessType.ProcessType_ShowExtraHpBarExtraSkill);
-		actionProcessShowExtraHpBarExtraSkill.m_skillId = _1;
-		actionProcessShowExtraHpBarExtraSkill.m_isShow = _1;
-		_1._0024YDC(actionProcessShowExtraHpBarExtraSkill);
+		ActionProcessExtraHpBarMaxUpdate actionProcessExtraHpBarMaxUpdate = ProcessFactory._0024vab<ActionProcessExtraHpBarMaxUpdate>(ProcessType.ProcessType_ExtraHpBarMaxUpdate);
+		actionProcessExtraHpBarMaxUpdate.m_owner = p2;
+		actionProcessExtraHpBarMaxUpdate.m_hpMax = p3;
+		actionProcessExtraHpBarMaxUpdate.m_hpCur = p4;
+		p1._0024uEC(actionProcessExtraHpBarMaxUpdate);
 	}
 
-	public static void _0024GAb(this IProcessQueue _1, int _1, bool _1, int _1, bool _1)
+	public static void _0024lbb(this IProcessQueue p1, int p2, bool p3)
 	{
-		ActionProcessPlayVideo actionProcessPlayVideo = ProcessFactory._0024QZA<ActionProcessPlayVideo>(ProcessType.ProcessType_PlayVideo);
-		actionProcessPlayVideo.m_videoId = _1;
-		actionProcessPlayVideo.m_isClose = _1;
-		actionProcessPlayVideo.m_immEndEvent = _1;
-		actionProcessPlayVideo.m_canSkip = _1;
-		_1._0024YDC(actionProcessPlayVideo);
+		ActionProcessShowExtraHpBarExtraSkill actionProcessShowExtraHpBarExtraSkill = ProcessFactory._0024vab<ActionProcessShowExtraHpBarExtraSkill>(ProcessType.ProcessType_ShowExtraHpBarExtraSkill);
+		actionProcessShowExtraHpBarExtraSkill.m_skillId = p2;
+		actionProcessShowExtraHpBarExtraSkill.m_isShow = p3;
+		p1._0024uEC(actionProcessShowExtraHpBarExtraSkill);
 	}
 
-	public static void _0024hAb(this IProcessQueue _1, Grid2D _1, Grid2D _1, BattleActorBase _1, ActorSkillBase _1, List<BattleGridInfo4Attack> _1)
+	public static void _0024Lbb(this IProcessQueue p1, int p2, bool p3, int p4, bool p5)
 	{
-		ActionProcessClickPos actionProcessClickPos = ProcessFactory._0024QZA<ActionProcessClickPos>(ProcessType.ProcessType_ClickPos);
-		actionProcessClickPos.m_pos = _1;
-		actionProcessClickPos.m_originPos = _1;
-		actionProcessClickPos.m_owner = _1;
-		actionProcessClickPos.m_skill = _1;
-		actionProcessClickPos.m_skillAttackableGrid.AddRange(_1);
-		_1._0024YDC(actionProcessClickPos);
+		ActionProcessPlayVideo actionProcessPlayVideo = ProcessFactory._0024vab<ActionProcessPlayVideo>(ProcessType.ProcessType_PlayVideo);
+		actionProcessPlayVideo.m_videoId = p2;
+		actionProcessPlayVideo.m_isClose = p3;
+		actionProcessPlayVideo.m_immEndEvent = p4;
+		actionProcessPlayVideo.m_canSkip = p5;
+		p1._0024uEC(actionProcessPlayVideo);
 	}
 
-	public static void _0024HAb(this IProcessQueue _1, int _1, int _1)
+	public static void _0024mbb(this IProcessQueue p1, Grid2D p2, Grid2D p3, BattleActorBase p4, ActorSkillBase p5, List<BattleGridInfo4Attack> p6)
 	{
-		ActionProcessPopup actionProcessPopup = ProcessFactory._0024QZA<ActionProcessPopup>(ProcessType.ProcessType_Popup);
-		actionProcessPopup.m_popupType = _1;
-		actionProcessPopup.m_popupId = _1;
-		_1._0024YDC(actionProcessPopup);
+		ActionProcessClickPos actionProcessClickPos = ProcessFactory._0024vab<ActionProcessClickPos>(ProcessType.ProcessType_ClickPos);
+		actionProcessClickPos.m_pos = p2;
+		actionProcessClickPos.m_originPos = p3;
+		actionProcessClickPos.m_owner = p4;
+		actionProcessClickPos.m_skill = p5;
+		actionProcessClickPos.m_skillAttackableGrid.AddRange(p6);
+		p1._0024uEC(actionProcessClickPos);
 	}
 
-	public static void _0024iAb(this IProcessQueue _1, int _1, int _1, bool _1, Grid2D _1, bool _1)
+	public static void _0024Mbb(this IProcessQueue p1, int p2, int p3)
 	{
-		ActionProcessGetKillExp actionProcessGetKillExp = ProcessFactory._0024QZA<ActionProcessGetKillExp>(ProcessType.ProcessType_GetKillExp);
-		actionProcessGetKillExp.m_exp = _1;
-		actionProcessGetKillExp.m_score = _1;
-		actionProcessGetKillExp.m_isUpgrade = _1;
-		actionProcessGetKillExp.m_location = _1;
-		actionProcessGetKillExp.m_isFlush = _1;
-		_1._0024YDC(actionProcessGetKillExp);
+		ActionProcessPopup actionProcessPopup = ProcessFactory._0024vab<ActionProcessPopup>(ProcessType.ProcessType_Popup);
+		actionProcessPopup.m_popupType = p2;
+		actionProcessPopup.m_popupId = p3;
+		p1._0024uEC(actionProcessPopup);
 	}
 
-	public static void _0024IAb(this IProcessQueue _1, int _1, bool _1)
+	public static void _0024nbb(this IProcessQueue p1, int p2, int p3, bool p4, Grid2D p5, bool p6)
 	{
-		ActionProcessStartNextWave actionProcessStartNextWave = ProcessFactory._0024QZA<ActionProcessStartNextWave>(ProcessType.ProcessType_StartNextWave);
-		actionProcessStartNextWave.m_wave = _1;
-		actionProcessStartNextWave.m_isBoss = _1;
-		_1._0024YDC(actionProcessStartNextWave);
+		ActionProcessGetKillExp actionProcessGetKillExp = ProcessFactory._0024vab<ActionProcessGetKillExp>(ProcessType.ProcessType_GetKillExp);
+		actionProcessGetKillExp.m_exp = p2;
+		actionProcessGetKillExp.m_score = p3;
+		actionProcessGetKillExp.m_isUpgrade = p4;
+		actionProcessGetKillExp.m_location = p5;
+		actionProcessGetKillExp.m_isFlush = p6;
+		p1._0024uEC(actionProcessGetKillExp);
 	}
 
-	public static void _0024jAb(this IProcessQueue _1, int _1, bool _1, List<int> _1)
+	public static void _0024Nbb(this IProcessQueue p1, int p2, bool p3)
 	{
-		_1._0024Cab();
-		ActionProcessSelectBuff actionProcessSelectBuff = ProcessFactory._0024QZA<ActionProcessSelectBuff>(ProcessType.ProcessType_SelectBuff);
-		actionProcessSelectBuff.m_level = _1;
-		actionProcessSelectBuff.m_isLevelUp = _1;
-		actionProcessSelectBuff.m_bufList.AddRange(_1);
-		_1._0024YDC(actionProcessSelectBuff);
-		_1._0024Cab();
+		ActionProcessStartNextWave actionProcessStartNextWave = ProcessFactory._0024vab<ActionProcessStartNextWave>(ProcessType.ProcessType_StartNextWave);
+		actionProcessStartNextWave.m_wave = p2;
+		actionProcessStartNextWave.m_isBoss = p3;
+		p1._0024uEC(actionProcessStartNextWave);
 	}
 
-	public static void _0024JAb(this IProcessQueue _1, BattleActorBase _1)
+	public static void _0024obb(this IProcessQueue p1, int p2, bool p3, List<int> p4)
 	{
-		ActionProcessChangeTeam actionProcessChangeTeam = ProcessFactory._0024QZA<ActionProcessChangeTeam>(ProcessType.ProcessType_ChangeTeam);
-		actionProcessChangeTeam.m_owner = _1;
-		_1._0024YDC(actionProcessChangeTeam);
+		p1._0024hAb();
+		ActionProcessSelectBuff actionProcessSelectBuff = ProcessFactory._0024vab<ActionProcessSelectBuff>(ProcessType.ProcessType_SelectBuff);
+		actionProcessSelectBuff.m_level = p2;
+		actionProcessSelectBuff.m_isLevelUp = p3;
+		actionProcessSelectBuff.m_bufList.AddRange(p4);
+		p1._0024uEC(actionProcessSelectBuff);
+		p1._0024hAb();
 	}
 
-	public static void _0024kAb(this IProcessQueue _1, BattleActorBase _1, int _1, int _1, BattleGrid _1 = null, Grid2D? _1 = null)
+	public static void _0024Obb(this IProcessQueue p1, BattleActorBase p2)
 	{
-		ActionProcessActorEffect actionProcessActorEffect = ProcessFactory._0024QZA<ActionProcessActorEffect>(ProcessType.ProcessType_ActorEffect);
-		actionProcessActorEffect.m_owner = _1;
-		actionProcessActorEffect.m_effectId = _1;
-		actionProcessActorEffect.m_effectInstance = _1;
-		actionProcessActorEffect.m_battleGrid = _1;
-		actionProcessActorEffect.m_dir = _1.GetValueOrDefault(Grid2D.Null);
-		_1._0024YDC(actionProcessActorEffect);
+		ActionProcessChangeTeam actionProcessChangeTeam = ProcessFactory._0024vab<ActionProcessChangeTeam>(ProcessType.ProcessType_ChangeTeam);
+		actionProcessChangeTeam.m_owner = p2;
+		p1._0024uEC(actionProcessChangeTeam);
 	}
 
-	public static void _0024KAb(this IProcessQueue _1, Grid2D _1, int _1, int _1, float _1 = 0f)
+	public static void _0024pbb(this IProcessQueue p1, BattleActorBase p2, int p3, int p4, BattleGrid p5 = null, Grid2D? p6 = null)
 	{
-		ActionProcessTerrainEffect actionProcessTerrainEffect = ProcessFactory._0024QZA<ActionProcessTerrainEffect>(ProcessType.ProcessType_TerrainEffect);
-		actionProcessTerrainEffect.m_effectId = _1;
-		actionProcessTerrainEffect.m_effectInstance = _1;
-		actionProcessTerrainEffect.m_locations = new List<GridPosition> { _1._0024zH() };
-		actionProcessTerrainEffect.m_delayEndTime = _1;
-		_1._0024YDC(actionProcessTerrainEffect);
+		ActionProcessActorEffect actionProcessActorEffect = ProcessFactory._0024vab<ActionProcessActorEffect>(ProcessType.ProcessType_ActorEffect);
+		actionProcessActorEffect.m_owner = p2;
+		actionProcessActorEffect.m_effectId = p3;
+		actionProcessActorEffect.m_effectInstance = p4;
+		actionProcessActorEffect.m_battleGrid = p5;
+		actionProcessActorEffect.m_dir = p6.GetValueOrDefault(Grid2D.Null);
+		p1._0024uEC(actionProcessActorEffect);
 	}
 
-	public static void _0024lAb(this IProcessQueue _1, List<SixXuanXuTalismanRateInfo> _1, int _1, int _1)
+	public static void _0024Pbb(this IProcessQueue p1, Grid2D p2, int p3, int p4, float p5 = 0f)
 	{
-		if (_1 == null || _1.Count == 0)
+		ActionProcessTerrainEffect actionProcessTerrainEffect = ProcessFactory._0024vab<ActionProcessTerrainEffect>(ProcessType.ProcessType_TerrainEffect);
+		actionProcessTerrainEffect.m_effectId = p3;
+		actionProcessTerrainEffect.m_effectInstance = p4;
+		actionProcessTerrainEffect.m_locations = new List<GridPosition> { p2._0024zH() };
+		actionProcessTerrainEffect.m_delayEndTime = p5;
+		p1._0024uEC(actionProcessTerrainEffect);
+	}
+
+	public static void _0024qbb(this IProcessQueue p1, List<SixXuanXuTalismanRateInfo> p2, int p3, int p4)
+	{
+		if (p2 == null || p2.Count == 0)
 		{
 			return;
 		}
-		ActionProcessSixXuanXuTalismanShow actionProcessSixXuanXuTalismanShow = ProcessFactory._0024QZA<ActionProcessSixXuanXuTalismanShow>(ProcessType.ProcessType_SixXuanXuTalismanShow);
-		actionProcessSixXuanXuTalismanShow.m_baseDamageRate = _1;
-		actionProcessSixXuanXuTalismanShow.m_finalDamageRate = _1;
-		foreach (SixXuanXuTalismanRateInfo item in _1)
+		ActionProcessSixXuanXuTalismanShow actionProcessSixXuanXuTalismanShow = ProcessFactory._0024vab<ActionProcessSixXuanXuTalismanShow>(ProcessType.ProcessType_SixXuanXuTalismanShow);
+		actionProcessSixXuanXuTalismanShow.m_baseDamageRate = p3;
+		actionProcessSixXuanXuTalismanShow.m_finalDamageRate = p4;
+		foreach (SixXuanXuTalismanRateInfo item in p2)
 		{
 			if (item != null)
 			{
 				actionProcessSixXuanXuTalismanShow.m_talismanRateInfoList.Add(new SixXuanXuTalismanRateInfo(item.m_talismanId, item.m_modifyDamageRate));
 			}
 		}
-		_1._0024YDC(actionProcessSixXuanXuTalismanShow);
+		p1._0024uEC(actionProcessSixXuanXuTalismanShow);
 	}
 
-	public static void _0024LAb(this IProcessQueue _1, int _1, int _1, bool _1)
+	public static void _0024Qbb(this IProcessQueue p1, int p2, int p3, bool p4)
 	{
-		if (_1 != null && _1 > 0)
+		if (p1 != null && p2 > 0)
 		{
-			ActionProcessSixXuanXuTalismanTask actionProcessSixXuanXuTalismanTask = ProcessFactory._0024QZA<ActionProcessSixXuanXuTalismanTask>(ProcessType.ProcessType_SixXuanXuTalismanTask);
-			actionProcessSixXuanXuTalismanTask.m_talismanId = _1;
-			actionProcessSixXuanXuTalismanTask.m_currentProgress = _1;
-			actionProcessSixXuanXuTalismanTask.m_isCompleted = _1;
-			_1._0024YDC(actionProcessSixXuanXuTalismanTask);
+			ActionProcessSixXuanXuTalismanTask actionProcessSixXuanXuTalismanTask = ProcessFactory._0024vab<ActionProcessSixXuanXuTalismanTask>(ProcessType.ProcessType_SixXuanXuTalismanTask);
+			actionProcessSixXuanXuTalismanTask.m_talismanId = p2;
+			actionProcessSixXuanXuTalismanTask.m_currentProgress = p3;
+			actionProcessSixXuanXuTalismanTask.m_isCompleted = p4;
+			p1._0024uEC(actionProcessSixXuanXuTalismanTask);
 		}
 	}
 
-	public static void _0024mAb(this IProcessQueue _1, int _1, int _1, int _1 = -1)
+	public static void _0024rbb(this IProcessQueue p1, int p2, int p3, int p4 = -1)
 	{
-		ActionProcessRiderShiChange actionProcessRiderShiChange = ProcessFactory._0024QZA<ActionProcessRiderShiChange>(ProcessType.ProcessType_RiderShiChange);
-		actionProcessRiderShiChange.m_actorId = _1;
-		actionProcessRiderShiChange.m_riderShiChangeValue = _1;
-		actionProcessRiderShiChange.m_riderShiTotalValue = _1;
-		_1._0024YDC(actionProcessRiderShiChange);
+		ActionProcessRiderShiChange actionProcessRiderShiChange = ProcessFactory._0024vab<ActionProcessRiderShiChange>(ProcessType.ProcessType_RiderShiChange);
+		actionProcessRiderShiChange.m_actorId = p2;
+		actionProcessRiderShiChange.m_riderShiChangeValue = p3;
+		actionProcessRiderShiChange.m_riderShiTotalValue = p4;
+		p1._0024uEC(actionProcessRiderShiChange);
 	}
 }

@@ -10,27 +10,27 @@ public class GuildMissionItemUIController : MissionItemUIBase
 {
 	protected new ILBGuildProcessingMissionBase m_missionInfo;
 
-	public void RegisterItemClickEvent(Action<int> _1)
+	public void RegisterItemClickEvent(Action<int> p1)
 	{
-		OnGetMissionReward = _1;
+		OnGetMissionReward = p1;
 		m_getRewardButton.onClick.RemoveListener(OnGetRewardsButtonClick);
 		m_getRewardButton.onClick.AddListener(OnGetRewardsButtonClick);
 	}
 
-	public void UpdateView(ILBGuildProcessingMissionBase _1)
+	public void UpdateView(ILBGuildProcessingMissionBase p1)
 	{
-		m_missionInfo = _1;
+		m_missionInfo = p1;
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1 != null && projectUPlayerContext != null)
+		if (p1 != null && projectUPlayerContext != null)
 		{
-			m_titleText.text = ConfigDataUtils._0024MGb(_1._0024VBC().TitleStrKey);
-			m_descText.text = ConfigDataUtils._0024MGb(_1._0024VBC().DescStrKey);
-			FillDropItemInfo(_1._0024VBC().DropReward);
-			float num = (float)_1._0024XBC() * 1f;
-			int num2 = _1._0024yBC();
-			bool flag = _1._0024WBC(projectUPlayerContext.GamePlayer._0024ojD());
-			bool flag2 = _1._0024wBC();
-			FillProgressInfo(num, num2, flag2, flag);
+			m_titleText.text = ConfigDataUtils._0024Shb(p1._0024QCC().TitleStrKey);
+			m_descText.text = ConfigDataUtils._0024Shb(p1._0024QCC().DescStrKey);
+			FillDropItemInfo(p1._0024QCC().DropReward);
+			float p2 = (float)p1._0024SCC() * 1f;
+			int num = p1._0024tCC();
+			bool p3 = p1._0024RCC(projectUPlayerContext.GamePlayer._0024qkD());
+			bool p4 = p1._0024rCC();
+			FillProgressInfo(p2, num, p4, p3);
 		}
 	}
 
@@ -38,7 +38,7 @@ public class GuildMissionItemUIController : MissionItemUIBase
 	{
 		if (OnGetMissionReward != null && m_missionInfo != null)
 		{
-			OnGetMissionReward(m_missionInfo._0024uBC());
+			OnGetMissionReward(m_missionInfo._0024pCC());
 		}
 	}
 }

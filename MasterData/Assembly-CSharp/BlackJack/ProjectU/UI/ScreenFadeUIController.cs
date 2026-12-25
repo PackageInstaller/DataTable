@@ -14,45 +14,45 @@ public class ScreenFadeUIController : UIControllerBase
 	[AutoBind("./Main/White/BG", AutoBindAttribute.InitState.NotInit, false)]
 	protected Image m_whitBG;
 
-	public void FadeIn(int _1, Action _1 = null)
+	public void FadeIn(int p1, Action p2 = null)
 	{
-		string text = State(_1, _1: true);
-		bool flag = _1 == 3;
-		m_mainUIState.SetToUIStateExtra(text, flag, _1: true, delegate
+		string p3 = State(p1, p2: true);
+		bool p4 = p1 == 3;
+		m_mainUIState.SetToUIStateExtra(p3, p4, p3: true, (bool flag) =>
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}
 
-	public void FadeOut(int _1, Action _1 = null)
+	public void FadeOut(int p1, Action p2 = null)
 	{
-		string text = State(_1, _1: false);
-		m_mainUIState.SetToUIStateExtra(text, _1: false, _1: true, delegate
+		string p3 = State(p1, p2: false);
+		m_mainUIState.SetToUIStateExtra(p3, p2: false, p3: true, (bool flag) =>
 		{
-			m_mainUIState.SetActiveSafely(_1: false);
-			if (_1 != null)
+			m_mainUIState.SetActiveSafely(p2: false);
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}
 
-	private string State(int _1, bool _1)
+	private string State(int p1, bool p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case 0:
-			if (!_1)
+			if (!p2)
 			{
 				return "BlackClose";
 			}
 			return "BlackShow";
 		case 1:
 			m_whitBG.color = Color.white;
-			if (!_1)
+			if (!p2)
 			{
 				return "WhiteClose";
 			}
@@ -60,7 +60,7 @@ public class ScreenFadeUIController : UIControllerBase
 		case 2:
 		case 3:
 			m_whitBG.color = Color.black;
-			if (!_1)
+			if (!p2)
 			{
 				return "WhiteClose";
 			}

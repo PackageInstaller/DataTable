@@ -4,9 +4,9 @@ public class ArenaOpponentAttackReqNetTask : ArenaNetTask
 {
 	public bool m_isAuto;
 
-	public ArenaOpponentAttackReqNetTask(bool _1)
+	public ArenaOpponentAttackReqNetTask(bool p1)
 	{
-		m_isAuto = _1;
+		m_isAuto = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -27,8 +27,8 @@ public class ArenaOpponentAttackReqNetTask : ArenaNetTask
 		m_playerContext.EventOnArenaOpponentAttackAck -= ArenaOpponentAttackOnMessageAck;
 	}
 
-	private void ArenaOpponentAttackOnMessageAck(int _1)
+	private void ArenaOpponentAttackOnMessageAck(int p1)
 	{
-		OnMessageAck(_1);
+		OnMessageAck(p1);
 	}
 }

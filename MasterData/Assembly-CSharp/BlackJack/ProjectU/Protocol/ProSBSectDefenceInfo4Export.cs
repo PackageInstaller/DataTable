@@ -114,16 +114,16 @@ public sealed class ProSBSectDefenceInfo4Export : IMessage<ProSBSectDefenceInfo4
 	}
 
 	[DebuggerNonUserCode]
-	public ProSBSectDefenceInfo4Export(ProSBSectDefenceInfo4Export _1)
+	public ProSBSectDefenceInfo4Export(ProSBSectDefenceInfo4Export p1)
 		: this()
 	{
-		CityId_ = _1.CityId_;
-		BattleAssistId_ = _1.BattleAssistId_;
-		StrategyId_ = _1.StrategyId_;
-		CharExportInfos_ = _1.CharExportInfos_.Clone();
-		OrganExportInfos_ = _1.OrganExportInfos_.Clone();
-		SeasonId_ = _1.SeasonId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CityId_ = p1.CityId_;
+		BattleAssistId_ = p1.BattleAssistId_;
+		StrategyId_ = p1.StrategyId_;
+		CharExportInfos_ = p1.CharExportInfos_.Clone();
+		OrganExportInfos_ = p1.OrganExportInfos_.Clone();
+		SeasonId_ = p1.SeasonId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -133,47 +133,47 @@ public sealed class ProSBSectDefenceInfo4Export : IMessage<ProSBSectDefenceInfo4
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProSBSectDefenceInfo4Export);
+		return Equals(p1 as ProSBSectDefenceInfo4Export);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProSBSectDefenceInfo4Export _1)
+	public bool Equals(ProSBSectDefenceInfo4Export p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CityId != _1.CityId)
+		if (CityId != p1.CityId)
 		{
 			return false;
 		}
-		if (BattleAssistId != _1.BattleAssistId)
+		if (BattleAssistId != p1.BattleAssistId)
 		{
 			return false;
 		}
-		if (StrategyId != _1.StrategyId)
+		if (StrategyId != p1.StrategyId)
 		{
 			return false;
 		}
-		if (!CharExportInfos_.Equals(_1.CharExportInfos_))
+		if (!CharExportInfos_.Equals(p1.CharExportInfos_))
 		{
 			return false;
 		}
-		if (!OrganExportInfos_.Equals(_1.OrganExportInfos_))
+		if (!OrganExportInfos_.Equals(p1.OrganExportInfos_))
 		{
 			return false;
 		}
-		if (SeasonId != _1.SeasonId)
+		if (SeasonId != p1.SeasonId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -212,33 +212,33 @@ public sealed class ProSBSectDefenceInfo4Export : IMessage<ProSBSectDefenceInfo4
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CityId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CityId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CityId);
 		}
 		if (BattleAssistId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(BattleAssistId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(BattleAssistId);
 		}
 		if (StrategyId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(StrategyId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(StrategyId);
 		}
-		CharExportInfos_.WriteTo(_1, _repeated_CharExportInfos_codec);
-		OrganExportInfos_.WriteTo(_1, _repeated_OrganExportInfos_codec);
+		CharExportInfos_.WriteTo(p1, _repeated_CharExportInfos_codec);
+		OrganExportInfos_.WriteTo(p1, _repeated_OrganExportInfos_codec);
 		if (SeasonId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(SeasonId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(SeasonId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,60 +272,60 @@ public sealed class ProSBSectDefenceInfo4Export : IMessage<ProSBSectDefenceInfo4
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProSBSectDefenceInfo4Export _1)
+	public void MergeFrom(ProSBSectDefenceInfo4Export p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CityId != 0)
+			if (p1.CityId != 0)
 			{
-				CityId = _1.CityId;
+				CityId = p1.CityId;
 			}
-			if (_1.BattleAssistId != 0)
+			if (p1.BattleAssistId != 0)
 			{
-				BattleAssistId = _1.BattleAssistId;
+				BattleAssistId = p1.BattleAssistId;
 			}
-			if (_1.StrategyId != 0)
+			if (p1.StrategyId != 0)
 			{
-				StrategyId = _1.StrategyId;
+				StrategyId = p1.StrategyId;
 			}
-			CharExportInfos_.Add(_1.CharExportInfos_);
-			OrganExportInfos_.Add(_1.OrganExportInfos_);
-			if (_1.SeasonId != 0)
+			CharExportInfos_.Add(p1.CharExportInfos_);
+			OrganExportInfos_.Add(p1.OrganExportInfos_);
+			if (p1.SeasonId != 0)
 			{
-				SeasonId = _1.SeasonId;
+				SeasonId = p1.SeasonId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CityId = _1.ReadInt32();
+				CityId = p1.ReadInt32();
 				break;
 			case 16u:
-				BattleAssistId = _1.ReadInt32();
+				BattleAssistId = p1.ReadInt32();
 				break;
 			case 24u:
-				StrategyId = _1.ReadInt32();
+				StrategyId = p1.ReadInt32();
 				break;
 			case 34u:
-				CharExportInfos_.AddEntriesFrom(_1, _repeated_CharExportInfos_codec);
+				CharExportInfos_.AddEntriesFrom(p1, _repeated_CharExportInfos_codec);
 				break;
 			case 42u:
-				OrganExportInfos_.AddEntriesFrom(_1, _repeated_OrganExportInfos_codec);
+				OrganExportInfos_.AddEntriesFrom(p1, _repeated_OrganExportInfos_codec);
 				break;
 			case 48u:
-				SeasonId = _1.ReadInt32();
+				SeasonId = p1.ReadInt32();
 				break;
 			}
 		}

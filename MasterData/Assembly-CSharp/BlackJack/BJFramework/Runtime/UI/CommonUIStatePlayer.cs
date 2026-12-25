@@ -19,7 +19,7 @@ public class CommonUIStatePlayer : MonoBehaviour
 			Debug.LogError("Cannot Play with Single mode.");
 			break;
 		case UIStateExecuteMode.Serial:
-			SerialPlayOnEnd(_1: true);
+			SerialPlayOnEnd(p1: true);
 			break;
 		case UIStateExecuteMode.Parallel:
 		{
@@ -33,7 +33,7 @@ public class CommonUIStatePlayer : MonoBehaviour
 		}
 	}
 
-	public void SerialPlayOnEnd(bool _1)
+	public void SerialPlayOnEnd(bool p1)
 	{
 		if (m_playCompletedCount == m_stateGroup.Length)
 		{
@@ -45,7 +45,7 @@ public class CommonUIStatePlayer : MonoBehaviour
 		}
 	}
 
-	public void ParallelPlayOnEnd(bool _1)
+	public void ParallelPlayOnEnd(bool p1)
 	{
 		m_playCompletedCount++;
 		if (m_playCompletedCount == m_stateGroup.Length)

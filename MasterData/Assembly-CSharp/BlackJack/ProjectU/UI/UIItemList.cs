@@ -23,96 +23,96 @@ public class UIItemList<T> : IPool where T : UIControllerBase
 
 	public Action<GameObject, bool> m_onActionCreate;
 
-	public void Create(GameObject _1, Transform _1, GameObject _1, int _1, bool _1 = false, Action<GameObject, bool> _1 = null)
+	public void Create(GameObject p1, Transform p2, GameObject p3, int p4, bool p5 = false, Action<GameObject, bool> p6 = null)
 	{
-		m_poolName = _1.name;
+		m_poolName = p3.name;
 		if (m_ItemPool == null)
 		{
-			m_ItemPool = _1.GetComponent<EasyObjectPool>();
+			m_ItemPool = p1.GetComponent<EasyObjectPool>();
 			if (m_ItemPool == null)
 			{
-				m_ItemPool = _1.AddComponent<EasyObjectPool>();
+				m_ItemPool = p1.AddComponent<EasyObjectPool>();
 				m_ItemPool.poolInfo = new PoolInfo[1]
 				{
 					new PoolInfo
 					{
 						fixedSize = false,
-						poolSize = _1,
+						poolSize = p4,
 						poolName = m_poolName,
-						prefab = _1
+						prefab = p3
 					}
 				};
 			}
-			else if (m_ItemPool.poolInfo.FirstOrDefault((PoolInfo poolInfo) => poolInfo.prefab == _1) == null)
+			else if (m_ItemPool.poolInfo.FirstOrDefault((PoolInfo poolInfo) => poolInfo.prefab == p3) == null)
 			{
 				List<PoolInfo> list = m_ItemPool.poolInfo.ToList();
 				PoolInfo item = new PoolInfo
 				{
 					fixedSize = false,
-					poolSize = _1,
+					poolSize = p4,
 					poolName = m_poolName,
-					prefab = _1
+					prefab = p3
 				};
 				list.Add(item);
 				m_ItemPool.poolInfo = list.ToArray();
 			}
 		}
-		m_onActionCreate = _1;
+		m_onActionCreate = p6;
 		if (m_ItemPool != null)
 		{
 			m_ItemPool.EventOnPoolObjectCreated -= OnItemCreate;
 			m_ItemPool.EventOnPoolObjectCreated += OnItemCreate;
 			m_ItemPool.CreatePools();
-			if (!_1)
+			if (!p5)
 			{
-				_1.SetActiveSafely(_1: false);
-				_1.SetParent(m_ItemPool.gameObject);
+				p3.SetActiveSafely(p2: false);
+				p3.SetParent(m_ItemPool.gameObject);
 			}
 		}
-		m_ItemListRoot = _1;
+		m_ItemListRoot = p2;
 	}
 
-	public void OnItemCreate(string _1, GameObject _1)
+	public void OnItemCreate(string p1, GameObject p2)
 	{
-		if (!(_1 != m_poolName) && m_onActionCreate != null)
+		if (!(p1 != m_poolName) && m_onActionCreate != null)
 		{
-			m_onActionCreate(_1, arg2: true);
+			m_onActionCreate(p2, arg2: true);
 		}
 	}
 
-	public LoopScrollRect ReplaceByLoopScroll(ScrollRect _1)
+	public LoopScrollRect ReplaceByLoopScroll(ScrollRect p1)
 	{
 		LoopScrollRect orAddComponent;
-		if (_1.vertical)
+		if (p1.vertical)
 		{
-			orAddComponent = _1.gameObject.GetOrAddComponent<LoopVerticalScrollRect>();
+			orAddComponent = p1.gameObject.GetOrAddComponent<LoopVerticalScrollRect>();
 			orAddComponent.vertical = true;
 			orAddComponent.horizontal = false;
 		}
 		else
 		{
-			orAddComponent = _1.gameObject.GetOrAddComponent<LoopHorizontalScrollRect>();
+			orAddComponent = p1.gameObject.GetOrAddComponent<LoopHorizontalScrollRect>();
 			orAddComponent.vertical = false;
 			orAddComponent.horizontal = true;
 		}
-		orAddComponent.content = _1.content;
-		orAddComponent.movementType = (LoopScrollRect.MovementType)_1.movementType;
-		orAddComponent.elasticity = _1.elasticity;
-		orAddComponent.scrollSensitivity = _1.scrollSensitivity;
-		orAddComponent.viewport = _1.viewport;
-		orAddComponent.horizontalScrollbar = _1.horizontalScrollbar;
-		orAddComponent.horizontalScrollbarVisibility = (LoopScrollRect.ScrollbarVisibility)_1.horizontalScrollbarVisibility;
-		orAddComponent.verticalScrollbar = _1.verticalScrollbar;
-		orAddComponent.verticalScrollbarVisibility = (LoopScrollRect.ScrollbarVisibility)_1.verticalScrollbarVisibility;
+		orAddComponent.content = p1.content;
+		orAddComponent.movementType = (LoopScrollRect.MovementType)p1.movementType;
+		orAddComponent.elasticity = p1.elasticity;
+		orAddComponent.scrollSensitivity = p1.scrollSensitivity;
+		orAddComponent.viewport = p1.viewport;
+		orAddComponent.horizontalScrollbar = p1.horizontalScrollbar;
+		orAddComponent.horizontalScrollbarVisibility = (LoopScrollRect.ScrollbarVisibility)p1.horizontalScrollbarVisibility;
+		orAddComponent.verticalScrollbar = p1.verticalScrollbar;
+		orAddComponent.verticalScrollbarVisibility = (LoopScrollRect.ScrollbarVisibility)p1.verticalScrollbarVisibility;
 		orAddComponent.IPrefabpool = this;
 		m_loopRc = orAddComponent;
 		return orAddComponent;
 	}
 
-	public void SetLoopScroll(LoopScrollRect _1)
+	public void SetLoopScroll(LoopScrollRect p1)
 	{
-		_1.IPrefabpool = this;
-		m_loopRc = _1;
+		p1.IPrefabpool = this;
+		m_loopRc = p1;
 	}
 
 	public void ClearItem()
@@ -147,9 +147,9 @@ public class UIItemList<T> : IPool where T : UIControllerBase
 		return val;
 	}
 
-	public GameObject GetObjectFromPool(string _1, Vector3 _1, Quaternion _1)
+	public GameObject GetObjectFromPool(string p1, Vector3 p2, Quaternion p3)
 	{
-		GameObject objectFromPool = m_ItemPool.GetObjectFromPool(m_poolName, _1, _1);
+		GameObject objectFromPool = m_ItemPool.GetObjectFromPool(m_poolName, p2, p3);
 		if (objectFromPool.GetComponent<T>() == null)
 		{
 			GameObjectUtility.AddControllerToGameObject<T>(objectFromPool);
@@ -161,7 +161,7 @@ public class UIItemList<T> : IPool where T : UIControllerBase
 		return objectFromPool;
 	}
 
-	public GameObject GetObjectFromPool(string _1)
+	public GameObject GetObjectFromPool(string p1)
 	{
 		GameObject objectFromPool = m_ItemPool.GetObjectFromPool(m_poolName);
 		if (objectFromPool.GetComponent<T>() == null)
@@ -171,9 +171,9 @@ public class UIItemList<T> : IPool where T : UIControllerBase
 		return objectFromPool;
 	}
 
-	public void ReturnObjectToPool(GameObject _1, bool _1 = true)
+	public void ReturnObjectToPool(GameObject p1, bool p2 = true)
 	{
-		m_ItemPool.ReturnObjectToPool(_1, _1);
+		m_ItemPool.ReturnObjectToPool(p1, p2);
 	}
 
 	public IEnumerable<T> GetShowItemList()

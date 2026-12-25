@@ -9,9 +9,9 @@ public class TearlessGateHandbookGetItemRewardReqNetTask : PeakArenaNetTaskBase<
 
 	public List<BagItem> rewards { get; private set; }
 
-	public TearlessGateHandbookGetItemRewardReqNetTask(int _1)
+	public TearlessGateHandbookGetItemRewardReqNetTask(int p1)
 	{
-		itemId = _1;
+		itemId = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -31,10 +31,10 @@ public class TearlessGateHandbookGetItemRewardReqNetTask : PeakArenaNetTaskBase<
 		m_playerContext.EventOnTearlessGateHandbookItemRewardReceiveAck -= OnReqItemRewardAck;
 	}
 
-	private void OnReqItemRewardAck(int _1, int _1, List<BagItem> _1)
+	private void OnReqItemRewardAck(int p1, int p2, List<BagItem> p3)
 	{
-		Result = _1;
-		rewards = _1;
+		Result = p1;
+		rewards = p3;
 		OnTransactionComplete();
 	}
 }

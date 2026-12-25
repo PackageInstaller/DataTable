@@ -64,11 +64,11 @@ public class PeakArenaPlusBpAssistUIController : UIControllerBase
 		m_whitchSideBtn.AddClickListener(OnWithSideBtnClick);
 	}
 
-	public void InitAssistInfo(PeakArenaPlayerData _1, PeakArenaPlayerData _1, PeakArenaPlusBpAssistDescUIController _1)
+	public void InitAssistInfo(PeakArenaPlayerData p1, PeakArenaPlayerData p2, PeakArenaPlusBpAssistDescUIController p3)
 	{
-		m_assistDescUICtrl = _1;
+		m_assistDescUICtrl = p3;
 		m_leftAssistInfoList.Clear();
-		foreach (PeakArenaHeroData presentHero in _1.presentHeros)
+		foreach (PeakArenaHeroData presentHero in p1.presentHeros)
 		{
 			int assistId = GetAssistId(presentHero.heroId);
 			if (assistId > 0)
@@ -77,7 +77,7 @@ public class PeakArenaPlusBpAssistUIController : UIControllerBase
 			}
 		}
 		m_rightAssistInfoList.Clear();
-		foreach (PeakArenaHeroData presentHero2 in _1.presentHeros)
+		foreach (PeakArenaHeroData presentHero2 in p2.presentHeros)
 		{
 			int assistId2 = GetAssistId(presentHero2.heroId);
 			if (assistId2 > 0)
@@ -91,12 +91,12 @@ public class PeakArenaPlusBpAssistUIController : UIControllerBase
 		UpdateCurrentAssistInfo();
 	}
 
-	public void RefreshAssistInfo(List<int> _1, List<int> _1, List<int> _1, bool _1, bool _1)
+	public void RefreshAssistInfo(List<int> p1, List<int> p2, List<int> p3, bool p4, bool p5)
 	{
-		m_leftIsMy = _1;
-		m_leftIsBlue = _1;
-		UpdateAssistInfos(m_leftAssistInfoList, _1, _1);
-		UpdateAssistInfos(m_rightAssistInfoList, _1, _1);
+		m_leftIsMy = p4;
+		m_leftIsBlue = p5;
+		UpdateAssistInfos(m_leftAssistInfoList, p1, p3);
+		UpdateAssistInfos(m_rightAssistInfoList, p2, p3);
 		if (m_autoSwitchAssist || m_currentAssistInfoList == null)
 		{
 			UpdateCurrentAssistInfo();
@@ -116,7 +116,7 @@ public class PeakArenaPlusBpAssistUIController : UIControllerBase
 			peakArenaPlusAssistItemUICtrl.SetSelectState(selectedAssistId == currentAssistInfo.m_configId);
 			peakArenaPlusAssistItemUICtrl.ActionOnClick = OnAssistItemClick;
 		}
-		int num = m_currentAssistInfoList.FindIndex((PeakArenaAssistInfo peakArenaAssistInfo) => peakArenaAssistInfo.m_configId == selectedAssistId);
+		int num = m_currentAssistInfoList.FindIndex((PeakArenaAssistInfo p1) => p1.m_configId == selectedAssistId);
 		if (num >= 0)
 		{
 			m_assistDescUICtrl.ShowDescPanel(m_currentAssistInfoList.get_Item(num));
@@ -129,18 +129,18 @@ public class PeakArenaPlusBpAssistUIController : UIControllerBase
 		m_whitchSideState.SetToUIStateExtra(flag ? "MyTurn" : "EnemeyTurn");
 	}
 
-	private void UpdateAssistInfos(List<PeakArenaAssistInfo> _1, List<int> _1, List<int> _1)
+	private void UpdateAssistInfos(List<PeakArenaAssistInfo> p1, List<int> p2, List<int> p3)
 	{
-		List<CharAssistUint> list = _1.Select((int charId) =>
+		List<CharAssistUint> p4 = p2.Select((int charId) =>
 		{
 			CharAssistUint charAssistUint = Singleton<ClassPoolManager>.Instance.Fetch<CharAssistUint>();
 			charAssistUint.m_charId = charId;
 			return charAssistUint;
 		}).ToList();
-		foreach (PeakArenaAssistInfo assistInfo in _1)
+		foreach (PeakArenaAssistInfo assistInfo in p1)
 		{
 			PeakArenaAssistInfo.StateFlag stateFlag = PeakArenaAssistInfo.StateFlag.Active;
-			if (BattleAssistHelper._0024XDb(assistInfo.m_configId, list, out var _))
+			if (BattleAssistHelper._0024dEb(assistInfo.m_configId, p4, out var _))
 			{
 				assistInfo.m_stateFlag = stateFlag;
 				continue;
@@ -150,7 +150,7 @@ public class PeakArenaPlusBpAssistUIController : UIControllerBase
 			int num = 0;
 			if (configDataBattleAssistActiveCondGroupInfo != null)
 			{
-				List<int> _3 = _1.Where((int num4) => num4 != assistInfo.m_eyeHeroId).ToList();
+				List<int> p6 = p2.Where((int num4) => num4 != assistInfo.m_eyeHeroId).ToList();
 				num = configDataBattleAssistActiveCondGroupInfo.ActiveCondList.Count;
 				for (int num2 = 0; num2 < num; num2++)
 				{
@@ -158,12 +158,12 @@ public class PeakArenaPlusBpAssistUIController : UIControllerBase
 					ConfigDataBattleAssistActiveCondInfo configDataBattleAssistActiveCondInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistActiveCondInfo(num3);
 					if (configDataBattleAssistActiveCondInfo != null)
 					{
-						bool flag = FormationHelper.CheckIsGray(ref _3, configDataBattleAssistActiveCondInfo, out var _);
+						bool flag = FormationHelper.CheckIsGray(ref p6, configDataBattleAssistActiveCondInfo, out var _);
 						assistInfo.m_condData.set_Item(num2, new KeyValuePair<int, bool>(num3, !flag));
 					}
 				}
 			}
-			stateFlag = (_1.Contains(assistInfo.m_eyeHeroId) ? PeakArenaAssistInfo.StateFlag.NotActive : (_1.Contains(assistInfo.m_eyeHeroId) ? PeakArenaAssistInfo.StateFlag.Banned : ((assistInfo.CondSatisfiedCnt != num) ? PeakArenaAssistInfo.StateFlag.CantActive : PeakArenaAssistInfo.StateFlag.CanActive)));
+			stateFlag = (p2.Contains(assistInfo.m_eyeHeroId) ? PeakArenaAssistInfo.StateFlag.NotActive : (p3.Contains(assistInfo.m_eyeHeroId) ? PeakArenaAssistInfo.StateFlag.Banned : ((assistInfo.CondSatisfiedCnt != num) ? PeakArenaAssistInfo.StateFlag.CantActive : PeakArenaAssistInfo.StateFlag.CanActive)));
 			assistInfo.m_stateFlag = stateFlag;
 		}
 	}
@@ -192,11 +192,11 @@ public class PeakArenaPlusBpAssistUIController : UIControllerBase
 		UpdateAssistItems();
 	}
 
-	private void UpdateCurrentAssistInfo(List<PeakArenaAssistInfo> _1 = null)
+	private void UpdateCurrentAssistInfo(List<PeakArenaAssistInfo> p1 = null)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_currentAssistInfoList = _1;
+			m_currentAssistInfoList = p1;
 			return;
 		}
 		PeakArenaProcessBase currentProcess = Singleton<PeakArenaManager>.Instance.currentProcess;
@@ -235,66 +235,66 @@ public class PeakArenaPlusBpAssistUIController : UIControllerBase
 		m_currentAssistInfoList.Sort(SortAssist);
 	}
 
-	private int SortAssist(PeakArenaAssistInfo _1, PeakArenaAssistInfo _1)
+	private int SortAssist(PeakArenaAssistInfo p1, PeakArenaAssistInfo p2)
 	{
-		int stateFlag = (int)_1.m_stateFlag;
-		int stateFlag2 = (int)_1.m_stateFlag;
+		int stateFlag = (int)p1.m_stateFlag;
+		int stateFlag2 = (int)p2.m_stateFlag;
 		if (stateFlag != stateFlag2)
 		{
 			return -stateFlag.CompareTo(stateFlag2);
 		}
-		int condSatisfiedCnt = _1.CondSatisfiedCnt;
-		int condSatisfiedCnt2 = _1.CondSatisfiedCnt;
+		int condSatisfiedCnt = p1.CondSatisfiedCnt;
+		int condSatisfiedCnt2 = p2.CondSatisfiedCnt;
 		if (condSatisfiedCnt != condSatisfiedCnt2)
 		{
 			return -condSatisfiedCnt.CompareTo(condSatisfiedCnt2);
 		}
-		if (_1.m_heroOrder != _1.m_heroOrder)
+		if (p1.m_heroOrder != p2.m_heroOrder)
 		{
-			return -_1.m_heroOrder.CompareTo(_1.m_heroOrder);
+			return -p1.m_heroOrder.CompareTo(p2.m_heroOrder);
 		}
-		return _1.m_configId.CompareTo(_1.m_configId);
+		return p1.m_configId.CompareTo(p2.m_configId);
 	}
 
-	private int GetAssistId(int _1)
+	private int GetAssistId(int p1)
 	{
 		int value = 0;
-		if (m_heroAssistCache.TryGetValue(_1, out value))
+		if (m_heroAssistCache.TryGetValue(p1, out value))
 		{
 			return value;
 		}
-		value = CharacterUtil.GetBattleAssistByCharId(_1);
+		value = CharacterUtil.GetBattleAssistByCharId(p1);
 		if (value > 0)
 		{
-			m_heroAssistCache.set_Item(_1, value);
+			m_heroAssistCache.set_Item(p1, value);
 		}
 		return value;
 	}
 
-	private void OnAssistItemClick(int _1)
+	private void OnAssistItemClick(int p1)
 	{
 		PeakArenaPlusAssistItemUICtrl peakArenaPlusAssistItemUICtrl = null;
 		foreach (PeakArenaPlusAssistItemUICtrl item in m_assistItemPool.GetList())
 		{
 			if (item.gameObject.activeSelf)
 			{
-				item.SetSelectState(_1 == item.AssistId);
-				if (_1 == item.AssistId)
+				item.SetSelectState(p1 == item.AssistId);
+				if (p1 == item.AssistId)
 				{
 					peakArenaPlusAssistItemUICtrl = item;
 				}
 			}
 		}
-		if (m_assistDescUICtrl.ShowingAssistId == _1)
+		if (m_assistDescUICtrl.ShowingAssistId == p1)
 		{
 			m_assistDescUICtrl.HideDescPanel();
 			if (peakArenaPlusAssistItemUICtrl != null)
 			{
-				peakArenaPlusAssistItemUICtrl.SetSelectState(_1: false);
+				peakArenaPlusAssistItemUICtrl.SetSelectState(p1: false);
 			}
 			return;
 		}
-		int num = m_currentAssistInfoList.FindIndex((PeakArenaAssistInfo peakArenaAssistInfo) => peakArenaAssistInfo.m_configId == _1);
+		int num = m_currentAssistInfoList.FindIndex((PeakArenaAssistInfo peakArenaAssistInfo) => peakArenaAssistInfo.m_configId == p1);
 		if (num >= 0)
 		{
 			m_assistDescUICtrl.ShowDescPanel(m_currentAssistInfoList.get_Item(num));

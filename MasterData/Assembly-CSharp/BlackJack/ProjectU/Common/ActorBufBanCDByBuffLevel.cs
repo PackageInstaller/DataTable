@@ -4,14 +4,14 @@ namespace BlackJack.ProjectU.Common;
 
 public class ActorBufBanCDByBuffLevel : ActorBufBase
 {
-	public ActorBufBanCDByBuffLevel(int _1, ConfigDataActorBufInfo _1, int _1, int _1)
-		: base(_1, _1, _1, _1)
+	public ActorBufBanCDByBuffLevel(int p1, ConfigDataActorBufInfo p2, int p3, int p4)
+		: base(p1, p2, p3, p4)
 	{
 	}
 
-	protected override void _0024HkC()
+	protected override void _0024flC()
 	{
-		base._0024HkC();
+		base._0024flC();
 	}
 
 	protected SkillGroup _0024pK()
@@ -24,19 +24,19 @@ public class ActorBufBanCDByBuffLevel : ActorBufBase
 		return m_confInfo.FuncParams.get_Item(1);
 	}
 
-	public void _0024qK(ActorSkillBase _1, ref int _1)
+	public void _0024qK(ActorSkillBase p1, ref int p2)
 	{
-		if (_1 > 0 && _1._0024qCA(_0024pK()))
+		if (p2 > 0 && p1._0024vCA(_0024pK()))
 		{
-			if (_0024xK() > _1)
+			if (_0024xK() > p2)
 			{
-				_0024il(_1);
-				_1 = 0;
+				_0024il(p2);
+				p2 = 0;
 			}
 			else
 			{
-				_1 -= _0024xK();
-				m_owner._0024fGC(this);
+				p2 -= _0024xK();
+				m_owner._0024bHC(this);
 			}
 		}
 	}

@@ -11,10 +11,10 @@ public class AbyssChallengeNewHardSweepAccumulateRewardNetTask : NetWorkTaskBase
 
 	public List<BagItem> Rewards { get; private set; }
 
-	public AbyssChallengeNewHardSweepAccumulateRewardNetTask(int _1, int _1)
+	public AbyssChallengeNewHardSweepAccumulateRewardNetTask(int p1, int p2)
 	{
-		RoundId = _1;
-		SweepTimes = _1;
+		RoundId = p1;
+		SweepTimes = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -34,10 +34,10 @@ public class AbyssChallengeNewHardSweepAccumulateRewardNetTask : NetWorkTaskBase
 		m_playerContext.EventOnAbysslChallengeNewHardSweepRewardAck -= OnAck;
 	}
 
-	private void OnAck(int _1, List<BagItem> _1)
+	private void OnAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		Rewards = _1;
+		Result = p1;
+		Rewards = p2;
 		OnTransactionComplete();
 	}
 }

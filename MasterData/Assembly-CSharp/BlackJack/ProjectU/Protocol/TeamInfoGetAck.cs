@@ -78,13 +78,13 @@ public sealed class TeamInfoGetAck : IMessage<TeamInfoGetAck>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public TeamInfoGetAck(TeamInfoGetAck _1)
+	public TeamInfoGetAck(TeamInfoGetAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		Team_ = ((_1.Team_ != null) ? _1.Team_.Clone() : null);
-		FrontOfYouWaitingNums_ = _1.FrontOfYouWaitingNums_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		Team_ = ((p1.Team_ != null) ? p1.Team_.Clone() : null);
+		FrontOfYouWaitingNums_ = p1.FrontOfYouWaitingNums_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class TeamInfoGetAck : IMessage<TeamInfoGetAck>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as TeamInfoGetAck);
+		return Equals(p1 as TeamInfoGetAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(TeamInfoGetAck _1)
+	public bool Equals(TeamInfoGetAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (!object.Equals(Team, _1.Team))
+		if (!object.Equals(Team, p1.Team))
 		{
 			return false;
 		}
-		if (FrontOfYouWaitingNums != _1.FrontOfYouWaitingNums)
+		if (FrontOfYouWaitingNums != p1.FrontOfYouWaitingNums)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class TeamInfoGetAck : IMessage<TeamInfoGetAck>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (Team_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(Team);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(Team);
 		}
 		if (FrontOfYouWaitingNums != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(FrontOfYouWaitingNums);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(FrontOfYouWaitingNums);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,54 +202,54 @@ public sealed class TeamInfoGetAck : IMessage<TeamInfoGetAck>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(TeamInfoGetAck _1)
+	public void MergeFrom(TeamInfoGetAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.Team_ != null)
+		if (p1.Team_ != null)
 		{
 			if (Team_ == null)
 			{
 				Team_ = new ProTeam();
 			}
-			Team.MergeFrom(_1.Team);
+			Team.MergeFrom(p1.Team);
 		}
-		if (_1.FrontOfYouWaitingNums != 0)
+		if (p1.FrontOfYouWaitingNums != 0)
 		{
-			FrontOfYouWaitingNums = _1.FrontOfYouWaitingNums;
+			FrontOfYouWaitingNums = p1.FrontOfYouWaitingNums;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 18u:
 				if (Team_ == null)
 				{
 					Team_ = new ProTeam();
 				}
-				_1.ReadMessage(Team_);
+				p1.ReadMessage(Team_);
 				break;
 			case 24u:
-				FrontOfYouWaitingNums = _1.ReadInt32();
+				FrontOfYouWaitingNums = p1.ReadInt32();
 				break;
 			}
 		}

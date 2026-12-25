@@ -9,9 +9,9 @@ public class XiYouBossChallengeFinishBattleNetTask : NetWorkTaskBase
 
 	public XiyouBossBattleResultInfo BattleResultInfo { get; private set; }
 
-	public XiYouBossChallengeFinishBattleNetTask(BattleRecord _1)
+	public XiYouBossChallengeFinishBattleNetTask(BattleRecord p1)
 	{
-		m_battleRecord = _1;
+		m_battleRecord = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -31,10 +31,10 @@ public class XiYouBossChallengeFinishBattleNetTask : NetWorkTaskBase
 		m_playerContext.EventOnXiYouBossBattleFinishAck -= OnAck;
 	}
 
-	private void OnAck(int _1, XiyouBossBattleResultInfo _1)
+	private void OnAck(int p1, XiyouBossBattleResultInfo p2)
 	{
-		Result = _1;
-		BattleResultInfo = _1;
+		Result = p1;
+		BattleResultInfo = p2;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

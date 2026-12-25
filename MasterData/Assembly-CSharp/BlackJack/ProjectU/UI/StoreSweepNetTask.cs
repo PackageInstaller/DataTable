@@ -9,9 +9,9 @@ public class StoreSweepNetTask : NetWorkTaskBase
 
 	public List<BagItem> Rewards { get; private set; }
 
-	public StoreSweepNetTask(int _1)
+	public StoreSweepNetTask(int p1)
 	{
-		m_storeId = _1;
+		m_storeId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -31,10 +31,10 @@ public class StoreSweepNetTask : NetWorkTaskBase
 		return GameStaticVar.playerContext.SendStoreSweepReq(m_storeId);
 	}
 
-	private void OnSweepAck(int _1, List<BagItem> _1)
+	private void OnSweepAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		Rewards = _1;
+		Result = p1;
+		Rewards = p2;
 		OnTransactionComplete();
 	}
 }

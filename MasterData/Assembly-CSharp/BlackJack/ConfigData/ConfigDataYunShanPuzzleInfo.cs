@@ -168,7 +168,7 @@ public sealed class ConfigDataYunShanPuzzleInfo : IMessage<ConfigDataYunShanPuzz
 		}
 	}
 
-	public string PuzzleWords => ConfigDataUtils._0024MGb(PuzzleWordsStrKey);
+	public string PuzzleWords => ConfigDataUtils._0024Shb(PuzzleWordsStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataYunShanPuzzleInfo()
@@ -176,19 +176,19 @@ public sealed class ConfigDataYunShanPuzzleInfo : IMessage<ConfigDataYunShanPuzz
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataYunShanPuzzleInfo(ConfigDataYunShanPuzzleInfo _1)
+	public ConfigDataYunShanPuzzleInfo(ConfigDataYunShanPuzzleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		VersionTag_ = _1.VersionTag_;
-		CharId_ = _1.CharId_;
-		PreDialogId_ = _1.PreDialogId_;
-		SuccessDialogId_ = _1.SuccessDialogId_;
-		FailDialogId_ = _1.FailDialogId_;
-		OptionList_ = _1.OptionList_.Clone();
-		SuccessOptionId_ = _1.SuccessOptionId_;
-		PuzzleWordsStrKey_ = _1.PuzzleWordsStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		VersionTag_ = p1.VersionTag_;
+		CharId_ = p1.CharId_;
+		PreDialogId_ = p1.PreDialogId_;
+		SuccessDialogId_ = p1.SuccessDialogId_;
+		FailDialogId_ = p1.FailDialogId_;
+		OptionList_ = p1.OptionList_.Clone();
+		SuccessOptionId_ = p1.SuccessOptionId_;
+		PuzzleWordsStrKey_ = p1.PuzzleWordsStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -198,59 +198,59 @@ public sealed class ConfigDataYunShanPuzzleInfo : IMessage<ConfigDataYunShanPuzz
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataYunShanPuzzleInfo);
+		return Equals(p1 as ConfigDataYunShanPuzzleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataYunShanPuzzleInfo _1)
+	public bool Equals(ConfigDataYunShanPuzzleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (VersionTag != _1.VersionTag)
+		if (VersionTag != p1.VersionTag)
 		{
 			return false;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (PreDialogId != _1.PreDialogId)
+		if (PreDialogId != p1.PreDialogId)
 		{
 			return false;
 		}
-		if (SuccessDialogId != _1.SuccessDialogId)
+		if (SuccessDialogId != p1.SuccessDialogId)
 		{
 			return false;
 		}
-		if (FailDialogId != _1.FailDialogId)
+		if (FailDialogId != p1.FailDialogId)
 		{
 			return false;
 		}
-		if (!OptionList_.Equals(_1.OptionList_))
+		if (!OptionList_.Equals(p1.OptionList_))
 		{
 			return false;
 		}
-		if (SuccessOptionId != _1.SuccessOptionId)
+		if (SuccessOptionId != p1.SuccessOptionId)
 		{
 			return false;
 		}
-		if (PuzzleWordsStrKey != _1.PuzzleWordsStrKey)
+		if (PuzzleWordsStrKey != p1.PuzzleWordsStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -304,52 +304,52 @@ public sealed class ConfigDataYunShanPuzzleInfo : IMessage<ConfigDataYunShanPuzz
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (VersionTag != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(VersionTag);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(VersionTag);
 		}
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(CharId);
 		}
 		if (PreDialogId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(PreDialogId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(PreDialogId);
 		}
 		if (SuccessDialogId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(SuccessDialogId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(SuccessDialogId);
 		}
 		if (FailDialogId != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(FailDialogId);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(FailDialogId);
 		}
-		OptionList_.WriteTo(_1, _repeated_OptionList_codec);
+		OptionList_.WriteTo(p1, _repeated_OptionList_codec);
 		if (SuccessOptionId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(SuccessOptionId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(SuccessOptionId);
 		}
 		if (PuzzleWordsStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(PuzzleWordsStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(PuzzleWordsStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -398,40 +398,40 @@ public sealed class ConfigDataYunShanPuzzleInfo : IMessage<ConfigDataYunShanPuzz
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataYunShanPuzzleInfo _1)
+	public void MergeFrom(ConfigDataYunShanPuzzleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.VersionTag != 0)
+		if (p1.VersionTag != 0)
 		{
-			VersionTag = _1.VersionTag;
+			VersionTag = p1.VersionTag;
 		}
-		if (_1.CharId != 0)
+		if (p1.CharId != 0)
 		{
-			CharId = _1.CharId;
+			CharId = p1.CharId;
 		}
-		if (_1.PreDialogId != 0)
+		if (p1.PreDialogId != 0)
 		{
-			PreDialogId = _1.PreDialogId;
+			PreDialogId = p1.PreDialogId;
 		}
-		if (_1.SuccessDialogId != 0)
+		if (p1.SuccessDialogId != 0)
 		{
-			SuccessDialogId = _1.SuccessDialogId;
+			SuccessDialogId = p1.SuccessDialogId;
 		}
-		if (_1.FailDialogId != 0)
+		if (p1.FailDialogId != 0)
 		{
-			FailDialogId = _1.FailDialogId;
+			FailDialogId = p1.FailDialogId;
 		}
 		if (OptionList_ == CommonFields.DefaultInts)
 		{
 			OptionList_ = CommonFields.TempInts;
-			OptionList_.Add(_1.OptionList_);
+			OptionList_.Add(p1.OptionList_);
 			if (OptionList_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -443,54 +443,54 @@ public sealed class ConfigDataYunShanPuzzleInfo : IMessage<ConfigDataYunShanPuzz
 		}
 		else
 		{
-			OptionList_.Add(_1.OptionList_);
+			OptionList_.Add(p1.OptionList_);
 		}
-		if (_1.SuccessOptionId != 0)
+		if (p1.SuccessOptionId != 0)
 		{
-			SuccessOptionId = _1.SuccessOptionId;
+			SuccessOptionId = p1.SuccessOptionId;
 		}
-		if (_1.PuzzleWordsStrKey.Length != 0)
+		if (p1.PuzzleWordsStrKey.Length != 0)
 		{
-			PuzzleWordsStrKey = _1.PuzzleWordsStrKey;
+			PuzzleWordsStrKey = p1.PuzzleWordsStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				VersionTag = _1.ReadInt32();
+				VersionTag = p1.ReadInt32();
 				break;
 			case 32u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 40u:
-				PreDialogId = _1.ReadInt32();
+				PreDialogId = p1.ReadInt32();
 				break;
 			case 48u:
-				SuccessDialogId = _1.ReadInt32();
+				SuccessDialogId = p1.ReadInt32();
 				break;
 			case 56u:
-				FailDialogId = _1.ReadInt32();
+				FailDialogId = p1.ReadInt32();
 				break;
 			case 64u:
 			case 66u:
 				if (OptionList_ == CommonFields.DefaultInts)
 				{
 					OptionList_ = CommonFields.TempInts;
-					OptionList_.AddEntriesFrom(_1, _repeated_OptionList_codec);
+					OptionList_.AddEntriesFrom(p1, _repeated_OptionList_codec);
 					if (OptionList_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -502,14 +502,14 @@ public sealed class ConfigDataYunShanPuzzleInfo : IMessage<ConfigDataYunShanPuzz
 				}
 				else
 				{
-					OptionList_.AddEntriesFrom(_1, _repeated_OptionList_codec);
+					OptionList_.AddEntriesFrom(p1, _repeated_OptionList_codec);
 				}
 				break;
 			case 72u:
-				SuccessOptionId = _1.ReadInt32();
+				SuccessOptionId = p1.ReadInt32();
 				break;
 			case 82u:
-				PuzzleWordsStrKey = string.Intern(_1.ReadString());
+				PuzzleWordsStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

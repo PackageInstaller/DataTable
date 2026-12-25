@@ -10,56 +10,56 @@ public class DramaHideGameObject : DramaBase
 
 	public DramaAttachType m_attachType;
 
-	public override bool TryGet(string _1, ref float _1)
+	public override bool TryGet(string p1, ref float p2)
 	{
-		if (_1 != null && _1 == "Duration")
+		if (p1 != null && p1 == "Duration")
 		{
-			_1 = msDuration;
+			p2 = msDuration;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public bool TryGet(string _1, ref GameObject _1)
+	public bool TryGet(string p1, ref GameObject p2)
 	{
-		if (_1 != null && _1 == "GameObject")
+		if (p1 != null && p1 == "GameObject")
 		{
-			_1 = msGameObject;
-			if (_1 == null)
+			p2 = msGameObject;
+			if (p2 == null)
 			{
-				base.TryGet(_1, ref _1);
+				base.TryGet(p1, ref p2);
 			}
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public bool TryGet(string _1, ref DramaAttachType _1)
+	public bool TryGet(string p1, ref DramaAttachType p2)
 	{
-		if (_1 != null && _1 == "attachType")
+		if (p1 != null && p1 == "attachType")
 		{
-			_1 = m_attachType;
+			p2 = m_attachType;
 			return true;
 		}
-		return base.TryGet(_1, ref _1);
+		return base.TryGet(p1, ref p2);
 	}
 
-	public override void Set(string _1, float _1)
+	public override void Set(string p1, float p2)
 	{
-		if (_1 != null && _1 == "Duration")
+		if (p1 != null && p1 == "Duration")
 		{
-			msDuration = _1;
+			msDuration = p2;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
-	public void Set(string _1, GameObject _1)
+	public void Set(string p1, GameObject p2)
 	{
-		if (_1 != null && _1 == "GameObject")
+		if (p1 != null && p1 == "GameObject")
 		{
-			msGameObject = _1;
+			msGameObject = p2;
 		}
-		base.Set(_1, _1);
+		base.Set(p1, p2);
 	}
 
 	public override bool ParseData()
@@ -73,7 +73,7 @@ public class DramaHideGameObject : DramaBase
 	{
 		if (msGameObject != null)
 		{
-			msGameObject.SetActiveSafely(_1: false);
+			msGameObject.SetActiveSafely(p2: false);
 		}
 		else
 		{
@@ -82,15 +82,15 @@ public class DramaHideGameObject : DramaBase
 		base.OnStart();
 	}
 
-	protected override void OnTick(float _1)
+	protected override void OnTick(float p1)
 	{
 		if (!IsEnd())
 		{
-			msDuration -= _1;
+			msDuration -= p1;
 			if (msDuration <= 0f)
 			{
 				mbCheckEnd = true;
-				msGameObject.SetActiveSafely(_1: true);
+				msGameObject.SetActiveSafely(p2: true);
 			}
 		}
 	}

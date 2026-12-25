@@ -6,23 +6,23 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerChasmBase
 {
-	bool _0024UND(int _1, int _1, out int _1);
+	bool _0024WOD(int p1, int p2, out int p3);
 
-	void _0024vND(int _1, int _1);
+	void _0024xOD(int p1, int p2);
 
-	bool _0024VND(int _1, int _1, out int _1, out int _1);
+	bool _0024XOD(int p1, int p2, out int p3, out int p4);
 
-	void _0024wND(int _1, int _1);
+	void _0024yOD(int p1, int p2);
 
-	IEnumerable<int> _0024Xud();
+	IEnumerable<int> _0024Zvd();
 
-	void _0024yud(int _1, int _1, bool _1, DateTime _1);
+	void _0024aVd(int p1, int p2, bool p3, DateTime p4);
 
-	void _0024Yud(ProChasmInfo _1);
+	void _0024AVd(ProChasmInfo p1);
 
-	void _0024WND(int _1);
+	void _0024YOD(int p1);
 
-	void _0024xND();
+	void _0024zOD();
 
-	bool _0024zud();
+	bool _0024bVd();
 }

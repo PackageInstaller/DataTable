@@ -48,36 +48,36 @@ public class WorldMapEnterScenarioUIController : UIControllerBase
 	[AutoBind("./SkipButton", AutoBindAttribute.InitState.NotInit, false)]
 	protected Button m_skipButton;
 
-	public void UpdateView(int _1)
+	public void UpdateView(int p1)
 	{
-		ConfigDataWayPointChapterInfo configDataWayPointChapterInfo = ConfigDataLoader.Instance.GetConfigDataWayPointChapterInfo(_1);
+		ConfigDataWayPointChapterInfo configDataWayPointChapterInfo = ConfigDataLoader.Instance.GetConfigDataWayPointChapterInfo(p1);
 		UpdateChapterInfo(configDataWayPointChapterInfo);
 		UpdatePerotry(configDataWayPointChapterInfo);
-		if (!string.IsNullOrEmpty(ConfigDataUtils._0024MGb(configDataWayPointChapterInfo.PeotryStrKey)))
+		if (!string.IsNullOrEmpty(ConfigDataUtils._0024Shb(configDataWayPointChapterInfo.PeotryStrKey)))
 		{
-			m_mainStateCtrl.SetToUIStateExtra("PoetryShow", _1: false, _1: true, (bool flag) =>
+			m_mainStateCtrl.SetToUIStateExtra("PoetryShow", p2: false, p3: true, (bool flag) =>
 			{
 				if (flag)
 				{
 					AudioPlayUtility.PlayUIMusic("BGM_WorldMap_ZhangJieKaiQi");
-					ShowStoryAni(_1: false);
+					ShowStoryAni(p1: false);
 				}
 			});
 		}
 		else
 		{
 			AudioPlayUtility.PlayUIMusic("BGM_WorldMap_ZhangJieKaiQi");
-			ShowStoryAni(_1: false);
+			ShowStoryAni(p1: false);
 		}
 	}
 
-	private void ShowStoryAni(bool _1)
+	private void ShowStoryAni(bool p1)
 	{
-		Singleton<EventManager>.Instance._0024vNb(EventID.EnterScenario_PeotryEnd);
-		m_mainStateCtrl.SetToUIStateExtra("StoryShow", _1: false, _1: true, OnShowEnd);
+		Singleton<EventManager>.Instance._0024bOb(EventID.EnterScenario_PeotryEnd);
+		m_mainStateCtrl.SetToUIStateExtra("StoryShow", p2: false, p3: true, OnShowEnd);
 	}
 
-	private void OnShowEnd(bool _1)
+	private void OnShowEnd(bool p1)
 	{
 		if (actionOnEnd != null)
 		{
@@ -85,48 +85,48 @@ public class WorldMapEnterScenarioUIController : UIControllerBase
 		}
 	}
 
-	public void UpdatePerotry(ConfigDataWayPointChapterInfo _1)
+	public void UpdatePerotry(ConfigDataWayPointChapterInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			string[] array = ConfigDataUtils._0024MGb(_1.PeotryStrKey).Split('|');
-			SetSinleText(m_lineText1, 0, array);
-			SetSinleText(m_lineText2, 1, array);
-			SetSinleText(m_lineText3, 2, array);
-			SetSinleText(m_lineText4, 3, array);
+			string[] p2 = ConfigDataUtils._0024Shb(p1.PeotryStrKey).Split('|');
+			SetSinleText(m_lineText1, 0, p2);
+			SetSinleText(m_lineText2, 1, p2);
+			SetSinleText(m_lineText3, 2, p2);
+			SetSinleText(m_lineText4, 3, p2);
 		}
 	}
 
-	private void UpdateChapterInfo(ConfigDataWayPointChapterInfo _1)
+	private void UpdateChapterInfo(ConfigDataWayPointChapterInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_chapterText.text = ConfigDataUtils._0024MGb(_1.NameStrKey);
-			m_nameText.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
-			SetSingleSprite(m_iconImage1, _1.ChapterIcon1);
-			SetSingleSprite(m_iconImage2, _1.ChapterIcon2);
-			SetSingleSprite(m_iconImage3, _1.ChapterIcon3);
-			SetSingleSprite(m_iconImage4, _1.ChapterIcon4);
+			m_chapterText.text = ConfigDataUtils._0024Shb(p1.NameStrKey);
+			m_nameText.text = ConfigDataUtils._0024Shb(p1.DescStrKey);
+			SetSingleSprite(m_iconImage1, p1.ChapterIcon1);
+			SetSingleSprite(m_iconImage2, p1.ChapterIcon2);
+			SetSingleSprite(m_iconImage3, p1.ChapterIcon3);
+			SetSingleSprite(m_iconImage4, p1.ChapterIcon4);
 		}
 	}
 
-	private void SetSinleText(Text _1, int _1, string[] _1)
+	private void SetSinleText(Text p1, int p2, string[] p3)
 	{
-		if (_1 < _1.Length)
+		if (p2 < p3.Length)
 		{
-			_1.text = _1[_1];
+			p1.text = p3[p2];
 		}
 		else
 		{
-			_1.text = "";
+			p1.text = "";
 		}
 	}
 
-	private void SetSingleSprite(Image _1, string _1)
+	private void SetSingleSprite(Image p1, string p2)
 	{
-		if (!string.IsNullOrEmpty(_1))
+		if (!string.IsNullOrEmpty(p2))
 		{
-			_1.sprite = AssetUtility.GetSprite(_1);
+			p1.sprite = AssetUtility.GetSprite(p2);
 		}
 	}
 
@@ -142,11 +142,11 @@ public class WorldMapEnterScenarioUIController : UIControllerBase
 		{
 			if (m_mainStateCtrl.GetCurrentUIState().StateName == "PoetryShow")
 			{
-				ShowStoryAni(_1: false);
+				ShowStoryAni(p1: false);
 			}
 			else
 			{
-				OnShowEnd(_1: false);
+				OnShowEnd(p1: false);
 			}
 		}
 	}

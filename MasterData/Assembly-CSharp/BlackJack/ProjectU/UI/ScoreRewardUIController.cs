@@ -47,41 +47,41 @@ public class ScoreRewardUIController : UIControllerBase
 
 	private const string CloseStateName = "Close";
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void RefreshUI(int _1, IEnumerable<ScoreRewardItemData> _1)
+	public void RefreshUI(int p1, IEnumerable<ScoreRewardItemData> p2)
 	{
-		RefreshHeadUI(_1);
-		RefreshRewardList(_1, _1);
+		RefreshHeadUI(p1);
+		RefreshRewardList(p1, p2);
 	}
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_rewardItem.SetActiveSafely(_1: false);
+		m_rewardItem.SetActiveSafely(p2: false);
 		m_itemPool.Setup(m_rewardItem, m_content);
 	}
 
-	private void RefreshHeadUI(int _1)
+	private void RefreshHeadUI(int p1)
 	{
-		string text = GameStaticVar.gamePlayer._0024uiD().ToString();
+		string text = GameStaticVar.gamePlayer._0024wjD().ToString();
 		m_levelText.text = text;
-		m_scoreValueText.text = _1.ToString();
-		int headPortrait = HeadIconTools.GetHeadPortrait(GameStaticVar.gamePlayer._0024wiD());
+		m_scoreValueText.text = p1.ToString();
+		int headPortrait = HeadIconTools.GetHeadPortrait(GameStaticVar.gamePlayer._0024yjD());
 		UIUtility.SetSmallHeadIcon(m_charImage, m_rarityImage, headPortrait);
-		UIUtility.SetSelfPlayerHeadFrame(m_headFrameDummy.transform, GameStaticVar.gamePlayer._0024xiD());
+		UIUtility.SetSelfPlayerHeadFrame(m_headFrameDummy.transform, GameStaticVar.gamePlayer._0024zjD());
 	}
 
-	private void RefreshRewardList(int _1, IEnumerable<ScoreRewardItemData> _1)
+	private void RefreshRewardList(int p1, IEnumerable<ScoreRewardItemData> p2)
 	{
 		m_itemPool.Deactive();
-		foreach (ScoreRewardItemData item in _1)
+		foreach (ScoreRewardItemData item in p2)
 		{
-			m_itemPool.Allocate().RefreshUI(item.m_dropGroupId, item.m_score, _1);
+			m_itemPool.Allocate().RefreshUI(item.m_dropGroupId, item.m_score, p1);
 		}
 	}
 }

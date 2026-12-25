@@ -30,26 +30,26 @@ public class BattleHistoryHeroItemUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void RefreshView(PassLevelRecordCharInfo _1)
+	public void RefreshView(PassLevelRecordCharInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
-			m_rootStateCtrl.SetToUIStateExtra("Empty", true, false);
+			m_rootStateCtrl.SetToUIStateExtra("Empty", p2: true, p3: false);
 			return;
 		}
-		m_rootStateCtrl.SetToUIStateExtra("Normal", true, false);
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.CharId);
+		m_rootStateCtrl.SetToUIStateExtra("Normal", p2: true, p3: false);
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.CharId);
 		if (configDataCharacterInfo != null)
 		{
-			Rarity rarity = _1.Rarity;
+			Rarity rarity = p1.Rarity;
 			if (rarity == Rarity.Rarity_None)
 			{
 				rarity = configDataCharacterInfo.Rarity;
 			}
 			m_qualityImg.sprite = AssetUtility.GetSprite(UIUtility.GetItemFrame(rarity));
-			m_heroImg.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath(_1.SkinId));
-			m_levelTxt.text = _1.Level.ToString();
-			ActorSignCareerCtrl.SetInfo(_1.CharId, m_propertyDummy);
+			m_heroImg.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterCircleHeadIconPath(p1.SkinId));
+			m_levelTxt.text = p1.Level.ToString();
+			ActorSignCareerCtrl.SetInfo(p1.CharId, m_propertyDummy);
 		}
 	}
 }

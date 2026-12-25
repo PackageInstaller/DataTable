@@ -4,5 +4,5 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerActivityCamp : IGamePlayerActivityCampBase
 {
-	void _0024wSd(int _1, int _1, sbyte _1);
+	void _0024yTd(int p1, int p2, sbyte p3);
 }

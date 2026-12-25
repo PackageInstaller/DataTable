@@ -28,14 +28,14 @@ public class ReinforceGetUICtrl : UIControllerBase
 		m_closeBtn.onClick.AddListener(OnCloseClick);
 	}
 
-	public void UpdateView(int _1, int _1)
+	public void UpdateView(int p1, int p2)
 	{
-		ConfigDataCharacterReInforceInfo configDataCharacterReInforceInfo = ConfigDataLoader.Instance.GetConfigDataCharacterReInforceInfo(_1);
+		ConfigDataCharacterReInforceInfo configDataCharacterReInforceInfo = ConfigDataLoader.Instance.GetConfigDataCharacterReInforceInfo(p2);
 		if (configDataCharacterReInforceInfo != null)
 		{
 			m_mainStateCtrl.SetToUIStateExtra("Show");
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
-			int skillId = configDataCharacterReInforceInfo.GetSkillId(staticActor._0024BFC(), _1: true);
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p1);
+			int skillId = configDataCharacterReInforceInfo.GetSkillId(staticActor._0024xgC(), p2: true);
 			ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(skillId);
 			m_skillIcon.sprite = AssetUtility.GetSprite(configDataSkillInfo.Icon);
 			m_skillName.SetTextSafely(configDataSkillInfo.Name);

@@ -8,9 +8,9 @@ public class SouShenBattleFinishNetTask : NetWorkTaskBase<SouShenBattleFinishNet
 
 	public SouShenBattleResultInfo ResultInfo { get; set; }
 
-	public SouShenBattleFinishNetTask(BattleRecord _1)
+	public SouShenBattleFinishNetTask(BattleRecord p1)
 	{
-		m_record = _1;
+		m_record = p1;
 	}
 
 	protected override bool StartNetWorking()
@@ -30,10 +30,10 @@ public class SouShenBattleFinishNetTask : NetWorkTaskBase<SouShenBattleFinishNet
 		m_playerContext.EventOnSouShenBattleFinishAck -= OnBattleFinishAck;
 	}
 
-	private void OnBattleFinishAck(int _1, SouShenBattleResultInfo _1)
+	private void OnBattleFinishAck(int p1, SouShenBattleResultInfo p2)
 	{
-		Result = _1;
-		ResultInfo = _1;
+		Result = p1;
+		ResultInfo = p2;
 		OnTransactionComplete();
 	}
 }

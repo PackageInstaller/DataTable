@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Common;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class BranchEventUITask(string _1) : UITask(typeof(BuyEnergyUITask).Name)
+public sealed class BranchEventUITask(string p1) : UITask(typeof(BuyEnergyUITask).Name)
 {
 	private BranchEventUIController m_mainCtrl;
 
@@ -37,8 +37,8 @@ public sealed class BranchEventUITask(string _1) : UITask(typeof(BuyEnergyUITask
 
 	public static BranchEventUITask StartUITask()
 	{
-		UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(BranchEventUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentCustom, true) is BranchEventUITask result))
+		UIIntentCustom p = new UIIntentCustom(typeof(BranchEventUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p, p2: true) is BranchEventUITask result))
 		{
 			Debug.LogError("start BuyEnergyUITask error! ");
 			return null;
@@ -46,9 +46,9 @@ public sealed class BranchEventUITask(string _1) : UITask(typeof(BuyEnergyUITask
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -61,9 +61,9 @@ public sealed class BranchEventUITask(string _1) : UITask(typeof(BuyEnergyUITask
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()

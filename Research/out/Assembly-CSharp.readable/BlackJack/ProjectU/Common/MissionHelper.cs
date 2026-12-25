@@ -1,0 +1,528 @@
+using System;
+using BlackJack.ConfigData;
+
+namespace BlackJack.ProjectU.Common;
+
+public static class MissionHelper
+{
+	public static bool _0024WJb(MissionType p1)
+	{
+		if (p1 != MissionType.MissionType_DailyMission && p1 != MissionType.MissionType_Camp && p1 != MissionType.MissionType_StrangeMazeDaily && p1 != MissionType.MissionType_MoziDaily && p1 != MissionType.MissionType_BuddhaDaily && p1 != MissionType.MissionType_BattlePassDaily && p1 != MissionType.MissionType_CliqueChallengeDaily && p1 != MissionType.MissionType_ActivityDaily && p1 != MissionType.MissionType_FishDaily && p1 != MissionType.MissionType_HiddenDaily)
+		{
+			return p1 == MissionType.MissionType_HotSpringDaily;
+		}
+		return true;
+	}
+
+	public static bool _0024xJb(MissionType p1)
+	{
+		return p1 == MissionType.MissionType_TearlessGateWeekly;
+	}
+
+	public static bool _0024XJb(MissionType p1)
+	{
+		if (p1 != MissionType.MissionType_Achievements)
+		{
+			return p1 == MissionType.MissionType_Challenge;
+		}
+		return true;
+	}
+
+	public static bool _0024yJb(MissionType p1)
+	{
+		if (p1 != MissionType.MissionType_ArenaChallenge)
+		{
+			return p1 == MissionType.MissionType_ArenaCopreation;
+		}
+		return true;
+	}
+
+	public static bool _0024YJb(MissionType p1)
+	{
+		if (p1 != MissionType.MissionType_Hide && p1 != MissionType.MissionType_CliqueManual && p1 != MissionType.MissionType_TearlessGateFaBao)
+		{
+			return p1 == MissionType.MissionType_PeakArenaAchieveTask;
+		}
+		return true;
+	}
+
+	public static int _0024zJb(this ConfigDataMissionInfo p1, int p2)
+	{
+		if (p2 >= p1.CompleteCondList.Count || p2 < 0)
+		{
+			DebugUtility._0024WDb("GetCompleteCondMaxProgress condIndex overflow, id={0} condIndex={1}", p1.ID, p2);
+			return int.MaxValue;
+		}
+		MissionCompleteCondInfo missionCompleteCondInfo = p1.CompleteCondList.get_Item(p2);
+		switch (missionCompleteCondInfo.CondType)
+		{
+		case MissionCompleteCondType.MissionCompleteCondType_PlayerLevel:
+		case MissionCompleteCondType.MissionCompleteCondType_AccPlayerLoginDays:
+		case MissionCompleteCondType.MissionCompleteCondType_ConsumeCrystal:
+		case MissionCompleteCondType.MissionCompleteCondType_ConsumeGold:
+		case MissionCompleteCondType.MissionCompleteCondType_ConsumeEnergy:
+		case MissionCompleteCondType.MissionCompleteCondType_CrystalBuyEngeryTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_AccConsumeCrystal:
+		case MissionCompleteCondType.MissionCompleteCondType_AccConsumeGold:
+		case MissionCompleteCondType.MissionCompleteCondType_AccConsumeEnergy:
+		case MissionCompleteCondType.MissionCompleteCondType_AccCrystalBuyEngeryTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterNums:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterEquipEnchantmentTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterInnerMaxGradeNums:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterStargazingLevelUpTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterUseAddExpItem:
+		case MissionCompleteCondType.MissionCompleteCondType_AccCharacterUseAddExpItem:
+		case MissionCompleteCondType.MissionCompleteCondType_FriendInviteNums:
+		case MissionCompleteCondType.MissionCompleteCondType_AccFriendInviteNums:
+		case MissionCompleteCondType.MissionCompleteCondType_FriendNums:
+		case MissionCompleteCondType.MissionCompleteCondType_ArenaWinTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_AccArenaWinTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_AccArenaConsecutiveWin:
+		case MissionCompleteCondType.MissionCompleteCondType_ArenaConsecutiveWin:
+		case MissionCompleteCondType.MissionCompleteCondType_AccBattleAchievementNums:
+		case MissionCompleteCondType.MissionCompleteCondType_AccArrestWarrantDefeatNums:
+		case MissionCompleteCondType.MissionCompleteCondType_WayPointEventFortuitousTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_AccWayPointEventFortuitousTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterInnerGradeNums:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteDelegateMissionNums:
+		case MissionCompleteCondType.MissionCompleteCondType_AccCompleteDelegateMissionNums:
+		case MissionCompleteCondType.MissionCompleteCondType_ArenaTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_AccArenaTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_ArenaChallengeMysteryNums:
+		case MissionCompleteCondType.MissionCompleteCondType_ArenaPoints:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterEquipEnhanceTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_SelectRecipeNums:
+		case MissionCompleteCondType.MissionCompleteCondType_ComposeItemNums:
+		case MissionCompleteCondType.MissionCompleteCondType_AccSelectRecipeNums:
+		case MissionCompleteCondType.MissionCompleteCondType_AccComposeItemNums:
+		case MissionCompleteCondType.MissionCompleteCondType_AccDecomposeItemHeavenDustCount:
+		case MissionCompleteCondType.MissionCompleteCondType_ResetSkillNums:
+		case MissionCompleteCondType.MissionCompleteCondType_JoinGuildExpeditionNums:
+		case MissionCompleteCondType.MissionCompleteCondType_GuildSharedAssistNums:
+		case MissionCompleteCondType.MissionCompleteCondType_AccJoinGuildExpeditionNums:
+		case MissionCompleteCondType.MissionCompleteCondType_AccGuildSharedAssistNums:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteCliqueMission:
+		case MissionCompleteCondType.MissionCompleteCondType_ComposeSeal:
+		case MissionCompleteCondType.MissionCompleteCondType_CompletedHalloweenGroupNums:
+		case MissionCompleteCondType.MissionCompleteCondType_PlayerLoginDays:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterWeaponEnhanceNum:
+		case MissionCompleteCondType.MissionCompleteCondType_CompletedDangerFortuitousNum:
+		case MissionCompleteCondType.MissionCompleteCondType_TributeShrineNum:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteAllDailyMissionNum:
+		case MissionCompleteCondType.MissionCompleteCondType_BattleWithTeamNum:
+		case MissionCompleteCondType.MissionCompleteCondType_ShareNum:
+		case MissionCompleteCondType.MissionCompleteCondType_GetFootprint:
+		case MissionCompleteCondType.MissionCompleteCondType_CompletePeakArenaBattle:
+		case MissionCompleteCondType.MissionCompleteCondType_KillShilipoGameBuffMonster:
+		case MissionCompleteCondType.MissionCompleteCondType_ShilipoGameCompletedNum:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteJiuruTowerNum:
+		case MissionCompleteCondType.MissionCompleteCondType_CondenseStarCrystal:
+		case MissionCompleteCondType.MissionCompleteCondType_MakeMoneyGameLevel:
+		case MissionCompleteCondType.MissionCompleteCondType_MakeMoneyGameCompletedCount:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteCliqueChallengeSweepNum:
+		case MissionCompleteCondType.MissionCompleteCondType_BattleAssistCount:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterHomeAchievementCompletedCount:
+		case MissionCompleteCondType.MissionCompleteCondType_HomeCharacterLevelNums:
+		case MissionCompleteCondType.MissionCompleteCondType_GuildWarJoinCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SoulRemakeCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SoulRedefineCount:
+		case MissionCompleteCondType.MissionCompleteCondType_FriendAidUseComplete:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteAppointTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_GainDailyMissionScore:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteSpecificWorldWayPointTimes:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_KillMakeMoneyGameMonsterAllGame:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteMissionNumWhenWaitConfirm:
+			return missionCompleteCondInfo.P2;
+		case MissionCompleteCondType.MissionCompleteCondType_MakeMoneyGameHighestScore:
+		case MissionCompleteCondType.MissionCompleteCondType_KillMakeMoneyGameMonsterSignalGame:
+		case MissionCompleteCondType.MissionCompleteCondType_NotKillMakeMoneyGameMonster:
+			return 1;
+		case MissionCompleteCondType.MissionCompleteCondType_CompletedLionDanceSong:
+		case MissionCompleteCondType.MissionCompleteCondType_CompletedLionDanceSongMoreThanBatterCount:
+		case MissionCompleteCondType.MissionCompleteCondType_CompletedLionDanceSongMoreThanBlowCount:
+			return 1;
+		case MissionCompleteCondType.MissionCompleteCondType_CompletedLionDanceCount:
+		case MissionCompleteCondType.MissionCompleteCondType_CompletedLionDanceAllSongAllMode:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterDivineWeaponEnhance:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterWeaponGradeTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterInnerForceRefineLightNum:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_RiftWinTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_AccRiftWinTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_RiftChapterStarNums:
+		case MissionCompleteCondType.MissionCompleteCondType_SelectCard:
+		case MissionCompleteCondType.MissionCompleteCondType_AccSelectCard:
+		case MissionCompleteCondType.MissionCompleteCondType_AccSelectCardRatiyCharacter:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterLevelNums:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterLevel:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterStarNums:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterRatiyNums:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterEquipSectionNums:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterStargazingTotalLevelNums:
+		case MissionCompleteCondType.MissionCompleteCondType_AccCharacterJoinBattle:
+		case MissionCompleteCondType.MissionCompleteCondType_DistrictPrestigeLevelNums:
+		case MissionCompleteCondType.MissionCompleteCondType_SecretsVictoryTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_SpecialWayPointEventFortuitousTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterInnerGrade:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterInnerLevelTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteQualityDelegateMissionNums:
+		case MissionCompleteCondType.MissionCompleteCondType_AccCompleteQualityDelegateMissionNums:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterWeaponGrade:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterWeaponLevelNums:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterWeaponGradeNums:
+		case MissionCompleteCondType.MissionCompleteCondType_SoulStoneUpTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_AccSoulStoneUpTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterAchievementPointsNums:
+		case MissionCompleteCondType.MissionCompleteCondType_ArenaWinTimesWithoutCareer:
+		case MissionCompleteCondType.MissionCompleteCondType_ArenaWinTimesOnlyRarity:
+		case MissionCompleteCondType.MissionCompleteCondType_ArenaWinTimesWithoutRarity:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteMountainChapterTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_HaveSeal:
+		case MissionCompleteCondType.MissionCompleteCondType_CompletedHalloweenNums:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteWayPointTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_ArenaWinTimesWithoutActorSign:
+		case MissionCompleteCondType.MissionCompleteCondType_AccCompleteDelegateMissionById:
+		case MissionCompleteCondType.MissionCompleteCondType_KillShilipoGameMonster:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteJiuruTowerLevel:
+		case MissionCompleteCondType.MissionCompleteCondType_ConsumeCurrency:
+		case MissionCompleteCondType.MissionCompleteCondType_FinishBossChallengeExNum:
+		case MissionCompleteCondType.MissionCompleteCondType_BuyItemFromFixedStoreNums:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterStargazingLevelWithBigStarNums:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterDivineWeaponLevelNums:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterTotalBigStarNums:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteCliqueChallengeTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteSwordCompetitionPointTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_FaBaoChallengeStarNums:
+		case MissionCompleteCondType.MissionCompleteCondType_ConsumeItem:
+			return missionCompleteCondInfo.P2;
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterRatiyCareerNums:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterStargazingNums:
+		case MissionCompleteCondType.MissionCompleteCondType_HaveSoulStone:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterStarRirityNums:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteOldRegionTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_AccCompleteOldRegionTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterDivineWeaponUnitTypeIndexNums:
+		case MissionCompleteCondType.MissionCompleteCondType_SuhunTimes:
+			return missionCompleteCondInfo.P3;
+		case MissionCompleteCondType.MissionCompleteCondType_TimeOut:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteRiftSection:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteRiftChapter:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterLearnSkill:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteAllDailyMission:
+		case MissionCompleteCondType.MissionCompleteCondType_BattleAchievement:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteDelegateMission:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteMission:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteSecretsSection:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteCreateLifeLvSections:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteSpiritLvSections:
+		case MissionCompleteCondType.MissionCompleteCondType_DistrictPrestigeLevel:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterEquipEnchantment:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteWayPointEvent:
+		case MissionCompleteCondType.MissionCompleteCondType_BattleWinWithinTurn:
+		case MissionCompleteCondType.MissionCompleteCondType_JoinGuild:
+		case MissionCompleteCondType.MissionCompleteCondType_TimeSection:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteWayPoint:
+		case MissionCompleteCondType.MissionCompleteCondType_MoziBattleScene:
+		case MissionCompleteCondType.MissionCompleteCondType_MoziBattleGroup:
+		case MissionCompleteCondType.MissionCompleteCondType_MoziBattleAchievement:
+		case MissionCompleteCondType.MissionCompleteCondType_MoziRoundTurn:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteMissionSet:
+		case MissionCompleteCondType.MissionCompleteCondType_CompletedBuddhaWithBattleTurn:
+		case MissionCompleteCondType.MissionCompleteCondType_CompletedBuddhaWithAliveCount:
+		case MissionCompleteCondType.MissionCompleteCondType_CompletedBuddhaWithSupportAffixCount:
+		case MissionCompleteCondType.MissionCompleteCondType_CompletedBuddhaWithSpecialAffix:
+		case MissionCompleteCondType.MissionCompleteCondType_CompletedBuddhaWithoutSpecialAffix:
+		case MissionCompleteCondType.MissionCompleteCondType_CompletedBuddhaTwoWaySpecialAffix:
+		case MissionCompleteCondType.MissionCompleteCondType_Recharge:
+		case MissionCompleteCondType.MissionCompleteCondType_BuyItemFromFixedStore:
+		case MissionCompleteCondType.MissionCompleteCondType_InMonthCardValid:
+		case MissionCompleteCondType.MissionCompleteCondType_ShilipoGameLevel:
+		case MissionCompleteCondType.MissionCompleteCondType_SingleCharacterStar:
+		case MissionCompleteCondType.MissionCompleteCondType_ShilipoGameHighestKillNum:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteMountainSeason:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteClimbTowerEvent:
+		case MissionCompleteCondType.MissionCompleteCondType_FinishClimbTower:
+		case MissionCompleteCondType.MissionCompleteCondType_HasSkin:
+		case MissionCompleteCondType.MissionCompleteCondType_PeakArenaGrade:
+		case MissionCompleteCondType.MissionCompleteCondType_CompletedHomeMusicGameSong:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteUnrealSeaSection:
+			return 1;
+		case MissionCompleteCondType.MissionCompleteCondType_HaveItem:
+			return Math.Max(missionCompleteCondInfo.P2, 1);
+		case MissionCompleteCondType.MissionCompleteCondType_HomeCookingUnlockSpecialFood:
+			return 1;
+		case MissionCompleteCondType.MissionCompleteCondType_AccHomeCookingAllEnergyCount:
+		case MissionCompleteCondType.MissionCompleteCondType_AccHomeCookingUnlockAutoFoodCount:
+		case MissionCompleteCondType.MissionCompleteCondType_AccHomeCookingUnlockSpecialFoodCount:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_AccHomeCookingFoodCompletedCount:
+			return missionCompleteCondInfo.P2;
+		case MissionCompleteCondType.MissionCompleteCondType_StarAndRarityCharacterNum:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_OwnEnhancedShenBingNum:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_TypeAndRarityEnchantmentScrollNum:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_CompletedMainChapterNumb:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_TypeAndCompletdRiftChapterNumb:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_CompletedRiftTypeStarNumb:
+			return missionCompleteCondInfo.P2;
+		case MissionCompleteCondType.MissionCompleteCondType_CompletedRiftBattleAchieveNumb:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_CompletedSwordCompetitionChapterNumb:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_TypeAndCompletedCliqueChallengeLevelNumb:
+			return missionCompleteCondInfo.P3;
+		case MissionCompleteCondType.MissionCompleteCondType_HistoryPeakArenaGrade:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterOwnSkinNumb:
+			return missionCompleteCondInfo.P2;
+		case MissionCompleteCondType.MissionCompleteCondType_OwnHeadIconNumb:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_OwnPetNumb:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_TypeAndCompletedAndWaitConfirmMissionNumb:
+			return missionCompleteCondInfo.P2;
+		case MissionCompleteCondType.MissionCompleteCondType_JoinActivityNumb:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_ActivityActiveValue:
+			return missionCompleteCondInfo.P2;
+		case MissionCompleteCondType.MissionCompleteCondType_PinBallMachineNum:
+		case MissionCompleteCondType.MissionCompleteCondType_CharacterDelegateMissionNum:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteTearlessGateEvent:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteTearlessGateLevel:
+		case MissionCompleteCondType.MissionCompleteCondType_TearlessGateFaBaoFacultyThroughLayer:
+		case MissionCompleteCondType.MissionCompleteCondType_TearlessGateFaBaoFacultyCompleteEvent:
+			return 1;
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteTearlessGateEventTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteTearlessGateEventTimesSpecificType:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteTearlessGateBattleEventTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteTearlessGateLevelTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_UseTearlessGateItemTimesSpecificType:
+		case MissionCompleteCondType.MissionCompleteCondType_CostTearlessGateItemTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteTearlessGateLevelTimesWithFabao:
+		case MissionCompleteCondType.MissionCompleteCondType_TearlessGateFaBaoFacultyUseItemCount:
+		case MissionCompleteCondType.MissionCompleteCondType_TearlessGateFaBaoFacultyUseFaBaoCount:
+			return missionCompleteCondInfo.P2;
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteFishLevel:
+		case MissionCompleteCondType.MissionCompleteCondType_JoinFishLevel:
+		case MissionCompleteCondType.MissionCompleteCondType_FishLevelCompleteScore:
+			return 1;
+		case MissionCompleteCondType.MissionCompleteCondType_FishTotalScore:
+		case MissionCompleteCondType.MissionCompleteCondType_AccCatchFishCount:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_AccCatchFishCountWithType:
+			return missionCompleteCondInfo.P2;
+		case MissionCompleteCondType.MissionCompleteCondType_AccRefineDemonCompleteBonusOrder:
+		case MissionCompleteCondType.MissionCompleteCondType_RefineDemonSingleGameCompleteOrder:
+		case MissionCompleteCondType.MissionCompleteCondType_RefineDemonSingleGameCompleteBonusOrder:
+		case MissionCompleteCondType.MissionCompleteCondType_RefineDemonFinishTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_RefineDemonSingleGameReachScore:
+		case MissionCompleteCondType.MissionCompleteCondType_AccRefineDemonCompleteOrder:
+			return missionCompleteCondInfo.P2;
+		case MissionCompleteCondType.MissionCompleteCondType_RefineDemonUnlockAllMaterial:
+		case MissionCompleteCondType.MissionCompleteCondType_RefineDemonUnlockMaterial:
+		case MissionCompleteCondType.MissionCompleteCondType_RefineDemonCompleteCertainOrder:
+			return 1;
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteHomeTravelTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteAbyssChallengeBattleTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_AbysslChallengeNewSweepFinish:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectHuanShouEnhance:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectChallengeCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectDefendCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectOrganUpgradeCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectOrganSurgeryStudy:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectHasOrganCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectHuanShouCrystalLevel:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectHasHuanShouCrystalCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectChallengeSuccessCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectEmbattleTotalUseOrganCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectSetShiFuCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectSetTuDiCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectForceHighestScore:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectKillOrganAccumCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectKillCharAccumCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectKillSpecialOrganCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectBattleSuccessCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectEmbattleCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectEmbattleSingleUseOrganCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectDefendOnlyElemCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectDefendNoCarearCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectKillCharByOrganCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectKillBuildingCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectKillTrapCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectWinWithEnemyAlive:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectKillAllAndMainCity3Star:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectKillAllAndWinLittleCity:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectOnlyWinMainCityAnd3Star:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectOnlyWinLittleCityAnd3Star:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectWinWithoutHuanShou:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectWinAndAllCharacterAlive:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectHuanShouCrystalEvolveTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_SBSectHuanShouCrystalReforgeTimes:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_SouShenFinishExploreEvent:
+		case MissionCompleteCondType.MissionCompleteCondType_SoushenBattleUseCardCountCheck:
+		case MissionCompleteCondType.MissionCompleteCondType_SoushenBattleRefinerTakeDamageCheck:
+		case MissionCompleteCondType.MissionCompleteCondType_SoushenBattleLibCardRemainCheck:
+		case MissionCompleteCondType.MissionCompleteCondType_SoushenBattleSummonerSameTime:
+		case MissionCompleteCondType.MissionCompleteCondType_SoushenBattleTeamAccBuffLevel:
+		case MissionCompleteCondType.MissionCompleteCondType_SoushenBattleCauseDamageTotal:
+		case MissionCompleteCondType.MissionCompleteCondType_SoushenBattleRefinerLeftHpPercentCheck:
+		case MissionCompleteCondType.MissionCompleteCondType_SoushenBattleRefinerKilledBy:
+		case MissionCompleteCondType.MissionCompleteCondType_SoushenBattleAbsoluteDamageCause:
+		case MissionCompleteCondType.MissionCompleteCondType_SoushenBattleHealCause:
+		case MissionCompleteCondType.MissionCompleteCondType_SoushenBattleGuardTriggerNum:
+		case MissionCompleteCondType.MissionCompleteCondType_SoushenBattleCoDefendTriggerNum:
+		case MissionCompleteCondType.MissionCompleteCondType_SoushenBattleUseSpellTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_SoushenBattlePlaceFacilityCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SoushenBattleBuffMaxLevel:
+		case MissionCompleteCondType.MissionCompleteCondType_SoushenBattleKillCardTotal:
+		case MissionCompleteCondType.MissionCompleteCondType_SoushenBattleKillCardOneTurn:
+		case MissionCompleteCondType.MissionCompleteCondType_SoushenBattleWithCardGroup:
+			return 1;
+		case MissionCompleteCondType.MissionCompleteCondType_SouShenFinishEventCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SoushenFinishBattleCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SoushenOwnRefinerCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SoushenOwnCardGroupCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SoushenAnyCardGroupWithCardCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SoushenGainCardCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SouShenFengYaoUnlockCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SouShenRefinerCampUnlockCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SouShenGainItemCount:
+		case MissionCompleteCondType.MissionCompleteCondType_SoushenGainCardCount2:
+		case MissionCompleteCondType.MissionCompleteCondType_SouShenFinishExploreEvent2:
+		case MissionCompleteCondType.MissionCompleteCondType_SoushenBattleKillCardAcc:
+		case MissionCompleteCondType.MissionCompleteCondType_SoushenBattleCopyCardNum:
+		case MissionCompleteCondType.MissionCompleteCondType_SoushenBattleRobCardNum:
+		case MissionCompleteCondType.MissionCompleteCondType_SoushenBattleUseCardCountAcc:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteXiyouEvent:
+		case MissionCompleteCondType.MissionCompleteCondType_FinishXiyouGame:
+		case MissionCompleteCondType.MissionCompleteCondType_FinishXiyouGameWithRelic:
+		case MissionCompleteCondType.MissionCompleteCondType_FinishXiyouGameLimitWayPointType:
+		case MissionCompleteCondType.MissionCompleteCondType_FinishXiyouBattleLimitTurnCount:
+		case MissionCompleteCondType.MissionCompleteCondType_FinishXiyouGameLimitCardCount:
+		case MissionCompleteCondType.MissionCompleteCondType_FinishXiyouGameLimitRelicCount:
+		case MissionCompleteCondType.MissionCompleteCondType_XiyouBattleUseCardTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_XiyouBattleMillingCount:
+		case MissionCompleteCondType.MissionCompleteCondType_XiyouBattleUseCardInTurn:
+			return 1;
+		case MissionCompleteCondType.MissionCompleteCondType_StudyXiyouFaculty:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_OpenXiyouCardPack:
+		case MissionCompleteCondType.MissionCompleteCondType_UseXiyouGold:
+		case MissionCompleteCondType.MissionCompleteCondType_OpenXiyouCardPack2:
+			return missionCompleteCondInfo.P2;
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteXiyouEvent2:
+			return missionCompleteCondInfo.P4;
+		case MissionCompleteCondType.MissionCompleteCondType_FinishXiyouGame2:
+			return missionCompleteCondInfo.P3;
+		case MissionCompleteCondType.MissionCompleteCondType_SouShenGuildBattle:
+		case MissionCompleteCondType.MissionCompleteCondType_SouShenBossBattle:
+		case MissionCompleteCondType.MissionCompleteCondType_SouShenPVPBattle:
+		case MissionCompleteCondType.MissionCompleteCondType_XiyouBossBattle:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteCreateLifeSpecialLv:
+		case MissionCompleteCondType.MissionCompleteCondType_CompleteJiuruTowerSpecialLv:
+			return 1;
+		case MissionCompleteCondType.MissionCompleteCondType_FengShenTrainingPropReachAt:
+		case MissionCompleteCondType.MissionCompleteCondType_FengShenTrainingInstructionAt:
+		case MissionCompleteCondType.MissionCompleteCondType_FengShenBattleFinish:
+			return 1;
+		case MissionCompleteCondType.MissionCompleteCondType_FengShenCompleteMapEvent:
+			return 1;
+		case MissionCompleteCondType.MissionCompleteCondType_FengShenDoInstructionTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_FengShenPracticeNodeNum:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_FengShenDynamicInstructionTimes:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_HotSpringStartGame:
+		case MissionCompleteCondType.MissionCompleteCondType_HotSpringFinishGame:
+		case MissionCompleteCondType.MissionCompleteCondType_HotSpringTotalCollectFeeling:
+		case MissionCompleteCondType.MissionCompleteCondType_HotSpringGetFeelingSpecifiedRole:
+		case MissionCompleteCondType.MissionCompleteCondType_HotSpringTotalFinishWishCount:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_HotSpringFinishSpecifiedLevelAndScore:
+		case MissionCompleteCondType.MissionCompleteCondType_HotSpringFinishSpecifiedLevelAndWishCount:
+			return 1;
+		case MissionCompleteCondType.MissionCompleteCondType_HotSpringGetFeelingRoleNums:
+			return missionCompleteCondInfo.P2;
+		case MissionCompleteCondType.MissionCompleteCondType_PeakArenaPlusWinTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_PeakArenaPlusCompleteTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_PeakArenaOldWorldWinTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_PeakArenaOldWorldCompleteTimes:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_RelicBattleComplete:
+			return 1;
+		case MissionCompleteCondType.MissionCompleteCondType_CTriditionalStyleStatisticData:
+		case MissionCompleteCondType.MissionCompleteCondType_CTriditionalStyleLevelFinish:
+			return 1;
+		case MissionCompleteCondType.MissionCompleteCondType_CTriditionalStyleStatisticData2:
+			return missionCompleteCondInfo.P3;
+		case MissionCompleteCondType.MissionCompleteCondType_JiuRuProBattleFinish:
+			return 1;
+		case MissionCompleteCondType.MissionCompleteCondType_SixXuanXuEquipTalismans:
+		case MissionCompleteCondType.MissionCompleteCondType_SixXuanXuChallengeLevelTotalDamge:
+		case MissionCompleteCondType.MissionCompleteCondType_SixXuanXuBigLevelBattleAchievements:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_SixXuanXuLevelPass:
+		case MissionCompleteCondType.MissionCompleteCondType_SixXuanXuBattleRate:
+			return 1;
+		case MissionCompleteCondType.MissionCompleteCondType_MajorBattleFieldOccupyGrid:
+		case MissionCompleteCondType.MissionCompleteCondType_MajorBattleFieldDefeatEnemy:
+		case MissionCompleteCondType.MissionCompleteCondType_MajorBattleFieldCompleteRun:
+			return 1;
+		case MissionCompleteCondType.MissionCompleteCondType_MajorBattleFieldOccupiedGridCount:
+			return missionCompleteCondInfo.P2;
+		case MissionCompleteCondType.MissionCompleteCondType_TaiWuXiShuaiGetHandbook:
+		case MissionCompleteCondType.MissionCompleteCondType_TaiWuXiShuaiMasterWin:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_PKAchieveEffectSingle:
+		case MissionCompleteCondType.MissionCompleteCondType_PKAchieveKillNumOneRound:
+		case MissionCompleteCondType.MissionCompleteCondType_PKAchieveRoundSingle:
+		case MissionCompleteCondType.MissionCompleteCondType_PKAchieveWinWhenLeftChars:
+		case MissionCompleteCondType.MissionCompleteCondType_PKAchieveWinStreak:
+			return 1;
+		case MissionCompleteCondType.MissionCompleteCondType_PKAchieveKillOrDieTotal:
+		case MissionCompleteCondType.MissionCompleteCondType_PKAchieveWinTotal:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_CelebrityStoryFinishEnding:
+		case MissionCompleteCondType.MissionCompleteCondType_CelebrityStoryLongLive:
+		case MissionCompleteCondType.MissionCompleteCondType_CelebrityStoryFinishEvent:
+			return 1;
+		case MissionCompleteCondType.MissionCompleteCondType_CelebrityStoryEndingTimes:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_OldWorldClassisWeeklyCurrencyGet:
+		case MissionCompleteCondType.MissionCompleteCondType_FriendGiveReputation:
+		case MissionCompleteCondType.MissionCompleteCondType_DelegateGuidAssist:
+			return missionCompleteCondInfo.P1;
+		case MissionCompleteCondType.MissionCompleteCondType_OldWorldClassisTreasureBoxGet:
+			return missionCompleteCondInfo.P2;
+		case MissionCompleteCondType.MissionCompleteCondType_SimulationGameDays:
+		case MissionCompleteCondType.MissionCompleteCondType_SimulationGameGetInComes:
+		case MissionCompleteCondType.MissionCompleteCondType_SimulationGameFamePoints:
+		case MissionCompleteCondType.MissionCompleteCondType_SimulationGameRecuitActors:
+		case MissionCompleteCondType.MissionCompleteCondType_SimulationGameShowTunes:
+			return missionCompleteCondInfo.P1;
+		default:
+			DebugUtility._0024WDb("GetCompleteCondMaxProgress Not Set, type={0}", missionCompleteCondInfo.CondType);
+			break;
+		case MissionCompleteCondType.MissionCompleteCondType_SeasonAccArenaWinTimes:
+		case MissionCompleteCondType.MissionCompleteCondType_SeasonAccArenaTimes:
+			break;
+		}
+		return int.MaxValue;
+	}
+
+	public static bool _0024ZJb(this ConfigDataMissionInfo p1)
+	{
+		return p1.IsGlobalMission();
+	}
+}

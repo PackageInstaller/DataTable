@@ -78,13 +78,13 @@ public sealed class XiyouWayPointBattleStartAck : IMessage<XiyouWayPointBattleSt
 	}
 
 	[DebuggerNonUserCode]
-	public XiyouWayPointBattleStartAck(XiyouWayPointBattleStartAck _1)
+	public XiyouWayPointBattleStartAck(XiyouWayPointBattleStartAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		BeginInfo_ = ((_1.BeginInfo_ != null) ? _1.BeginInfo_.Clone() : null);
-		EventId_ = _1.EventId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		BeginInfo_ = ((p1.BeginInfo_ != null) ? p1.BeginInfo_.Clone() : null);
+		EventId_ = p1.EventId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class XiyouWayPointBattleStartAck : IMessage<XiyouWayPointBattleSt
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as XiyouWayPointBattleStartAck);
+		return Equals(p1 as XiyouWayPointBattleStartAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(XiyouWayPointBattleStartAck _1)
+	public bool Equals(XiyouWayPointBattleStartAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (!object.Equals(BeginInfo, _1.BeginInfo))
+		if (!object.Equals(BeginInfo, p1.BeginInfo))
 		{
 			return false;
 		}
-		if (EventId != _1.EventId)
+		if (EventId != p1.EventId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class XiyouWayPointBattleStartAck : IMessage<XiyouWayPointBattleSt
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (BeginInfo_ != null)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteMessage(BeginInfo);
+			p1.WriteRawTag(18);
+			p1.WriteMessage(BeginInfo);
 		}
 		if (EventId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(EventId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(EventId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,54 +202,54 @@ public sealed class XiyouWayPointBattleStartAck : IMessage<XiyouWayPointBattleSt
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(XiyouWayPointBattleStartAck _1)
+	public void MergeFrom(XiyouWayPointBattleStartAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.BeginInfo_ != null)
+		if (p1.BeginInfo_ != null)
 		{
 			if (BeginInfo_ == null)
 			{
 				BeginInfo_ = new ProBattleBeginInfo();
 			}
-			BeginInfo.MergeFrom(_1.BeginInfo);
+			BeginInfo.MergeFrom(p1.BeginInfo);
 		}
-		if (_1.EventId != 0)
+		if (p1.EventId != 0)
 		{
-			EventId = _1.EventId;
+			EventId = p1.EventId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 18u:
 				if (BeginInfo_ == null)
 				{
 					BeginInfo_ = new ProBattleBeginInfo();
 				}
-				_1.ReadMessage(BeginInfo_);
+				p1.ReadMessage(BeginInfo_);
 				break;
 			case 24u:
-				EventId = _1.ReadInt32();
+				EventId = p1.ReadInt32();
 				break;
 			}
 		}

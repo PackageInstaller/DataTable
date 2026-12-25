@@ -9,10 +9,10 @@ public class ActorBuffStoreValueChangeProcessClip : ActionProcessClip
 		ActionProcessActorBuffStoreValueChange process = m_actionProcess as ActionProcessActorBuffStoreValueChange;
 		if (process != null && process.m_owner != null)
 		{
-			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(process.m_owner._0024AFC());
+			BattleActorInfo actor = BattleActorInfoManager.Instance.GetActor(process.m_owner._0024wgC());
 			if (actor != null)
 			{
-				Buf buf = actor.Bufs.Find((Buf buf2) => buf2.BufInstanceId == process.m_bufInstanceId);
+				Buf buf = actor.Bufs.Find((Buf p1) => p1.BufInstanceId == process.m_bufInstanceId);
 				if (buf != null)
 				{
 					BuffStoreValue storeValue = buf.StoreValue;

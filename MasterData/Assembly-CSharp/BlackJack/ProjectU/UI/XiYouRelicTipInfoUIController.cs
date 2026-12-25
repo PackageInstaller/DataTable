@@ -70,32 +70,32 @@ public class XiYouRelicTipInfoUIController : UIControllerBase
 		InitUIInBattle();
 	}
 
-	public void UpdateInstance(XiyouRelicInfo _1, List<XiyouRelicInfo> _1)
+	public void UpdateInstance(XiyouRelicInfo p1, List<XiyouRelicInfo> p2)
 	{
-		UpdateConfig(_1.m_id, _1);
-		int relicLeftTime = XiYouRogueUIUtil.GetRelicLeftTime(_1);
+		UpdateConfig(p1.m_id, p2);
+		int relicLeftTime = XiYouRogueUIUtil.GetRelicLeftTime(p1);
 		m_timeText.text = relicLeftTime.ToString();
 	}
 
-	public void UpdateConfig(int _1, List<XiyouRelicInfo> _1)
+	public void UpdateConfig(int p1, List<XiyouRelicInfo> p2)
 	{
-		ConfigDataXiyouRelicsInfo configDataXiyouRelicsInfo = ConfigDataLoader.Instance.GetConfigDataXiyouRelicsInfo(_1);
+		ConfigDataXiyouRelicsInfo configDataXiyouRelicsInfo = ConfigDataLoader.Instance.GetConfigDataXiyouRelicsInfo(p1);
 		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataXiyouRelicsInfo.ItemId);
 		m_nameText.text = configDataItemInfo.ItemName;
 		m_descText.SetContentText(configDataItemInfo.ItemDesc);
 		m_image.sprite = AssetUtility.GetSprite(configDataItemInfo.ItemIcon);
 		XiYouRogueUIUtil.SetRelicRarityImage(configDataItemInfo.Rarity, m_rarityImage1, m_rarityImage2);
 		m_scrollView.ScrollToTop();
-		int relicTimeLimit = XiYouRogueUIUtil.GetRelicTimeLimit(_1);
+		int relicTimeLimit = XiYouRogueUIUtil.GetRelicTimeLimit(p1);
 		m_timeText.text = relicTimeLimit.ToString();
 		m_timeRoot.SetActiveSafely(relicTimeLimit > 0);
-		m_ownRoot.SetActiveSafely(_1: false);
+		m_ownRoot.SetActiveSafely(p2: false);
 		int num = 0;
-		if (_1 != null)
+		if (p2 != null)
 		{
-			foreach (XiyouRelicInfo item in _1)
+			foreach (XiyouRelicInfo item in p2)
 			{
-				if (item.m_id == _1)
+				if (item.m_id == p1)
 				{
 					num++;
 				}
@@ -103,49 +103,49 @@ public class XiYouRelicTipInfoUIController : UIControllerBase
 		}
 		if (relicTimeLimit == 0 && num > 1)
 		{
-			m_ownRoot.SetActiveSafely(_1: true);
+			m_ownRoot.SetActiveSafely(p2: true);
 			m_ownText.text = num.ToString();
 		}
 	}
 
-	private void OnContentLinkTextClick(string _1, string _1)
+	private void OnContentLinkTextClick(string p1, string p2)
 	{
 		bool flag = BattleStaticVar.mainBattle != null;
-		if (_1.Equals("skill"))
+		if (p1.Equals("skill"))
 		{
-			int num = int.Parse(_1);
-			SkillTypeEnum skillTypeEnum = ((ConfigDataLoader.Instance.GetConfigDataSkillInfo(num) != null) ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
+			int p3 = int.Parse(p2);
+			SkillTypeEnum p4 = ((ConfigDataLoader.Instance.GetConfigDataSkillInfo(p3) != null) ? SkillTypeEnum.PositiveSkill : SkillTypeEnum.PassiveSkill);
 			if (flag)
 			{
-				m_skillDetailUIController.UpdateSkillInfoWithId(num, SkillTypeEnum.PositiveSkill, _1: false);
+				m_skillDetailUIController.UpdateSkillInfoWithId(p3, SkillTypeEnum.PositiveSkill, p3: false);
 			}
 			else
 			{
-				CommonSkillDescUITask.StartUITask(num, skillTypeEnum);
+				CommonSkillDescUITask.StartUITask(p3, p4);
 			}
 		}
-		else if (_1.Equals("buff"))
+		else if (p1.Equals("buff"))
 		{
-			int num2 = int.Parse(_1);
+			int p5 = int.Parse(p2);
 			if (flag)
 			{
-				m_buffDetailUIController.UpdateAndShow(num2);
+				m_buffDetailUIController.UpdateAndShow(p5);
 			}
 			else
 			{
-				CommonSkillDescUITask.StartUITaskForSingleBuff(num2);
+				CommonSkillDescUITask.StartUITaskForSingleBuff(p5);
 			}
 		}
-		else if (_1.Equals("soushenCard"))
+		else if (p1.Equals("soushenCard"))
 		{
-			int num3 = int.Parse(_1);
+			int num = int.Parse(p2);
 			if (flag)
 			{
-				ShowCardDetailUI(num3);
+				ShowCardDetailUI(num);
 			}
 			else
 			{
-				SouShenCardDetailUITask.StartUITask(null, 0, num3, false, false, true);
+				SouShenCardDetailUITask.StartUITask(null, 0, num, p4: false, p5: false, p6: true);
 			}
 		}
 	}
@@ -153,47 +153,47 @@ public class XiYouRelicTipInfoUIController : UIControllerBase
 	private void InitUIInBattle()
 	{
 		m_skillDetailUIController = BattleSkillDescItemUIController.Create(m_linkTipsDummy);
-		m_skillDetailUIController.SetActiveSafely(_1: false);
+		m_skillDetailUIController.SetActiveSafely(p2: false);
 		m_buffDetailUIController = BuffDescItemUIController.Create(m_linkTipsDummy);
-		m_buffDetailUIController.SetActiveSafely(_1: false);
+		m_buffDetailUIController.SetActiveSafely(p2: false);
 		m_battleCardCharInfoUI = BattleCardCharInfoUI.Create(m_linkTipsDummy);
-		m_battleCardCharInfoUI.SetActiveSafely(_1: false);
-		m_battleCardCharInfoUI.EventOnCardDetailUIClose += delegate
+		m_battleCardCharInfoUI.SetActiveSafely(p2: false);
+		m_battleCardCharInfoUI.EventOnCardDetailUIClose += (BattleCardDetailInfoUIBase p1) =>
 		{
-			m_battleCardCharInfoUI.ShowMainUI(_1: false).Start(delegate
+			m_battleCardCharInfoUI.ShowMainUI(p1: false).Start((UIProcess uIProcess, bool flag) =>
 			{
 				m_isCardDetailOpened = false;
 			});
 		};
 		m_battleCardYokaiInfoUI = BattleCardYokaiInfoUI.Create(m_linkTipsDummy);
-		m_battleCardYokaiInfoUI.SetActiveSafely(_1: false);
-		m_battleCardYokaiInfoUI.EventOnCardDetailUIClose += delegate
+		m_battleCardYokaiInfoUI.SetActiveSafely(p2: false);
+		m_battleCardYokaiInfoUI.EventOnCardDetailUIClose += (BattleCardDetailInfoUIBase p1) =>
 		{
-			m_battleCardYokaiInfoUI.ShowMainUI(_1: false).Start(delegate
+			m_battleCardYokaiInfoUI.ShowMainUI(p1: false).Start((UIProcess uIProcess, bool flag) =>
 			{
 				m_isCardDetailOpened = false;
 			});
 		};
 		m_battleCardSpellInfoUI = BattleCardSpellInfoUI.Create(m_linkTipsDummy);
-		m_battleCardSpellInfoUI.SetActiveSafely(_1: false);
-		m_battleCardSpellInfoUI.EventOnCardDetailUIClose += delegate
+		m_battleCardSpellInfoUI.SetActiveSafely(p2: false);
+		m_battleCardSpellInfoUI.EventOnCardDetailUIClose += (BattleCardDetailInfoUIBase p1) =>
 		{
-			m_battleCardSpellInfoUI.ShowMainUI(_1: false).Start(delegate
+			m_battleCardSpellInfoUI.ShowMainUI(p1: false).Start((UIProcess uIProcess, bool flag) =>
 			{
 				m_isCardDetailOpened = false;
 			});
 		};
 		m_skillDescUIController = SkillDescUIController.Create(m_linkTipsDummy);
-		m_skillDescUIController.SetActiveSafely(_1: false);
+		m_skillDescUIController.SetActiveSafely(p2: false);
 		m_battleCardCharInfoUI.m_closeSelfUIWhenClickOut.m_selfUIObjs.Add(m_skillDescUIController.m_quit.gameObject);
 		m_battleCardYokaiInfoUI.m_closeSelfUIWhenClickOut.m_selfUIObjs.Add(m_skillDescUIController.m_quit.gameObject);
 		m_battleCardCharInfoUI.EventOnShowSkillDes += OnSkillDescBtnClick;
 		m_battleCardYokaiInfoUI.EventOnShowSkillDes += OnSkillDescBtnClick;
 	}
 
-	private void ShowCardDetailUI(int _1)
+	private void ShowCardDetailUI(int p1)
 	{
-		BattleCardInstanceInfo battleCardInstanceInfo = new BattleCardInstanceInfo(0, _1, Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId);
+		BattleCardInstanceInfo battleCardInstanceInfo = new BattleCardInstanceInfo(0, p1, Singleton<SouShenBattleClientManager>.Instance.ActiveHandCardControllerId);
 		BattleCardDetailInfoUIBase battleCardDetailInfoUIBase = null;
 		switch (battleCardInstanceInfo.CardType)
 		{
@@ -209,14 +209,14 @@ public class XiYouRelicTipInfoUIController : UIControllerBase
 		}
 		if (!(battleCardDetailInfoUIBase == null))
 		{
-			battleCardDetailInfoUIBase.RefreshUI(battleCardInstanceInfo, _1: true);
+			battleCardDetailInfoUIBase.RefreshUI(battleCardInstanceInfo, p2: true);
 			m_isCardDetailOpened = true;
-			battleCardDetailInfoUIBase.ShowMainUI(_1: true).Start();
+			battleCardDetailInfoUIBase.ShowMainUI(p1: true).Start();
 		}
 	}
 
-	private void OnSkillDescBtnClick(BattleCardInstanceInfo _1, bool _1)
+	private void OnSkillDescBtnClick(BattleCardInstanceInfo p1, bool p2)
 	{
-		m_skillDescUIController.ShowSouShenCardSkillDesc(_1, _1);
+		m_skillDescUIController.ShowSouShenCardSkillDesc(p1, p2);
 	}
 }

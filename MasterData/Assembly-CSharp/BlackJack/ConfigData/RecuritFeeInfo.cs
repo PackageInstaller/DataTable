@@ -24,7 +24,7 @@ public sealed class RecuritFeeInfo : IMessage<RecuritFeeInfo>, IMessage, IEquata
 	public static MessageParser<RecuritFeeInfo> Parser => _parser;
 
 	[DebuggerNonUserCode]
-	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(169);
+	public static MessageDescriptor Descriptor => SubDataDefineReflection.Descriptor.MessageTypes.get_Item(172);
 
 	[DebuggerNonUserCode]
 	MessageDescriptor IMessage.Descriptor => Descriptor;
@@ -61,12 +61,12 @@ public sealed class RecuritFeeInfo : IMessage<RecuritFeeInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public RecuritFeeInfo(RecuritFeeInfo _1)
+	public RecuritFeeInfo(RecuritFeeInfo p1)
 		: this()
 	{
-		Times_ = _1.Times_;
-		InCome_ = _1.InCome_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Times_ = p1.Times_;
+		InCome_ = p1.InCome_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class RecuritFeeInfo : IMessage<RecuritFeeInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as RecuritFeeInfo);
+		return Equals(p1 as RecuritFeeInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(RecuritFeeInfo _1)
+	public bool Equals(RecuritFeeInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Times != _1.Times)
+		if (Times != p1.Times)
 		{
 			return false;
 		}
-		if (InCome != _1.InCome)
+		if (InCome != p1.InCome)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class RecuritFeeInfo : IMessage<RecuritFeeInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Times != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Times);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Times);
 		}
 		if (InCome != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(InCome);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(InCome);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class RecuritFeeInfo : IMessage<RecuritFeeInfo>, IMessage, IEquata
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(RecuritFeeInfo _1)
+	public void MergeFrom(RecuritFeeInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.Times != 0)
+			if (p1.Times != 0)
 			{
-				Times = _1.Times;
+				Times = p1.Times;
 			}
-			if (_1.InCome != 0)
+			if (p1.InCome != 0)
 			{
-				InCome = _1.InCome;
+				InCome = p1.InCome;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Times = _1.ReadInt32();
+				Times = p1.ReadInt32();
 				break;
 			case 16u:
-				InCome = _1.ReadInt32();
+				InCome = p1.ReadInt32();
 				break;
 			}
 		}

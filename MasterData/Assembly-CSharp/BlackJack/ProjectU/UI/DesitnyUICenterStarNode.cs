@@ -25,28 +25,28 @@ public class DesitnyUICenterStarNode : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public void Show(int _1, ConfigDataStarStepTemplateInfo _1)
+	public void Show(int p1, ConfigDataStarStepTemplateInfo p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			m_commonUIState.SetToUIStateExtra("Lock");
 			return;
 		}
-		if (_1 < _1.Level)
+		if (p1 < p2.Level)
 		{
 			m_commonUIState.SetToUIStateExtra("Lock");
-			m_txtLock.SetTextSafely(_1.Level);
+			m_txtLock.SetTextSafely(p2.Level);
 			return;
 		}
 		m_commonUIState.SetToUIStateExtra("Normal");
 		strBld.Length = 0;
-		for (int i = 0; i < _1.Properties.Count; i++)
+		for (int i = 0; i < p2.Properties.Count; i++)
 		{
-			ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1.Properties.get_Item(i).Id);
-			strBld.Append(ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey));
+			ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)p2.Properties.get_Item(i).Id);
+			strBld.Append(ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey));
 			strBld.Append("+");
-			strBld.Append(CharacterUtil.GetPropertyValueById(configDataPropertiesInfo.ID, _1.Properties.get_Item(i).Value));
-			if (i < _1.Properties.Count - 1)
+			strBld.Append(CharacterUtil.GetPropertyValueById(configDataPropertiesInfo.ID, p2.Properties.get_Item(i).Value));
+			if (i < p2.Properties.Count - 1)
 			{
 				strBld.AppendLine();
 			}
@@ -54,17 +54,17 @@ public class DesitnyUICenterStarNode : UIControllerBase
 		m_txtInfo.SetTextSafely(strBld.ToString());
 	}
 
-	public void Show(ConfigDataCharacterStargazingLevelInfo _1)
+	public void Show(ConfigDataCharacterStargazingLevelInfo p1)
 	{
 		m_commonUIState.SetToUIStateExtra("Normal");
 		strBld.Length = 0;
-		for (int i = 0; i < _1.Properties.Count; i++)
+		for (int i = 0; i < p1.Properties.Count; i++)
 		{
-			ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)_1.Properties.get_Item(i).Id);
-			strBld.Append(ConfigDataUtils._0024MGb(configDataPropertiesInfo.NameStrKey));
+			ConfigDataPropertiesInfo configDataPropertiesInfo = ConfigDataLoader.Instance.GetConfigDataPropertiesInfo((int)p1.Properties.get_Item(i).Id);
+			strBld.Append(ConfigDataUtils._0024Shb(configDataPropertiesInfo.NameStrKey));
 			strBld.Append("+");
-			strBld.Append(CharacterUtil.GetPropertyValueById(configDataPropertiesInfo.ID, _1.Properties.get_Item(i).Value));
-			if (i < _1.Properties.Count - 1)
+			strBld.Append(CharacterUtil.GetPropertyValueById(configDataPropertiesInfo.ID, p1.Properties.get_Item(i).Value));
+			if (i < p1.Properties.Count - 1)
 			{
 				strBld.AppendLine();
 			}

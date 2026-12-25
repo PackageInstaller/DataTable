@@ -6,11 +6,11 @@ public interface IClientEventHandler
 
 	void OnDisconnected();
 
-	void OnError(int _1, string _1 = null);
+	void OnError(int p1, string p2 = null);
 
-	void OnLoginByAuthTokenAck(int _1, bool _1, string _1);
+	void OnLoginByAuthTokenAck(int p1, bool p2, string p3);
 
-	void OnLoginBySessionTokenAck(int _1);
+	void OnLoginBySessionTokenAck(int p1);
 
-	void OnMessage(object _1, int _1);
+	void OnMessage(object p1, int p2);
 }

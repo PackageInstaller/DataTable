@@ -2,42 +2,42 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class TearlessGateBufTriggerEventByUseFaBaoCountOnStage : TearlessGateBufTriggerable
 {
-	public TearlessGateBufTriggerEventByUseFaBaoCountOnStage(int _1, IGamePlayerTearlessGateEnv _1, ITearlessGateBufOwner _1)
-		: base(_1, _1, _1)
+	public TearlessGateBufTriggerEventByUseFaBaoCountOnStage(int p1, IGamePlayerTearlessGateEnv p2, ITearlessGateBufOwner p3)
+		: base(p1, p2, p3)
 	{
 	}
 
-	public override bool _0024epe()
+	public override bool _0024tqe()
 	{
-		if (!base._0024epe())
+		if (!base._0024tqe())
 		{
 			return false;
 		}
-		int num = _0024UMc();
+		int num = _0024INc();
 		if (num == 0)
 		{
 			return false;
 		}
-		return num % _0024TMc() == 0;
+		return num % _0024HNc() == 0;
 	}
 
-	protected override void _0024cpe()
+	protected override void _0024rqe()
 	{
-		m_env._0024Foe(_0024Zmc(), _0024uMc());
+		m_env._0024Upe(_0024Nnc(), _0024iNc());
 	}
 
-	private int _0024TMc()
+	private int _0024HNc()
 	{
 		return Config.P1;
 	}
 
-	private int _0024uMc()
+	private int _0024iNc()
 	{
 		return Config.P2;
 	}
 
-	private int _0024UMc()
+	private int _0024INc()
 	{
-		return m_env._0024Goe(TearlessGateStatType.UseFaBao);
+		return m_env._0024Vpe(TearlessGateStatType.UseFaBao);
 	}
 }

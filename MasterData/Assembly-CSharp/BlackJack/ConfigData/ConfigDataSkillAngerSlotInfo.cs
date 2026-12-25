@@ -85,14 +85,14 @@ public sealed class ConfigDataSkillAngerSlotInfo : IMessage<ConfigDataSkillAnger
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSkillAngerSlotInfo(ConfigDataSkillAngerSlotInfo _1)
+	public ConfigDataSkillAngerSlotInfo(ConfigDataSkillAngerSlotInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		AngerSkillIds_ = _1.AngerSkillIds_.Clone();
-		AngerRaiseCondIds_ = _1.AngerRaiseCondIds_.Clone();
-		AngerNecessary_ = _1.AngerNecessary_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		AngerSkillIds_ = p1.AngerSkillIds_.Clone();
+		AngerRaiseCondIds_ = p1.AngerRaiseCondIds_.Clone();
+		AngerNecessary_ = p1.AngerNecessary_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -102,39 +102,39 @@ public sealed class ConfigDataSkillAngerSlotInfo : IMessage<ConfigDataSkillAnger
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSkillAngerSlotInfo);
+		return Equals(p1 as ConfigDataSkillAngerSlotInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSkillAngerSlotInfo _1)
+	public bool Equals(ConfigDataSkillAngerSlotInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!AngerSkillIds_.Equals(_1.AngerSkillIds_))
+		if (!AngerSkillIds_.Equals(p1.AngerSkillIds_))
 		{
 			return false;
 		}
-		if (!AngerRaiseCondIds_.Equals(_1.AngerRaiseCondIds_))
+		if (!AngerRaiseCondIds_.Equals(p1.AngerRaiseCondIds_))
 		{
 			return false;
 		}
-		if (AngerNecessary != _1.AngerNecessary)
+		if (AngerNecessary != p1.AngerNecessary)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -165,23 +165,23 @@ public sealed class ConfigDataSkillAngerSlotInfo : IMessage<ConfigDataSkillAnger
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		AngerSkillIds_.WriteTo(_1, _repeated_AngerSkillIds_codec);
-		AngerRaiseCondIds_.WriteTo(_1, _repeated_AngerRaiseCondIds_codec);
+		AngerSkillIds_.WriteTo(p1, _repeated_AngerSkillIds_codec);
+		AngerRaiseCondIds_.WriteTo(p1, _repeated_AngerRaiseCondIds_codec);
 		if (AngerNecessary != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(AngerNecessary);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(AngerNecessary);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -207,20 +207,20 @@ public sealed class ConfigDataSkillAngerSlotInfo : IMessage<ConfigDataSkillAnger
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSkillAngerSlotInfo _1)
+	public void MergeFrom(ConfigDataSkillAngerSlotInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (AngerSkillIds_ == CommonFields.DefaultInts)
 		{
 			AngerSkillIds_ = CommonFields.TempInts;
-			AngerSkillIds_.Add(_1.AngerSkillIds_);
+			AngerSkillIds_.Add(p1.AngerSkillIds_);
 			if (AngerSkillIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -232,12 +232,12 @@ public sealed class ConfigDataSkillAngerSlotInfo : IMessage<ConfigDataSkillAnger
 		}
 		else
 		{
-			AngerSkillIds_.Add(_1.AngerSkillIds_);
+			AngerSkillIds_.Add(p1.AngerSkillIds_);
 		}
 		if (AngerRaiseCondIds_ == CommonFields.DefaultInts)
 		{
 			AngerRaiseCondIds_ = CommonFields.TempInts;
-			AngerRaiseCondIds_.Add(_1.AngerRaiseCondIds_);
+			AngerRaiseCondIds_.Add(p1.AngerRaiseCondIds_);
 			if (AngerRaiseCondIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -249,35 +249,35 @@ public sealed class ConfigDataSkillAngerSlotInfo : IMessage<ConfigDataSkillAnger
 		}
 		else
 		{
-			AngerRaiseCondIds_.Add(_1.AngerRaiseCondIds_);
+			AngerRaiseCondIds_.Add(p1.AngerRaiseCondIds_);
 		}
-		if (_1.AngerNecessary != 0)
+		if (p1.AngerNecessary != 0)
 		{
-			AngerNecessary = _1.AngerNecessary;
+			AngerNecessary = p1.AngerNecessary;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (AngerSkillIds_ == CommonFields.DefaultInts)
 				{
 					AngerSkillIds_ = CommonFields.TempInts;
-					AngerSkillIds_.AddEntriesFrom(_1, _repeated_AngerSkillIds_codec);
+					AngerSkillIds_.AddEntriesFrom(p1, _repeated_AngerSkillIds_codec);
 					if (AngerSkillIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -289,7 +289,7 @@ public sealed class ConfigDataSkillAngerSlotInfo : IMessage<ConfigDataSkillAnger
 				}
 				else
 				{
-					AngerSkillIds_.AddEntriesFrom(_1, _repeated_AngerSkillIds_codec);
+					AngerSkillIds_.AddEntriesFrom(p1, _repeated_AngerSkillIds_codec);
 				}
 				break;
 			case 32u:
@@ -297,7 +297,7 @@ public sealed class ConfigDataSkillAngerSlotInfo : IMessage<ConfigDataSkillAnger
 				if (AngerRaiseCondIds_ == CommonFields.DefaultInts)
 				{
 					AngerRaiseCondIds_ = CommonFields.TempInts;
-					AngerRaiseCondIds_.AddEntriesFrom(_1, _repeated_AngerRaiseCondIds_codec);
+					AngerRaiseCondIds_.AddEntriesFrom(p1, _repeated_AngerRaiseCondIds_codec);
 					if (AngerRaiseCondIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -309,11 +309,11 @@ public sealed class ConfigDataSkillAngerSlotInfo : IMessage<ConfigDataSkillAnger
 				}
 				else
 				{
-					AngerRaiseCondIds_.AddEntriesFrom(_1, _repeated_AngerRaiseCondIds_codec);
+					AngerRaiseCondIds_.AddEntriesFrom(p1, _repeated_AngerRaiseCondIds_codec);
 				}
 				break;
 			case 40u:
-				AngerNecessary = _1.ReadInt32();
+				AngerNecessary = p1.ReadInt32();
 				break;
 			}
 		}

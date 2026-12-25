@@ -28,29 +28,29 @@ public class SoulTemplateListPanelUIController : UIControllerBase
 	[AutoBind("./ContentGroup/ToggleButton", AutoBindAttribute.InitState.NotInit, false)]
 	public ToggleEx m_chooseAllToggle;
 
-	public IEnumerable<int> AllChooseTemplateIds => from soulTemplateItemUIController in m_soulTemplateCtrls
-		where soulTemplateItemUIController.IsChoose
-		select soulTemplateItemUIController.TemplateId;
+	public IEnumerable<int> AllChooseTemplateIds => from p1 in m_soulTemplateCtrls
+		where p1.IsChoose
+		select p1.TemplateId;
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_recTemplateItem.SetActiveSafely(_1: false);
+		m_recTemplateItem.SetActiveSafely(p2: false);
 		m_nextBatchBtn.AddClickListener(OnNextBatchBtnClick);
 		m_chooseAllToggle.onValueChanged.AddListener(OnChooseAllToggleChange);
 	}
 
-	public void UpdateTemplates(List<int> _1)
+	public void UpdateTemplates(List<int> p1)
 	{
 		m_soulTemplateCtrls.ForEach((SoulTemplateItemUIController soulTemplateItemUIController) =>
 		{
 			soulTemplateItemUIController.HideTemplate();
 		});
-		for (int num = 0; num < _1.Count; num++)
+		for (int num = 0; num < p1.Count; num++)
 		{
 			if (num >= m_soulTemplateCtrls.Count)
 			{
-				SoulTemplateItemUIController item = GameObjectUtility.AddControllerToGameObject<SoulTemplateItemUIController>(GameObjectInstanteUtil.Instantiate(m_recTemplateItem, m_recTemplateRoot, _1: false));
+				SoulTemplateItemUIController item = GameObjectUtility.AddControllerToGameObject<SoulTemplateItemUIController>(GameObjectInstanteUtil.Instantiate(m_recTemplateItem, m_recTemplateRoot, p3: false));
 				m_soulTemplateCtrls.Add(item);
 			}
 			m_soulTemplateCtrls.get_Item(num).UpdateTemplate();
@@ -58,15 +58,15 @@ public class SoulTemplateListPanelUIController : UIControllerBase
 		}
 	}
 
-	private void OnPreviewTemplate(int _1)
+	private void OnPreviewTemplate(int p1)
 	{
 		m_soulTemplateCtrls.ForEach((SoulTemplateItemUIController soulTemplateItemUIController) =>
 		{
-			soulTemplateItemUIController.SetSelectState(soulTemplateItemUIController.TemplateId == _1);
+			soulTemplateItemUIController.SetSelectState(soulTemplateItemUIController.TemplateId == p1);
 		});
 		if (ActionOnPreviewTemplateChange != null)
 		{
-			ActionOnPreviewTemplateChange(_1);
+			ActionOnPreviewTemplateChange(p1);
 		}
 	}
 
@@ -78,7 +78,7 @@ public class SoulTemplateListPanelUIController : UIControllerBase
 		}
 	}
 
-	private void OnChooseAllToggleChange(bool _1)
+	private void OnChooseAllToggleChange(bool p1)
 	{
 		m_soulTemplateCtrls.ForEach((SoulTemplateItemUIController soulTemplateItemUIController) =>
 		{

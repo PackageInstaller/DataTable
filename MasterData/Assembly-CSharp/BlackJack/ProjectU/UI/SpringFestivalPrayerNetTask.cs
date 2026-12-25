@@ -24,10 +24,10 @@ public class SpringFestivalPrayerNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnItemUserAck(int _1, List<BagItem> _1)
+	protected void OnItemUserAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		m_rewardItems = _1;
+		Result = p1;
+		m_rewardItems = p2;
 		OnTransactionComplete();
 	}
 

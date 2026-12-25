@@ -8,10 +8,10 @@ public class DustOfTimeRecycleHeroPieceNetTask : NetWorkTaskBase<DustOfTimeRecyc
 
 	public long ExchangeCurrencyCount { get; private set; }
 
-	public DustOfTimeRecycleHeroPieceNetTask(int _1, int _1)
+	public DustOfTimeRecycleHeroPieceNetTask(int p1, int p2)
 	{
-		m_heroPieceId = _1;
-		m_batchCount = _1;
+		m_heroPieceId = p1;
+		m_batchCount = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -31,10 +31,10 @@ public class DustOfTimeRecycleHeroPieceNetTask : NetWorkTaskBase<DustOfTimeRecyc
 		base.UnregisterNetworkEvent();
 	}
 
-	private void OnAck(int _1, long _1)
+	private void OnAck(int p1, long p2)
 	{
-		Result = _1;
-		ExchangeCurrencyCount = _1;
+		Result = p1;
+		ExchangeCurrencyCount = p2;
 		OnTransactionComplete();
 	}
 }

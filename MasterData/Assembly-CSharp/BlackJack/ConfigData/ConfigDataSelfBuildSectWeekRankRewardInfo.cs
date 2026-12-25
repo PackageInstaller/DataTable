@@ -107,7 +107,7 @@ public sealed class ConfigDataSelfBuildSectWeekRankRewardInfo : IMessage<ConfigD
 		}
 	}
 
-	public string ForceShow => ConfigDataUtils._0024MGb(ForceShowStrKey);
+	public string ForceShow => ConfigDataUtils._0024Shb(ForceShowStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataSelfBuildSectWeekRankRewardInfo()
@@ -115,15 +115,15 @@ public sealed class ConfigDataSelfBuildSectWeekRankRewardInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSelfBuildSectWeekRankRewardInfo(ConfigDataSelfBuildSectWeekRankRewardInfo _1)
+	public ConfigDataSelfBuildSectWeekRankRewardInfo(ConfigDataSelfBuildSectWeekRankRewardInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ForceRange_ = _1.ForceRange_;
-		RewardMailTemplateId_ = _1.RewardMailTemplateId_;
-		DecreaseForcePerWeek_ = _1.DecreaseForcePerWeek_;
-		ForceShowStrKey_ = _1.ForceShowStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ForceRange_ = p1.ForceRange_;
+		RewardMailTemplateId_ = p1.RewardMailTemplateId_;
+		DecreaseForcePerWeek_ = p1.DecreaseForcePerWeek_;
+		ForceShowStrKey_ = p1.ForceShowStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -133,43 +133,43 @@ public sealed class ConfigDataSelfBuildSectWeekRankRewardInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSelfBuildSectWeekRankRewardInfo);
+		return Equals(p1 as ConfigDataSelfBuildSectWeekRankRewardInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSelfBuildSectWeekRankRewardInfo _1)
+	public bool Equals(ConfigDataSelfBuildSectWeekRankRewardInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ForceRange != _1.ForceRange)
+		if (ForceRange != p1.ForceRange)
 		{
 			return false;
 		}
-		if (RewardMailTemplateId != _1.RewardMailTemplateId)
+		if (RewardMailTemplateId != p1.RewardMailTemplateId)
 		{
 			return false;
 		}
-		if (DecreaseForcePerWeek != _1.DecreaseForcePerWeek)
+		if (DecreaseForcePerWeek != p1.DecreaseForcePerWeek)
 		{
 			return false;
 		}
-		if (ForceShowStrKey != _1.ForceShowStrKey)
+		if (ForceShowStrKey != p1.ForceShowStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -210,36 +210,36 @@ public sealed class ConfigDataSelfBuildSectWeekRankRewardInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ForceRange != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ForceRange);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ForceRange);
 		}
 		if (RewardMailTemplateId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(RewardMailTemplateId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(RewardMailTemplateId);
 		}
 		if (DecreaseForcePerWeek != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DecreaseForcePerWeek);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DecreaseForcePerWeek);
 		}
 		if (ForceShowStrKey.Length != 0)
 		{
-			_1.WriteRawTag(50);
-			_1.WriteString(ForceShowStrKey);
+			p1.WriteRawTag(50);
+			p1.WriteString(ForceShowStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -275,59 +275,59 @@ public sealed class ConfigDataSelfBuildSectWeekRankRewardInfo : IMessage<ConfigD
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSelfBuildSectWeekRankRewardInfo _1)
+	public void MergeFrom(ConfigDataSelfBuildSectWeekRankRewardInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.ForceRange != 0)
+			if (p1.ForceRange != 0)
 			{
-				ForceRange = _1.ForceRange;
+				ForceRange = p1.ForceRange;
 			}
-			if (_1.RewardMailTemplateId != 0)
+			if (p1.RewardMailTemplateId != 0)
 			{
-				RewardMailTemplateId = _1.RewardMailTemplateId;
+				RewardMailTemplateId = p1.RewardMailTemplateId;
 			}
-			if (_1.DecreaseForcePerWeek != 0)
+			if (p1.DecreaseForcePerWeek != 0)
 			{
-				DecreaseForcePerWeek = _1.DecreaseForcePerWeek;
+				DecreaseForcePerWeek = p1.DecreaseForcePerWeek;
 			}
-			if (_1.ForceShowStrKey.Length != 0)
+			if (p1.ForceShowStrKey.Length != 0)
 			{
-				ForceShowStrKey = _1.ForceShowStrKey;
+				ForceShowStrKey = p1.ForceShowStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ForceRange = _1.ReadInt32();
+				ForceRange = p1.ReadInt32();
 				break;
 			case 32u:
-				RewardMailTemplateId = _1.ReadInt32();
+				RewardMailTemplateId = p1.ReadInt32();
 				break;
 			case 40u:
-				DecreaseForcePerWeek = _1.ReadInt32();
+				DecreaseForcePerWeek = p1.ReadInt32();
 				break;
 			case 50u:
-				ForceShowStrKey = string.Intern(_1.ReadString());
+				ForceShowStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

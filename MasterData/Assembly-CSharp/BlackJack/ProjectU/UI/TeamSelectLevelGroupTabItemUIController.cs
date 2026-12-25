@@ -42,25 +42,25 @@ public class TeamSelectLevelGroupTabItemUIController : ToggleUIController
 		m_btn.onClick.AddListener(OnClicked);
 	}
 
-	public void UpdateView(string _1)
+	public void UpdateView(string p1)
 	{
 		foreach (Text text in m_textList)
 		{
 			if (text != null)
 			{
-				text.text = _1;
+				text.text = p1;
 			}
 		}
 	}
 
-	protected override void OnToggleViewChanged(bool _1)
+	protected override void OnToggleViewChanged(bool p1)
 	{
-		SetState(m_isLocked ? EState.Locked : (_1 ? EState.Selected : EState.Normal));
+		SetState(m_isLocked ? EState.Locked : (p1 ? EState.Selected : EState.Normal));
 	}
 
-	public void SetLocked(bool _1)
+	public void SetLocked(bool p1)
 	{
-		m_isLocked = _1;
+		m_isLocked = p1;
 		SetState(EState.Locked);
 	}
 
@@ -72,14 +72,14 @@ public class TeamSelectLevelGroupTabItemUIController : ToggleUIController
 		}
 	}
 
-	private void SetState(EState _1)
+	private void SetState(EState p1)
 	{
-		m_mainStateCtrl.SetToUIStateExtra(GetStateName(_1));
+		m_mainStateCtrl.SetToUIStateExtra(GetStateName(p1));
 	}
 
-	private string GetStateName(EState _1)
+	private string GetStateName(EState p1)
 	{
-		return _1 switch
+		return p1 switch
 		{
 			EState.Selected => "Selected", 
 			EState.Locked => "Locked", 

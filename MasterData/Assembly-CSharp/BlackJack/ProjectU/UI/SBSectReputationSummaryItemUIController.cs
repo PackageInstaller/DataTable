@@ -46,29 +46,29 @@ public class SBSectReputationSummaryItemUIController : ScrollItemBaseUIControlle
 		m_getBtn.OnClick.AddListener(OnClick);
 	}
 
-	public void UpdateItem(ILBGamePlayerProcessingMissionBase _1)
+	public void UpdateItem(ILBGamePlayerProcessingMissionBase p1)
 	{
-		m_missionConfigId = _1._0024SHe();
-		int num = _1._0024uHe();
-		int num2 = _1._0024THe();
-		bool flag = _1._0024tHe();
-		UpdateInfo(_1._0024RHe(), num2, num, _1: false, flag);
+		m_missionConfigId = p1._0024Hje();
+		int p2 = p1._0024jje();
+		int p3 = p1._0024Ije();
+		bool p4 = p1._0024ije();
+		UpdateInfo(p1._0024Gje(), p3, p2, p4: false, p4);
 	}
 
-	public void UpdateItem(ConfigDataMissionInfo _1)
+	public void UpdateItem(ConfigDataMissionInfo p1)
 	{
-		m_missionConfigId = _1.ID;
-		int num = _1._0024tjb(0);
-		UpdateInfo(_1, num, num, true, false);
+		m_missionConfigId = p1.ID;
+		int num = p1._0024zJb(0);
+		UpdateInfo(p1, num, num, p4: true, p5: false);
 	}
 
-	private void UpdateInfo(ConfigDataMissionInfo _1, int _1, int _1, bool _1, bool _1)
+	private void UpdateInfo(ConfigDataMissionInfo p1, int p2, int p3, bool p4, bool p5)
 	{
-		m_descText.text = ConfigDataUtils._0024MGb(_1.DescStrKey);
-		m_tag.SetActiveSafely(_1.MissionType == MissionType.MissionType_SBSectReputationWeekly);
-		int num = GameStaticVar.gamePlayer._0024SXD(_1.ID);
+		m_descText.text = ConfigDataUtils._0024Shb(p1.DescStrKey);
+		m_tag.SetActiveSafely(p1.MissionType == MissionType.MissionType_SBSectReputationWeekly);
+		int p6 = GameStaticVar.gamePlayer._0024UYD(p1.ID);
 		m_tempList.Clear();
-		CommonLogicUtil.ConvertDropIdToBagItemBaseImp(num, m_tempList);
+		CommonLogicUtil.ConvertDropIdToBagItemBaseImp(p6, m_tempList);
 		m_rewardParent.SetActiveSafely(m_tempList.Count > 0);
 		if (m_rewardParent.GetComponentInChildren<CommonItemIconUIController>() == null)
 		{
@@ -80,21 +80,21 @@ public class SBSectReputationSummaryItemUIController : ScrollItemBaseUIControlle
 		{
 			m_rewardParent.GetComponentInChildren<CommonItemIconUIController>().SetItemInfo(m_tempList.get_Item(0));
 		}
-		m_progessBar.fillAmount = (float)_1 * 1f / (float)_1;
-		m_valueText.text = $"<size=28><color=#F19149FF>{_1}</color></size>/{_1}";
+		m_progessBar.fillAmount = (float)p2 * 1f / (float)p3;
+		m_valueText.text = $"<size=28><color=#F19149FF>{p2}</color></size>/{p3}";
 		m_valueText.verticalOverflow = VerticalWrapMode.Overflow;
-		m_getBtn.interactable = _1;
+		m_getBtn.interactable = p5;
 		CommonUIStateController getBtnCtrl = m_getBtnCtrl;
-		string text;
-		if (_1)
+		string p7;
+		if (p4)
 		{
-			text = "AlreadyReceived";
+			p7 = "AlreadyReceived";
 		}
 		else
 		{
-			text = (_1 ? "Claimable" : "Unclaimable");
+			p7 = (p5 ? "Claimable" : "Unclaimable");
 		}
-		getBtnCtrl.SetToUIStateExtra(text);
+		getBtnCtrl.SetToUIStateExtra(p7);
 	}
 
 	private void OnClick()

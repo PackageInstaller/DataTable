@@ -9,10 +9,10 @@ public class PrefabControllerCreater : MonoBehaviour
 
 	public List<PrefabControllerBase> CtrlList = new List<PrefabControllerBase>();
 
-	public static bool CreateAllControllers(GameObject _1)
+	public static bool CreateAllControllers(GameObject p1)
 	{
 		bool result = true;
-		PrefabControllerCreater[] componentsInChildren = _1.GetComponentsInChildren<PrefabControllerCreater>(includeInactive: true);
+		PrefabControllerCreater[] componentsInChildren = p1.GetComponentsInChildren<PrefabControllerCreater>(includeInactive: true);
 		if (componentsInChildren == null)
 		{
 			return true;
@@ -20,7 +20,7 @@ public class PrefabControllerCreater : MonoBehaviour
 		PrefabControllerCreater[] array = componentsInChildren;
 		for (int i = 0; i < array.Length; i++)
 		{
-			if (!array[i].CreateAllControllers(_1: false))
+			if (!array[i].CreateAllControllers(p1: false))
 			{
 				result = false;
 			}
@@ -36,7 +36,7 @@ public class PrefabControllerCreater : MonoBehaviour
 		return result;
 	}
 
-	public bool CreateAllControllers(bool _1 = true)
+	public bool CreateAllControllers(bool p1 = true)
 	{
 		bool result = true;
 		CtrlList.Clear();
@@ -49,7 +49,7 @@ public class PrefabControllerCreater : MonoBehaviour
 			}
 			CtrlList.Add(prefabControllerBase);
 		}
-		if (_1)
+		if (p1)
 		{
 			foreach (PrefabControllerBase ctrl in CtrlList)
 			{
@@ -66,11 +66,11 @@ public class PrefabControllerCreater : MonoBehaviour
 		return result;
 	}
 
-	public PrefabControllerBase GetControllerByName(string _1)
+	public PrefabControllerBase GetControllerByName(string p1)
 	{
 		foreach (PrefabControllerBase ctrl in CtrlList)
 		{
-			if (ctrl.CtrlName == _1)
+			if (ctrl.CtrlName == p1)
 			{
 				return ctrl;
 			}

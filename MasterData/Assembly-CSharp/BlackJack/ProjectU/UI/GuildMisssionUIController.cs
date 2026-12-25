@@ -53,20 +53,20 @@ public class GuildMisssionUIController : UIControllerBase
 		base.Clear();
 	}
 
-	public void SetBelongUITask(UITaskBase _1)
+	public void SetBelongUITask(UITaskBase p1)
 	{
-		m_currencyCtrl.m_belongTask = _1;
+		m_currencyCtrl.m_belongTask = p1;
 	}
 
-	public void ShowTaskInfo(List<ILBGuildProcessingMissionBase> _1, bool _1 = true, Action<bool> _1 = null)
+	public void ShowTaskInfo(List<ILBGuildProcessingMissionBase> p1, bool p2 = true, Action<bool> p3 = null)
 	{
-		if (_1)
+		if (p2)
 		{
-			m_stateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, _1);
+			m_stateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, p3);
 		}
-		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, true, true);
+		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, p2: true);
 		m_currencyCtrl.UpdatePlayerResource();
-		int num = _1?.Count ?? 0;
+		int num = p1?.Count ?? 0;
 		GuildMissionItemUIController guildMissionItemUIController = null;
 		m_noneGroup.SetActiveSafely(num == 0);
 		GameObjectUtility.SetGameObjectChildrenActiveCount(m_scrollview.content.gameObject, num);
@@ -79,18 +79,18 @@ public class GuildMisssionUIController : UIControllerBase
 			else
 			{
 				Transform transform = GameObjectInstanteUtil.Instantiate(m_scrollprefab, m_scrollview.content);
-				transform.SetActiveSafely(_1: true);
+				transform.SetActiveSafely(p2: true);
 				guildMissionItemUIController = transform.GetComponent<GuildMissionItemUIController>();
 				guildMissionItemUIController.Init();
 				guildMissionItemUIController.RegisterItemClickEvent(OnMissionGetRewardBtnClick);
 			}
-			guildMissionItemUIController.UpdateView(_1.get_Item(i));
+			guildMissionItemUIController.UpdateView(p1.get_Item(i));
 		}
 	}
 
 	public void Close()
 	{
-		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, false, true);
+		GuildUIUtil.SetCanvasGroupState(m_canvasGroup, p2: false);
 	}
 
 	private void OnBackBtnClick()
@@ -101,11 +101,11 @@ public class GuildMisssionUIController : UIControllerBase
 		}
 	}
 
-	private void OnMissionGetRewardBtnClick(int _1)
+	private void OnMissionGetRewardBtnClick(int p1)
 	{
 		if (EventOnGetRewardBtnClick != null)
 		{
-			EventOnGetRewardBtnClick(_1);
+			EventOnGetRewardBtnClick(p1);
 		}
 	}
 }

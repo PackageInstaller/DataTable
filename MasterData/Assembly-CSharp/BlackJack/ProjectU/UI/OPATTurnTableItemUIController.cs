@@ -42,54 +42,54 @@ public class OPATTurnTableItemUIController : MonoBehaviour
 		m_itemBtn.onClick.AddListener(OnBtnClick);
 	}
 
-	public void ShowItemInfo(BagItem _1, string _1)
+	public void ShowItemInfo(BagItem p1, string p2)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			ShowItemInfoWithoutGrade(_1);
-			m_stateCtrl.SetToUIStateExtra((_1 == "SSR") ? "Top" : "Normal");
+			ShowItemInfoWithoutGrade(p1);
+			m_stateCtrl.SetToUIStateExtra((p2 == "SSR") ? "Top" : "Normal");
 			if (null != m_itemName)
 			{
-				m_itemName.text = GetGradeTitle(_1);
+				m_itemName.text = GetGradeTitle(p2);
 			}
 		}
 	}
 
-	public void ShowItemInfoWithoutGrade(BagItem _1)
+	public void ShowItemInfoWithoutGrade(BagItem p1)
 	{
-		m_bagItemInfo = _1;
-		m_itemCtrl.SetToUIStateExtra((_1.m_type == ItemType.ItemType_CharacterSkin) ? "Skin" : "Item");
-		if (_1.m_type == ItemType.ItemType_CharacterSkin)
+		m_bagItemInfo = p1;
+		m_itemCtrl.SetToUIStateExtra((p1.m_type == ItemType.ItemType_CharacterSkin) ? "Skin" : "Item");
+		if (p1.m_type == ItemType.ItemType_CharacterSkin)
 		{
 			GameObject gameObject = ((m_skinParent.childCount > 0) ? m_skinParent.GetChild(0).gameObject : null);
 			if (null == gameObject)
 			{
 				gameObject = GameObjectInstanteUtil.Instantiate(ResourceManager.Instance.LoadAssetSync<GameObject>(ConstDefine.m_skinItemResPath), m_skinParent);
 			}
-			gameObject.transform.Find("SkinIconImage").GetComponent<Image>().sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(_1.ItemConfig.ItemIcon);
+			gameObject.transform.Find("SkinIconImage").GetComponent<Image>().sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(p1.ItemConfig.ItemIcon);
 		}
 		else
 		{
-			m_itemCount.text = _1.m_count.ToString();
-			m_itemImage.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(_1.ItemConfig.ItemIcon);
+			m_itemCount.text = p1.m_count.ToString();
+			m_itemImage.sprite = ResourceManager.Instance.LoadAssetSync<Sprite>(p1.ItemConfig.ItemIcon);
 		}
 	}
 
-	private string GetGradeTitle(string _1)
+	private string GetGradeTitle(string p1)
 	{
-		int num = 3;
-		switch (_1)
+		int p2 = 3;
+		switch (p1)
 		{
 		case "SSR":
-			return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityTurnTableReward), ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityTurnTableReward_1));
+			return string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityTurnTableReward), ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityTurnTableReward_1));
 		case "SR":
-			num = 1;
+			p2 = 1;
 			break;
 		case "R":
-			num = 2;
+			p2 = 2;
 			break;
 		}
-		return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityTurnTableReward), UIUtility.GetChineseNumbers(num));
+		return string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityTurnTableReward), UIUtility.GetChineseNumbers(p2));
 	}
 
 	private void OnBtnClick()

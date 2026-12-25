@@ -7,96 +7,96 @@ namespace BlackJack.ProjectU.Common;
 
 public class CommonActorCompBasicFakePreset : CommonActorCompBasicFake, IPropertiesProvider
 {
-	private readonly Dictionary<PropertiesId, int> _0024yj = new Dictionary<PropertiesId, int>(EqualityComparer.m_propertiesIdComparer);
+	private readonly Dictionary<PropertiesId, int> _0024Yj = new Dictionary<PropertiesId, int>(EqualityComparer.m_propertiesIdComparer);
 
 	protected IPropertiesProvider m_propertiesProvider;
 
-	public CommonActorCompBasicFakePreset(ICommonActorCompOwner _1, int _1, Dictionary<PropertiesId, Fix64> _1)
-		: base(_1, _1)
+	public CommonActorCompBasicFakePreset(ICommonActorCompOwner p1, int p2, Dictionary<PropertiesId, Fix64> p3)
+		: base(p1, p2)
 	{
-		foreach (KeyValuePair<PropertiesId, Fix64> item in _1)
+		foreach (KeyValuePair<PropertiesId, Fix64> item in p3)
 		{
-			_0024yj.Add(item.Key, (int)(long)item.Value);
+			_0024Yj.Add(item.Key, (int)(long)item.Value);
 		}
 	}
 
-	public override bool _0024dnC()
+	public override bool _0024BoC()
 	{
-		if (!base._0024dnC())
+		if (!base._0024BoC())
 		{
 			return false;
 		}
-		ConfigDataLoader.Instance.GetConfigDataCommonCharPropertiesTemplate(1)?.PropertiesList.ForEach((CommonPropertyInfo commonPropertyInfo) =>
+		ConfigDataLoader.Instance.GetConfigDataCommonCharPropertiesTemplate(1)?.PropertiesList.ForEach((CommonPropertyInfo p1) =>
 		{
-			if (!_0024yj.ContainsKey(commonPropertyInfo.Id))
+			if (!_0024Yj.ContainsKey(p1.Id))
 			{
-				_0024yj.Add(commonPropertyInfo.Id, commonPropertyInfo.Value);
+				_0024Yj.Add(p1.Id, p1.Value);
 			}
 		});
 		CharacterPresetPropertiesProvider characterPresetPropertiesProvider = new CharacterPresetPropertiesProvider();
-		characterPresetPropertiesProvider._0024Bbb(_0024yj);
+		characterPresetPropertiesProvider._0024GBb(_0024Yj);
 		m_propertiesProvider = characterPresetPropertiesProvider;
 		return true;
 	}
 
-	public override bool _0024DnC()
+	public override bool _0024coC()
 	{
-		if (!base._0024DnC())
+		if (!base._0024coC())
 		{
 			return false;
 		}
-		m_owner._0024QGd()._0024VoC(this);
-		m_owner._0024hfC()._0024VoC(this);
+		m_owner._0024SHd()._0024upC(this);
+		m_owner._0024CgC()._0024upC(this);
 		return true;
 	}
 
-	public bool _0024enC(int _1)
+	public bool _0024CoC(int p1)
 	{
-		return m_propertiesProvider._0024enC(_1);
+		return m_propertiesProvider._0024CoC(p1);
 	}
 
-	public bool _0024EnC(PropertiesId _1)
+	public bool _0024doC(PropertiesId p1)
 	{
-		return m_propertiesProvider._0024EnC(_1);
+		return m_propertiesProvider._0024doC(p1);
 	}
 
-	public int _0024fnC()
+	public int _0024DoC()
 	{
-		return m_propertiesProvider._0024fnC();
+		return m_propertiesProvider._0024DoC();
 	}
 
-	public bool _0024FnC(PropertiesId _1, out Fix64 _1)
+	public bool _0024eoC(PropertiesId p1, out Fix64 p2)
 	{
-		return m_propertiesProvider._0024FnC(_1, out _1);
+		return m_propertiesProvider._0024eoC(p1, out p2);
 	}
 
-	public bool _0024gnC(PropertiesId _1, out Fix64 _1)
+	public bool _0024EoC(PropertiesId p1, out Fix64 p2)
 	{
-		return m_propertiesProvider._0024gnC(_1, out _1);
+		return m_propertiesProvider._0024EoC(p1, out p2);
 	}
 
-	public bool _0024GnC(PropertiesId _1, out Fix64 _1)
+	public bool _0024foC(PropertiesId p1, out Fix64 p2)
 	{
-		return m_propertiesProvider._0024GnC(_1, out _1);
+		return m_propertiesProvider._0024foC(p1, out p2);
 	}
 
-	public bool _0024hnC(PropertiesId _1, out Fix64 _1)
+	public bool _0024FoC(PropertiesId p1, out Fix64 p2)
 	{
-		return m_propertiesProvider._0024hnC(_1, out _1);
+		return m_propertiesProvider._0024FoC(p1, out p2);
 	}
 
-	public bool _0024HnC(PropertiesId _1, out Fix64 _1)
+	public bool _0024goC(PropertiesId p1, out Fix64 p2)
 	{
-		return m_propertiesProvider._0024HnC(_1, out _1);
+		return m_propertiesProvider._0024goC(p1, out p2);
 	}
 
-	public void _0024inC(Action<int> _1)
+	public void _0024GoC(Action<int> p1)
 	{
-		m_propertiesProvider._0024inC(_1);
+		m_propertiesProvider._0024GoC(p1);
 	}
 
-	public void _0024InC(Action<int> _1)
+	public void _0024hoC(Action<int> p1)
 	{
-		m_propertiesProvider._0024InC(_1);
+		m_propertiesProvider._0024hoC(p1);
 	}
 }

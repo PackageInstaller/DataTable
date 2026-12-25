@@ -6,46 +6,46 @@ namespace BlackJack.ProjectU.Common;
 public class SixXuanXuBattleFinishResult
 {
 	[CompilerGenerated]
-	private int _0024zrA;
+	private int _0024sRA;
 
 	[CompilerGenerated]
-	private int _0024ZrA;
+	private int _0024SRA;
 
 	[CompilerGenerated]
-	private int _0024aRA;
+	private int _0024tRA;
 
 	[CompilerGenerated]
-	private bool _0024ARA;
+	private bool _0024TRA;
 
 	[CompilerGenerated]
-	private bool _0024bRA;
+	private bool _0024uRA;
 
 	[CompilerGenerated]
-	private List<BagItem> _0024BRA;
+	private List<BagItem> _0024URA;
 
 	[CompilerGenerated]
-	private List<int> _0024cRA;
+	private List<int> _0024vRA;
 
 	[CompilerGenerated]
-	private List<int> _0024CRA;
+	private List<int> _0024VRA;
 
 	[CompilerGenerated]
-	private int _0024dRA;
+	private int _0024wRA;
 
 	[CompilerGenerated]
-	private SixXuanXuLevelRecordInfo _0024DRA;
+	private SixXuanXuLevelRecordInfo _0024WRA;
 
 	public int ErrCode
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024zrA;
+			return _0024sRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024zrA = value;
+			_0024sRA = value;
 		}
 	}
 
@@ -54,12 +54,12 @@ public class SixXuanXuBattleFinishResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024ZrA;
+			return _0024SRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ZrA = value;
+			_0024SRA = value;
 		}
 	}
 
@@ -68,12 +68,12 @@ public class SixXuanXuBattleFinishResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024aRA;
+			return _0024tRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024aRA = value;
+			_0024tRA = value;
 		}
 	}
 
@@ -82,12 +82,12 @@ public class SixXuanXuBattleFinishResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024ARA;
+			return _0024TRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ARA = value;
+			_0024TRA = value;
 		}
 	}
 
@@ -96,12 +96,12 @@ public class SixXuanXuBattleFinishResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024bRA;
+			return _0024uRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024bRA = value;
+			_0024uRA = value;
 		}
 	}
 
@@ -110,12 +110,12 @@ public class SixXuanXuBattleFinishResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024BRA;
+			return _0024URA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024BRA = value;
+			_0024URA = value;
 		}
 	}
 
@@ -124,12 +124,12 @@ public class SixXuanXuBattleFinishResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024cRA;
+			return _0024vRA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024cRA = value;
+			_0024vRA = value;
 		}
 	}
 
@@ -138,12 +138,12 @@ public class SixXuanXuBattleFinishResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024CRA;
+			return _0024VRA;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024CRA = value;
+			_0024VRA = value;
 		}
 	}
 
@@ -152,12 +152,12 @@ public class SixXuanXuBattleFinishResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024dRA;
+			return _0024wRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024dRA = value;
+			_0024wRA = value;
 		}
 	}
 
@@ -166,12 +166,12 @@ public class SixXuanXuBattleFinishResult
 		[CompilerGenerated]
 		get
 		{
-			return _0024DRA;
+			return _0024WRA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024DRA = value;
+			_0024WRA = value;
 		}
 	}
 

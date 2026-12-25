@@ -44,11 +44,11 @@ public sealed class CampMusicSelectReq : IMessage<CampMusicSelectReq>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public CampMusicSelectReq(CampMusicSelectReq _1)
+	public CampMusicSelectReq(CampMusicSelectReq p1)
 		: this()
 	{
-		MusicId_ = _1.MusicId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		MusicId_ = p1.MusicId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -58,27 +58,27 @@ public sealed class CampMusicSelectReq : IMessage<CampMusicSelectReq>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CampMusicSelectReq);
+		return Equals(p1 as CampMusicSelectReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CampMusicSelectReq _1)
+	public bool Equals(CampMusicSelectReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (MusicId != _1.MusicId)
+		if (MusicId != p1.MusicId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -103,16 +103,16 @@ public sealed class CampMusicSelectReq : IMessage<CampMusicSelectReq>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (MusicId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(MusicId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(MusicId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -132,31 +132,31 @@ public sealed class CampMusicSelectReq : IMessage<CampMusicSelectReq>, IMessage,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CampMusicSelectReq _1)
+	public void MergeFrom(CampMusicSelectReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.MusicId != 0)
+			if (p1.MusicId != 0)
 			{
-				MusicId = _1.MusicId;
+				MusicId = p1.MusicId;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			if (num != 16)
 			{
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 			}
 			else
 			{
-				MusicId = _1.ReadInt32();
+				MusicId = p1.ReadInt32();
 			}
 		}
 	}

@@ -24,9 +24,9 @@ public class SpineAnimationStateClip : PlayableAsset, ITimelineClipAsset
 		}
 	}
 
-	public override Playable CreatePlayable(PlayableGraph _1, GameObject _1)
+	public override Playable CreatePlayable(PlayableGraph p1, GameObject p2)
 	{
-		ScriptPlayable<SpineAnimationStateBehaviour> scriptPlayable = ScriptPlayable<SpineAnimationStateBehaviour>.Create(_1, template);
+		ScriptPlayable<SpineAnimationStateBehaviour> scriptPlayable = ScriptPlayable<SpineAnimationStateBehaviour>.Create(p1, template);
 		scriptPlayable.GetBehaviour();
 		return scriptPlayable;
 	}

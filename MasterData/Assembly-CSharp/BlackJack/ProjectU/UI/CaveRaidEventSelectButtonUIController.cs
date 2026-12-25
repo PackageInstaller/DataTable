@@ -32,10 +32,10 @@ public class CaveRaidEventSelectButtonUIController : UIControllerBase
 		m_btn.onClick.AddListener(OnClicked);
 	}
 
-	public void UpdateView(int _1, MountainEventInfo _1)
+	public void UpdateView(int p1, MountainEventInfo p2)
 	{
-		m_id = _1;
-		ConfigDataMountainEventTypeInfo configDataMountainEventTypeInfo = ConfigDataLoader.Instance.GetConfigDataMountainEventTypeInfo((int)_1.EventType);
+		m_id = p1;
+		ConfigDataMountainEventTypeInfo configDataMountainEventTypeInfo = ConfigDataLoader.Instance.GetConfigDataMountainEventTypeInfo((int)p2.EventType);
 		m_nameText.text = configDataMountainEventTypeInfo.Name.Replace("\\n", "\n");
 		m_iconImage.sprite = AssetUtility.GetSprite(configDataMountainEventTypeInfo.IconPath);
 		m_descText.text = configDataMountainEventTypeInfo.Desc.Replace("\\n", "\n");

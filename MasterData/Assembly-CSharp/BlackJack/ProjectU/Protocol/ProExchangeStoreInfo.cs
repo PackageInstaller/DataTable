@@ -54,12 +54,12 @@ public sealed class ProExchangeStoreInfo : IMessage<ProExchangeStoreInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ProExchangeStoreInfo(ProExchangeStoreInfo _1)
+	public ProExchangeStoreInfo(ProExchangeStoreInfo p1)
 		: this()
 	{
-		StoreId_ = _1.StoreId_;
-		ExchangeStoreItems_ = _1.ExchangeStoreItems_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		StoreId_ = p1.StoreId_;
+		ExchangeStoreItems_ = p1.ExchangeStoreItems_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -69,31 +69,31 @@ public sealed class ProExchangeStoreInfo : IMessage<ProExchangeStoreInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProExchangeStoreInfo);
+		return Equals(p1 as ProExchangeStoreInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProExchangeStoreInfo _1)
+	public bool Equals(ProExchangeStoreInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (StoreId != _1.StoreId)
+		if (StoreId != p1.StoreId)
 		{
 			return false;
 		}
-		if (!ExchangeStoreItems_.Equals(_1.ExchangeStoreItems_))
+		if (!ExchangeStoreItems_.Equals(p1.ExchangeStoreItems_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -119,17 +119,17 @@ public sealed class ProExchangeStoreInfo : IMessage<ProExchangeStoreInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (StoreId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(StoreId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(StoreId);
 		}
-		ExchangeStoreItems_.WriteTo(_1, _repeated_ExchangeStoreItems_codec);
+		ExchangeStoreItems_.WriteTo(p1, _repeated_ExchangeStoreItems_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -150,35 +150,35 @@ public sealed class ProExchangeStoreInfo : IMessage<ProExchangeStoreInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProExchangeStoreInfo _1)
+	public void MergeFrom(ProExchangeStoreInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.StoreId != 0)
+			if (p1.StoreId != 0)
 			{
-				StoreId = _1.StoreId;
+				StoreId = p1.StoreId;
 			}
-			ExchangeStoreItems_.Add(_1.ExchangeStoreItems_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			ExchangeStoreItems_.Add(p1.ExchangeStoreItems_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				StoreId = _1.ReadInt32();
+				StoreId = p1.ReadInt32();
 				break;
 			case 18u:
-				ExchangeStoreItems_.AddEntriesFrom(_1, _repeated_ExchangeStoreItems_codec);
+				ExchangeStoreItems_.AddEntriesFrom(p1, _repeated_ExchangeStoreItems_codec);
 				break;
 			}
 		}

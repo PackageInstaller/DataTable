@@ -10,8 +10,8 @@ public class ActionProcessWeatherBufLevelUp : ActionProcess
 
 	public BattleActorWeatherBuf m_curWeatherBuf;
 
-	public ActionProcessWeatherBufLevelUp(int _1)
-		: base(_1)
+	public ActionProcessWeatherBufLevelUp(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_WeatherLevel;
 	}

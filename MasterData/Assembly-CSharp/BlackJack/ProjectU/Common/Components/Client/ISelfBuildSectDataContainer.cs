@@ -5,7 +5,7 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface ISelfBuildSectDataContainer : ISelfBuildSectDataContainerBase
 {
-	IEnumerable<SBSectCityInfo> _0024XED();
+	IEnumerable<SBSectCityInfo> _0024ZFD();
 
-	bool _0024yED();
+	bool _0024agD();
 }

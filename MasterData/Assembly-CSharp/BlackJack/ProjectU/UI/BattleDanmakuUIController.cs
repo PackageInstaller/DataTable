@@ -42,13 +42,13 @@ public class BattleDanmakuUIController : UIControllerBase
 		gameObject.SetActive(value: true);
 	}
 
-	public void ShowCurTurnDanmaku(int _1)
+	public void ShowCurTurnDanmaku(int p1)
 	{
-		if (BattleHelper._0024KUb())
+		if (BattleHelper._0024svb())
 		{
 			if (Singleton<BattleManager>.HasInstance && Singleton<BattleManager>.Instance.mainBattle != null)
 			{
-				List<DanmakuEntry> list = BattleHelper._0024lUb(Singleton<BattleManager>.Instance.mainBattle._0024gdd(), _1);
+				List<DanmakuEntry> list = BattleHelper._0024Svb(Singleton<BattleManager>.Instance.mainBattle._0024ied(), p1);
 				if (list != null && list.Count > 0)
 				{
 					ShowDanmakus(list);
@@ -56,12 +56,12 @@ public class BattleDanmakuUIController : UIControllerBase
 			}
 			return;
 		}
-		LevelDanmaku levelDanmaku = PlayerContext.GamePlayer._0024Rvd();
+		LevelDanmaku levelDanmaku = PlayerContext.GamePlayer._0024Twd();
 		if (levelDanmaku == null)
 		{
 			return;
 		}
-		TurnDanmaku turnDanmaku = levelDanmaku.TurnDanmakus.Find((TurnDanmaku turnDanmaku2) => turnDanmaku2.Turn == _1);
+		TurnDanmaku turnDanmaku = levelDanmaku.TurnDanmakus.Find((TurnDanmaku turnDanmaku2) => turnDanmaku2.Turn == p1);
 		if (turnDanmaku != null)
 		{
 			LinkedList<DanmakuEntry> entries = turnDanmaku.Entries;
@@ -83,32 +83,32 @@ public class BattleDanmakuUIController : UIControllerBase
 		GameObjectUtility.DestroyChildren(m_parentContent);
 	}
 
-	public void ShowDanmakus(List<DanmakuEntry> _1)
+	public void ShowDanmakus(List<DanmakuEntry> p1)
 	{
-		m_danmakuCoroutine = StartCoroutine(Co_ShowDanmakus(_1));
+		m_danmakuCoroutine = StartCoroutine(Co_ShowDanmakus(p1));
 	}
 
-	private IEnumerator Co_ShowDanmakus(List<DanmakuEntry> _1)
+	private IEnumerator Co_ShowDanmakus(List<DanmakuEntry> p1)
 	{
 		GameObjectUtility.DestroyChildren(m_parentContent);
 		m_danmakuYPosList.Clear();
-		foreach (DanmakuEntry item in _1)
+		foreach (DanmakuEntry item in p1)
 		{
 			ShowOneDanmaku(item);
 			yield return new WaitForSeconds(1f);
 		}
 	}
 
-	public void ShowOneDanmaku(DanmakuEntry _1)
+	public void ShowOneDanmaku(DanmakuEntry p1)
 	{
-		int num = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_MaxLevelDanmakuEntryNumsPerTurn);
+		int num = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_MaxLevelDanmakuEntryNumsPerTurn);
 		if (m_parentContent.transform.childCount > num)
 		{
 			return;
 		}
-		Text newTxt = GameObjectInstanteUtil.Instantiate((PlayerContext.GamePlayer._0024ojD() == _1.UserId) ? m_selfText : m_otherText);
-		newTxt.text = _1.Content;
-		newTxt.SetActiveSafely(_1: true);
+		Text newTxt = GameObjectInstanteUtil.Instantiate((PlayerContext.GamePlayer._0024qkD() == p1.UserId) ? m_selfText : m_otherText);
+		newTxt.text = p1.Content;
+		newTxt.SetActiveSafely(p2: true);
 		newTxt.transform.SetParent(m_parentContent.transform, worldPositionStays: false);
 		RectTransform component = m_parentContent.GetComponent<RectTransform>();
 		TweenPos2 component2 = newTxt.GetComponent<TweenPos2>();
@@ -125,7 +125,7 @@ public class BattleDanmakuUIController : UIControllerBase
 		}
 		component2.from = new Vector3(component.rect.width, y, 0f);
 		component2.to = new Vector3(-1000f, y, 0f);
-		newTxt.GetComponent<CommonUIStateController>().SetToUIStateExtra("Play", _1: false, _1: true, delegate
+		newTxt.GetComponent<CommonUIStateController>().SetToUIStateExtra("Play", p2: false, p3: true, (bool flag) =>
 		{
 			UnityEngine.Object.Destroy(newTxt.gameObject);
 			if (m_danmakuYPosList.Contains(y))
@@ -135,49 +135,49 @@ public class BattleDanmakuUIController : UIControllerBase
 		});
 	}
 
-	private bool GetRandomYPosition(out int _1)
+	private bool GetRandomYPosition(out int p1)
 	{
 		bool result = true;
-		System.Random random = new System.Random();
-		_1 = GetRandomY(random);
+		System.Random p2 = new System.Random();
+		p1 = GetRandomY(p2);
 		if (m_danmakuYPosList.Count > 8)
 		{
 			m_danmakuYPosList.RemoveAt(0);
 		}
 		int num = 0;
-		while (!IsYPositionAvailable(_1))
+		while (!IsYPositionAvailable(p1))
 		{
-			_1 = GetRandomY(random);
+			p1 = GetRandomY(p2);
 			if (num++ > 50)
 			{
 				result = false;
 				break;
 			}
 		}
-		if (!m_danmakuYPosList.Contains(_1))
+		if (!m_danmakuYPosList.Contains(p1))
 		{
-			m_danmakuYPosList.Add(_1);
+			m_danmakuYPosList.Add(p1);
 		}
 		return result;
 	}
 
-	private int GetRandomY(System.Random _1)
+	private int GetRandomY(System.Random p1)
 	{
 		m_tempFlag = !m_tempFlag;
 		float height = m_parentRectTransform.rect.height;
 		if (m_tempFlag)
 		{
-			return _1.Next(0, Mathf.CeilToInt(height * 0.2f));
+			return p1.Next(0, Mathf.CeilToInt(height * 0.2f));
 		}
-		return _1.Next(Mathf.CeilToInt(height * 0.8f), Mathf.CeilToInt(height)) - Mathf.CeilToInt(m_otherText.rectTransform.rect.height);
+		return p1.Next(Mathf.CeilToInt(height * 0.8f), Mathf.CeilToInt(height)) - Mathf.CeilToInt(m_otherText.rectTransform.rect.height);
 	}
 
-	private bool IsYPositionAvailable(int _1)
+	private bool IsYPositionAvailable(int p1)
 	{
 		int num = 0;
 		foreach (int danmakuYPos in m_danmakuYPosList)
 		{
-			if (Math.Abs(_1 - danmakuYPos) < 50)
+			if (Math.Abs(p1 - danmakuYPos) < 50)
 			{
 				num++;
 			}

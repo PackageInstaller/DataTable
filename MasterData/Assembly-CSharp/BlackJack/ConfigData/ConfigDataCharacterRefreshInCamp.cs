@@ -123,17 +123,17 @@ public sealed class ConfigDataCharacterRefreshInCamp : IMessage<ConfigDataCharac
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCharacterRefreshInCamp(ConfigDataCharacterRefreshInCamp _1)
+	public ConfigDataCharacterRefreshInCamp(ConfigDataCharacterRefreshInCamp p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		CharacterID_ = _1.CharacterID_.Clone();
-		Priority_ = _1.Priority_;
-		AppearCondition_ = _1.AppearCondition_.Clone();
-		DisappearCondition_ = _1.DisappearCondition_.Clone();
-		ValidCampSlotType_ = _1.ValidCampSlotType_;
-		TriggerOperation_ = _1.TriggerOperation_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		CharacterID_ = p1.CharacterID_.Clone();
+		Priority_ = p1.Priority_;
+		AppearCondition_ = p1.AppearCondition_.Clone();
+		DisappearCondition_ = p1.DisappearCondition_.Clone();
+		ValidCampSlotType_ = p1.ValidCampSlotType_;
+		TriggerOperation_ = p1.TriggerOperation_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -143,51 +143,51 @@ public sealed class ConfigDataCharacterRefreshInCamp : IMessage<ConfigDataCharac
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCharacterRefreshInCamp);
+		return Equals(p1 as ConfigDataCharacterRefreshInCamp);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCharacterRefreshInCamp _1)
+	public bool Equals(ConfigDataCharacterRefreshInCamp p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (!CharacterID_.Equals(_1.CharacterID_))
+		if (!CharacterID_.Equals(p1.CharacterID_))
 		{
 			return false;
 		}
-		if (Priority != _1.Priority)
+		if (Priority != p1.Priority)
 		{
 			return false;
 		}
-		if (!AppearCondition_.Equals(_1.AppearCondition_))
+		if (!AppearCondition_.Equals(p1.AppearCondition_))
 		{
 			return false;
 		}
-		if (!DisappearCondition_.Equals(_1.DisappearCondition_))
+		if (!DisappearCondition_.Equals(p1.DisappearCondition_))
 		{
 			return false;
 		}
-		if (ValidCampSlotType != _1.ValidCampSlotType)
+		if (ValidCampSlotType != p1.ValidCampSlotType)
 		{
 			return false;
 		}
-		if (TriggerOperation != _1.TriggerOperation)
+		if (TriggerOperation != p1.TriggerOperation)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -227,34 +227,34 @@ public sealed class ConfigDataCharacterRefreshInCamp : IMessage<ConfigDataCharac
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
-		CharacterID_.WriteTo(_1, _repeated_CharacterID_codec);
+		CharacterID_.WriteTo(p1, _repeated_CharacterID_codec);
 		if (Priority != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Priority);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Priority);
 		}
-		AppearCondition_.WriteTo(_1, _repeated_AppearCondition_codec);
-		DisappearCondition_.WriteTo(_1, _repeated_DisappearCondition_codec);
+		AppearCondition_.WriteTo(p1, _repeated_AppearCondition_codec);
+		DisappearCondition_.WriteTo(p1, _repeated_DisappearCondition_codec);
 		if (ValidCampSlotType != CampSlotType.CampSlotType_Unknow)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteEnum((int)ValidCampSlotType);
+			p1.WriteRawTag(56);
+			p1.WriteEnum((int)ValidCampSlotType);
 		}
 		if (TriggerOperation != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(TriggerOperation);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(TriggerOperation);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -289,20 +289,20 @@ public sealed class ConfigDataCharacterRefreshInCamp : IMessage<ConfigDataCharac
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCharacterRefreshInCamp _1)
+	public void MergeFrom(ConfigDataCharacterRefreshInCamp p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
 		if (CharacterID_ == CommonFields.DefaultInts)
 		{
 			CharacterID_ = CommonFields.TempInts;
-			CharacterID_.Add(_1.CharacterID_);
+			CharacterID_.Add(p1.CharacterID_);
 			if (CharacterID_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -314,16 +314,16 @@ public sealed class ConfigDataCharacterRefreshInCamp : IMessage<ConfigDataCharac
 		}
 		else
 		{
-			CharacterID_.Add(_1.CharacterID_);
+			CharacterID_.Add(p1.CharacterID_);
 		}
-		if (_1.Priority != 0)
+		if (p1.Priority != 0)
 		{
-			Priority = _1.Priority;
+			Priority = p1.Priority;
 		}
 		if (AppearCondition_ == CommonFields.DefaultConditionInfos)
 		{
 			AppearCondition_ = CommonFields.TempConditionInfos;
-			AppearCondition_.Add(_1.AppearCondition_);
+			AppearCondition_.Add(p1.AppearCondition_);
 			if (AppearCondition_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -335,12 +335,12 @@ public sealed class ConfigDataCharacterRefreshInCamp : IMessage<ConfigDataCharac
 		}
 		else
 		{
-			AppearCondition_.Add(_1.AppearCondition_);
+			AppearCondition_.Add(p1.AppearCondition_);
 		}
 		if (DisappearCondition_ == CommonFields.DefaultConditionInfos)
 		{
 			DisappearCondition_ = CommonFields.TempConditionInfos;
-			DisappearCondition_.Add(_1.DisappearCondition_);
+			DisappearCondition_.Add(p1.DisappearCondition_);
 			if (DisappearCondition_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -352,39 +352,39 @@ public sealed class ConfigDataCharacterRefreshInCamp : IMessage<ConfigDataCharac
 		}
 		else
 		{
-			DisappearCondition_.Add(_1.DisappearCondition_);
+			DisappearCondition_.Add(p1.DisappearCondition_);
 		}
-		if (_1.ValidCampSlotType != CampSlotType.CampSlotType_Unknow)
+		if (p1.ValidCampSlotType != CampSlotType.CampSlotType_Unknow)
 		{
-			ValidCampSlotType = _1.ValidCampSlotType;
+			ValidCampSlotType = p1.ValidCampSlotType;
 		}
-		if (_1.TriggerOperation != 0)
+		if (p1.TriggerOperation != 0)
 		{
-			TriggerOperation = _1.TriggerOperation;
+			TriggerOperation = p1.TriggerOperation;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
 			case 26u:
 				if (CharacterID_ == CommonFields.DefaultInts)
 				{
 					CharacterID_ = CommonFields.TempInts;
-					CharacterID_.AddEntriesFrom(_1, _repeated_CharacterID_codec);
+					CharacterID_.AddEntriesFrom(p1, _repeated_CharacterID_codec);
 					if (CharacterID_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -396,17 +396,17 @@ public sealed class ConfigDataCharacterRefreshInCamp : IMessage<ConfigDataCharac
 				}
 				else
 				{
-					CharacterID_.AddEntriesFrom(_1, _repeated_CharacterID_codec);
+					CharacterID_.AddEntriesFrom(p1, _repeated_CharacterID_codec);
 				}
 				break;
 			case 32u:
-				Priority = _1.ReadInt32();
+				Priority = p1.ReadInt32();
 				break;
 			case 42u:
 				if (AppearCondition_ == CommonFields.DefaultConditionInfos)
 				{
 					AppearCondition_ = CommonFields.TempConditionInfos;
-					AppearCondition_.AddEntriesFrom(_1, _repeated_AppearCondition_codec);
+					AppearCondition_.AddEntriesFrom(p1, _repeated_AppearCondition_codec);
 					if (AppearCondition_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -418,14 +418,14 @@ public sealed class ConfigDataCharacterRefreshInCamp : IMessage<ConfigDataCharac
 				}
 				else
 				{
-					AppearCondition_.AddEntriesFrom(_1, _repeated_AppearCondition_codec);
+					AppearCondition_.AddEntriesFrom(p1, _repeated_AppearCondition_codec);
 				}
 				break;
 			case 50u:
 				if (DisappearCondition_ == CommonFields.DefaultConditionInfos)
 				{
 					DisappearCondition_ = CommonFields.TempConditionInfos;
-					DisappearCondition_.AddEntriesFrom(_1, _repeated_DisappearCondition_codec);
+					DisappearCondition_.AddEntriesFrom(p1, _repeated_DisappearCondition_codec);
 					if (DisappearCondition_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -437,14 +437,14 @@ public sealed class ConfigDataCharacterRefreshInCamp : IMessage<ConfigDataCharac
 				}
 				else
 				{
-					DisappearCondition_.AddEntriesFrom(_1, _repeated_DisappearCondition_codec);
+					DisappearCondition_.AddEntriesFrom(p1, _repeated_DisappearCondition_codec);
 				}
 				break;
 			case 56u:
-				ValidCampSlotType_ = (CampSlotType)_1.ReadEnum();
+				ValidCampSlotType_ = (CampSlotType)p1.ReadEnum();
 				break;
 			case 64u:
-				TriggerOperation = _1.ReadInt32();
+				TriggerOperation = p1.ReadInt32();
 				break;
 			}
 		}

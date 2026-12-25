@@ -10,10 +10,10 @@ public class AbyssChallengeNewHardCompletedInfoQueryNetTask : NetWorkTaskBase
 
 	public AbysslChallengeNewHardCompletedInfo CompletedInfo { get; private set; }
 
-	public AbyssChallengeNewHardCompletedInfoQueryNetTask(string _1, int _1)
+	public AbyssChallengeNewHardCompletedInfoQueryNetTask(string p1, int p2)
 	{
-		m_userId = _1;
-		m_param = _1;
+		m_userId = p1;
+		m_param = p2;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -44,10 +44,10 @@ public class AbyssChallengeNewHardCompletedInfoQueryNetTask : NetWorkTaskBase
 		return result;
 	}
 
-	private void OnAbysslChallengeQueryTopDamageCompletedInfoAck(int _1, AbysslChallengeNewHardCompletedInfo _1)
+	private void OnAbysslChallengeQueryTopDamageCompletedInfoAck(int p1, AbysslChallengeNewHardCompletedInfo p2)
 	{
-		m_result = _1;
-		CompletedInfo = _1;
+		m_result = p1;
+		CompletedInfo = p2;
 		OnTransactionComplete();
 	}
 }

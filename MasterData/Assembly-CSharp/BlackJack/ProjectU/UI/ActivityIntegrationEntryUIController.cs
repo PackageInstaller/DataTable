@@ -96,36 +96,36 @@ public class ActivityIntegrationEntryUIController : UIControllerBase
 		m_closeBtn.AddClickListener(OnCloseBtnClick);
 		m_mainJumpBtn.AddClickListener(OnMainGotoBtnClick);
 		m_gamePlotEntryBtn.AddClickListener(OnGamePlotEntryBtnClick);
-		Singleton<RedPointSystem>.Instance._0024Opb(RedPointSystem.E_UIList.E_MAIN_ActivityIntegrationEntry_ShiLun, OnShiLunRedPointChanged);
+		Singleton<RedPointSystem>.Instance._0024wPb(RedPointSystem.E_UIList.E_MAIN_ActivityIntegrationEntry_ShiLun, OnShiLunRedPointChanged);
 	}
 
 	public override void Clear()
 	{
-		Singleton<RedPointSystem>.Instance._0024opb(RedPointSystem.E_UIList.E_MAIN_ActivityIntegrationEntry_ShiLun, OnShiLunRedPointChanged);
+		Singleton<RedPointSystem>.Instance._0024VPb(RedPointSystem.E_UIList.E_MAIN_ActivityIntegrationEntry_ShiLun, OnShiLunRedPointChanged);
 		base.Clear();
 	}
 
-	private void OnShiLunRedPointChanged(RedPointNode _1)
+	private void OnShiLunRedPointChanged(RedPointNode p1)
 	{
-		m_shiLunRedMark.SetActiveSafely(_1.PointNum > 0);
+		m_shiLunRedMark.SetActiveSafely(p1.PointNum > 0);
 	}
 
-	public void ShowUI(ConfigDataIntegrationActivityJump _1, int _1, List<UTuple<int, int>> _1)
+	public void ShowUI(ConfigDataIntegrationActivityJump p1, int p2, List<UTuple<int, int>> p3)
 	{
-		m_jumpConf = _1;
-		m_activityTime.SetActiveSafely(_1: false);
+		m_jumpConf = p1;
+		m_activityTime.SetActiveSafely(p2: false);
 		m_gamePlotRewardProgress.SetTextSafely(StringTableId.StringTableId_GamePlotRewardStatisticNotReady.GetString());
 		if (m_jumpConf != null)
 		{
 			m_entryActivity = OperateActivityUIUtil.GetActivityInfo(OperationalActivityType.OperationalActivityType_ActivityIntegrationEntry);
 			if (m_entryActivity == null)
 			{
-				m_activityTime.SetActiveSafely(_1: false);
+				m_activityTime.SetActiveSafely(p2: false);
 			}
 			else
 			{
-				m_activityTime.SetActiveSafely(_1: true);
-				string timeStr = OperateActivityUIUtil.GetTimeStr(m_entryActivity._0024RIe(), m_entryActivity._0024sIe());
+				m_activityTime.SetActiveSafely(p2: true);
+				string timeStr = OperateActivityUIUtil.GetTimeStr(m_entryActivity._0024Gke(), m_entryActivity._0024hke());
 				m_activityTime.SetTextSafely(timeStr);
 			}
 			if (m_bottomJumpBtnRoot != null)
@@ -133,57 +133,57 @@ public class ActivityIntegrationEntryUIController : UIControllerBase
 				GameObjectUtility.SetGameObjectChildrenActiveCount(m_bottomJumpBtnRoot, m_jumpConf.BottomJump.Count);
 				for (int i = 0; i < m_bottomJumpBtns.Count; i++)
 				{
-					if (_1.BottomJump.Count > i)
+					if (p1.BottomJump.Count > i)
 					{
 						JumpInfo jumpInfo = m_jumpConf.BottomJump.get_Item(i);
 						ButtonEx buttonEx = m_bottomJumpBtns.get_Item(i);
 						RedPointComponent component = buttonEx.gameObject.GetComponent<RedPointComponent>();
-						component?._0024hpb(0, jumpInfo.JumpId);
-						component?._0024Fpb();
+						component?._0024OPb(0, jumpInfo.JumpId);
+						component?._0024nPb();
 						if (!UpdateJumpActivityTime(jumpInfo, buttonEx, m_entryActivity) && (object)component != null)
 						{
-							component.mRedpoint.SetActiveSafely(_1: false);
+							component.mRedpoint.SetActiveSafely(p2: false);
 						}
 					}
 				}
 			}
 		}
 		m_mainState.SetToUIStateExtra("Show");
-		m_gamePlotEntryIcon.SetActiveSafely(_1: false);
-		m_gamePlotReward.SetActiveSafely(_1: false);
-		UpdatePreBattleInfo(_1);
-		m_gamePlotEntryRed?._0024Fpb();
+		m_gamePlotEntryIcon.SetActiveSafely(p2: false);
+		m_gamePlotReward.SetActiveSafely(p2: false);
+		UpdatePreBattleInfo(p3);
+		m_gamePlotEntryRed?._0024nPb();
 		m_shopRedPoint.SetActiveSafely(StrangeMazeUtil.HasExchangeNewGoodByStoreId(m_jumpConf.StoreID));
-		bool flag = ArenaHelper._0024lDb();
+		bool flag = ArenaHelper._0024Qeb();
 		m_shiLunButton.SetActiveSafely(flag);
 		if (flag)
 		{
-			m_shiLunRedMark.SetActiveSafely(ArenaHelper._0024mDb(GameStaticVar.gamePlayer._0024jGD()));
+			m_shiLunRedMark.SetActiveSafely(ArenaHelper._0024Reb(GameStaticVar.gamePlayer._0024lHD()));
 		}
 	}
 
-	public void UpdateProgress(int _1, int _1)
+	public void UpdateProgress(int p1, int p2)
 	{
-		m_gamePlotEntryIcon.SetActiveSafely(_1: true);
-		m_gamePlotRewardProgress.SetTextSafely(_1);
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		m_gamePlotEntryIcon.SetActiveSafely(p2: true);
+		m_gamePlotRewardProgress.SetTextSafely(p1);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p2);
 		if (configDataItemInfo != null)
 		{
 			m_gamePlotEntryIcon.SetSpriteSafely(AssetUtility.GetSprite(configDataItemInfo.ItemIcon));
 		}
 		if (m_gamePlotEntryState != null)
 		{
-			m_gamePlotReward.SetActiveSafely(_1: true);
-			m_gamePlotEntryState.SetToUIStateExtra((_1 > 0) ? "Normal" : "Got");
+			m_gamePlotReward.SetActiveSafely(p2: true);
+			m_gamePlotEntryState.SetToUIStateExtra((p1 > 0) ? "Normal" : "Got");
 		}
 	}
 
-	private static bool UpdateJumpActivityTime(JumpInfo _1, ButtonEx _1, ILBOperationalActivityBase _1)
+	private static bool UpdateJumpActivityTime(JumpInfo p1, ButtonEx p2, ILBOperationalActivityBase p3)
 	{
-		Transform transform = _1.transform.Find("TimeGroup");
-		transform.SetActiveSafely(_1: false);
-		bool flag = ActivityIntegrationEntryUtility.IsJumpActivityUnlock(_1, out var _2, out var _3);
-		CommonUIStateController component = _1.GetComponent<CommonUIStateController>();
+		Transform p4 = p2.transform.Find("TimeGroup");
+		p4.SetActiveSafely(p2: false);
+		bool flag = ActivityIntegrationEntryUtility.IsJumpActivityUnlock(p1, out var p5, out var p6);
+		CommonUIStateController component = p2.GetComponent<CommonUIStateController>();
 		if (component == null)
 		{
 			return flag;
@@ -191,79 +191,79 @@ public class ActivityIntegrationEntryUIController : UIControllerBase
 		component.SetToUIStateExtra(flag ? "Normal" : "Lock");
 		if (flag)
 		{
-			if (_1 == null || _3 == DateTime.MinValue)
+			if (p3 == null || p6 == DateTime.MinValue)
 			{
 				return true;
 			}
-			if (_1._0024sIe() < GameStaticVar.playerContext.GetCurrServerTime())
+			if (p3._0024hke() < GameStaticVar.playerContext.GetCurrServerTime())
 			{
 				return true;
 			}
-			Transform transform2 = _1.transform.Find("TimeGroup/Text");
-			if (!transform2)
+			Transform transform = p2.transform.Find("TimeGroup/Text");
+			if (!transform)
 			{
 				return true;
 			}
-			Text component2 = transform2.GetComponent<Text>();
+			Text component2 = transform.GetComponent<Text>();
 			if (!component2)
 			{
 				return true;
 			}
-			if (_1._0024sIe() > _3)
+			if (p3._0024hke() > p6)
 			{
-				TimeSpan timeSpan = _3 - GameStaticVar.playerContext.GetCurrServerTime();
+				TimeSpan p7 = p6 - GameStaticVar.playerContext.GetCurrServerTime();
 				string arg;
-				if (timeSpan.Days > 0)
+				if (p7.Days > 0)
 				{
-					arg = UIUtility.TimeSpanToStringJustDay(timeSpan, _1: false);
+					arg = UIUtility.TimeSpanToStringJustDay(p7, p2: false);
 				}
 				else
 				{
-					arg = ((timeSpan.Hours >= 1) ? UIUtility.TimeSpanToStringJustHour(timeSpan, _1: false) : UIUtility.TimeSpanToStringJustMinu(timeSpan));
+					arg = ((p7.Hours >= 1) ? UIUtility.TimeSpanToStringJustHour(p7, p2: false) : UIUtility.TimeSpanToStringJustMinu(p7));
 				}
 				component2.SetTextSafely(string.Format(StringTableId.StringTableId_CommonEndTimeTip.GetString(), arg));
-				transform.SetActiveSafely(_1: true);
+				p4.SetActiveSafely(p2: true);
 			}
 			return true;
 		}
-		Transform transform3 = _1.transform.Find("Lock/TimeText");
-		if (transform3 == null)
+		Transform transform2 = p2.transform.Find("Lock/TimeText");
+		if (transform2 == null)
 		{
 			return flag;
 		}
-		Text component3 = transform3.GetComponent<Text>();
+		Text component3 = transform2.GetComponent<Text>();
 		if (component3 == null)
 		{
 			return flag;
 		}
-		if (_2 <= GameStaticVar.playerContext.GetCurrServerTime())
+		if (p5 <= GameStaticVar.playerContext.GetCurrServerTime())
 		{
 			component3.SetTextSafely(StringTableId.StringTableId_NotUnlocked.GetString());
 		}
 		else
 		{
-			TimeSpan timeSpan2 = _2 - GameStaticVar.playerContext.GetCurrServerTime();
+			TimeSpan p8 = p5 - GameStaticVar.playerContext.GetCurrServerTime();
 			string arg2;
-			if (timeSpan2.Days > 0)
+			if (p8.Days > 0)
 			{
-				arg2 = UIUtility.TimeSpanToStringJustDay(timeSpan2, _1: false);
+				arg2 = UIUtility.TimeSpanToStringJustDay(p8, p2: false);
 			}
 			else
 			{
-				arg2 = ((timeSpan2.Hours >= 1) ? UIUtility.TimeSpanToStringJustHour(timeSpan2, _1: false) : UIUtility.TimeSpanToStringJustMinu(timeSpan2));
+				arg2 = ((p8.Hours >= 1) ? UIUtility.TimeSpanToStringJustHour(p8, p2: false) : UIUtility.TimeSpanToStringJustMinu(p8));
 			}
 			component3.SetTextSafely(string.Format(StringTableId.StringTableId_CommonUnlockTimeTip.GetString(), arg2));
 		}
 		return flag;
 	}
 
-	public void CloseUI(Action _1 = null)
+	public void CloseUI(Action p1 = null)
 	{
-		m_mainState.SetToUIStateExtra("Close", _1: false, _1: true, (bool flag) =>
+		m_mainState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p1 != null)
 			{
-				_1();
+				p1();
 			}
 		});
 	}
@@ -284,11 +284,11 @@ public class ActivityIntegrationEntryUIController : UIControllerBase
 		}
 	}
 
-	private void OnBottomBtnClick(int _1)
+	private void OnBottomBtnClick(int p1)
 	{
-		if (m_jumpConf != null && m_jumpConf.BottomJump.Count > _1 && ActionOnGotoBtnClick != null)
+		if (m_jumpConf != null && m_jumpConf.BottomJump.Count > p1 && ActionOnGotoBtnClick != null)
 		{
-			ActionOnGotoBtnClick(m_jumpConf.BottomJump.get_Item(_1));
+			ActionOnGotoBtnClick(m_jumpConf.BottomJump.get_Item(p1));
 		}
 	}
 
@@ -297,22 +297,22 @@ public class ActivityIntegrationEntryUIController : UIControllerBase
 		ActionOnGamePlotEntryBtnClick?.Invoke();
 	}
 
-	private void UpdatePreBattleInfo(List<UTuple<int, int>> _1)
+	private void UpdatePreBattleInfo(List<UTuple<int, int>> p1)
 	{
 		int num = 0;
 		int num2 = 0;
-		foreach (UTuple<int, int> item in _1)
+		foreach (UTuple<int, int> item in p1)
 		{
-			PreviewLevelUIUtility.GetPreviewLevelRewardCount(item.Item2, out var _2, out var _3);
-			num += _2;
-			num2 += _3;
+			PreviewLevelUIUtility.GetPreviewLevelRewardCount(item.Item2, out var p2, out var p3);
+			num += p2;
+			num2 += p3;
 		}
 		if (num == num2)
 		{
-			m_preBattleBtn.SetActiveSafely(_1: false);
+			m_preBattleBtn.SetActiveSafely(p2: false);
 			return;
 		}
-		m_preBattleBtn.SetActiveSafely(_1: true);
+		m_preBattleBtn.SetActiveSafely(p2: true);
 		m_preBattleRewardTxt.SetTextSafely($"{num2}/{num}");
 	}
 }

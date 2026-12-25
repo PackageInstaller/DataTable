@@ -41,35 +41,35 @@ public class SelectCardRewardItem : UIControllerBase, IPointerClickHandler, IEve
 		base.OnBindFiledsCompleted();
 	}
 
-	public void ShowData(BagItem _1, bool _1)
+	public void ShowData(BagItem p1, bool p2)
 	{
-		m_isNew = _1;
-		m_txtCount.text = _1.m_count.ToString();
-		m_item = _1;
-		if (_1.m_type == ItemType.ItemType_CharacterFragment)
+		m_isNew = p2;
+		m_txtCount.text = p1.m_count.ToString();
+		m_item = p1;
+		if (p1.m_type == ItemType.ItemType_CharacterFragment)
 		{
-			int num = CharacterUtil.FragmentToCharId(_1.m_itemId);
-			CharacterUtil.GetCharIcon(num, _1: true);
+			int num = CharacterUtil.FragmentToCharId(p1.m_itemId);
+			CharacterUtil.GetCharIcon(num, p2: true);
 			UIUtility.SetSmallHeadIcon(m_imgIcon, m_imgQuality, num);
 			m_imgItem.sprite = m_imgIcon.sprite;
-			m_imgQuality.SetActiveSafely(_1: true);
+			m_imgQuality.SetActiveSafely(p2: true);
 			ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(num);
 			m_starState.SetToUIStateExtra(configDataCharacterInfo.InitStar.ToString());
 		}
-		else if (_1.m_type == ItemType.ItemType_Character)
+		else if (p1.m_type == ItemType.ItemType_Character)
 		{
-			UIUtility.SetSmallHeadIcon(m_imgIcon, m_imgQuality, _1.m_itemId);
+			UIUtility.SetSmallHeadIcon(m_imgIcon, m_imgQuality, p1.m_itemId);
 			m_imgItem.sprite = m_imgIcon.sprite;
-			m_imgQuality.SetActiveSafely(_1: true);
-			ConfigDataCharacterInfo configDataCharacterInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1.m_itemId);
+			m_imgQuality.SetActiveSafely(p2: true);
+			ConfigDataCharacterInfo configDataCharacterInfo2 = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1.m_itemId);
 			m_starState.SetToUIStateExtra(configDataCharacterInfo2.InitStar.ToString());
 		}
 		else
 		{
 			Image imgIcon = m_imgIcon;
-			Sprite sprite = (m_imgItem.sprite = AssetUtility.GetSprite(UIUtility.GetItemIcon(_1.m_itemId, _1.m_type)));
+			Sprite sprite = (m_imgItem.sprite = AssetUtility.GetSprite(UIUtility.GetItemIcon(p1.m_itemId, p1.m_type)));
 			imgIcon.sprite = sprite;
-			m_imgQuality.SetActiveSafely(_1: false);
+			m_imgQuality.SetActiveSafely(p2: false);
 		}
 		m_commonUIState.SetToUIStateExtra("Show");
 		m_changeUIState.SetToUIStateExtra("Hero");
@@ -83,17 +83,17 @@ public class SelectCardRewardItem : UIControllerBase, IPointerClickHandler, IEve
 			return;
 		}
 		AudioPlayUtility.PlaySoundIndependently("UI_Drawcard_ResultItemFrag_Gather");
-		m_changeUIState.SetToUIStateExtra("ChangeToPiece", _1: false, _1: true, delegate
+		m_changeUIState.SetToUIStateExtra("ChangeToPiece", p2: false, p3: true, (bool p1) =>
 		{
-			m_imgQuality.SetActiveSafely(_1: false);
+			m_imgQuality.SetActiveSafely(p2: false);
 			Image imgIcon = m_imgIcon;
 			Sprite sprite = (m_imgItem.sprite = AssetUtility.GetSprite(UIUtility.GetItemIcon(m_item.m_itemId, m_item.m_type)));
 			imgIcon.sprite = sprite;
 		});
-		m_starState.SetActiveSafely(_1: false);
+		m_starState.SetActiveSafely(p2: false);
 	}
 
-	public void OnPointerClick(PointerEventData _1)
+	public void OnPointerClick(PointerEventData p1)
 	{
 		CommonUITask.Instance.ShowItemDescView(m_item.m_type, m_item.m_itemId, gameObject);
 	}

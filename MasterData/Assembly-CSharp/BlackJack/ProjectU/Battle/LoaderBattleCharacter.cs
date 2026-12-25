@@ -5,8 +5,8 @@ namespace BlackJack.ProjectU.Battle;
 
 public class LoaderBattleCharacter : LoaderCharacterBase
 {
-	public LoaderBattleCharacter(int _1, int _1, int _1)
-		: base(_1, _1, _1)
+	public LoaderBattleCharacter(int p1, int p2, int p3)
+		: base(p1, p2, p3)
 	{
 	}
 
@@ -31,9 +31,9 @@ public class LoaderBattleCharacter : LoaderCharacterBase
 		}
 	}
 
-	protected virtual void CollectPositiveSkillResPath(int _1)
+	protected virtual void CollectPositiveSkillResPath(int p1)
 	{
-		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
+		ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p1);
 		if (configDataSkillInfo != null)
 		{
 			AddResourcePath(configDataSkillInfo.Icon);

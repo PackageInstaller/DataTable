@@ -4,47 +4,47 @@ namespace BlackJack.ProjectU.Common;
 
 public interface IBattleActorCompAction : IBattleActorComp, ICommonActorComp, IBattleActorAction
 {
-	void _0024ArC();
+	void _0024zRC();
 
-	void _0024ErC(int _1);
+	void _0024dsC(int p1);
 
-	void _0024frC();
+	void _0024DsC();
 
-	void _0024BrC();
+	void _0024asC();
 
-	void _0024DrC(bool _1);
+	void _0024csC(bool p1);
 
-	void _0024yQC(int _1);
+	void _0024WRC(int p1);
 
-	void _0024YQC(int _1);
+	void _0024xRC(int p1);
 
-	void _0024ZQC(bool _1);
+	void _0024yRC(bool p1);
 
-	void _0024arC();
+	void _0024YRC();
 
-	void _0024UQC(bool _1 = false, BattleActorBase _1 = null);
+	void _0024tRC(bool p1 = false, BattleActorBase p2 = null);
 
-	void _0024vQC(bool _1 = false, BattleActorBase _1 = null);
+	void _0024TRC(bool p1 = false, BattleActorBase p2 = null);
 
-	void _0024VQC(int _1, bool _1 = false);
+	void _0024uRC(int p1, bool p2 = false);
 
-	void _0024XQC(int _1, IEnumerable<int> _1);
+	void _0024wRC(int p1, IEnumerable<int> p2);
 
-	void _0024WQC(int _1, IEnumerable<int> _1, ActorBufBase _1);
+	void _0024vRC(int p1, IEnumerable<int> p2, ActorBufBase p3);
 
-	void _0024xQC(int _1);
+	void _0024VRC(int p1);
 
-	void _0024wQC(int _1);
+	void _0024URC(int p1);
 
-	void _0024brC();
+	void _0024ZRC();
 
-	void _0024erC(string _1 = "");
+	void _0024CsC(string p1 = "");
 
-	void _0024drC();
+	void _0024BsC();
 
-	void _0024zQC(int _1);
+	void _0024XRC(int p1);
 
-	void _0024crC();
+	void _0024AsC();
 
-	void _0024CrC();
+	void _0024bsC();
 }

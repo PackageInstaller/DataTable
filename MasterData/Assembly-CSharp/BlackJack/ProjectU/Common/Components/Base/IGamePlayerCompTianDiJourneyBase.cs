@@ -2,5 +2,5 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCompTianDiJourneyBase : IGamePlayerComp, IGamePlayerTianDiJourneyBase
 {
-	void _0024vpe(TianDiJourneyMilestoneItem _1);
+	void _0024kQe(TianDiJourneyMilestoneItem p1);
 }

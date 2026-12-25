@@ -36,18 +36,18 @@ public class RiftMapChapterUIController : UIControllerBase
 
 	public event Action EventOnChangePos;
 
-	public void Initialize(ConfigDataRiftChapterInfo _1, RiftChapterBehavieInfo _1, GameObject _1)
+	public void Initialize(ConfigDataRiftChapterInfo p1, RiftChapterBehavieInfo p2, GameObject p3)
 	{
-		m_chapterConf = _1;
-		m_behavieInfo = _1;
+		m_chapterConf = p1;
+		m_behavieInfo = p2;
 		m_lastPosTransformName = string.Empty;
-		m_aimObj = _1;
+		m_aimObj = p3;
 		CollectSectionInfo();
 	}
 
-	public void SetCurSection(ConfigDataRiftSectionInfo _1)
+	public void SetCurSection(ConfigDataRiftSectionInfo p1)
 	{
-		m_curRiftSectionInfo = _1;
+		m_curRiftSectionInfo = p1;
 		UpdatePos();
 	}
 
@@ -74,7 +74,7 @@ public class RiftMapChapterUIController : UIControllerBase
 				RiftSectionBehavieInfo riftSectionInfo = RiftUtils.GetRiftSectionInfo(riftSectionInfo2.ID, m_behavieInfo);
 				if (riftSectionInfo != null && riftSectionInfo.m_isUnlock)
 				{
-					transform.gameObject.SetActiveSafely(_1: true);
+					transform.gameObject.SetActiveSafely(p2: true);
 				}
 			}
 		}
@@ -88,9 +88,9 @@ public class RiftMapChapterUIController : UIControllerBase
 		}
 		m_sectionDesc = m_sectionLst.get_Item(m_testIndex);
 		Camera uiSceneGroup1Camera = SceneManager.Instance.m_uiSceneGroup1Camera;
-		RectTransform rectTransform = m_mapRoot.transform.parent as RectTransform;
-		Vector2 vector = UIUtility.WorldToLocalPosition(m_sectionDesc.transform.position, uiSceneGroup1Camera, rectTransform, uiSceneGroup1Camera);
-		Vector2 vector2 = (UIUtility.WorldToLocalPosition(m_aimObj.transform.position, uiSceneGroup1Camera, rectTransform, uiSceneGroup1Camera) - vector) / 100f;
+		RectTransform p = m_mapRoot.transform.parent as RectTransform;
+		Vector2 vector = UIUtility.WorldToLocalPosition(m_sectionDesc.transform.position, uiSceneGroup1Camera, p, uiSceneGroup1Camera);
+		Vector2 vector2 = (UIUtility.WorldToLocalPosition(m_aimObj.transform.position, uiSceneGroup1Camera, p, uiSceneGroup1Camera) - vector) / 100f;
 		Vector3 endValue = m_mapRoot.transform.position + new Vector3(vector2.x, vector2.y, 0f);
 		DOTween.To(() => m_mapRoot.transform.position, (Vector3 position) =>
 		{
@@ -113,12 +113,12 @@ public class RiftMapChapterUIController : UIControllerBase
 		if (!(riftMapSectionDesc == null))
 		{
 			Camera uiSceneGroup1Camera = SceneManager.Instance.m_uiSceneGroup1Camera;
-			RectTransform rectTransform = m_mapRoot.transform.parent as RectTransform;
-			Vector2 vector = UIUtility.WorldToLocalPosition(riftMapSectionDesc.transform.position, uiSceneGroup1Camera, rectTransform, uiSceneGroup1Camera);
-			Vector2 vector2 = (UIUtility.WorldToLocalPosition(m_aimObj.transform.position, uiSceneGroup1Camera, rectTransform, uiSceneGroup1Camera) - vector) / 100f;
-			Vector2 vector3 = UIUtility.WorldToLocalPosition(m_mapRoot.transform.position + new Vector3(vector2.x, vector2.y, 0f), uiSceneGroup1Camera, rectTransform, uiSceneGroup1Camera);
-			Vector2 vector4 = ClampCameraPosition(vector3);
-			Vector3 endValue = new Vector3(vector4.x, vector4.y, m_mapRoot.transform.localPosition.z);
+			RectTransform p = m_mapRoot.transform.parent as RectTransform;
+			Vector2 vector = UIUtility.WorldToLocalPosition(riftMapSectionDesc.transform.position, uiSceneGroup1Camera, p, uiSceneGroup1Camera);
+			Vector2 vector2 = (UIUtility.WorldToLocalPosition(m_aimObj.transform.position, uiSceneGroup1Camera, p, uiSceneGroup1Camera) - vector) / 100f;
+			Vector2 p2 = UIUtility.WorldToLocalPosition(m_mapRoot.transform.position + new Vector3(vector2.x, vector2.y, 0f), uiSceneGroup1Camera, p, uiSceneGroup1Camera);
+			Vector2 vector3 = ClampCameraPosition(p2);
+			Vector3 endValue = new Vector3(vector3.x, vector3.y, m_mapRoot.transform.localPosition.z);
 			bool flag = m_lastPosTransformName != riftMapSectionDesc.transform.name;
 			m_lastPosTransformName = riftMapSectionDesc.transform.name;
 			if (flag && EventOnChangePos != null)
@@ -135,14 +135,14 @@ public class RiftMapChapterUIController : UIControllerBase
 		}
 	}
 
-	private Vector2 ClampCameraPosition(Vector2 _1)
+	private Vector2 ClampCameraPosition(Vector2 p1)
 	{
 		Vector2 zero = Vector2.zero;
 		RectTransform obj = m_mapRoot.transform as RectTransform;
 		float num = (obj.rect.width - (float)Screen.width) / 2f;
 		float num2 = (obj.rect.height - (float)Screen.height) / 2f;
-		zero.x = Mathf.Clamp(_1.x, 0f - num, num);
-		zero.y = Mathf.Clamp(_1.y, 0f - num2, num2);
+		zero.x = Mathf.Clamp(p1.x, 0f - num, num);
+		zero.y = Mathf.Clamp(p1.y, 0f - num2, num2);
 		return zero;
 	}
 }

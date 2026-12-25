@@ -18,7 +18,7 @@ public class FengShenDialogueOptionItemUIController : DialogOptionItemUIControll
 	[AutoBind("./ItemLayout/ItemPrefab", AutoBindAttribute.InitState.Inactive, false)]
 	public GameObject m_propPrefab;
 
-	public void UpdatePropInfo(int _1, int _1)
+	public void UpdatePropInfo(int p1, int p2)
 	{
 		if (m_propPool == null)
 		{
@@ -27,11 +27,11 @@ public class FengShenDialogueOptionItemUIController : DialogOptionItemUIControll
 		}
 		m_propPool.Deactive();
 		List<int> list = new List<int>();
-		ConfigDataFengShenMapEventInfo configDataFengShenMapEventInfo = ConfigDataLoader.Instance.GetConfigDataFengShenMapEventInfo(_1);
+		ConfigDataFengShenMapEventInfo configDataFengShenMapEventInfo = ConfigDataLoader.Instance.GetConfigDataFengShenMapEventInfo(p1);
 		ConfigDataFengShenEffectGroupInfo configDataFengShenEffectGroupInfo = null;
-		if (configDataFengShenMapEventInfo.DialogSelectedEffects.IsIndexValid(_1))
+		if (configDataFengShenMapEventInfo.DialogSelectedEffects.IsIndexValid(p2))
 		{
-			configDataFengShenEffectGroupInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectGroupInfo(configDataFengShenMapEventInfo.DialogSelectedEffects.get_Item(_1));
+			configDataFengShenEffectGroupInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectGroupInfo(configDataFengShenMapEventInfo.DialogSelectedEffects.get_Item(p2));
 			if (configDataFengShenEffectGroupInfo != null)
 			{
 				list.AddRange(configDataFengShenEffectGroupInfo.EffectIds);
@@ -39,14 +39,14 @@ public class FengShenDialogueOptionItemUIController : DialogOptionItemUIControll
 		}
 		if (list.Count == 0)
 		{
-			m_propRoot.SetActiveSafely(_1: false);
+			m_propRoot.SetActiveSafely(p2: false);
 			return;
 		}
-		m_propRoot.SetActiveSafely(_1: true);
-		bool _2;
+		m_propRoot.SetActiveSafely(p2: true);
+		bool p3;
 		if (configDataFengShenEffectGroupInfo != null && configDataFengShenEffectGroupInfo.ShowType == 0)
 		{
-			m_propPool.Allocate(out _2).GetComponent<CommonUIStateController>().SetToUIStateExtra("Secrete");
+			m_propPool.Allocate(out p3).GetComponent<CommonUIStateController>().SetToUIStateExtra("Secrete");
 		}
 		else if (configDataFengShenEffectGroupInfo != null && configDataFengShenEffectGroupInfo.ShowType == 1)
 		{
@@ -55,7 +55,7 @@ public class FengShenDialogueOptionItemUIController : DialogOptionItemUIControll
 				ConfigDataFengShenEffectInfo configDataFengShenEffectInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectInfo(list.get_Item(i));
 				if (configDataFengShenEffectInfo.FuncType == FengShenEffectType.FengShenEffectType_AddTrainingProperty)
 				{
-					GameObject gameObject = m_propPool.Allocate(out _2);
+					GameObject gameObject = m_propPool.Allocate(out p3);
 					CommonUIStateController component = gameObject.GetComponent<CommonUIStateController>();
 					Text component2 = gameObject.transform.Find("TitleTextGroup/PropText").GetComponent<Text>();
 					CommonUIStateController component3 = gameObject.transform.Find("IncreaseGroup").GetComponent<CommonUIStateController>();
@@ -69,7 +69,7 @@ public class FengShenDialogueOptionItemUIController : DialogOptionItemUIControll
 		}
 		else if (configDataFengShenEffectGroupInfo != null && configDataFengShenEffectGroupInfo.ShowType == 2)
 		{
-			m_propRoot.SetActiveSafely(_1: false);
+			m_propRoot.SetActiveSafely(p2: false);
 		}
 	}
 }

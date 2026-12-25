@@ -4,34 +4,34 @@ namespace BlackJack.ProjectU.Common;
 
 public class FaBaoLevelPropertiesProvider : CommonPropertiesProvider
 {
-	private int _0024MW;
+	private int _0024dx;
 
-	private int _0024nW;
+	private int _0024Dx;
 
-	public FaBaoLevelPropertiesProvider(int _1, int _1)
+	public FaBaoLevelPropertiesProvider(int p1, int p2)
 	{
-		_0024MW = _1;
-		_0024vbb(_1);
+		_0024dx = p1;
+		_0024acb(p2);
 	}
 
-	public void _0024vbb(int _1)
+	public void _0024acb(int p1)
 	{
-		ConfigDataFaBaoInfo configDataFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(_0024MW);
+		ConfigDataFaBaoInfo configDataFaBaoInfo = ConfigDataLoader.Instance.GetConfigDataFaBaoInfo(_0024dx);
 		if (configDataFaBaoInfo == null)
 		{
 			return;
 		}
-		_0024nW = _1;
-		ConfigDataFaBaoLevelInfo levelInfo = configDataFaBaoInfo.GetLevelInfo(_0024nW);
+		_0024Dx = p1;
+		ConfigDataFaBaoLevelInfo levelInfo = configDataFaBaoInfo.GetLevelInfo(_0024Dx);
 		if (levelInfo == null)
 		{
 			return;
 		}
-		_0024rbb();
+		_0024wBb();
 		foreach (CommonPropertyInfo properties in levelInfo.PropertiesList)
 		{
-			_0024Pbb(properties);
+			_0024UBb(properties);
 		}
-		_0024pbb();
+		_0024uBb();
 	}
 }

@@ -6,9 +6,9 @@ public class UIIntent
 
 	public string TargetMode { get; set; }
 
-	public UIIntent(string _1, string _1 = null)
+	public UIIntent(string p1, string p2 = null)
 	{
-		TargetTaskName = _1;
-		TargetMode = _1;
+		TargetTaskName = p1;
+		TargetMode = p2;
 	}
 }

@@ -163,18 +163,18 @@ public sealed class ProPeakArenaSideCharInfo : IMessage<ProPeakArenaSideCharInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ProPeakArenaSideCharInfo(ProPeakArenaSideCharInfo _1)
+	public ProPeakArenaSideCharInfo(ProPeakArenaSideCharInfo p1)
 		: this()
 	{
-		CharId_ = _1.CharId_;
-		SkinId_ = _1.SkinId_;
-		Level_ = _1.Level_;
-		Star_ = _1.Star_;
-		Damage_ = _1.Damage_;
-		Heal_ = _1.Heal_;
-		DefendDamage_ = _1.DefendDamage_;
-		KillNum_ = _1.KillNum_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CharId_ = p1.CharId_;
+		SkinId_ = p1.SkinId_;
+		Level_ = p1.Level_;
+		Star_ = p1.Star_;
+		Damage_ = p1.Damage_;
+		Heal_ = p1.Heal_;
+		DefendDamage_ = p1.DefendDamage_;
+		KillNum_ = p1.KillNum_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -184,55 +184,55 @@ public sealed class ProPeakArenaSideCharInfo : IMessage<ProPeakArenaSideCharInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProPeakArenaSideCharInfo);
+		return Equals(p1 as ProPeakArenaSideCharInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProPeakArenaSideCharInfo _1)
+	public bool Equals(ProPeakArenaSideCharInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CharId != _1.CharId)
+		if (CharId != p1.CharId)
 		{
 			return false;
 		}
-		if (SkinId != _1.SkinId)
+		if (SkinId != p1.SkinId)
 		{
 			return false;
 		}
-		if (Level != _1.Level)
+		if (Level != p1.Level)
 		{
 			return false;
 		}
-		if (Star != _1.Star)
+		if (Star != p1.Star)
 		{
 			return false;
 		}
-		if (Damage != _1.Damage)
+		if (Damage != p1.Damage)
 		{
 			return false;
 		}
-		if (Heal != _1.Heal)
+		if (Heal != p1.Heal)
 		{
 			return false;
 		}
-		if (DefendDamage != _1.DefendDamage)
+		if (DefendDamage != p1.DefendDamage)
 		{
 			return false;
 		}
-		if (KillNum != _1.KillNum)
+		if (KillNum != p1.KillNum)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -285,51 +285,51 @@ public sealed class ProPeakArenaSideCharInfo : IMessage<ProPeakArenaSideCharInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CharId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(CharId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(CharId);
 		}
 		if (SkinId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(SkinId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SkinId);
 		}
 		if (Level != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Level);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Level);
 		}
 		if (Star != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(Star);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(Star);
 		}
 		if (Damage != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(Damage);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(Damage);
 		}
 		if (Heal != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(Heal);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(Heal);
 		}
 		if (DefendDamage != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(DefendDamage);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(DefendDamage);
 		}
 		if (KillNum != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(KillNum);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(KillNum);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -377,80 +377,80 @@ public sealed class ProPeakArenaSideCharInfo : IMessage<ProPeakArenaSideCharInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProPeakArenaSideCharInfo _1)
+	public void MergeFrom(ProPeakArenaSideCharInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CharId != 0)
+			if (p1.CharId != 0)
 			{
-				CharId = _1.CharId;
+				CharId = p1.CharId;
 			}
-			if (_1.SkinId != 0)
+			if (p1.SkinId != 0)
 			{
-				SkinId = _1.SkinId;
+				SkinId = p1.SkinId;
 			}
-			if (_1.Level != 0)
+			if (p1.Level != 0)
 			{
-				Level = _1.Level;
+				Level = p1.Level;
 			}
-			if (_1.Star != 0)
+			if (p1.Star != 0)
 			{
-				Star = _1.Star;
+				Star = p1.Star;
 			}
-			if (_1.Damage != 0)
+			if (p1.Damage != 0)
 			{
-				Damage = _1.Damage;
+				Damage = p1.Damage;
 			}
-			if (_1.Heal != 0)
+			if (p1.Heal != 0)
 			{
-				Heal = _1.Heal;
+				Heal = p1.Heal;
 			}
-			if (_1.DefendDamage != 0)
+			if (p1.DefendDamage != 0)
 			{
-				DefendDamage = _1.DefendDamage;
+				DefendDamage = p1.DefendDamage;
 			}
-			if (_1.KillNum != 0)
+			if (p1.KillNum != 0)
 			{
-				KillNum = _1.KillNum;
+				KillNum = p1.KillNum;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CharId = _1.ReadInt32();
+				CharId = p1.ReadInt32();
 				break;
 			case 16u:
-				SkinId = _1.ReadInt32();
+				SkinId = p1.ReadInt32();
 				break;
 			case 24u:
-				Level = _1.ReadInt32();
+				Level = p1.ReadInt32();
 				break;
 			case 32u:
-				Star = _1.ReadInt32();
+				Star = p1.ReadInt32();
 				break;
 			case 40u:
-				Damage = _1.ReadInt32();
+				Damage = p1.ReadInt32();
 				break;
 			case 48u:
-				Heal = _1.ReadInt32();
+				Heal = p1.ReadInt32();
 				break;
 			case 56u:
-				DefendDamage = _1.ReadInt32();
+				DefendDamage = p1.ReadInt32();
 				break;
 			case 64u:
-				KillNum = _1.ReadInt32();
+				KillNum = p1.ReadInt32();
 				break;
 			}
 		}

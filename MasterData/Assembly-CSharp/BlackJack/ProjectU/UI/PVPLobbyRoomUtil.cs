@@ -9,16 +9,16 @@ public static class PVPLobbyRoomUtil
 {
 	public static ConfigDataPVPLobbySetupInfo SetUpCnf => ConfigDataPVPLobbySetupInfo.Default;
 
-	public static bool HaveRoom(bool _1 = false)
+	public static bool HaveRoom(bool p1 = false)
 	{
-		if (!PVPLobbyUtils.IsFuncOpen(_1))
+		if (!PVPLobbyUtils.IsFuncOpen(p1))
 		{
 			return false;
 		}
-		GSPVPLobbyInfo gSPVPLobbyInfo = GameStaticVar.gamePlayer._0024MCe();
+		GSPVPLobbyInfo gSPVPLobbyInfo = GameStaticVar.gamePlayer._0024vDe();
 		if (gSPVPLobbyInfo == null || gSPVPLobbyInfo.CurRoomInfo == null)
 		{
-			if (_1)
+			if (p1)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_PVPLobbyRoomNotExist);
 			}
@@ -29,16 +29,16 @@ public static class PVPLobbyRoomUtil
 
 	public static void SendQuitRoomReq()
 	{
-		GSPVPLobbyInfo gSPVPLobbyInfo = GameStaticVar.gamePlayer._0024MCe();
+		GSPVPLobbyInfo gSPVPLobbyInfo = GameStaticVar.gamePlayer._0024vDe();
 		if (gSPVPLobbyInfo == null || gSPVPLobbyInfo.CurRoomInfo == null)
 		{
 			return;
 		}
-		new PVPLobbyRoomQuitReqNetTask(gSPVPLobbyInfo.CurRoomInfo.RoomId).Send((PVPLobbyRoomQuitReqNetTask pVPLobbyRoomQuitReqNetTask) =>
+		new PVPLobbyRoomQuitReqNetTask(gSPVPLobbyInfo.CurRoomInfo.RoomId).Send((PVPLobbyRoomQuitReqNetTask p1) =>
 		{
-			if (pVPLobbyRoomQuitReqNetTask.IsNetworkError)
+			if (p1.IsNetworkError)
 			{
-				CommonUtility.ShowErrorCodeStringInfo(pVPLobbyRoomQuitReqNetTask.Result);
+				CommonUtility.ShowErrorCodeStringInfo(p1.Result);
 			}
 		});
 	}
@@ -49,7 +49,7 @@ public static class PVPLobbyRoomUtil
 		{
 			return null;
 		}
-		return GameStaticVar.gamePlayer._0024MCe().CurRoomInfo;
+		return GameStaticVar.gamePlayer._0024vDe().CurRoomInfo;
 	}
 
 	public static int GetRoomId()
@@ -58,7 +58,7 @@ public static class PVPLobbyRoomUtil
 		{
 			return 0;
 		}
-		return GameStaticVar.gamePlayer._0024MCe().CurRoomInfo.RoomId;
+		return GameStaticVar.gamePlayer._0024vDe().CurRoomInfo.RoomId;
 	}
 
 	public static PVPLobbyRoomPlayerBaseInfo GetHostPlayerInfo()
@@ -67,7 +67,7 @@ public static class PVPLobbyRoomUtil
 		{
 			return null;
 		}
-		GSPVPLobbyInfo gSPVPLobbyInfo = GameStaticVar.gamePlayer._0024MCe();
+		GSPVPLobbyInfo gSPVPLobbyInfo = GameStaticVar.gamePlayer._0024vDe();
 		foreach (KeyValuePair<string, PVPLobbyRoomPlayerBaseInfo> playerInfo in gSPVPLobbyInfo.CurRoomInfo.PlayerInfos)
 		{
 			if (playerInfo.Key == gSPVPLobbyInfo.CurRoomInfo.HostUserId)
@@ -84,7 +84,7 @@ public static class PVPLobbyRoomUtil
 		{
 			return null;
 		}
-		GSPVPLobbyInfo gSPVPLobbyInfo = GameStaticVar.gamePlayer._0024MCe();
+		GSPVPLobbyInfo gSPVPLobbyInfo = GameStaticVar.gamePlayer._0024vDe();
 		foreach (KeyValuePair<string, PVPLobbyRoomPlayerBaseInfo> playerInfo in gSPVPLobbyInfo.CurRoomInfo.PlayerInfos)
 		{
 			if (playerInfo.Key != gSPVPLobbyInfo.CurRoomInfo.HostUserId)
@@ -101,7 +101,7 @@ public static class PVPLobbyRoomUtil
 		{
 			return false;
 		}
-		ConfigDataPVPLobbyBattleModeInfo configDataPVPLobbyBattleModeInfo = GetRoomInfo().InitInfo._0024ikb() switch
+		ConfigDataPVPLobbyBattleModeInfo configDataPVPLobbyBattleModeInfo = GetRoomInfo().InitInfo._0024oKb() switch
 		{
 			PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPPlus => PVPLobbyBuildTeamUtils.PlusModeCnf(), 
 			PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPBanPic => PVPLobbyBuildTeamUtils.BanPickModeCnf(), 
@@ -116,7 +116,7 @@ public static class PVPLobbyRoomUtil
 		{
 			return false;
 		}
-		foreach (int item in GameStaticVar.gamePlayer._0024MCe()._0024Pkb(configDataPVPLobbyBattleTeamInfo.ID))
+		foreach (int item in GameStaticVar.gamePlayer._0024vDe()._0024VKb(configDataPVPLobbyBattleTeamInfo.ID))
 		{
 			if (PVPLobbyBuildTeamUtils.IsForbiddenChar(item))
 			{
@@ -133,7 +133,7 @@ public static class PVPLobbyRoomUtil
 			return false;
 		}
 		object obj;
-		switch (GetRoomInfo().InitInfo._0024ikb())
+		switch (GetRoomInfo().InitInfo._0024oKb())
 		{
 		case PVPLobbyBattleModeType.PVPLobbyBattleModeType_PVPNormal:
 			return true;
@@ -157,7 +157,7 @@ public static class PVPLobbyRoomUtil
 		{
 			return false;
 		}
-		return GameStaticVar.gamePlayer._0024MCe()._0024Pkb(configDataPVPLobbyBattleTeamInfo.ID).Count > 0;
+		return GameStaticVar.gamePlayer._0024vDe()._0024VKb(configDataPVPLobbyBattleTeamInfo.ID).Count > 0;
 	}
 
 	public static bool IsHost()
@@ -165,7 +165,7 @@ public static class PVPLobbyRoomUtil
 		PVPLobbyRoomPlayerBaseInfo hostPlayerInfo = GetHostPlayerInfo();
 		if (hostPlayerInfo != null)
 		{
-			return hostPlayerInfo._0024pkb() == GameStaticVar.gamePlayer._0024ojD();
+			return hostPlayerInfo._0024vKb() == GameStaticVar.gamePlayer._0024qkD();
 		}
 		return false;
 	}

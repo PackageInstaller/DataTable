@@ -6,10 +6,10 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public class ShareBookDataSection : ShareBookDataSectionBase, IClientDataSection, IDataSection
 {
-	public void InitFromPB(object _1)
+	public void InitFromPB(object p1)
 	{
-		ShareBookDataSectionNtf shareBookDataSectionNtf = _1 as ShareBookDataSectionNtf;
-		_0024Kcb((ushort)shareBookDataSectionNtf.Version, (ushort)shareBookDataSectionNtf.Version);
+		ShareBookDataSectionNtf shareBookDataSectionNtf = p1 as ShareBookDataSectionNtf;
+		_0024PCb((ushort)shareBookDataSectionNtf.Version, (ushort)shareBookDataSectionNtf.Version);
 		ClearInitedData();
 		m_unLockPictureAlbumFlag.Bits.AddRange(shareBookDataSectionNtf.UnLockPictureAlbum);
 		m_sharedPictureAlbumFlag.Bits.AddRange(shareBookDataSectionNtf.SharedPictureAlbum);

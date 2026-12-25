@@ -5,7 +5,7 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.UI;
 
-public class RiftReviewMercenaryUITask(string _1) : UITask(typeof(RiftReviewMercenaryUITask).Name)
+public class RiftReviewMercenaryUITask(string p1) : UITask(typeof(RiftReviewMercenaryUITask).Name)
 {
 	private RiftReviewMercenaryUIController m_mainCtrl;
 
@@ -36,23 +36,23 @@ public class RiftReviewMercenaryUITask(string _1) : UITask(typeof(RiftReviewMerc
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static RiftReviewMercenaryUITask StartUITask(UIIntent _1, ConfigDataRiftReviewSectionInfo _1)
+	public static RiftReviewMercenaryUITask StartUITask(UIIntent p1, ConfigDataRiftReviewSectionInfo p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(RiftReviewMercenaryUITask).Name);
-		uIIntentReturnable.SetParam("ConfigDataRiftReviewSectionInfo", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(RiftReviewMercenaryUITask).Name);
+		uIIntentReturnable.SetParam("ConfigDataRiftReviewSectionInfo", p2);
 		return UIManager.Instance.StartUITask(uIIntentReturnable) as RiftReviewMercenaryUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -94,17 +94,17 @@ public class RiftReviewMercenaryUITask(string _1) : UITask(typeof(RiftReviewMerc
 		}
 	}
 
-	private void OnCoveredButtonClick(UIControllerBase _1)
+	private void OnCoveredButtonClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Stop();
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_confSection = uIIntentCustom.GetClassParam<ConfigDataRiftReviewSectionInfo>("ConfigDataRiftReviewSectionInfo");
 		}

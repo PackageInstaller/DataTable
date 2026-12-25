@@ -25,11 +25,11 @@ public class BattleResultBuddhaUIController : BattleResultProcessUIController
 		End();
 	}
 
-	public void UpdateView(BattleResultDataCollection _1)
+	public void UpdateView(BattleResultDataCollection p1)
 	{
 		m_canStart = true;
-		m_preText.text = _1.preBuddhaLevel.ToString();
-		m_curText.text = _1.curBuddhaLevel.ToString();
+		m_preText.text = p1.preBuddhaLevel.ToString();
+		m_curText.text = p1.curBuddhaLevel.ToString();
 	}
 
 	public void PlayShow()

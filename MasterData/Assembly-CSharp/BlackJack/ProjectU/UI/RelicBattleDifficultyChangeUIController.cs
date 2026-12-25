@@ -47,34 +47,34 @@ public class RelicBattleDifficultyChangeUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, _1 ? "Show" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true));
 	}
 
-	public void UpdatePanel(int _1, int _1, List<int> _1)
+	public void UpdatePanel(int p1, int p2, List<int> p3)
 	{
 		int num = 0;
 		foreach (RelicBattleDifficultyChangeItemUIController difficultyItem in m_difficultyItemList)
 		{
-			if (num < _1.Count)
+			if (num < p3.Count)
 			{
-				difficultyItem.SetActiveSafely(_1: true);
-				difficultyItem.UpdateItem(_1.get_Item(num), _1, _1);
+				difficultyItem.SetActiveSafely(p2: true);
+				difficultyItem.UpdateItem(p3.get_Item(num), p1, p2);
 			}
 			else
 			{
-				difficultyItem.SetActiveSafely(_1: false);
+				difficultyItem.SetActiveSafely(p2: false);
 			}
 			num++;
 		}
 	}
 
-	private void OnDifficultyButtonClick(int _1)
+	private void OnDifficultyButtonClick(int p1)
 	{
 		if (EventOnDifficultyButtonClick != null)
 		{
-			EventOnDifficultyButtonClick(_1);
+			EventOnDifficultyButtonClick(p1);
 		}
 	}
 }

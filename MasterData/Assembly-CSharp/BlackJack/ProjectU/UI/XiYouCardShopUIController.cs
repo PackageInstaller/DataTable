@@ -121,38 +121,38 @@ public class XiYouCardShopUIController : UIControllerBase
 
 	private bool HasOpenedPack => GetOpenedPackInfo() != null;
 
-	public UIProcess CreateUIProcess(bool _1)
+	public UIProcess CreateUIProcess(bool p1)
 	{
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
+		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024nbe();
 		bool flag = xiyouGameInfo != null && xiyouGameInfo.CardShopInfo.OpenedPackInfo != null;
 		if (((xiyouGameInfo != null && xiyouGameInfo.CardShopInfo != null) & flag) && xiyouGameInfo.CardShopInfo.OpenedPackInfo.IsLucky)
 		{
-			m_panelStateCtrl.SetToUIStateExtra("Close", true);
-			m_packListStateCtrl.SetToUIStateExtra("Close", true);
-			m_packTitleStateCtrl.SetToUIStateExtra("Close", true);
-			return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Parallel, (Action<bool> action) =>
+			m_panelStateCtrl.SetToUIStateExtra("Close", p2: true);
+			m_packListStateCtrl.SetToUIStateExtra("Close", p2: true);
+			m_packTitleStateCtrl.SetToUIStateExtra("Close", p2: true);
+			return UIProcessFactory.CreateExecutorProcess(UIProcess.ProcessExecMode.Parallel, (Action<bool> p2) =>
 			{
-				m_contentStateCtrl.SetToUIStateExtra(_1 ? "Show" : "Close", _1: true, _1: true, delegate
+				m_contentStateCtrl.SetToUIStateExtra(p1 ? "Show" : "Close", p2: true, p3: true, (bool flag2) =>
 				{
-					if (_1)
+					if (p1)
 					{
-						m_middleStateCtrl.SetToUIStateExtra("MiddleRight", true);
+						m_middleStateCtrl.SetToUIStateExtra("MiddleRight", p2: true);
 						m_cardPanelStateCtrl.SetToUIStateExtra("Show");
-						m_cardShowStateCtrl.SetToUIStateExtra("5Card", _1: false, _1: true, action);
+						m_cardShowStateCtrl.SetToUIStateExtra("5Card", p2: false, p3: true, p2);
 					}
 					else
 					{
-						m_cardPanelStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, action);
+						m_cardPanelStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, p2);
 					}
 				});
 			});
 		}
-		m_middleStateCtrl.SetToUIStateExtra("MiddleLeft", true);
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, _1 ? "Show" : "Close");
-		UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_packListStateCtrl, _1 ? "Show" : "Close");
-		UIPlayingEffectInfo uIPlayingEffectInfo3 = new UIPlayingEffectInfo(m_contentStateCtrl, _1 ? "Show" : "Close");
-		UIPlayingEffectInfo uIPlayingEffectInfo4 = (flag ? new UIPlayingEffectInfo(m_cardPanelStateCtrl, _1 ? "Show" : "Close") : null);
-		UIPlayingEffectInfo uIPlayingEffectInfo5 = ((flag & _1) ? new UIPlayingEffectInfo(m_cardShowStateCtrl, "3Card") : null);
+		m_middleStateCtrl.SetToUIStateExtra("MiddleLeft", p2: true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelStateCtrl, p1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo2 = new UIPlayingEffectInfo(m_packListStateCtrl, p1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo3 = new UIPlayingEffectInfo(m_contentStateCtrl, p1 ? "Show" : "Close");
+		UIPlayingEffectInfo uIPlayingEffectInfo4 = (flag ? new UIPlayingEffectInfo(m_cardPanelStateCtrl, p1 ? "Show" : "Close") : null);
+		UIPlayingEffectInfo uIPlayingEffectInfo5 = ((flag & p1) ? new UIPlayingEffectInfo(m_cardShowStateCtrl, "3Card") : null);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo, uIPlayingEffectInfo2, uIPlayingEffectInfo3, uIPlayingEffectInfo4, uIPlayingEffectInfo5);
 	}
 
@@ -160,7 +160,7 @@ public class XiYouCardShopUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_packBaseActor.Init();
-		m_packBaseActor.Play("idle_Normal", 0f, true);
+		m_packBaseActor.Play("idle_Normal", 0f, p3: true);
 		m_packItemPool.Setup(m_packItemPrefab, m_packItemContainer);
 		for (int i = 0; i < m_cardItemContainer.childCount; i++)
 		{
@@ -174,10 +174,10 @@ public class XiYouCardShopUIController : UIControllerBase
 			{
 				int index = m_cardItemList.Count;
 				SouShenCardSimpleItemUIController simpleItemCtrl = xiYouCardShopCardItemUIController.SimpleItemCtrl;
-				simpleItemCtrl.EventOnButtonClick = (Action<int>)Delegate.Combine(simpleItemCtrl.EventOnButtonClick, (Action<int>)delegate
+				simpleItemCtrl.EventOnButtonClick = (Action<int>)Delegate.Combine(simpleItemCtrl.EventOnButtonClick, (Action<int>)((int p1) =>
 				{
 					OnClickCardItem(index);
-				});
+				}));
 				SouShenCardSimpleItemUIController simpleItemCtrl2 = xiYouCardShopCardItemUIController.SimpleItemCtrl;
 				simpleItemCtrl2.EventOnDetailButtonClick = (Action<int>)Delegate.Combine(simpleItemCtrl2.EventOnDetailButtonClick, new Action<int>(OnClickCardItemDetail));
 			}
@@ -191,14 +191,14 @@ public class XiYouCardShopUIController : UIControllerBase
 		m_currencyCtrl2 = GameObjectUtility.AddControllerToGameObject<CurrencyItemUIController>(m_currency2Group);
 	}
 
-	public void UpdateView(bool _1 = false)
+	public void UpdateView(bool p1 = false)
 	{
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
-		m_playerInfoCtrl.UpdatePlayerInfo(xiyouGameInfo, _1);
+		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024nbe();
+		m_playerInfoCtrl.UpdatePlayerInfo(xiyouGameInfo, p1);
 		if (xiyouGameInfo != null && xiyouGameInfo.CardShopInfo != null)
 		{
 			UpdateCurrencyInfo(xiyouGameInfo);
-			UpdatePackList(_1);
+			UpdatePackList(p1);
 			UpdateCardList(xiyouGameInfo.CardShopInfo.OpenedPackInfo);
 		}
 	}
@@ -209,44 +209,44 @@ public class XiYouCardShopUIController : UIControllerBase
 		m_curSelectedPackCtrl = null;
 		if (m_currentPackSpine != null)
 		{
-			m_currentPackSpine.SetActiveSafely(_1: false);
+			m_currentPackSpine.SetActiveSafely(p2: false);
 			m_currentPackSpine = null;
 		}
 		m_chooseCardIndexList.Clear();
 	}
 
-	private void UpdateCurrencyInfo(XiyouGameInfo _1)
+	private void UpdateCurrencyInfo(XiyouGameInfo p1)
 	{
-		if (_1 == null || _1.CardShopInfo == null)
+		if (p1 == null || p1.CardShopInfo == null)
 		{
 			return;
 		}
-		ConfigDataXiyouConstInfo configDataXiyouConstInfo = ConfigDataLoader.Instance.GetConfigDataXiyouConstInfo(_1.GameConfId);
+		ConfigDataXiyouConstInfo configDataXiyouConstInfo = ConfigDataLoader.Instance.GetConfigDataXiyouConstInfo(p1.GameConfId);
 		if (configDataXiyouConstInfo != null)
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataXiyouConstInfo.GoldItemId);
 			m_currency1Group.SetActiveSafely(configDataItemInfo != null);
 			if (configDataItemInfo != null)
 			{
-				m_currencyCtrl1.ShowItem(configDataItemInfo.ID, _1.Gold);
+				m_currencyCtrl1.ShowItem(configDataItemInfo.ID, p1.Gold);
 			}
 			configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(configDataXiyouConstInfo.PackCoinItemId);
 			m_currency2Group.SetActiveSafely(configDataItemInfo != null);
 			if (configDataItemInfo != null)
 			{
-				m_currencyCtrl2.ShowItem(configDataItemInfo.ID, _1.CardShopInfo.PackCoinCount);
+				m_currencyCtrl2.ShowItem(configDataItemInfo.ID, p1.CardShopInfo.PackCoinCount);
 			}
 		}
 	}
 
-	private void UpdatePackList(bool _1 = false)
+	private void UpdatePackList(bool p1 = false)
 	{
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
+		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024nbe();
 		if (xiyouGameInfo == null || xiyouGameInfo.CardShopInfo == null)
 		{
 			return;
 		}
-		if (_1)
+		if (p1)
 		{
 			m_packScrollView.ScrollToTop();
 		}
@@ -256,7 +256,7 @@ public class XiYouCardShopUIController : UIControllerBase
 			m_currentSelectedPackId = cardShopInfo.OpenedPackInfo.PackId;
 		}
 		m_curSelectedPackCtrl = null;
-		List<int> list = GameStaticVar.gamePlayer._0024mae(xiyouGameInfo.GameConfId).ToList();
+		List<int> list = GameStaticVar.gamePlayer._0024obe(xiyouGameInfo.GameConfId).ToList();
 		m_packItemPool.Deactive();
 		foreach (KeyValuePair<int, int> item in cardShopInfo.PackId2Count)
 		{
@@ -284,7 +284,7 @@ public class XiYouCardShopUIController : UIControllerBase
 				{
 					m_curSelectedPackCtrl = item3;
 					m_currentSelectedPackId = item3.PackInfo.ID;
-					m_curSelectedPackCtrl.SetSelected(true, true);
+					m_curSelectedPackCtrl.SetSelected(p1: true, p2: true);
 					break;
 				}
 			}
@@ -294,23 +294,23 @@ public class XiYouCardShopUIController : UIControllerBase
 			UpdateSelectedPackContent();
 			return;
 		}
-		m_packTitleStateCtrl.SetToUIStateExtra("Close", true);
-		m_packStateCtrl.SetToUIStateExtra("Empty", true);
+		m_packTitleStateCtrl.SetToUIStateExtra("Close", p2: true);
+		m_packStateCtrl.SetToUIStateExtra("Empty", p2: true);
 	}
 
-	private void AllocatePackItem(int _1, int _1, bool _1)
+	private void AllocatePackItem(int p1, int p2, bool p3)
 	{
-		ConfigDataXiyouCardPackInfo configDataXiyouCardPackInfo = ConfigDataLoader.Instance.GetConfigDataXiyouCardPackInfo(_1);
+		ConfigDataXiyouCardPackInfo configDataXiyouCardPackInfo = ConfigDataLoader.Instance.GetConfigDataXiyouCardPackInfo(p1);
 		if (configDataXiyouCardPackInfo != null)
 		{
-			XiYouCardShopPackItemUIController xiYouCardShopPackItemUIController = m_packItemPool.Allocate(out var _2);
-			xiYouCardShopPackItemUIController.UpdateView(configDataXiyouCardPackInfo, _1, _1);
-			if (_2)
+			XiYouCardShopPackItemUIController xiYouCardShopPackItemUIController = m_packItemPool.Allocate(out var p4);
+			xiYouCardShopPackItemUIController.UpdateView(configDataXiyouCardPackInfo, p2, p3);
+			if (p4)
 			{
 				xiYouCardShopPackItemUIController.SetButtonClickListener("m_button", OnClickPackItem);
 			}
-			xiYouCardShopPackItemUIController.SetSelected(m_currentSelectedPackId == _1, _1: true);
-			if (m_currentSelectedPackId == _1)
+			xiYouCardShopPackItemUIController.SetSelected(m_currentSelectedPackId == p1, p2: true);
+			if (m_currentSelectedPackId == p1)
 			{
 				m_curSelectedPackCtrl = xiYouCardShopPackItemUIController;
 			}
@@ -321,18 +321,18 @@ public class XiYouCardShopUIController : UIControllerBase
 	{
 		if (m_curSelectedPackCtrl == null)
 		{
-			m_packTitleStateCtrl.SetToUIStateExtra("Close", false, false);
+			m_packTitleStateCtrl.SetToUIStateExtra("Close", p2: false, p3: false);
 			m_packStateCtrl.SetToUIStateExtra("Empty");
-			m_packBaseActor.Play("idle_Normal", 0f, true);
-			m_currentPackSpine.SetActiveSafely(_1: false);
+			m_packBaseActor.Play("idle_Normal", 0f, p3: true);
+			m_currentPackSpine.SetActiveSafely(p2: false);
 			m_currentPackSpine = null;
 		}
 		else if (!HasOpenedPack)
 		{
 			ConfigDataXiyouCardPackInfo packInfo = m_curSelectedPackCtrl.PackInfo;
-			m_packBaseActor.Play("idle_Circle", 0f, true);
-			m_packTitleStateCtrl.SetToUIStateExtra("Show", false, false);
-			m_packStateCtrl.SetToUIStateExtra("Normal", _1: false, _1: true, delegate
+			m_packBaseActor.Play("idle_Circle", 0f, p3: true);
+			m_packTitleStateCtrl.SetToUIStateExtra("Show", p2: false, p3: false);
+			m_packStateCtrl.SetToUIStateExtra("Normal", p2: false, p3: true, (bool p1) =>
 			{
 				m_boxEffectState.SetToUIStateExtra("Normal");
 			});
@@ -342,13 +342,13 @@ public class XiYouCardShopUIController : UIControllerBase
 			SpineActor orCreateSpine = GetOrCreateSpine(packInfo.SpineRes);
 			if (orCreateSpine != null && (object)m_currentPackSpine != orCreateSpine)
 			{
-				m_currentPackSpine.SetActiveSafely(_1: false);
+				m_currentPackSpine.SetActiveSafely(p2: false);
 				m_currentPackSpine = orCreateSpine;
 			}
-			m_currentPackSpine.SetActiveSafely(_1: true);
+			m_currentPackSpine.SetActiveSafely(p2: true);
 			if (m_currentPackSpine != null)
 			{
-				m_currentPackSpine.Play("idle_Circle", 0f, _1: true, OnSpineLoopAnimEnd);
+				m_currentPackSpine.Play("idle_Circle", 0f, p3: true, OnSpineLoopAnimEnd);
 			}
 		}
 	}
@@ -359,14 +359,14 @@ public class XiYouCardShopUIController : UIControllerBase
 
 	private IEnumerator PackOpenCoroutine()
 	{
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
+		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024nbe();
 		if (xiyouGameInfo == null || xiyouGameInfo.CardShopInfo == null || xiyouGameInfo.CardShopInfo.OpenedPackInfo == null)
 		{
 			yield break;
 		}
-		UIManager.Instance.GlobalUIInputEnable("PackOpenCoroutine", _1: false);
+		UIManager.Instance.GlobalUIInputEnable("PackOpenCoroutine", p2: false);
 		int waitEndCount = 0;
-		Action<bool> waitEndAction = delegate
+		Action<bool> waitEndAction = (bool p1) =>
 		{
 			waitEndCount--;
 		};
@@ -374,10 +374,10 @@ public class XiYouCardShopUIController : UIControllerBase
 		if (openedPackInfo.IsLucky)
 		{
 			waitEndCount = 4;
-			m_panelStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, waitEndAction);
-			m_packListStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, waitEndAction);
-			m_middleStateCtrl.SetToUIStateExtra("MiddleRight", _1: false, _1: true, waitEndAction);
-			m_packTitleStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, waitEndAction);
+			m_panelStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, waitEndAction);
+			m_packListStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, waitEndAction);
+			m_middleStateCtrl.SetToUIStateExtra("MiddleRight", p2: false, p3: true, waitEndAction);
+			m_packTitleStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, waitEndAction);
 			while (waitEndCount > 0)
 			{
 				yield return null;
@@ -385,7 +385,7 @@ public class XiYouCardShopUIController : UIControllerBase
 			if (m_currentPackSpine != null)
 			{
 				waitEndCount = 1;
-				m_currentPackSpine.Play("open_Lucky" + m_random.Next(1, 4), 0f, _1: false, () =>
+				m_currentPackSpine.Play("open_Lucky" + m_random.Next(1, 4), 0f, p3: false, () =>
 				{
 					waitEndAction(obj: true);
 				});
@@ -395,14 +395,14 @@ public class XiYouCardShopUIController : UIControllerBase
 				{
 					yield return null;
 				}
-				m_currentPackSpine.Play("idle_Normal", 0f, false);
+				m_currentPackSpine.Play("idle_Normal", 0f, p3: false);
 			}
 		}
 		else
 		{
 			waitEndCount = 2;
-			m_middleStateCtrl.SetToUIStateExtra("MiddleLeft", _1: false, _1: false, waitEndAction);
-			m_packTitleStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, waitEndAction);
+			m_middleStateCtrl.SetToUIStateExtra("MiddleLeft", p2: false, p3: false, waitEndAction);
+			m_packTitleStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, waitEndAction);
 			while (waitEndCount > 0)
 			{
 				yield return null;
@@ -410,7 +410,7 @@ public class XiYouCardShopUIController : UIControllerBase
 			if (m_currentPackSpine != null)
 			{
 				waitEndCount = 1;
-				m_currentPackSpine.Play("open_Normal" + m_random.Next(1, 4), 0f, _1: false, () =>
+				m_currentPackSpine.Play("open_Normal" + m_random.Next(1, 4), 0f, p3: false, () =>
 				{
 					waitEndAction(obj: true);
 				});
@@ -420,53 +420,53 @@ public class XiYouCardShopUIController : UIControllerBase
 				{
 					yield return null;
 				}
-				m_currentPackSpine.Play("idle_Normal", 0f, false);
+				m_currentPackSpine.Play("idle_Normal", 0f, p3: false);
 			}
 		}
-		UIManager.Instance.GlobalUIInputEnable("PackOpenCoroutine", _1: true);
+		UIManager.Instance.GlobalUIInputEnable("PackOpenCoroutine", p2: true);
 	}
 
-	private IEnumerator PackShowCardCoroutine(bool _1)
+	private IEnumerator PackShowCardCoroutine(bool p1)
 	{
 		int waitEndCount = 2;
-		Action<bool> action = delegate
+		Action<bool> p2 = (bool flag) =>
 		{
 			waitEndCount--;
 		};
-		m_cardPanelStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, action);
-		m_cardShowStateCtrl.SetToUIStateExtra(_1 ? "5Card" : "3Card", _1: false, _1: true, action);
+		m_cardPanelStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, p2);
+		m_cardShowStateCtrl.SetToUIStateExtra(p1 ? "5Card" : "3Card", p2: false, p3: true, p2);
 		while (waitEndCount > 0)
 		{
 			yield return null;
 		}
 	}
 
-	private IEnumerator PackCloseCoroutine(bool _1)
+	private IEnumerator PackCloseCoroutine(bool p1)
 	{
-		UIManager.Instance.GlobalUIInputEnable("PackCloseCoroutine", _1: false);
+		UIManager.Instance.GlobalUIInputEnable("PackCloseCoroutine", p2: false);
 		UpdatePackList();
 		int waitEndCount = 0;
-		Action<bool> waitEndAction = delegate
+		Action<bool> waitEndAction = (bool flag) =>
 		{
 			waitEndCount--;
 		};
-		if (_1)
+		if (p1)
 		{
 			waitEndCount = 5;
-			m_panelStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, waitEndAction);
-			m_cardPanelStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, waitEndAction);
+			m_panelStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, waitEndAction);
+			m_cardPanelStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, waitEndAction);
 		}
 		else
 		{
 			waitEndCount = 2;
-			m_cardPanelStateCtrl.SetToUIStateExtra("Close", _1: false, _1: true, waitEndAction);
+			m_cardPanelStateCtrl.SetToUIStateExtra("Close", p2: false, p3: true, waitEndAction);
 		}
-		m_playerInfoCtrl.PlayCardDisappearFx(_1, m_chooseCardIndexList, () =>
+		m_playerInfoCtrl.PlayCardDisappearFx(p1, m_chooseCardIndexList, () =>
 		{
-			if (_1)
+			if (p1)
 			{
-				m_packListStateCtrl.SetToUIStateExtra("Show", _1: false, _1: true, waitEndAction);
-				m_middleStateCtrl.SetToUIStateExtra("MiddleLeft", _1: false, _1: true, waitEndAction);
+				m_packListStateCtrl.SetToUIStateExtra("Show", p2: false, p3: true, waitEndAction);
+				m_middleStateCtrl.SetToUIStateExtra("MiddleLeft", p2: false, p3: true, waitEndAction);
 			}
 		}, (bool obj) =>
 		{
@@ -477,38 +477,38 @@ public class XiYouCardShopUIController : UIControllerBase
 			yield return null;
 		}
 		UpdateView();
-		UIManager.Instance.GlobalUIInputEnable("PackCloseCoroutine", _1: true);
+		UIManager.Instance.GlobalUIInputEnable("PackCloseCoroutine", p2: true);
 	}
 
-	private void UpdateCardList(XiyouOpenedCardPackInfo _1)
+	private void UpdateCardList(XiyouOpenedCardPackInfo p1)
 	{
-		m_cardItemContainer.SetActiveSafely(_1 != null);
-		if (_1 == null || _1.PackId == 0)
+		m_cardItemContainer.SetActiveSafely(p1 != null);
+		if (p1 == null || p1.PackId == 0)
 		{
 			return;
 		}
 		for (int i = 0; i < m_cardItemList.Count; i++)
 		{
 			XiYouCardShopCardItemUIController xiYouCardShopCardItemUIController = m_cardItemList.get_Item(i);
-			if (i >= _1.PackCards.Count)
+			if (i >= p1.PackCards.Count)
 			{
-				xiYouCardShopCardItemUIController.SetActiveSafely(_1: false);
+				xiYouCardShopCardItemUIController.SetActiveSafely(p2: false);
 				continue;
 			}
-			xiYouCardShopCardItemUIController.SetActiveSafely(_1: true);
-			xiYouCardShopCardItemUIController.UpdateView(_1.PackCards.get_Item(i));
-			xiYouCardShopCardItemUIController.SetSelected(m_chooseCardIndexList.Contains(_1.PackCards.get_Item(i)));
+			xiYouCardShopCardItemUIController.SetActiveSafely(p2: true);
+			xiYouCardShopCardItemUIController.UpdateView(p1.PackCards.get_Item(i));
+			xiYouCardShopCardItemUIController.SetSelected(m_chooseCardIndexList.Contains(p1.PackCards.get_Item(i)));
 		}
-		m_chooseCountText.SetTextSafely(m_chooseCardIndexList.Count + "/" + _1.SelectCount);
+		m_chooseCountText.SetTextSafely(m_chooseCardIndexList.Count + "/" + p1.SelectCount);
 	}
 
-	private SpineActor GetOrCreateSpine(string _1)
+	private SpineActor GetOrCreateSpine(string p1)
 	{
-		if (m_packSpineDictionary.TryGetValue(_1, out var value))
+		if (m_packSpineDictionary.TryGetValue(p1, out var value))
 		{
 			return value;
 		}
-		GameObject gameObject = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>(_1), m_packSpineDummy);
+		GameObject gameObject = GameObjectUtility.CreateObject(AssetUtility.GetAsset<GameObject>(p1), m_packSpineDummy);
 		if (gameObject == null)
 		{
 			return null;
@@ -518,21 +518,21 @@ public class XiYouCardShopUIController : UIControllerBase
 		{
 			value.Init();
 		}
-		m_packSpineDictionary.set_Item(_1, value);
+		m_packSpineDictionary.set_Item(p1, value);
 		return value;
 	}
 
-	private void OnClickPackItem(UIControllerBase _1)
+	private void OnClickPackItem(UIControllerBase p1)
 	{
-		XiYouCardShopPackItemUIController xiYouCardShopPackItemUIController = _1 as XiYouCardShopPackItemUIController;
+		XiYouCardShopPackItemUIController xiYouCardShopPackItemUIController = p1 as XiYouCardShopPackItemUIController;
 		if (!(xiYouCardShopPackItemUIController == null))
 		{
 			if (m_curSelectedPackCtrl != null)
 			{
-				m_curSelectedPackCtrl.SetSelected(false, false);
+				m_curSelectedPackCtrl.SetSelected(p1: false, p2: false);
 			}
 			m_curSelectedPackCtrl = xiYouCardShopPackItemUIController;
-			m_curSelectedPackCtrl.SetSelected(true, false);
+			m_curSelectedPackCtrl.SetSelected(p1: true, p2: false);
 			m_currentSelectedPackId = m_curSelectedPackCtrl.PackInfo.ID;
 			UpdateSelectedPackContent();
 		}
@@ -544,9 +544,9 @@ public class XiYouCardShopUIController : UIControllerBase
 		{
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024kae(m_currentSelectedPackId, out var ))
+		if (!GameStaticVar.gamePlayer._0024mbe(m_currentSelectedPackId, out var p))
 		{
-			TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p, TipWindowUITask.TipType.Normal);
 			return;
 		}
 		new XiyouOpenCardPackNetTask(m_currentSelectedPackId).Send((XiyouOpenCardPackNetTask xiyouOpenCardPackNetTask) =>
@@ -564,38 +564,38 @@ public class XiYouCardShopUIController : UIControllerBase
 		});
 	}
 
-	private void OnClickCardItem(int _1)
+	private void OnClickCardItem(int p1)
 	{
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
+		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024nbe();
 		if (xiyouGameInfo == null || xiyouGameInfo.CardShopInfo == null || xiyouGameInfo.CardShopInfo.OpenedPackInfo == null)
 		{
 			return;
 		}
 		XiyouOpenedCardPackInfo openedPackInfo = xiyouGameInfo.CardShopInfo.OpenedPackInfo;
-		if (m_chooseCardIndexList.Contains(_1))
+		if (m_chooseCardIndexList.Contains(p1))
 		{
-			m_cardItemList.get_Item(_1).SetSelected(_1: false);
-			m_chooseCardIndexList.Remove(_1);
+			m_cardItemList.get_Item(p1).SetSelected(p1: false);
+			m_chooseCardIndexList.Remove(p1);
 		}
 		else
 		{
 			if (m_chooseCardIndexList.Count == 1 && openedPackInfo.SelectCount == 1)
 			{
-				m_cardItemList.get_Item(m_chooseCardIndexList.get_Item(0)).SetSelected(_1: false);
+				m_cardItemList.get_Item(m_chooseCardIndexList.get_Item(0)).SetSelected(p1: false);
 				m_chooseCardIndexList.Clear();
 			}
 			if (m_chooseCardIndexList.Count < openedPackInfo.SelectCount)
 			{
-				m_cardItemList.get_Item(_1).SetSelected(_1: true);
-				m_chooseCardIndexList.Add(_1);
+				m_cardItemList.get_Item(p1).SetSelected(p1: true);
+				m_chooseCardIndexList.Add(p1);
 			}
 		}
 		m_chooseCountText.SetTextSafely(m_chooseCardIndexList.Count + "/" + openedPackInfo.SelectCount);
 	}
 
-	private void OnClickCardItemDetail(int _1)
+	private void OnClickCardItemDetail(int p1)
 	{
-		XiYouRogueUIUtil.ShowXiYouCardDetailPanel(_1);
+		XiYouRogueUIUtil.ShowXiYouCardDetailPanel(p1);
 	}
 
 	private void OnClickSkipButton()
@@ -603,7 +603,7 @@ public class XiYouCardShopUIController : UIControllerBase
 		m_chooseCardIndexList.Clear();
 		foreach (XiYouCardShopCardItemUIController cardItem in m_cardItemList)
 		{
-			cardItem.SetSelected(_1: false);
+			cardItem.SetSelected(p1: false);
 		}
 		SendChooseCardNetReq();
 	}
@@ -618,9 +618,9 @@ public class XiYouCardShopUIController : UIControllerBase
 		XiyouOpenedCardPackInfo openedPackInfo = GetOpenedPackInfo();
 		if (m_chooseCardIndexList.Count < openedPackInfo.SelectCount && MessageBox.NeedConfirm(ENMessageBoxConfirmMask.ChooseCardCountLessTip))
 		{
-			MessageBox.Show(string.Format(StringTableId.StringTableId_XiYouChooseCardLessTip.GetString(), openedPackInfo.SelectCount, m_chooseCardIndexList.Count), SendChooseCardNetReq, null, (bool flag) =>
+			MessageBox.Show(string.Format(StringTableId.StringTableId_XiYouChooseCardLessTip.GetString(), openedPackInfo.SelectCount, m_chooseCardIndexList.Count), SendChooseCardNetReq, null, (bool p1) =>
 			{
-				MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.ChooseCardCountLessTip, !flag);
+				MessageBox.SetConfirmMask(ENMessageBoxConfirmMask.ChooseCardCountLessTip, !p1);
 			}, StringTableId.StringTableId_InnerNotHint.GetString());
 		}
 		else
@@ -631,9 +631,9 @@ public class XiYouCardShopUIController : UIControllerBase
 
 	private void SendChooseCardNetReq()
 	{
-		if (!GameStaticVar.gamePlayer._0024Kae(m_chooseCardIndexList, out var ))
+		if (!GameStaticVar.gamePlayer._0024Mbe(m_chooseCardIndexList, out var p))
 		{
-			TipWindowUITask.ShowTipWindow(, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p, TipWindowUITask.TipType.Normal);
 			return;
 		}
 		bool isLucky = GetOpenedPackInfo()?.IsLucky ?? false;
@@ -652,7 +652,7 @@ public class XiYouCardShopUIController : UIControllerBase
 
 	private XiyouOpenedCardPackInfo GetOpenedPackInfo()
 	{
-		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024lae();
+		XiyouGameInfo xiyouGameInfo = GameStaticVar.gamePlayer._0024nbe();
 		if (xiyouGameInfo == null || xiyouGameInfo.CardShopInfo == null)
 		{
 			return null;

@@ -31,12 +31,12 @@ public class GuildBuildSideToggleButtonUIController : UIControllerBase
 
 	public int Index => m_index;
 
-	public void UpdateView(int _1, bool _1 = false)
+	public void UpdateView(int p1, bool p2 = false)
 	{
-		m_index = _1;
-		GuildExpeditionTeamInfo guildExpeditionTeamInfo = ((GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>()?.GamePlayer)?._0024mxd())?.GetExpeditionTeam(m_index);
+		m_index = p1;
+		GuildExpeditionTeamInfo guildExpeditionTeamInfo = ((GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>()?.GamePlayer)?._0024oyd())?.GetExpeditionTeam(m_index);
 		m_isCold = guildExpeditionTeamInfo?.ColdState ?? false;
-		if (_1)
+		if (p2)
 		{
 			m_itemUIStateController.SetToUIStateExtra("Lock");
 		}
@@ -45,8 +45,8 @@ public class GuildBuildSideToggleButtonUIController : UIControllerBase
 			m_itemUIStateController.SetToUIStateExtra("CoolDown");
 			if (guildExpeditionTeamInfo.CharIds.Count <= 0)
 			{
-				m_headIconImage.SetActiveSafely(_1: false);
-				m_qualityBgImage.SetActiveSafely(_1: false);
+				m_headIconImage.SetActiveSafely(p2: false);
+				m_qualityBgImage.SetActiveSafely(p2: false);
 			}
 			else
 			{
@@ -64,11 +64,11 @@ public class GuildBuildSideToggleButtonUIController : UIControllerBase
 		}
 	}
 
-	public void UpdateSelectedView(bool _1)
+	public void UpdateSelectedView(bool p1)
 	{
 		if (!m_isCold)
 		{
-			m_selectedUIStateController.SetToUIStateExtra(_1 ? "Select" : "Unselect");
+			m_selectedUIStateController.SetToUIStateExtra(p1 ? "Select" : "Unselect");
 		}
 		else
 		{

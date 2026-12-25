@@ -77,7 +77,7 @@ public sealed class ConfigDataULRCollectUIComplement : IMessage<ConfigDataULRCol
 		}
 	}
 
-	public string CharacterStoryName => ConfigDataUtils._0024MGb(CharacterStoryNameStrKey);
+	public string CharacterStoryName => ConfigDataUtils._0024Shb(CharacterStoryNameStrKey);
 
 	[DebuggerNonUserCode]
 	public string CompChapterTitleStrKey
@@ -92,7 +92,7 @@ public sealed class ConfigDataULRCollectUIComplement : IMessage<ConfigDataULRCol
 		}
 	}
 
-	public string CompChapterTitle => ConfigDataUtils._0024MGb(CompChapterTitleStrKey);
+	public string CompChapterTitle => ConfigDataUtils._0024Shb(CompChapterTitleStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataULRCollectUIComplement()
@@ -100,14 +100,14 @@ public sealed class ConfigDataULRCollectUIComplement : IMessage<ConfigDataULRCol
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataULRCollectUIComplement(ConfigDataULRCollectUIComplement _1)
+	public ConfigDataULRCollectUIComplement(ConfigDataULRCollectUIComplement p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BookImage_ = _1.BookImage_;
-		CharacterStoryNameStrKey_ = _1.CharacterStoryNameStrKey_;
-		CompChapterTitleStrKey_ = _1.CompChapterTitleStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BookImage_ = p1.BookImage_;
+		CharacterStoryNameStrKey_ = p1.CharacterStoryNameStrKey_;
+		CompChapterTitleStrKey_ = p1.CompChapterTitleStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -117,39 +117,39 @@ public sealed class ConfigDataULRCollectUIComplement : IMessage<ConfigDataULRCol
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataULRCollectUIComplement);
+		return Equals(p1 as ConfigDataULRCollectUIComplement);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataULRCollectUIComplement _1)
+	public bool Equals(ConfigDataULRCollectUIComplement p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (BookImage != _1.BookImage)
+		if (BookImage != p1.BookImage)
 		{
 			return false;
 		}
-		if (CharacterStoryNameStrKey != _1.CharacterStoryNameStrKey)
+		if (CharacterStoryNameStrKey != p1.CharacterStoryNameStrKey)
 		{
 			return false;
 		}
-		if (CompChapterTitleStrKey != _1.CompChapterTitleStrKey)
+		if (CompChapterTitleStrKey != p1.CompChapterTitleStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -186,31 +186,31 @@ public sealed class ConfigDataULRCollectUIComplement : IMessage<ConfigDataULRCol
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (BookImage.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(BookImage);
+			p1.WriteRawTag(26);
+			p1.WriteString(BookImage);
 		}
 		if (CharacterStoryNameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(CharacterStoryNameStrKey);
+			p1.WriteRawTag(34);
+			p1.WriteString(CharacterStoryNameStrKey);
 		}
 		if (CompChapterTitleStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(CompChapterTitleStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(CompChapterTitleStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -242,52 +242,52 @@ public sealed class ConfigDataULRCollectUIComplement : IMessage<ConfigDataULRCol
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataULRCollectUIComplement _1)
+	public void MergeFrom(ConfigDataULRCollectUIComplement p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.BookImage.Length != 0)
+			if (p1.BookImage.Length != 0)
 			{
-				BookImage = _1.BookImage;
+				BookImage = p1.BookImage;
 			}
-			if (_1.CharacterStoryNameStrKey.Length != 0)
+			if (p1.CharacterStoryNameStrKey.Length != 0)
 			{
-				CharacterStoryNameStrKey = _1.CharacterStoryNameStrKey;
+				CharacterStoryNameStrKey = p1.CharacterStoryNameStrKey;
 			}
-			if (_1.CompChapterTitleStrKey.Length != 0)
+			if (p1.CompChapterTitleStrKey.Length != 0)
 			{
-				CompChapterTitleStrKey = _1.CompChapterTitleStrKey;
+				CompChapterTitleStrKey = p1.CompChapterTitleStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				BookImage = string.Intern(_1.ReadString());
+				BookImage = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				CharacterStoryNameStrKey = string.Intern(_1.ReadString());
+				CharacterStoryNameStrKey = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				CompChapterTitleStrKey = string.Intern(_1.ReadString());
+				CompChapterTitleStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

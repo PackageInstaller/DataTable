@@ -26,25 +26,25 @@ public class BFPanelParentUIController : MonoBehaviour
 		AddConfigInfo(BackFlowClientType.BackFlowClientType_TaskThree, typeof(BFPanelMissionThreeUIController));
 	}
 
-	protected void AddConfigInfo(BackFlowClientType _1, Type _1)
+	protected void AddConfigInfo(BackFlowClientType p1, Type p2)
 	{
 		if (m_panelConfig == null)
 		{
 			m_panelConfig = new Dictionary<BackFlowClientType, Type>();
 		}
-		m_panelConfig.set_Item(_1, _1);
+		m_panelConfig.set_Item(p1, p2);
 	}
 
-	public void OpenInfo(ConfigDataBackFlowActivity _1)
+	public void OpenInfo(ConfigDataBackFlowActivity p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		BFPanelBaseUIController activityPanel = GetActivityPanel(_1);
+		BFPanelBaseUIController activityPanel = GetActivityPanel(p1);
 		if (null != activityPanel)
 		{
-			activityPanel.OpenInfo(_1);
+			activityPanel.OpenInfo(p1);
 		}
 		for (int i = 0; i < transform.childCount; i++)
 		{
@@ -57,18 +57,18 @@ public class BFPanelParentUIController : MonoBehaviour
 		}
 	}
 
-	public void UpdateInfo(ConfigDataBackFlowActivity _1)
+	public void UpdateInfo(ConfigDataBackFlowActivity p1)
 	{
-		BFPanelBaseUIController activityPanel = GetActivityPanel(_1, _1: false);
+		BFPanelBaseUIController activityPanel = GetActivityPanel(p1, p2: false);
 		if (null != activityPanel)
 		{
-			activityPanel.UpdateInfo(_1);
+			activityPanel.UpdateInfo(p1);
 		}
 	}
 
-	public void CloseInfo(ConfigDataBackFlowActivity _1)
+	public void CloseInfo(ConfigDataBackFlowActivity p1)
 	{
-		BFPanelBaseUIController activityPanel = GetActivityPanel(_1, _1: false);
+		BFPanelBaseUIController activityPanel = GetActivityPanel(p1, p2: false);
 		if (null != activityPanel)
 		{
 			activityPanel.CloseInfo();
@@ -88,27 +88,27 @@ public class BFPanelParentUIController : MonoBehaviour
 		}
 	}
 
-	private BFPanelBaseUIController GetActivityPanel(ConfigDataBackFlowActivity _1, bool _1 = true)
+	private BFPanelBaseUIController GetActivityPanel(ConfigDataBackFlowActivity p1, bool p2 = true)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return null;
 		}
-		bool flag = m_panelConfig.ContainsKey(_1.ActivityClientType);
+		bool flag = m_panelConfig.ContainsKey(p1.ActivityClientType);
 		for (int i = 0; i < transform.childCount; i++)
 		{
 			Transform child = transform.GetChild(i);
 			BFPanelBaseUIController bFPanelBaseUIController = ((null != child) ? child.GetComponent<BFPanelBaseUIController>() : null);
-			if (null != bFPanelBaseUIController && bFPanelBaseUIController.ActivityInfo == _1)
+			if (null != bFPanelBaseUIController && bFPanelBaseUIController.ActivityInfo == p1)
 			{
 				return bFPanelBaseUIController;
 			}
 		}
-		if ((_1 && _1 != null) & flag)
+		if ((p2 && p1 != null) & flag)
 		{
-			GameObject asset = AssetUtility.GetAsset<GameObject>(_1.Image);
+			GameObject asset = AssetUtility.GetAsset<GameObject>(p1.Image);
 			GameObject gameObject = ((asset != null) ? GameObjectInstanteUtil.Instantiate(asset, transform) : null);
-			BFPanelBaseUIController bFPanelBaseUIController2 = ((gameObject != null) ? (gameObject.AddComponent(m_panelConfig.get_Item(_1.ActivityClientType)) as BFPanelBaseUIController) : null);
+			BFPanelBaseUIController bFPanelBaseUIController2 = ((gameObject != null) ? (gameObject.AddComponent(m_panelConfig.get_Item(p1.ActivityClientType)) as BFPanelBaseUIController) : null);
 			if (null != bFPanelBaseUIController2)
 			{
 				bFPanelBaseUIController2.m_onPanelItemClickCb = OnPanelItemClick;
@@ -121,35 +121,35 @@ public class BFPanelParentUIController : MonoBehaviour
 		return null;
 	}
 
-	private void OnPanelItemClick(ConfigDataBackFlowActivity _1, ActivityParam _1)
+	private void OnPanelItemClick(ConfigDataBackFlowActivity p1, ActivityParam p2)
 	{
 		if (EventPanelItemClickCb != null)
 		{
-			EventPanelItemClickCb(_1, _1);
+			EventPanelItemClickCb(p1, p2);
 		}
 	}
 
-	private void OnPanelExplainClick(ConfigDataBackFlowActivity _1)
+	private void OnPanelExplainClick(ConfigDataBackFlowActivity p1)
 	{
 		if (EventPanelExplainClickCb != null)
 		{
-			EventPanelExplainClickCb(_1);
+			EventPanelExplainClickCb(p1);
 		}
 	}
 
-	private void OnTaskMissionClick(ConfigDataBackFlowActivity _1, int _1)
+	private void OnTaskMissionClick(ConfigDataBackFlowActivity p1, int p2)
 	{
 		if (EventOnTaskMissionClick != null)
 		{
-			EventOnTaskMissionClick(_1, _1);
+			EventOnTaskMissionClick(p1, p2);
 		}
 	}
 
-	private void OnTaskScoreItemClick(ConfigDataBackFlowActivity _1, int _1)
+	private void OnTaskScoreItemClick(ConfigDataBackFlowActivity p1, int p2)
 	{
 		if (EventOnTaskScoreItemClick != null)
 		{
-			EventOnTaskScoreItemClick(_1, _1);
+			EventOnTaskScoreItemClick(p1, p2);
 		}
 	}
 }

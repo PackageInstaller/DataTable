@@ -20,13 +20,13 @@ public class FileLogger
 
 	public event Action<string, string> EventOnLog;
 
-	public FileLogger(string _1, string _1)
+	public FileLogger(string p1, string p2)
 	{
-		if (!Directory.Exists(_1))
+		if (!Directory.Exists(p1))
 		{
 			try
 			{
-				Directory.CreateDirectory(_1);
+				Directory.CreateDirectory(p1);
 			}
 			catch (Exception ex)
 			{
@@ -34,8 +34,8 @@ public class FileLogger
 				return;
 			}
 		}
-		_logFileRoot = _1;
-		_logName = _1;
+		_logFileRoot = p1;
+		_logName = p2;
 		_logFileFullPath = GetNewFileFullPath();
 		_logStreamWriter = new StreamWriter(_logFileFullPath);
 		UnityEngine.Debug.Log("Create Log File " + _logFileFullPath);
@@ -46,62 +46,62 @@ public class FileLogger
 		return _logFileRoot + _logName + DateTime.Now.ToString("yyyy_MMdd_HHmm_ss") + ".txt";
 	}
 
-	public void WriteLog(string _1, string _1)
+	public void WriteLog(string p1, string p2)
 	{
 		if (_logStreamWriter != null)
 		{
 			m_logOptQueue.Enqueue(new LogOptParam
 			{
-				m_logMsg = _1,
-				m_level = _1,
+				m_logMsg = p1,
+				m_level = p2,
 				m_time = DateTime.Now,
 				m_parts = null
 			});
 			if (EventOnLog != null)
 			{
-				EventOnLog(_1, _1);
+				EventOnLog(p2, p1);
 			}
 		}
 	}
 
-	public void WriteLog(string _1, string _1, params object[] _1)
+	public void WriteLog(string p1, string p2, params object[] p3)
 	{
-		if (_logStreamWriter != null && _1 != null && _1.Length >= 1)
+		if (_logStreamWriter != null && p3 != null && p3.Length >= 1)
 		{
 			m_logOptQueue.Enqueue(new LogOptParam
 			{
 				m_logMsg = string.Empty,
-				m_level = _1,
+				m_level = p1,
 				m_time = DateTime.Now,
-				m_parts = _1
+				m_parts = p3
 			});
 			if (EventOnLog != null)
 			{
-				EventOnLog(_1, ParamListToString(_1, _1));
+				EventOnLog(p1, ParamListToString(p2, p3));
 			}
 		}
 	}
 
-	private string ParamListToString(string _1, params object[] _1)
+	private string ParamListToString(string p1, params object[] p2)
 	{
-		if (_1 == null || _1.Length == 0)
+		if (p2 == null || p2.Length == 0)
 		{
 			return "";
 		}
-		if (_1.Length == 1)
+		if (p2.Length == 1)
 		{
-			if (_1[0] != null)
+			if (p2[0] != null)
 			{
-				return _1[0].ToString();
+				return p2[0].ToString();
 			}
 			return "NULL_PARAM";
 		}
 		StringBuilder stringBuilder = new StringBuilder();
-		stringBuilder.Append((_1[0] == null) ? "NULL_PARAM" : _1[0]);
-		for (int i = 1; i < _1.Length; i++)
+		stringBuilder.Append((p2[0] == null) ? "NULL_PARAM" : p2[0]);
+		for (int i = 1; i < p2.Length; i++)
 		{
-			stringBuilder.Append(_1);
-			stringBuilder.Append((_1[i] == null) ? "NULL_PARAM" : _1[i]);
+			stringBuilder.Append(p1);
+			stringBuilder.Append((p2[i] == null) ? "NULL_PARAM" : p2[i]);
 		}
 		return stringBuilder.ToString();
 	}
@@ -146,29 +146,29 @@ public class FileLogger
 		}
 	}
 
-	private void WriteLog2Stream(LogOptParam _1)
+	private void WriteLog2Stream(LogOptParam p1)
 	{
 		try
 		{
 			_logStreamWriter.Write("[");
-			_logStreamWriter.Write(_1.m_level);
+			_logStreamWriter.Write(p1.m_level);
 			_logStreamWriter.Write("]");
 			_logStreamWriter.Write("[");
-			_logStreamWriter.Write(_1.m_time.ToString("yyyy-MM-dd HH:mm:ss:fff"));
+			_logStreamWriter.Write(p1.m_time.ToString("yyyy-MM-dd HH:mm:ss:fff"));
 			_logStreamWriter.Write("] ");
-			if (_1.m_parts != null && _1.m_parts.Length != 0)
+			if (p1.m_parts != null && p1.m_parts.Length != 0)
 			{
-				_logStreamWriter.Write((_1.m_parts[0] == null) ? "NULL_PARAM" : _1.m_parts[0].ToString());
-				for (int i = 1; i < _1.m_parts.Length; i++)
+				_logStreamWriter.Write((p1.m_parts[0] == null) ? "NULL_PARAM" : p1.m_parts[0].ToString());
+				for (int i = 1; i < p1.m_parts.Length; i++)
 				{
 					_logStreamWriter.Write(";\t");
-					_logStreamWriter.Write((_1.m_parts[i] == null) ? "NULL_PARAM" : _1.m_parts[i].ToString());
+					_logStreamWriter.Write((p1.m_parts[i] == null) ? "NULL_PARAM" : p1.m_parts[i].ToString());
 				}
 				_logStreamWriter.WriteLine();
 			}
 			else
 			{
-				_logStreamWriter.WriteLine(_1.m_logMsg);
+				_logStreamWriter.WriteLine(p1.m_logMsg);
 			}
 		}
 		catch (Exception)

@@ -78,13 +78,13 @@ public sealed class SBSectCityDefenceGetAck : IMessage<SBSectCityDefenceGetAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public SBSectCityDefenceGetAck(SBSectCityDefenceGetAck _1)
+	public SBSectCityDefenceGetAck(SBSectCityDefenceGetAck p1)
 		: this()
 	{
-		Result_ = _1.Result_;
-		ExportKey_ = _1.ExportKey_;
-		DefenceInfo_ = ((_1.DefenceInfo_ != null) ? _1.DefenceInfo_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Result_ = p1.Result_;
+		ExportKey_ = p1.ExportKey_;
+		DefenceInfo_ = ((p1.DefenceInfo_ != null) ? p1.DefenceInfo_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class SBSectCityDefenceGetAck : IMessage<SBSectCityDefenceGetAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as SBSectCityDefenceGetAck);
+		return Equals(p1 as SBSectCityDefenceGetAck);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(SBSectCityDefenceGetAck _1)
+	public bool Equals(SBSectCityDefenceGetAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (Result != _1.Result)
+		if (Result != p1.Result)
 		{
 			return false;
 		}
-		if (ExportKey != _1.ExportKey)
+		if (ExportKey != p1.ExportKey)
 		{
 			return false;
 		}
-		if (!object.Equals(DefenceInfo, _1.DefenceInfo))
+		if (!object.Equals(DefenceInfo, p1.DefenceInfo))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class SBSectCityDefenceGetAck : IMessage<SBSectCityDefenceGetAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (Result != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(Result);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(Result);
 		}
 		if (ExportKey.Length != 0)
 		{
-			_1.WriteRawTag(18);
-			_1.WriteString(ExportKey);
+			p1.WriteRawTag(18);
+			p1.WriteString(ExportKey);
 		}
 		if (DefenceInfo_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(DefenceInfo);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(DefenceInfo);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,54 +202,54 @@ public sealed class SBSectCityDefenceGetAck : IMessage<SBSectCityDefenceGetAck>,
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(SBSectCityDefenceGetAck _1)
+	public void MergeFrom(SBSectCityDefenceGetAck p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.Result != 0)
+		if (p1.Result != 0)
 		{
-			Result = _1.Result;
+			Result = p1.Result;
 		}
-		if (_1.ExportKey.Length != 0)
+		if (p1.ExportKey.Length != 0)
 		{
-			ExportKey = _1.ExportKey;
+			ExportKey = p1.ExportKey;
 		}
-		if (_1.DefenceInfo_ != null)
+		if (p1.DefenceInfo_ != null)
 		{
 			if (DefenceInfo_ == null)
 			{
 				DefenceInfo_ = new ProSBSectDefenceInfo4Export();
 			}
-			DefenceInfo.MergeFrom(_1.DefenceInfo);
+			DefenceInfo.MergeFrom(p1.DefenceInfo);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				Result = _1.ReadInt32();
+				Result = p1.ReadInt32();
 				break;
 			case 18u:
-				ExportKey = _1.ReadString();
+				ExportKey = p1.ReadString();
 				break;
 			case 26u:
 				if (DefenceInfo_ == null)
 				{
 					DefenceInfo_ = new ProSBSectDefenceInfo4Export();
 				}
-				_1.ReadMessage(DefenceInfo_);
+				p1.ReadMessage(DefenceInfo_);
 				break;
 			}
 		}

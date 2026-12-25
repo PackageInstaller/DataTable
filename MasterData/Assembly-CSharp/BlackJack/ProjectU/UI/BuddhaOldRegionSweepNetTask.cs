@@ -18,9 +18,9 @@ public class BuddhaOldRegionSweepNetTask : NetWorkTaskBase
 
 	public List<BagItem> AchievementRewards { get; private set; }
 
-	public BuddhaOldRegionSweepNetTask(int _1)
+	public BuddhaOldRegionSweepNetTask(int p1)
 	{
-		LevelId = _1;
+		LevelId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -38,14 +38,14 @@ public class BuddhaOldRegionSweepNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnAck(int _1, int _1, int _1, int _1, List<BagItem> _1, List<BagItem> _1)
+	protected void OnAck(int p1, int p2, int p3, int p4, List<BagItem> p5, List<BagItem> p6)
 	{
-		Result = _1;
-		LevelId = _1;
-		OldHighestScore = _1;
-		NewHighestScore = _1;
-		DifficultyRewards = _1;
-		AchievementRewards = _1;
+		Result = p1;
+		LevelId = p2;
+		OldHighestScore = p3;
+		NewHighestScore = p4;
+		DifficultyRewards = p5;
+		AchievementRewards = p6;
 		OnTransactionComplete();
 	}
 
@@ -68,8 +68,8 @@ public class BuddhaOldRegionSweepNetTask : NetWorkTaskBase
 		}
 		if (list.Count > 0)
 		{
-			list.RemoveAll((BagItem bagItem) => bagItem.m_count <= 0);
-			return BagItemHelper._0024MLB(list);
+			list.RemoveAll((BagItem p1) => p1.m_count <= 0);
+			return BagItemHelper._0024vmB(list);
 		}
 		return list;
 	}

@@ -33,22 +33,22 @@ public class MLCharacter
 
 	public ProjectUPlayerContext PlayerContext => GameManager.Instance.GetPlayerContext<ProjectUPlayerContext>();
 
-	public void SetParent(Transform _1)
+	public void SetParent(Transform p1)
 	{
-		m_chrParent = _1;
+		m_chrParent = p1;
 	}
 
-	public bool CreateCharacterByShowID(int _1)
+	public bool CreateCharacterByShowID(int p1)
 	{
 		if (ChrObj != null)
 		{
-			if (mChrShowID == _1)
+			if (mChrShowID == p1)
 			{
 				return true;
 			}
 			Destroy();
 		}
-		mChrShowID = _1;
+		mChrShowID = p1;
 		if (mChrShowID <= 0)
 		{
 			return false;
@@ -108,27 +108,27 @@ public class MLCharacter
 	{
 	}
 
-	public virtual void Show(bool _1)
+	public virtual void Show(bool p1)
 	{
 		if (ChrObj != null)
 		{
 			bool activeSelf = ChrObj.gameObject.activeSelf;
-			ChrObj.SetActiveSafely(_1);
-			_ = (activeSelf != _1) & _1;
+			ChrObj.SetActiveSafely(p1);
+			_ = (activeSelf != p1) & p1;
 		}
 	}
 
-	public void Update(float _1)
+	public void Update(float p1)
 	{
-		AniPlayer._0024KNb(_1);
+		AniPlayer._0024Qob(p1);
 	}
 
-	protected virtual bool OnOperationSelectedEnd(int _1)
+	protected virtual bool OnOperationSelectedEnd(int p1)
 	{
 		return true;
 	}
 
-	protected void OnOperationEnd(int _1)
+	protected void OnOperationEnd(int p1)
 	{
 	}
 }

@@ -85,81 +85,81 @@ public sealed class TaiWuXiShuaiUICtrlBattleRoleUICtrl : UIControllerBase
 		m_button.onClick.AddListener(OnClick);
 	}
 
-	public void Initialize(bool _1, int _1, Action<int> _1)
+	public void Initialize(bool p1, int p2, Action<int> p3)
 	{
-		IsSelf = _1;
-		m_index = _1;
-		m_onClick = _1;
+		IsSelf = p1;
+		m_index = p2;
+		m_onClick = p3;
 	}
 
-	public void ShowPrepare(TaiWuXiShuaiCricketInfo _1, bool _1)
+	public void ShowPrepare(TaiWuXiShuaiCricketInfo p1, bool p2)
 	{
 		EnsureSpine();
 		Snapshot = null;
 		IsActiveFighter = false;
-		m_cricketInfo = _1;
+		m_cricketInfo = p1;
 		SetInteractable(IsSelf);
 		CommonUIStateController state = m_state;
-		string text;
-		if (_1)
+		string p3;
+		if (p2)
 		{
-			text = "Normal";
+			p3 = "Normal";
 		}
 		else
 		{
-			text = (IsSelf ? "Empty" : "Cover");
+			p3 = (IsSelf ? "Empty" : "Cover");
 		}
-		state.SetToUIStateExtra(text);
-		m_resultState.SetActiveSafely(_1: false);
-		m_nameGroup.SetActiveSafely(_1);
-		m_spine.SetActiveSafely(_1);
-		if (_1)
+		state.SetToUIStateExtra(p3);
+		m_resultState.SetActiveSafely(p2: false);
+		m_nameGroup.SetActiveSafely(p2);
+		m_spine.SetActiveSafely(p2);
+		if (p2)
 		{
-			m_nameText.text = TaiWuXiShuaiUIUtility.GetCricketName(_1);
-			m_qualityState.SetToUIStateExtra(TaiWuXiShuaiUIUtility.GetCricketQualityStateName(_1.Grade));
+			m_nameText.text = TaiWuXiShuaiUIUtility.GetCricketName(p1);
+			m_qualityState.SetToUIStateExtra(TaiWuXiShuaiUIUtility.GetCricketQualityStateName(p1.Grade));
 			m_spine.SetAlpha(1f);
-			m_spine.SetData(_1);
+			m_spine.SetData(p1);
 			m_spine.PlayIdle();
 		}
 	}
 
-	public void ShowReplay(TaiWuXiShuaiBattleCricketSnapshot _1, bool _1)
+	public void ShowReplay(TaiWuXiShuaiBattleCricketSnapshot p1, bool p2)
 	{
 		EnsureSpine();
-		Snapshot = _1;
+		Snapshot = p1;
 		IsActiveFighter = false;
-		SetInteractable(_1: false);
-		m_resultState.SetActiveSafely(_1: false);
-		if (_1 == null)
+		SetInteractable(p1: false);
+		m_resultState.SetActiveSafely(p2: false);
+		if (p1 == null)
 		{
 			m_state.SetToUIStateExtra(IsSelf ? "Empty" : "Cover");
-			m_nameGroup.SetActiveSafely(_1: false);
-			m_spine.SetActiveSafely(_1: false);
+			m_nameGroup.SetActiveSafely(p2: false);
+			m_spine.SetActiveSafely(p2: false);
 			return;
 		}
 		m_state.SetToUIStateExtra("Normal");
-		m_nameText.text = TaiWuXiShuaiUIUtility.GetCricketName(_1);
-		m_qualityState.SetToUIStateExtra(TaiWuXiShuaiUIUtility.GetCricketQualityStateName(_1.Grade));
-		m_nameGroup.SetActiveSafely(!_1);
-		m_spine.SetActiveSafely(!_1);
+		m_nameText.text = TaiWuXiShuaiUIUtility.GetCricketName(p1);
+		m_qualityState.SetToUIStateExtra(TaiWuXiShuaiUIUtility.GetCricketQualityStateName(p1.Grade));
+		m_nameGroup.SetActiveSafely(!p2);
+		m_spine.SetActiveSafely(!p2);
 		m_spine.SetAlpha(1f);
-		m_spine.SetData(_1);
+		m_spine.SetData(p1);
 		m_spine.PlayIdle();
 	}
 
-	public void MoveToBattle(Transform _1, Vector2 _1, float _1)
+	public void MoveToBattle(Transform p1, Vector2 p2, float p3)
 	{
 		EnsureSpine();
 		if (!(m_spineRect == null))
 		{
-			m_nameGroup.SetActiveSafely(_1: false);
-			m_spine.SetActiveSafely(_1: true);
-			m_spineRect.SetParent(_1, worldPositionStays: true);
+			m_nameGroup.SetActiveSafely(p2: false);
+			m_spine.SetActiveSafely(p2: true);
+			m_spineRect.SetParent(p1, worldPositionStays: true);
 			m_spineRect.anchorMin = new Vector2(0.5f, 0.5f);
 			m_spineRect.anchorMax = new Vector2(0.5f, 0.5f);
 			m_spineRect.pivot = new Vector2(0.5f, 0.5f);
-			m_spineRect.anchoredPosition = _1;
-			m_spineRect.localRotation = Quaternion.Euler(0f, 0f, _1);
+			m_spineRect.anchoredPosition = p2;
+			m_spineRect.localRotation = Quaternion.Euler(0f, 0f, p3);
 			BattleScale = m_spineRect.localScale;
 			m_spine.SetAlpha(1f);
 			IsActiveFighter = true;
@@ -180,26 +180,26 @@ public sealed class TaiWuXiShuaiUICtrlBattleRoleUICtrl : UIControllerBase
 			m_spineRect.localRotation = m_originalRotation;
 			m_spine.SetAlpha(1f);
 			m_spine.PlayIdle();
-			m_spine.SetActiveSafely(_1: true);
-			m_nameGroup.SetActiveSafely(_1: true);
+			m_spine.SetActiveSafely(p2: true);
+			m_nameGroup.SetActiveSafely(p2: true);
 			IsActiveFighter = false;
 		}
 	}
 
-	public void SetResult(bool _1)
+	public void SetResult(bool p1)
 	{
-		m_resultState.SetActiveSafely(_1: true);
-		m_resultState.SetToUIStateExtra(_1 ? "Win" : "Lose", true);
+		m_resultState.SetActiveSafely(p2: true);
+		m_resultState.SetToUIStateExtra(p1 ? "Win" : "Lose", p2: true);
 	}
 
-	public void SetInteractable(bool _1)
+	public void SetInteractable(bool p1)
 	{
-		m_button.interactable = _1;
+		m_button.interactable = p1;
 	}
 
-	public void SetAnimationSpeed(float _1)
+	public void SetAnimationSpeed(float p1)
 	{
-		m_spine.SetAnimationSpeed(_1);
+		m_spine.SetAnimationSpeed(p1);
 	}
 
 	public override void Clear()

@@ -97,7 +97,7 @@ public class StoreGoldWareItem : StoreItem<GoldWareItemData>
 		SetButtonClickListener("m_pickButton", OnClickBuyButton);
 	}
 
-	private void OnClickBuyButton(UIControllerBase _1)
+	private void OnClickBuyButton(UIControllerBase p1)
 	{
 		Debug.Log("OnClickPickButton");
 		OnClick();
@@ -107,35 +107,35 @@ public class StoreGoldWareItem : StoreItem<GoldWareItemData>
 		}
 	}
 
-	public override void FillItem(GoldWareItemData _1)
+	public override void FillItem(GoldWareItemData p1)
 	{
-		base.FillItem(_1);
-		bool flag = SetUnlockState(_1.sellout, _1.lockedType, _1.lockParam1, _1.lockLevel);
-		SetItemInfo(_1.info);
-		SetLimitTime(_1.maxtimes, _1.limittimes, flag, _1.refreshType, _1.resetParam);
-		SetOtherInfo(_1, _1.sellout, flag, _1.showrefresh, _1.refreshTime);
-		SetDiscount(_1.hasdiscount, _1.price, _1.normalprice);
-		ShowSurplus(_1);
-		if ((_1.itemrandom != null) | flag)
+		base.FillItem(p1);
+		bool flag = SetUnlockState(p1.sellout, p1.lockedType, p1.lockParam1, p1.lockLevel);
+		SetItemInfo(p1.info);
+		SetLimitTime(p1.maxtimes, p1.limittimes, flag, p1.refreshType, p1.resetParam);
+		SetOtherInfo(p1, p1.sellout, flag, p1.showrefresh, p1.refreshTime);
+		SetDiscount(p1.hasdiscount, p1.price, p1.normalprice);
+		ShowSurplus(p1);
+		if ((p1.itemrandom != null) | flag)
 		{
-			m_goNew.SetActiveSafely(_1: false);
+			m_goNew.SetActiveSafely(p2: false);
 		}
 		else
 		{
-			SetNew(_1.storeitemId);
+			SetNew(p1.storeitemId);
 		}
 	}
 
-	private bool SetUnlockState(bool _1, StoreItemUnlockType _1, int _1, int _1)
+	private bool SetUnlockState(bool p1, StoreItemUnlockType p2, int p3, int p4)
 	{
 		bool result = false;
-		if (_1)
+		if (p1)
 		{
 			m_commonUIState.SetToUIStateExtra("Seldout");
 		}
 		else
 		{
-			switch (_1)
+			switch (p2)
 			{
 			case StoreItemUnlockType.StoreItemUnlockType_None:
 				m_commonUIState.SetToUIStateExtra("Normal");
@@ -143,11 +143,11 @@ public class StoreGoldWareItem : StoreItem<GoldWareItemData>
 			case StoreItemUnlockType.StoreItemUnlockType_PrestigeLevel:
 			{
 				m_commonUIState.SetToUIStateExtra("Prestige");
-				ConfigDataPrestigeLevelInfo configDataPrestigeLevelInfo = ConfigDataLoader.Instance.GetConfigDataPrestigeLevelInfo(_1);
+				ConfigDataPrestigeLevelInfo configDataPrestigeLevelInfo = ConfigDataLoader.Instance.GetConfigDataPrestigeLevelInfo(p4);
 				if (configDataPrestigeLevelInfo != null)
 				{
-					m_txtunlockLvName.text = ConfigDataUtils._0024MGb(configDataPrestigeLevelInfo.NameStrKey);
-					ConfigDataDistrictInfo configDataDistrictInfo = ConfigDataLoader.Instance.GetConfigDataDistrictInfo(_1);
+					m_txtunlockLvName.text = ConfigDataUtils._0024Shb(configDataPrestigeLevelInfo.NameStrKey);
+					ConfigDataDistrictInfo configDataDistrictInfo = ConfigDataLoader.Instance.GetConfigDataDistrictInfo(p3);
 					if (configDataDistrictInfo != null)
 					{
 						m_txtunlockType.text = configDataDistrictInfo.Name;
@@ -167,8 +167,8 @@ public class StoreGoldWareItem : StoreItem<GoldWareItemData>
 			case StoreItemUnlockType.StoreItemUnlockType_BuildingLevel:
 			{
 				m_commonUIState.SetToUIStateExtra("HomeUnlockConditon");
-				ConfigDataNumberInfo configDataNumberInfo = ConfigDataLoader.Instance.GetConfigDataNumberInfo(_1);
-				m_txtLevel.text = ((configDataNumberInfo == null) ? _1.ToString() : ConfigDataUtils._0024MGb(configDataNumberInfo.ComplexStrKey));
+				ConfigDataNumberInfo configDataNumberInfo = ConfigDataLoader.Instance.GetConfigDataNumberInfo(p4);
+				m_txtLevel.text = ((configDataNumberInfo == null) ? p4.ToString() : ConfigDataUtils._0024Shb(configDataNumberInfo.ComplexStrKey));
 				result = true;
 				break;
 			}
@@ -176,26 +176,26 @@ public class StoreGoldWareItem : StoreItem<GoldWareItemData>
 				m_commonUIState.SetToUIStateExtra("Prestige");
 				if (m_txtunlock != null)
 				{
-					if (_1 == StoreItemUnlockType.StoreItemUnlockType_WayPointEvent)
+					if (p2 == StoreItemUnlockType.StoreItemUnlockType_WayPointEvent)
 					{
-						m_txtunlock.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditLockHint);
+						m_txtunlock.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildExpeditLockHint);
 						if (m_data.itemfix != null)
 						{
 							int storeItemUnlockParam = m_data.itemfix.Cfg.StoreItemUnlockParam1;
 							ConfigDataWayPointEventInfo configDataWayPointEventInfo = ConfigDataLoader.Instance.GetConfigDataWayPointEventInfo(storeItemUnlockParam);
 							if (configDataWayPointEventInfo != null)
 							{
-								string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_StoreWayPointLock);
+								string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_StoreWayPointLock);
 								if (!string.IsNullOrEmpty(text))
 								{
-									m_txtunlock.text = string.Format(text, ConfigDataUtils._0024MGb(configDataWayPointEventInfo.NameStrKey));
+									m_txtunlock.text = string.Format(text, ConfigDataUtils._0024Shb(configDataWayPointEventInfo.NameStrKey));
 								}
 							}
 						}
 					}
 					else
 					{
-						m_txtunlock.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditLockHint);
+						m_txtunlock.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildExpeditLockHint);
 					}
 				}
 				m_txtunlockType.text = "";
@@ -207,23 +207,23 @@ public class StoreGoldWareItem : StoreItem<GoldWareItemData>
 		return result;
 	}
 
-	private void SetItemInfo(ItemInfo _1)
+	private void SetItemInfo(ItemInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			UIUtility.SetItemIcon(m_imgIcon, _1.ItemId, _1.ItemType);
-			m_txtCount.text = _1.Count.ToString();
-			int itemRarity = (int)UIUtility.GetItemRarity(_1.ItemId, _1.ItemType);
+			UIUtility.SetItemIcon(m_imgIcon, p1.ItemId, p1.ItemType);
+			m_txtCount.text = p1.Count.ToString();
+			int itemRarity = (int)UIUtility.GetItemRarity(p1.ItemId, p1.ItemType);
 			if (itemRarity > 0 && itemRarity <= ConstDefine.StoreItemRarityBg.Length)
 			{
-				m_imgQuality.SetActiveSafely(_1: true);
+				m_imgQuality.SetActiveSafely(p2: true);
 				m_imgQuality.SetSpriteSafely(AssetUtility.GetSprite(ConstDefine.StoreItemRarityBg[itemRarity - 1]));
 			}
 			else
 			{
-				m_imgQuality.SetActiveSafely(_1: false);
+				m_imgQuality.SetActiveSafely(p2: false);
 			}
-			string itemName = UIUtility.GetItemName(_1.ItemId, _1.ItemType);
+			string itemName = UIUtility.GetItemName(p1.ItemId, p1.ItemType);
 			m_txtName.text = itemName;
 			if (itemName.Length >= 8)
 			{
@@ -236,85 +236,85 @@ public class StoreGoldWareItem : StoreItem<GoldWareItemData>
 		}
 	}
 
-	private void SetLimitTime(int _1, int _1, bool _1, StoreItemRefreshType _1, int _1)
+	private void SetLimitTime(int p1, int p2, bool p3, StoreItemRefreshType p4, int p5)
 	{
-		if (_1 > 0 && !_1)
+		if (p1 > 0 && !p3)
 		{
-			m_limitRoot.SetActiveSafely(_1: true);
-			m_limitValueTxt.text = $"({_1}/{_1})";
-			switch (_1)
+			m_limitRoot.SetActiveSafely(p2: true);
+			m_limitValueTxt.text = $"({p2}/{p1})";
+			switch (p4)
 			{
 			case StoreItemRefreshType.StoreItemRefreshType_WeekTime:
-				m_limitNameTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_WeekBuyLimit), _1);
+				m_limitNameTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_Store_WeekBuyLimit), p1);
 				break;
 			case StoreItemRefreshType.StoreItemRefreshType_MonthTime:
-				m_limitNameTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_MonthBuyLimit), _1);
+				m_limitNameTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_Store_MonthBuyLimit), p1);
 				break;
 			case StoreItemRefreshType.StoreItemRefreshType_FixedTime:
-				if (_1 == 1)
+				if (p5 == 1)
 				{
-					string format2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_DayBuyLimit);
-					m_limitNameTxt.text = string.Format(format2, _1);
+					string format2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Store_DayBuyLimit);
+					m_limitNameTxt.text = string.Format(format2, p1);
 				}
 				else
 				{
-					string arg = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_BuyLimit), _1);
-					string arg2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Day);
-					m_limitNameTxt.text = $"{_1}{arg2}{arg}";
+					string arg = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_Store_BuyLimit), p1);
+					string arg2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Day);
+					m_limitNameTxt.text = $"{p5}{arg2}{arg}";
 				}
 				break;
 			default:
 			{
-				string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Store_BuyLimit);
-				m_limitNameTxt.text = string.Format(format, _1);
+				string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_Store_BuyLimit);
+				m_limitNameTxt.text = string.Format(format, p1);
 				break;
 			}
 			}
 		}
 		else
 		{
-			m_limitRoot.SetActiveSafely(_1: false);
+			m_limitRoot.SetActiveSafely(p2: false);
 		}
 	}
 
-	public virtual void SetOtherInfo(GoldWareItemData _1, bool _1, bool _1, bool _1, DateTime _1)
+	public virtual void SetOtherInfo(GoldWareItemData p1, bool p2, bool p3, bool p4, DateTime p5)
 	{
-		m_txtValue.text = _1.price.ToString();
-		string text = BagItemHelper._0024kLB(ItemType.ItemType_Currency, (int)_1.currencyType);
+		m_txtValue.text = p1.price.ToString();
+		string text = BagItemHelper._0024SmB(ItemType.ItemType_Currency, (int)p1.currencyType);
 		if (!string.IsNullOrEmpty(text))
 		{
 			m_currencyicon.sprite = AssetUtility.GetSprite(text);
 		}
-		m_sellOut.SetActiveSafely(_1 && !_1);
+		m_sellOut.SetActiveSafely(p2 && !p3);
 		if (m_sellOut.gameObject.activeSelf)
 		{
-			m_goDaysLater.SetActiveSafely(_1);
+			m_goDaysLater.SetActiveSafely(p4);
 		}
 		else
 		{
-			m_goDaysLater.SetActiveSafely(_1: false);
+			m_goDaysLater.SetActiveSafely(p2: false);
 		}
 		m_bWaitRefresh = false;
 		m_fRefreshTime = 0f;
 		if (m_goDaysLater.gameObject.activeSelf)
 		{
-			string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GoodStartSale);
-			m_txtComingsoon.text = string.Format(format, UIUtility.TimeSpanToStringDay2(_1 - PlayerContext.GetCurrServerTime()));
+			string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_GoodStartSale);
+			m_txtComingsoon.text = string.Format(format, UIUtility.TimeSpanToStringDay2(p5 - PlayerContext.GetCurrServerTime()));
 			m_fRefreshTime = 1f;
 		}
 	}
 
-	public void ShowSurplus(GoldWareItemData _1)
+	public void ShowSurplus(GoldWareItemData p1)
 	{
-		if (_1.itemfix == null)
+		if (p1.itemfix == null)
 		{
-			m_goRemainCount.SetActiveSafely(_1: false);
+			m_goRemainCount.SetActiveSafely(p2: false);
 			return;
 		}
-		TimeSpan timeSpan = _1.itemfix.ShowEndTime - PlayerContext.GetCurrServerTime();
-		if (timeSpan.Days > 30)
+		TimeSpan p2 = p1.itemfix.ShowEndTime - PlayerContext.GetCurrServerTime();
+		if (p2.Days > 30)
 		{
-			m_goRemainCount.SetActiveSafely(_1: false);
+			m_goRemainCount.SetActiveSafely(p2: false);
 			return;
 		}
 		if (m_stateRemainCount != null)
@@ -328,108 +328,108 @@ public class StoreGoldWareItem : StoreItem<GoldWareItemData>
 				m_stateRemainCount.SetToUIStateExtra("Normal");
 			}
 		}
-		m_goRemainCount.SetActiveSafely(_1: true);
-		m_txtRemianCount.text = UIUtility.TimeSpanToStringJustDay(timeSpan);
+		m_goRemainCount.SetActiveSafely(p2: true);
+		m_txtRemianCount.text = UIUtility.TimeSpanToStringJustDay(p2);
 	}
 
-	public void SetDiscount(bool _1, int _1, int _1)
+	public void SetDiscount(bool p1, int p2, int p3)
 	{
 		if (m_data.itemfix != null && m_data.itemfix.Cfg.IncrementalPrices.Count > 0)
 		{
-			m_goDiscount.SetActiveSafely(_1: false);
+			m_goDiscount.SetActiveSafely(p2: false);
 			return;
 		}
-		_1 |= _1 < _1;
-		m_goDiscount.SetActiveSafely(_1);
-		if (_1)
+		p1 |= p2 < p3;
+		m_goDiscount.SetActiveSafely(p1);
+		if (p1)
 		{
-			m_txtDiscount.text = (10f * (float)_1 / (float)_1).ToString("0.#");
+			m_txtDiscount.text = (10f * (float)p2 / (float)p3).ToString("0.#");
 		}
 	}
 
-	public void SetNew(int _1)
+	public void SetNew(int p1)
 	{
-		if (IsNew(_1))
+		if (IsNew(p1))
 		{
-			m_goNew.SetActiveSafely(_1: true);
-			ClearNew(_1);
+			m_goNew.SetActiveSafely(p2: true);
+			ClearNew(p1);
 		}
 		else
 		{
-			m_goNew.SetActiveSafely(_1: false);
+			m_goNew.SetActiveSafely(p2: false);
 		}
 	}
 
-	public static void ClearNew(int _1)
+	public static void ClearNew(int p1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		ConfigDataFixedStoreItemInfo configDataFixedStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataFixedStoreItemInfo(_1);
+		ConfigDataFixedStoreItemInfo configDataFixedStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataFixedStoreItemInfo(p1);
 		if (configDataFixedStoreItemInfo != null)
 		{
 			if (configDataFixedStoreItemInfo.StoreID == StoreId.StoreId_NewPlayerLimitGiftFree)
 			{
-				int dayOfYear = UnnaturalTimeCalculator._0024YMb(GameStaticVar.playerContext.GetCurrServerTime()).DayOfYear;
-				projectUPlayerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_NewPlayerLimitGiftFree, configDataFixedStoreItemInfo.ID);
-				projectUPlayerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_NewPlayerLimitGiftFree, configDataFixedStoreItemInfo.ID, dayOfYear);
+				int dayOfYear = UnnaturalTimeCalculator._0024ENb(GameStaticVar.playerContext.GetCurrServerTime()).DayOfYear;
+				projectUPlayerContext.GamePlayer._0024bAD(GameFunctionType.GameFunctionType_NewPlayerLimitGiftFree, configDataFixedStoreItemInfo.ID);
+				projectUPlayerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_NewPlayerLimitGiftFree, configDataFixedStoreItemInfo.ID, dayOfYear);
 				return;
 			}
 			if (configDataFixedStoreItemInfo.StoreID == StoreId.StoreId_OldWorldClassic)
 			{
-				int num = StoreItemRefreshTurnID(null, configDataFixedStoreItemInfo);
-				projectUPlayerContext.GamePlayer._0024zzd(GameFunctionType.GameFunctionType_OldWorldClassicShop, configDataFixedStoreItemInfo.ID);
-				projectUPlayerContext.GamePlayer._0024Yzd(GameFunctionType.GameFunctionType_OldWorldClassicShop, configDataFixedStoreItemInfo.ID, num);
+				int p2 = StoreItemRefreshTurnID(null, configDataFixedStoreItemInfo);
+				projectUPlayerContext.GamePlayer._0024bAD(GameFunctionType.GameFunctionType_OldWorldClassicShop, configDataFixedStoreItemInfo.ID);
+				projectUPlayerContext.GamePlayer._0024AAD(GameFunctionType.GameFunctionType_OldWorldClassicShop, configDataFixedStoreItemInfo.ID, p2);
 				return;
 			}
 		}
-		projectUPlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_FixedStore, _1);
+		projectUPlayerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_FixedStore, p1);
 	}
 
-	public static bool IsNew(int _1)
+	public static bool IsNew(int p1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		ConfigDataFixedStoreItemInfo configDataFixedStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataFixedStoreItemInfo(_1);
+		ConfigDataFixedStoreItemInfo configDataFixedStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataFixedStoreItemInfo(p1);
 		if (configDataFixedStoreItemInfo != null)
 		{
 			if (configDataFixedStoreItemInfo.StoreID == StoreId.StoreId_NewPlayerLimitGiftFree)
 			{
-				int num = projectUPlayerContext.GamePlayer._0024uiD();
+				int num = projectUPlayerContext.GamePlayer._0024wjD();
 				if (!StoreUITask.IsStoreUnlock(StoreId.StoreId_NewPlayerLimitGiftFree) || num < configDataFixedStoreItemInfo.PlayerBuyMinLevel)
 				{
 					return false;
 				}
-				int _2;
-				return !GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_NewPlayerLimitGiftFree, _1, out _2);
+				int p2;
+				return !GameStaticVar.gamePlayer._0024BAD(GameFunctionType.GameFunctionType_NewPlayerLimitGiftFree, p1, out p2);
 			}
 			if (configDataFixedStoreItemInfo.StoreID == StoreId.StoreId_OldWorldClassic)
 			{
 				int num2 = StoreItemRefreshTurnID(null, configDataFixedStoreItemInfo);
-				if (GameStaticVar.gamePlayer._0024Zzd(GameFunctionType.GameFunctionType_OldWorldClassicShop, _1, out var _3))
+				if (GameStaticVar.gamePlayer._0024BAD(GameFunctionType.GameFunctionType_OldWorldClassicShop, p1, out var p3))
 				{
-					return num2 != _3;
+					return num2 != p3;
 				}
 				return true;
 			}
 		}
-		return !projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_FixedStore, _1);
+		return !projectUPlayerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_FixedStore, p1);
 	}
 
-	public static int StoreItemRefreshTurnID(FixedStoreItem _1, ConfigDataFixedStoreItemInfo _1 = null)
+	public static int StoreItemRefreshTurnID(FixedStoreItem p1, ConfigDataFixedStoreItemInfo p2 = null)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.RefreshType == StoreItemRefreshType.StoreItemRefreshType_Forever || _1.RefreshType == StoreItemRefreshType.StoreItemRefreshType_OperationalActivity || _1.RefreshType == StoreItemRefreshType.StoreItemRefreshType_Unknow)
+			if (p1.RefreshType == StoreItemRefreshType.StoreItemRefreshType_Forever || p1.RefreshType == StoreItemRefreshType.StoreItemRefreshType_OperationalActivity || p1.RefreshType == StoreItemRefreshType.StoreItemRefreshType_Unknow)
 			{
 				return 0;
 			}
-			return _1._0024yHb().DayOfYear;
+			return p1._0024eIb().DayOfYear;
 		}
-		if (_1 != null)
+		if (p2 != null)
 		{
-			if (_1.StoreItemRefreshType == StoreItemRefreshType.StoreItemRefreshType_Forever || _1.StoreItemRefreshType == StoreItemRefreshType.StoreItemRefreshType_OperationalActivity || _1.StoreItemRefreshType == StoreItemRefreshType.StoreItemRefreshType_Unknow)
+			if (p2.StoreItemRefreshType == StoreItemRefreshType.StoreItemRefreshType_Forever || p2.StoreItemRefreshType == StoreItemRefreshType.StoreItemRefreshType_OperationalActivity || p2.StoreItemRefreshType == StoreItemRefreshType.StoreItemRefreshType_Unknow)
 			{
 				return 0;
 			}
-			return StoreItemRefreshHelper._0024pdb(_1.StoreItemRefreshType, 0, GameStaticVar.playerContext.GetCurrServerTime(), 0L).DayOfYear;
+			return StoreItemRefreshHelper._0024UDb(p2.StoreItemRefreshType, 0, GameStaticVar.playerContext.GetCurrServerTime(), 0L).DayOfYear;
 		}
 		return 0;
 	}
@@ -452,7 +452,7 @@ public class StoreGoldWareItem : StoreItem<GoldWareItemData>
 		DateTime currServerTime = PlayerContext.GetCurrServerTime();
 		m_bWaitRefresh = false;
 		m_bWaitRefresh = (m_data.refreshTime - PlayerContext.GetCurrServerTime()).TotalSeconds <= 1.0;
-		string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_GoodStartSale);
+		string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_GoodStartSale);
 		m_txtComingsoon.SetTextSafely(string.Format(format, UIUtility.TimeSpanToStringDay2(m_data.refreshTime - currServerTime)));
 	}
 }

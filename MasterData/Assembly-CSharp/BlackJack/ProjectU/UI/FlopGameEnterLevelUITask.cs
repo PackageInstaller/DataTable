@@ -6,7 +6,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FlopGameEnterLevelUITask(string _1) : UITask(typeof(FlopGameEnterLevelUITask).Name)
+public class FlopGameEnterLevelUITask(string p1) : UITask(typeof(FlopGameEnterLevelUITask).Name)
 {
 	private FlopGameEnterLevelUIController m_mainCtrl;
 
@@ -37,23 +37,23 @@ public class FlopGameEnterLevelUITask(string _1) : UITask(typeof(FlopGameEnterLe
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FlopGameEnterLevelUITask StartUITask(UIIntent _1, TearlessGateBattleGridInfo _1)
+	public static FlopGameEnterLevelUITask StartUITask(UIIntent p1, TearlessGateBattleGridInfo p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FlopGameEnterLevelUITask).Name);
-		uIIntentReturnable.SetParam("TearlessGateBattleGridInfo", _1);
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(FlopGameEnterLevelUITask).Name);
+		uIIntentReturnable.SetParam("TearlessGateBattleGridInfo", p2);
 		return UIManager.Instance.StartUITask(uIIntentReturnable) as FlopGameEnterLevelUITask;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -99,12 +99,12 @@ public class FlopGameEnterLevelUITask(string _1) : UITask(typeof(FlopGameEnterLe
 		m_mainCtrl.UpdateView(m_gridInfo);
 	}
 
-	private void OnEnterCb(UIControllerBase _1)
+	private void OnEnterCb(UIControllerBase p1)
 	{
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024cce(m_gridInfo.Pos, m_mainCtrl.GetSelectIds(), 0, out _2))
+		int p2 = 0;
+		if (!GameStaticVar.gamePlayer._0024ede(m_gridInfo.Pos, m_mainCtrl.GetSelectIds(), 0, out p2))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p2);
 		}
 		else
 		{
@@ -112,10 +112,10 @@ public class FlopGameEnterLevelUITask(string _1) : UITask(typeof(FlopGameEnterLe
 		}
 	}
 
-	private void OnCoveredButtonClick(UIControllerBase _1)
+	private void OnCoveredButtonClick(UIControllerBase p1)
 	{
-		m_mainCtrl.m_descCtrl.SetActiveSafely(_1: false);
-		PlayUIProcess(m_mainCtrl.CreateUIProcess(_1: false), _1: true, (UIProcess uIProcess, bool flag) =>
+		m_mainCtrl.m_descCtrl.SetActiveSafely(p2: false);
+		PlayUIProcess(m_mainCtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			if (flag)
 			{
@@ -124,9 +124,9 @@ public class FlopGameEnterLevelUITask(string _1) : UITask(typeof(FlopGameEnterLe
 		});
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_gridInfo = uIIntentCustom.GetClassParam<TearlessGateBattleGridInfo>("TearlessGateBattleGridInfo");
 		}

@@ -2,7 +2,9 @@
   {
     "ID": 710001,
     "ActivityId": 267101,
-    "ActorSign": "ActorSign_Fire",
+    "ActorSignList": [
+      "ActorSign_Fire"
+    ],
     "IsResident": true,
     "LevelGroupId": 710001,
     "TalismanGroupId": 710001,
@@ -17,7 +19,10 @@
   {
     "ID": 730001,
     "ActivityId": 267319,
-    "ActorSign": "ActorSign_Ice",
+    "ActorSignList": [
+      "ActorSign_Ice"
+    ],
+    "IsResident": true,
     "LevelGroupId": 730001,
     "TalismanGroupId": 730001,
     "SlotGroupId": 730001,
@@ -30,10 +35,29 @@
   },
   {
     "ID": 750001,
-    "ActorSign": "ActorSign_Shadow",
+    "ActivityId": 267516,
+    "ActorSignList": [
+      "ActorSign_Shadow"
+    ],
+    "LevelGroupId": 750001,
+    "TalismanGroupId": 750001,
+    "SlotGroupId": 750001,
+    "DamageRewardGroupId": 750001,
+    "ESType": "EquipSeparatorType_SixXuanXu3",
     "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/Liudao_Shadow.png@Liudao_Shadow",
     "BaseAddDamageRate": 2000,
     "NameStrKey": "ST:270742",
     "EffectDescStrKey": "ST:270743"
+  },
+  {
+    "ID": 780001,
+    "ActorSignList": [
+      "ActorSign_God",
+      "ActorSign_Demon"
+    ],
+    "Icon": "Assets/GameProject/RuntimeAssets/UI/UIImage/OB71LiuDaoGuiXuImage_ABS/Liudao_Shenmo.png@Liudao_Shenmo",
+    "BaseAddDamageRate": 2000,
+    "NameStrKey": "ST:275966",
+    "EffectDescStrKey": "ST:275967"
   }
 ]

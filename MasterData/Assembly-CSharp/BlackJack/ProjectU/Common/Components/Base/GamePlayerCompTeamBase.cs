@@ -4,7 +4,7 @@ using BlackJack.ConfigData;
 
 namespace BlackJack.ProjectU.Common.Components.Base;
 
-public abstract class GamePlayerCompTeamBase(IGamePlayerCompOwner _1) : GamePlayerCompBase(_1), IGamePlayerCompTeamBase, IGamePlayerComp, IGamePlayerTeamBase
+public abstract class GamePlayerCompTeamBase(IGamePlayerCompOwner p1) : GamePlayerCompBase(p1), IGamePlayerCompTeamBase, IGamePlayerComp, IGamePlayerTeamBase
 {
 	protected TeamSimpleInfo m_teamSimpleInfo;
 
@@ -30,19 +30,19 @@ public abstract class GamePlayerCompTeamBase(IGamePlayerCompOwner _1) : GamePlay
 		{
 			return false;
 		}
-		m_dcBase = _0024fQB()._0024Pqd();
-		m_compSecretsDailyCopyBase = _0024fQB()._0024ypD<IGamePlayerCompSecretsDailyCopyBase>("SecretsDailyCopy");
-		m_compBasicCtxBase = _0024fQB()._0024ypD<IGamePlayerCompBasicCtxBase>("BasicCtx");
-		m_compSummaryBase = _0024fQB()._0024ypD<IGamePlayerCompSummaryBase>("Summary");
-		m_compCharacterBase = _0024fQB()._0024ypD<IGamePlayerCompCharacterBase>("Character");
-		m_compFuncOpenBase = _0024fQB()._0024ypD<IGamePlayerCompFuncOpenBase>("FuncOpen");
-		m_compOldRegionBase = _0024fQB()._0024ypD<IGamePlayerCompOldRegionBase>("OldRegion");
+		m_dcBase = _0024NrB()._0024Rrd();
+		m_compSecretsDailyCopyBase = _0024NrB()._0024aQD<IGamePlayerCompSecretsDailyCopyBase>("SecretsDailyCopy");
+		m_compBasicCtxBase = _0024NrB()._0024aQD<IGamePlayerCompBasicCtxBase>("BasicCtx");
+		m_compSummaryBase = _0024NrB()._0024aQD<IGamePlayerCompSummaryBase>("Summary");
+		m_compCharacterBase = _0024NrB()._0024aQD<IGamePlayerCompCharacterBase>("Character");
+		m_compFuncOpenBase = _0024NrB()._0024aQD<IGamePlayerCompFuncOpenBase>("FuncOpen");
+		m_compOldRegionBase = _0024NrB()._0024aQD<IGamePlayerCompOldRegionBase>("OldRegion");
 		return true;
 	}
 
-	public override bool _0024VSd()
+	public override bool _0024XTd()
 	{
-		if (!base._0024VSd())
+		if (!base._0024XTd())
 		{
 			return false;
 		}
@@ -54,65 +54,65 @@ public abstract class GamePlayerCompTeamBase(IGamePlayerCompOwner _1) : GamePlay
 		return "Team";
 	}
 
-	public bool _0024kyD(GameFunctionType _1, int _1, TeamSetting _1, out int _1)
+	public bool _0024mzD(GameFunctionType p1, int p2, TeamSetting p3, out int p4)
 	{
-		_1 = 0;
-		if (_1 <= GameFunctionType.GameFunctionType_None || _1 <= 0 || _1.Authority <= TeamAuthority.None || _1.JoinMinLevel <= 0 || _1.JoinMaxLevel <= 0 || _1.JoinMaxLevel < _1.JoinMinLevel)
+		p4 = 0;
+		if (p1 <= GameFunctionType.GameFunctionType_None || p2 <= 0 || p3.Authority <= TeamAuthority.None || p3.JoinMinLevel <= 0 || p3.JoinMaxLevel <= 0 || p3.JoinMaxLevel < p3.JoinMinLevel)
 		{
-			_1 = 6014;
+			p4 = 6014;
 			return false;
 		}
-		if (!_0024KyD(_1, _1, out _1))
+		if (!_0024MzD(p1, p2, out p4))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024KyD(GameFunctionType _1, int _1, out int _1)
+	public bool _0024MzD(GameFunctionType p1, int p2, out int p3)
 	{
-		_1 = 0;
-		if (!m_compFuncOpenBase._0024bUD(_1, out _1))
+		p3 = 0;
+		if (!m_compFuncOpenBase._0024dVD(p1, out p3))
 		{
 			return false;
 		}
-		switch (_1)
+		switch (p1)
 		{
 		case GameFunctionType.GameFunctionType_SpiritLight:
 		case GameFunctionType.GameFunctionType_CreateLife:
 		case GameFunctionType.GameFunctionType_ExpInstance:
 		{
-			SecretsCopyType secretsCopyType = SecretsCopyTypeExtensions._0024oKb(_1);
-			if (!m_compSecretsDailyCopyBase._0024XXD(secretsCopyType, _1, out _1))
+			SecretsCopyType p4 = SecretsCopyTypeExtensions._0024ulb(p1);
+			if (!m_compSecretsDailyCopyBase._0024ZYD(p4, p2, out p3))
 			{
 				return false;
 			}
 			break;
 		}
 		case GameFunctionType.GameFunctionType_OldRegionTeamBattle:
-			if (!m_compOldRegionBase._0024Oae(_1, _1: true, out _1))
+			if (!m_compOldRegionBase._0024Qbe(p2, p2: true, out p3))
 			{
 				return false;
 			}
 			break;
 		default:
-			_1 = 6014;
+			p3 = 6014;
 			return false;
 		}
 		return true;
 	}
 
-	public bool _0024lyD(GameFunctionType _1, int _1, int _1, out int _1)
+	public bool _0024nzD(GameFunctionType p1, int p2, int p3, out int p4)
 	{
-		DateTime dateTime = m_compBasicCtxBase._0024NTd();
-		_1 = 0;
+		DateTime dateTime = m_compBasicCtxBase._0024PUd();
+		p4 = 0;
 		int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_TeamViewCD);
 		if (dateTime <= m_lastViewTeamTime.AddSeconds(configDataConfigableConstInt))
 		{
-			_1 = -35;
+			p4 = -35;
 			return false;
 		}
-		switch (_1)
+		switch (p1)
 		{
 		case GameFunctionType.GameFunctionType_None:
 			return true;
@@ -120,34 +120,34 @@ public abstract class GamePlayerCompTeamBase(IGamePlayerCompOwner _1) : GamePlay
 		case GameFunctionType.GameFunctionType_CreateLife:
 		case GameFunctionType.GameFunctionType_ExpInstance:
 		{
-			SecretsCopyType secretsCopyType = SecretsCopyTypeExtensions._0024oKb(_1);
-			if (_1 != 0 && !m_compSecretsDailyCopyBase._0024WXD(secretsCopyType, _1))
+			SecretsCopyType p5 = SecretsCopyTypeExtensions._0024ulb(p1);
+			if (p3 != 0 && !m_compSecretsDailyCopyBase._0024YYD(p5, p3))
 			{
-				_1 = 6016;
+				p4 = 6016;
 				return false;
 			}
 			break;
 		}
 		case GameFunctionType.GameFunctionType_OldRegionTeamBattle:
-			if (_1 != 0 && !m_compOldRegionBase._0024oae(_1, _1: true, out _1))
+			if (p3 != 0 && !m_compOldRegionBase._0024qbe(p3, p2: true, out p4))
 			{
-				_1 = 6016;
+				p4 = 6016;
 				return false;
 			}
 			break;
 		default:
-			_1 = 6014;
+			p4 = 6014;
 			return false;
 		}
 		return true;
 	}
 
-	public List<TeamViewInfo> _0024LyD(GameFunctionType _1, int _1, int _1)
+	public List<TeamViewInfo> _0024NzD(GameFunctionType p1, int p2, int p3)
 	{
 		List<TeamViewInfo> list = new List<TeamViewInfo>();
-		if (_1 == GameFunctionType.GameFunctionType_None)
+		if (p1 == GameFunctionType.GameFunctionType_None)
 		{
-			foreach (GameFunctionType item in TeamHelper._0024tmb())
+			foreach (GameFunctionType item in TeamHelper._0024zMb())
 			{
 				list.Add(new TeamViewInfo
 				{
@@ -159,13 +159,13 @@ public abstract class GamePlayerCompTeamBase(IGamePlayerCompOwner _1) : GamePlay
 		{
 			list.Add(new TeamViewInfo
 			{
-				GameFunctionType = _1
+				GameFunctionType = p1
 			});
 		}
 		foreach (TeamViewInfo item2 in list)
 		{
 			GameFunctionType gameFunctionType = item2.GameFunctionType;
-			if (!m_compFuncOpenBase._0024bUD(gameFunctionType, out var _2))
+			if (!m_compFuncOpenBase._0024dVD(gameFunctionType, out var p4))
 			{
 				continue;
 			}
@@ -173,84 +173,84 @@ public abstract class GamePlayerCompTeamBase(IGamePlayerCompOwner _1) : GamePlay
 			{
 			case GameFunctionType.GameFunctionType_CreateLife:
 			{
-				if (_1 == 0)
+				if (p2 == 0)
 				{
-					item2.SectionIds.AddRange(m_compSecretsDailyCopyBase._0024xXD(SecretsCopyType.SecretsCopyType_CreateLife));
+					item2.SectionIds.AddRange(m_compSecretsDailyCopyBase._0024zYD(SecretsCopyType.SecretsCopyType_CreateLife));
 					break;
 				}
-				ConfigDataCreateLifeInfo configDataCreateLifeInfo = ConfigDataLoader.Instance.GetConfigDataCreateLifeInfo(_1);
+				ConfigDataCreateLifeInfo configDataCreateLifeInfo = ConfigDataLoader.Instance.GetConfigDataCreateLifeInfo(p2);
 				if (configDataCreateLifeInfo == null)
 				{
 					break;
 				}
-				if (_1 == 0)
+				if (p3 == 0)
 				{
 					foreach (int level in configDataCreateLifeInfo.LevelList)
 					{
-						if (m_compSecretsDailyCopyBase._0024WXD(SecretsCopyType.SecretsCopyType_CreateLife, level))
+						if (m_compSecretsDailyCopyBase._0024YYD(SecretsCopyType.SecretsCopyType_CreateLife, level))
 						{
 							item2.SectionIds.Add(level);
 						}
 					}
 				}
-				else if (m_compSecretsDailyCopyBase._0024WXD(SecretsCopyType.SecretsCopyType_CreateLife, _1))
+				else if (m_compSecretsDailyCopyBase._0024YYD(SecretsCopyType.SecretsCopyType_CreateLife, p3))
 				{
-					item2.SectionIds.Add(_1);
+					item2.SectionIds.Add(p3);
 				}
 				break;
 			}
 			case GameFunctionType.GameFunctionType_SpiritLight:
 			{
-				if (_1 == 0)
+				if (p2 == 0)
 				{
-					item2.SectionIds.AddRange(m_compSecretsDailyCopyBase._0024xXD(SecretsCopyType.SecretsCopyType_SpiritLight));
+					item2.SectionIds.AddRange(m_compSecretsDailyCopyBase._0024zYD(SecretsCopyType.SecretsCopyType_SpiritLight));
 					break;
 				}
-				ConfigDataSpiritLightInfo configDataSpiritLightInfo = ConfigDataLoader.Instance.GetConfigDataSpiritLightInfo(_1);
+				ConfigDataSpiritLightInfo configDataSpiritLightInfo = ConfigDataLoader.Instance.GetConfigDataSpiritLightInfo(p2);
 				if (configDataSpiritLightInfo == null)
 				{
 					break;
 				}
-				if (_1 == 0)
+				if (p3 == 0)
 				{
 					foreach (int level2 in configDataSpiritLightInfo.LevelList)
 					{
-						if (m_compSecretsDailyCopyBase._0024WXD(SecretsCopyType.SecretsCopyType_SpiritLight, level2))
+						if (m_compSecretsDailyCopyBase._0024YYD(SecretsCopyType.SecretsCopyType_SpiritLight, level2))
 						{
 							item2.SectionIds.Add(level2);
 						}
 					}
 				}
-				else if (m_compSecretsDailyCopyBase._0024WXD(SecretsCopyType.SecretsCopyType_SpiritLight, _1))
+				else if (m_compSecretsDailyCopyBase._0024YYD(SecretsCopyType.SecretsCopyType_SpiritLight, p3))
 				{
-					item2.SectionIds.Add(_1);
+					item2.SectionIds.Add(p3);
 				}
 				break;
 			}
 			case GameFunctionType.GameFunctionType_ExpInstance:
-				if (_1 == 0 && _1 == 0)
+				if (p2 == 0 && p3 == 0)
 				{
-					item2.SectionIds.AddRange(m_compSecretsDailyCopyBase._0024xXD(SecretsCopyType.SecretsCopyType_ExpInstance));
+					item2.SectionIds.AddRange(m_compSecretsDailyCopyBase._0024zYD(SecretsCopyType.SecretsCopyType_ExpInstance));
 				}
-				else if (_1 > 0 && m_compSecretsDailyCopyBase._0024WXD(SecretsCopyType.SecretsCopyType_ExpInstance, _1))
+				else if (p3 > 0 && m_compSecretsDailyCopyBase._0024YYD(SecretsCopyType.SecretsCopyType_ExpInstance, p3))
 				{
-					item2.SectionIds.Add(_1);
+					item2.SectionIds.Add(p3);
 				}
 				break;
 			case GameFunctionType.GameFunctionType_OldRegionTeamBattle:
-				if (_1 == 0)
+				if (p3 == 0)
 				{
 					foreach (int allTeamLevelId in ConfigDataOldRegionHelper.GetAllTeamLevelIds())
 					{
-						if (m_compOldRegionBase._0024oae(allTeamLevelId, _1: true, out _2))
+						if (m_compOldRegionBase._0024qbe(allTeamLevelId, p2: true, out p4))
 						{
 							item2.SectionIds.Add(allTeamLevelId);
 						}
 					}
 				}
-				else if (m_compOldRegionBase._0024oae(_1, _1: true, out _2))
+				else if (m_compOldRegionBase._0024qbe(p3, p2: true, out p4))
 				{
-					item2.SectionIds.Add(_1);
+					item2.SectionIds.Add(p3);
 				}
 				break;
 			}
@@ -258,17 +258,17 @@ public abstract class GamePlayerCompTeamBase(IGamePlayerCompOwner _1) : GamePlay
 		return list;
 	}
 
-	public TeamSimpleInfo _0024myD()
+	public TeamSimpleInfo _0024ozD()
 	{
 		return m_teamSimpleInfo;
 	}
 
-	public virtual void _0024ICD()
+	public virtual void _0024KDD()
 	{
 		m_teamSimpleInfo = null;
 	}
 
-	public int _0024MyD()
+	public int _0024OzD()
 	{
 		if (m_teamSimpleInfo != null)
 		{
@@ -277,42 +277,42 @@ public abstract class GamePlayerCompTeamBase(IGamePlayerCompOwner _1) : GamePlay
 		return 0;
 	}
 
-	public bool _0024nyD()
+	public bool _0024pzD()
 	{
-		return _0024MyD() > 0;
+		return _0024OzD() > 0;
 	}
 
-	public bool _0024OKc(SecretsCopyType _1, int _1)
+	public bool _0024CLc(SecretsCopyType p1, int p2)
 	{
-		return m_compSecretsDailyCopyBase._0024YXD(_1, _1);
+		return m_compSecretsDailyCopyBase._0024AzD(p1, p2);
 	}
 
-	public TeamSummary _0024NyD(GameFunctionType _1, int _1)
+	public TeamSummary _0024PzD(GameFunctionType p1, int p2)
 	{
 		TeamSummary teamSummary = new TeamSummary();
-		teamSummary.Sumamry = m_compSummaryBase._0024gyD();
-		teamSummary.ShowCharId = m_compBasicCtxBase._0024WiD();
-		IStaticActor staticActor = m_compCharacterBase._0024qmD(teamSummary.ShowCharId);
+		teamSummary.Sumamry = m_compSummaryBase._0024izD();
+		teamSummary.ShowCharId = m_compBasicCtxBase._0024YjD();
+		IStaticActor staticActor = m_compCharacterBase._0024snD(teamSummary.ShowCharId);
 		if (staticActor != null)
 		{
-			teamSummary.WeaponId = staticActor._0024HMd().WeaponId;
-			teamSummary.WeaponGrade = staticActor._0024RiC();
+			teamSummary.WeaponId = staticActor._0024JNd().WeaponId;
+			teamSummary.WeaponGrade = staticActor._0024NjC();
 		}
-		SecretsCopyType secretsCopyType = SecretsCopyTypeExtensions._0024oKb(_1);
+		SecretsCopyType secretsCopyType = SecretsCopyTypeExtensions._0024ulb(p1);
 		if (secretsCopyType != SecretsCopyType.SecretsCopyType_None)
 		{
-			teamSummary.HaveSecretsBuff = _0024OKc(secretsCopyType, _1);
+			teamSummary.HaveSecretsBuff = _0024CLc(secretsCopyType, p2);
 		}
 		return teamSummary;
 	}
 
-	public bool _0024oyD()
+	public bool _0024qzD()
 	{
-		return m_dcBase._0024sIE();
+		return m_dcBase._0024IkE();
 	}
 
-	public void _0024OyD(bool _1)
+	public void _0024QzD(bool p1)
 	{
-		m_dcBase._0024SIE(_1);
+		m_dcBase._0024jkE(p1);
 	}
 }

@@ -15,10 +15,10 @@ public class ClimbTowerGame : IClimbTowerGame
 
 	protected Dictionary<int, IStaticActor> m_charId2Actors = new Dictionary<int, IStaticActor>();
 
-	public ClimbTowerGame(int _1, IClimbTowerDataContainerBase _1)
+	public ClimbTowerGame(int p1, IClimbTowerDataContainerBase p2)
 	{
-		m_towerId = _1;
-		m_dcBase = _1;
+		m_towerId = p1;
+		m_dcBase = p2;
 	}
 
 	public int GetTowerId()
@@ -31,9 +31,9 @@ public class ClimbTowerGame : IClimbTowerGame
 		return ConfigDataLoader.Instance.GetConfigDataClimbTowerGameInfo(GetTowerId());
 	}
 
-	public ClimbTowerWayPointInitInfo GetNextFloorWayPointInitInfo(int _1)
+	public ClimbTowerWayPointInitInfo GetNextFloorWayPointInitInfo(int p1)
 	{
-		return GetGameInfo().NextFloorWayPointInitInfos.Find((ClimbTowerWayPointInitInfo climbTowerWayPointInitInfo) => climbTowerWayPointInitInfo.WayPointId == _1);
+		return GetGameInfo().NextFloorWayPointInitInfos.Find((ClimbTowerWayPointInitInfo climbTowerWayPointInitInfo) => climbTowerWayPointInitInfo.WayPointId == p1);
 	}
 
 	public IEnumerable<ClimbTowerWayPointInitInfo> GetNextFloorWayPointInitInfos()
@@ -41,42 +41,42 @@ public class ClimbTowerGame : IClimbTowerGame
 		return GetGameInfo().NextFloorWayPointInitInfos;
 	}
 
-	public void SetNextFloorWayPointInitInfos(IEnumerable<ClimbTowerWayPointInitInfo> _1)
+	public void SetNextFloorWayPointInitInfos(IEnumerable<ClimbTowerWayPointInitInfo> p1)
 	{
-		m_dcBase._0024Yve(GetTowerId(), _1);
+		m_dcBase._0024NWe(GetTowerId(), p1);
 	}
 
-	public bool SetClimbTowerWayPointInitEvent(int _1, int _1)
+	public bool SetClimbTowerWayPointInitEvent(int p1, int p2)
 	{
-		ClimbTowerWayPointInitInfo nextFloorWayPointInitInfo = GetNextFloorWayPointInitInfo(_1);
+		ClimbTowerWayPointInitInfo nextFloorWayPointInitInfo = GetNextFloorWayPointInitInfo(p1);
 		if (nextFloorWayPointInitInfo == null)
 		{
 			return false;
 		}
-		if (ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(_1) == null)
+		if (ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(p2) == null)
 		{
-			DebugUtility._0024rdb("invalid climb tower eventId, id={0}", _1);
+			DebugUtility._0024WDb("invalid climb tower eventId, id={0}", p2);
 			return false;
 		}
 		int initEventId = nextFloorWayPointInitInfo.InitEventId;
-		if (!m_dcBase._0024Zve(GetTowerId(), _1, _1))
+		if (!m_dcBase._0024OWe(GetTowerId(), p1, p2))
 		{
 			return false;
 		}
-		DebugUtility._0024qdb("SetClimbTowerWayPointInitEvent, wayPointId={0} oldEventId={1} newEventId={2}", _1, initEventId, _1);
+		DebugUtility._0024VDb("SetClimbTowerWayPointInitEvent, wayPointId={0} oldEventId={1} newEventId={2}", p1, initEventId, p2);
 		return true;
 	}
 
-	public bool CanMoveToNextWayPoint(int _1, out int _1)
+	public bool CanMoveToNextWayPoint(int p1, out int p2)
 	{
-		_1 = 0;
+		p2 = 0;
 		ConfigDataClimbTowerGameInfo towerConfig = GetTowerConfig();
 		int currWayPointId = GetCurrWayPointId();
 		if (currWayPointId == 0)
 		{
-			if (!towerConfig.StartPoint.Contains(_1))
+			if (!towerConfig.StartPoint.Contains(p1))
 			{
-				_1 = 10019;
+				p2 = 10019;
 				return false;
 			}
 		}
@@ -85,26 +85,26 @@ public class ClimbTowerGame : IClimbTowerGame
 			ConfigDataClimbTowerWayPointInfo configDataClimbTowerWayPointInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerWayPointInfo(currWayPointId);
 			if (configDataClimbTowerWayPointInfo == null)
 			{
-				_1 = 10004;
+				p2 = 10004;
 				return false;
 			}
-			if (!configDataClimbTowerWayPointInfo.LinkedPoints.Contains(_1))
+			if (!configDataClimbTowerWayPointInfo.LinkedPoints.Contains(p1))
 			{
-				_1 = 10006;
+				p2 = 10006;
 				return false;
 			}
 		}
-		ClimbTowerWayPointInitInfo nextFloorWayPointInitInfo = GetNextFloorWayPointInitInfo(_1);
+		ClimbTowerWayPointInitInfo nextFloorWayPointInitInfo = GetNextFloorWayPointInitInfo(p1);
 		if (nextFloorWayPointInitInfo == null)
 		{
-			_1 = 10004;
+			p2 = 10004;
 			return false;
 		}
 		int initEventId = nextFloorWayPointInitInfo.InitEventId;
 		ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(initEventId);
 		if (configDataClimbTowerEventInfo == null)
 		{
-			_1 = 10004;
+			p2 = 10004;
 			return false;
 		}
 		foreach (ChooseCondInfo chooseCond in configDataClimbTowerEventInfo.ChooseConds)
@@ -114,7 +114,7 @@ public class ClimbTowerGame : IClimbTowerGame
 			case ClimbTowerEventChooseCondType.ClimbTowerEventChooseCondType_TreasureCard:
 				if (GetGameTreasureCardCount(chooseCond.P1) <= 0)
 				{
-					_1 = 10021;
+					p2 = 10021;
 					return false;
 				}
 				break;
@@ -123,7 +123,7 @@ public class ClimbTowerGame : IClimbTowerGame
 				int gameCurrencyCount = GetGameCurrencyCount((CurrencyType)chooseCond.P1);
 				if (!PropertyCompare._0024mf(chooseCond.P3, gameCurrencyCount, chooseCond.P2))
 				{
-					_1 = 10022;
+					p2 = 10022;
 					return false;
 				}
 				break;
@@ -131,7 +131,7 @@ public class ClimbTowerGame : IClimbTowerGame
 			case ClimbTowerEventChooseCondType.ClimbTowerEventChooseCondType_EventCompleted:
 				if (!IsEventCompleted(chooseCond.P1))
 				{
-					_1 = 10023;
+					p2 = 10023;
 					return false;
 				}
 				break;
@@ -140,7 +140,7 @@ public class ClimbTowerGame : IClimbTowerGame
 		ClimbTowerEventInfo currEventInfo = GetCurrEventInfo();
 		if (currEventInfo != null && !currEventInfo.IsCompleted)
 		{
-			_1 = 10007;
+			p2 = 10007;
 			return false;
 		}
 		return true;
@@ -148,28 +148,28 @@ public class ClimbTowerGame : IClimbTowerGame
 
 	public IEnumerable<int> GetDeadCharIds()
 	{
-		return m_dcBase._0024HVe(GetTowerId());
+		return m_dcBase._0024WWe(GetTowerId());
 	}
 
-	public void AddDeadCharIds(IEnumerable<int> _1)
+	public void AddDeadCharIds(IEnumerable<int> p1)
 	{
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
-			DebugUtility._0024qdb("AddDeadCharIds, towerId={0} charId={1}", GetTowerId(), item);
+			DebugUtility._0024VDb("AddDeadCharIds, towerId={0} charId={1}", GetTowerId(), item);
 		}
-		m_dcBase._0024iVe(GetTowerId(), _1);
+		m_dcBase._0024xWe(GetTowerId(), p1);
 	}
 
-	public void ReviveDeadCharId(int _1, bool _1)
+	public void ReviveDeadCharId(int p1, bool p2)
 	{
-		if (!GetDeadCharIds().Contains(_1))
+		if (!GetDeadCharIds().Contains(p1))
 		{
-			DebugUtility._0024Qdb("ReviveDeadCharId failed, character is alive,CharId={0}", _1);
+			DebugUtility._0024wDb("ReviveDeadCharId failed, character is alive,CharId={0}", p1);
 			return;
 		}
-		m_dcBase._0024IVe(GetTowerId(), _1);
-		DebugUtility._0024qdb("ReviveDeadCharId success, CharId={0}", _1);
-		if (!_1)
+		m_dcBase._0024XWe(GetTowerId(), p1);
+		DebugUtility._0024VDb("ReviveDeadCharId success, CharId={0}", p1);
+		if (!p2)
 		{
 			return;
 		}
@@ -199,9 +199,9 @@ public class ClimbTowerGame : IClimbTowerGame
 		return GetGameInfo().CurrEventInfo;
 	}
 
-	public void SetCurrEventInfo(ClimbTowerEventInfo _1)
+	public void SetCurrEventInfo(ClimbTowerEventInfo p1)
 	{
-		m_dcBase._0024AVe(GetTowerId(), _1);
+		m_dcBase._0024PWe(GetTowerId(), p1);
 	}
 
 	public void OnCompletedWayPointEvent()
@@ -209,52 +209,52 @@ public class ClimbTowerGame : IClimbTowerGame
 		ClimbTowerEventInfo currEventInfo = GetCurrEventInfo();
 		if (currEventInfo == null)
 		{
-			DebugUtility._0024rdb("GetCurrEventInfo failed, towerId={0}", GetTowerId());
+			DebugUtility._0024WDb("GetCurrEventInfo failed, towerId={0}", GetTowerId());
 			return;
 		}
-		m_dcBase._0024CVe(GetTowerId());
-		m_dcBase._0024DVe(GetTowerId(), currEventInfo.EventId);
+		m_dcBase._0024RWe(GetTowerId());
+		m_dcBase._0024SWe(GetTowerId(), currEventInfo.EventId);
 		ConfigDataClimbTowerEventInfo configDataClimbTowerEventInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerEventInfo(currEventInfo.EventId);
 		if (configDataClimbTowerEventInfo.EventType == ClimbTowerEventType.ClimbTowerEventType_Battle || configDataClimbTowerEventInfo.EventType == ClimbTowerEventType.ClimbTowerEventType_Choose)
 		{
-			m_dcBase._0024JVe(GetTowerId(), currEventInfo.EventId);
+			m_dcBase._0024YWe(GetTowerId(), currEventInfo.EventId);
 		}
 	}
 
-	public void OnBuyTreasureCardStoreItem(int _1)
+	public void OnBuyTreasureCardStoreItem(int p1)
 	{
-		ConfigDataClimbTowerTreasureCardItemInfo configDataClimbTowerTreasureCardItemInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerTreasureCardItemInfo(_1);
-		m_dcBase._0024dVe(GetTowerId(), _1);
+		ConfigDataClimbTowerTreasureCardItemInfo configDataClimbTowerTreasureCardItemInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerTreasureCardItemInfo(p1);
+		m_dcBase._0024sWe(GetTowerId(), p1);
 		AddGameTreasureCard(configDataClimbTowerTreasureCardItemInfo.TreasureCardId);
 		int eventId = GetCurrEventInfo().EventId;
-		int num = ClimbTowerDifficultyHelper._0024LGb(GetDifficulty(), eventId, configDataClimbTowerTreasureCardItemInfo.NormalPrice);
-		m_dcBase._0024BVe(GetTowerId(), configDataClimbTowerTreasureCardItemInfo.CurrencyType, -num);
-		DebugUtility._0024qdb("OnBuyTreasureCardStoreItem, towerId={0} eventId={1} storeItemId={2} price={3}", GetTowerId(), eventId, _1, num);
+		int num = ClimbTowerDifficultyHelper._0024Rhb(GetDifficulty(), eventId, configDataClimbTowerTreasureCardItemInfo.NormalPrice);
+		m_dcBase._0024QWe(GetTowerId(), configDataClimbTowerTreasureCardItemInfo.CurrencyType, -num);
+		DebugUtility._0024VDb("OnBuyTreasureCardStoreItem, towerId={0} eventId={1} storeItemId={2} price={3}", GetTowerId(), eventId, p1, num);
 	}
 
-	public bool IsEventCompleted(int _1)
+	public bool IsEventCompleted(int p1)
 	{
-		return GetGameInfo().CompletedEventIds.Contains(_1);
+		return GetGameInfo().CompletedEventIds.Contains(p1);
 	}
 
-	public void OnEnterWayPoint(int _1, ClimbTowerEventInfo _1)
+	public void OnEnterWayPoint(int p1, ClimbTowerEventInfo p2)
 	{
-		m_dcBase._0024aVe(GetTowerId(), _1);
-		m_dcBase._0024AVe(GetTowerId(), _1);
-		m_dcBase._0024zve(GetTowerId());
-		m_dcBase._0024jVe(GetTowerId(), _1);
-		DebugUtility._0024qdb("OnEnterWayPoint, towerId={0} moveWayPointId={1} eventId={2}", GetTowerId(), _1, _1.EventId);
+		m_dcBase._0024pWe(GetTowerId(), p1);
+		m_dcBase._0024PWe(GetTowerId(), p2);
+		m_dcBase._0024oWe(GetTowerId());
+		m_dcBase._0024yWe(GetTowerId(), p1);
+		DebugUtility._0024VDb("OnEnterWayPoint, towerId={0} moveWayPointId={1} eventId={2}", GetTowerId(), p1, p2.EventId);
 	}
 
-	public int GetGameCurrencyCount(CurrencyType _1)
+	public int GetGameCurrencyCount(CurrencyType p1)
 	{
-		return m_dcBase._0024cVe(GetTowerId(), _1);
+		return m_dcBase._0024rWe(GetTowerId(), p1);
 	}
 
-	public void AddGameCurrencyCount(CurrencyType _1, int _1)
+	public void AddGameCurrencyCount(CurrencyType p1, int p2)
 	{
-		m_dcBase._0024BVe(GetTowerId(), _1, _1);
-		DebugUtility._0024qdb("AddGameCurrencyCount, currencyType={0} count={1}", _1, _1);
+		m_dcBase._0024QWe(GetTowerId(), p1, p2);
+		DebugUtility._0024VDb("AddGameCurrencyCount, currencyType={0} count={1}", p1, p2);
 	}
 
 	public IEnumerable<KeyValuePair<int, int>> GetGameTreasureCards()
@@ -265,21 +265,21 @@ public class ClimbTowerGame : IClimbTowerGame
 		}
 	}
 
-	public int GetGameTreasureCardCount(int _1)
+	public int GetGameTreasureCardCount(int p1)
 	{
-		return GetGameInfo().TreasureCardInfos.FirstOrDefault((ClimbTowerTreasureCardInfo climbTowerTreasureCardInfo) => climbTowerTreasureCardInfo.TreasureId == _1)?.TreasureCount ?? 0;
+		return GetGameInfo().TreasureCardInfos.FirstOrDefault((ClimbTowerTreasureCardInfo climbTowerTreasureCardInfo) => climbTowerTreasureCardInfo.TreasureId == p1)?.TreasureCount ?? 0;
 	}
 
-	public void AddGameTreasureCard(int _1)
+	public void AddGameTreasureCard(int p1)
 	{
-		m_dcBase._0024bVe(GetTowerId(), _1);
-		DebugUtility._0024qdb("AddGameTreasureCard, towerId={0} treasureCardId={1}", GetTowerId(), _1);
-		OnAddGameTreasureCard(_1, 1);
+		m_dcBase._0024qWe(GetTowerId(), p1);
+		DebugUtility._0024VDb("AddGameTreasureCard, towerId={0} treasureCardId={1}", GetTowerId(), p1);
+		OnAddGameTreasureCard(p1, 1);
 	}
 
-	public void OnAddGameTreasureCard(int _1, int _1)
+	public void OnAddGameTreasureCard(int p1, int p2)
 	{
-		ConfigDataClimbTowerTreasureCardInfo configDataClimbTowerTreasureCardInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerTreasureCardInfo(_1);
+		ConfigDataClimbTowerTreasureCardInfo configDataClimbTowerTreasureCardInfo = ConfigDataLoader.Instance.GetConfigDataClimbTowerTreasureCardInfo(p1);
 		if (configDataClimbTowerTreasureCardInfo == null)
 		{
 			return;
@@ -291,34 +291,34 @@ public class ClimbTowerGame : IClimbTowerGame
 			IStaticActor staticActor = GetStaticActor(configDataClimbTowerTreasureCardInfo.CharId.get_Item(0));
 			if (staticActor != null)
 			{
-				int _2;
-				while (_1-- > 0 && staticActor._0024Gld(out _2))
+				int p3;
+				while (p2-- > 0 && staticActor._0024Imd(out p3))
 				{
 				}
 			}
 			break;
 		}
 		case ClimbTowerTreasureCardType.ClimbTowerTreasureCardType_AddSkill:
-			GetStaticActor(configDataClimbTowerTreasureCardInfo.CharId.get_Item(0))?._0024KhC(configDataClimbTowerTreasureCardInfo.P1);
+			GetStaticActor(configDataClimbTowerTreasureCardInfo.CharId.get_Item(0))?._0024GiC(configDataClimbTowerTreasureCardInfo.P1);
 			break;
 		case ClimbTowerTreasureCardType.ClimbTowerTreasureCardType_AddPassiveSkill:
-			GetStaticActor(configDataClimbTowerTreasureCardInfo.CharId.get_Item(0))?._0024ohC(configDataClimbTowerTreasureCardInfo.P1);
+			GetStaticActor(configDataClimbTowerTreasureCardInfo.CharId.get_Item(0))?._0024kiC(configDataClimbTowerTreasureCardInfo.P1);
 			break;
 		case ClimbTowerTreasureCardType.ClimbTowerTreasureCardType_ReplaceSkill:
-			GetStaticActor(configDataClimbTowerTreasureCardInfo.CharId.get_Item(0))?._0024nhC(configDataClimbTowerTreasureCardInfo.P1, configDataClimbTowerTreasureCardInfo.P2);
+			GetStaticActor(configDataClimbTowerTreasureCardInfo.CharId.get_Item(0))?._0024jiC(configDataClimbTowerTreasureCardInfo.P1, configDataClimbTowerTreasureCardInfo.P2);
 			break;
 		case ClimbTowerTreasureCardType.ClimbTowerTreasureCardType_ReplacePassiveSkill:
-			GetStaticActor(configDataClimbTowerTreasureCardInfo.CharId.get_Item(0))?._0024qhC(configDataClimbTowerTreasureCardInfo.P1, configDataClimbTowerTreasureCardInfo.P2);
+			GetStaticActor(configDataClimbTowerTreasureCardInfo.CharId.get_Item(0))?._0024miC(configDataClimbTowerTreasureCardInfo.P1, configDataClimbTowerTreasureCardInfo.P2);
 			break;
 		}
 	}
 
-	public bool CanGetTreasureCard(ConfigDataClimbTowerTreasureCardInfo _1, out int _1)
+	public bool CanGetTreasureCard(ConfigDataClimbTowerTreasureCardInfo p1, out int p2)
 	{
 		bool flag = false;
-		if (_1.TreasureCardType == ClimbTowerTreasureCardType.ClimbTowerTreasureCardType_Buff)
+		if (p1.TreasureCardType == ClimbTowerTreasureCardType.ClimbTowerTreasureCardType_Buff)
 		{
-			foreach (int item in _1.CharId)
+			foreach (int item in p1.CharId)
 			{
 				if (GetFormationCharIds().Contains(item))
 				{
@@ -329,7 +329,7 @@ public class ClimbTowerGame : IClimbTowerGame
 		}
 		else
 		{
-			int value = _1.CharId.get_Item(0);
+			int value = p1.CharId.get_Item(0);
 			if (GetFormationCharIds().Contains(value))
 			{
 				flag = true;
@@ -337,18 +337,18 @@ public class ClimbTowerGame : IClimbTowerGame
 		}
 		if (!flag)
 		{
-			_1 = 10025;
+			p2 = 10025;
 			return false;
 		}
-		if (GetGameTreasureCardCount(_1.ID) >= _1.StackLimitCount)
+		if (GetGameTreasureCardCount(p1.ID) >= p1.StackLimitCount)
 		{
-			_1 = 10013;
+			p2 = 10013;
 			return false;
 		}
-		switch (_1.TreasureCardType)
+		switch (p1.TreasureCardType)
 		{
 		case ClimbTowerTreasureCardType.ClimbTowerTreasureCardType_StarUp:
-			if (!GetStaticActor(_1.CharId.get_Item(0))._0024gld(out _1))
+			if (!GetStaticActor(p1.CharId.get_Item(0))._0024imd(out p2))
 			{
 				return false;
 			}
@@ -356,43 +356,43 @@ public class ClimbTowerGame : IClimbTowerGame
 		case ClimbTowerTreasureCardType.ClimbTowerTreasureCardType_AddSkill:
 		case ClimbTowerTreasureCardType.ClimbTowerTreasureCardType_AddPassiveSkill:
 		{
-			IStaticActor staticActor = GetStaticActor(_1.CharId.get_Item(0));
-			int num = staticActor._0024khC().Count() + staticActor._0024NhC().Count();
+			IStaticActor staticActor = GetStaticActor(p1.CharId.get_Item(0));
+			int num = staticActor._0024giC().Count() + staticActor._0024JiC().Count();
 			int configDataConfigableConstInt = ConfigDataLoader.Instance.GetConfigDataConfigableConstInt(ConfigableConstId.ConfigableConstId_CanEquipSkillCountMax);
 			if (num >= configDataConfigableConstInt)
 			{
-				_1 = 3210;
+				p2 = 3210;
 				return false;
 			}
 			break;
 		}
 		case ClimbTowerTreasureCardType.ClimbTowerTreasureCardType_ReplaceSkill:
-			if (!GetStaticActor(_1.CharId.get_Item(0))._0024khC().Contains(_1.P1))
+			if (!GetStaticActor(p1.CharId.get_Item(0))._0024giC().Contains(p1.P1))
 			{
-				_1 = 10026;
+				p2 = 10026;
 				return false;
 			}
 			break;
 		case ClimbTowerTreasureCardType.ClimbTowerTreasureCardType_ReplacePassiveSkill:
-			if (!GetStaticActor(_1.CharId.get_Item(0))._0024NhC().Contains(_1.P1))
+			if (!GetStaticActor(p1.CharId.get_Item(0))._0024JiC().Contains(p1.P1))
 			{
-				_1 = 10027;
+				p2 = 10027;
 				return false;
 			}
 			break;
 		}
-		_1 = 0;
+		p2 = 0;
 		return true;
 	}
 
 	public IEnumerable<int> GetNoDuplicateCompletedEventIds()
 	{
-		return m_dcBase._0024KVe(GetTowerId());
+		return m_dcBase._0024ZWe(GetTowerId());
 	}
 
 	public void ClearNoDuplicateCompletedEventIds()
 	{
-		m_dcBase._0024kVe(GetTowerId());
+		m_dcBase._0024zWe(GetTowerId());
 	}
 
 	public IEnumerable<IStaticActor> GetStaticActors()
@@ -400,20 +400,20 @@ public class ClimbTowerGame : IClimbTowerGame
 		return m_charId2Actors.Values;
 	}
 
-	public IStaticActor GetStaticActor(int _1)
+	public IStaticActor GetStaticActor(int p1)
 	{
-		if (!m_charId2Actors.TryGetValue(_1, out var value))
+		if (!m_charId2Actors.TryGetValue(p1, out var value))
 		{
-			DebugUtility._0024qdb("ClimbTowerGame.GetStaticActor failed. id：" + _1);
+			DebugUtility._0024VDb("ClimbTowerGame.GetStaticActor failed. id：" + p1);
 		}
 		return value;
 	}
 
-	public void AddStaticActor(IStaticActor _1)
+	public void AddStaticActor(IStaticActor p1)
 	{
-		if (!m_charId2Actors.ContainsKey(_1._0024MIC()))
+		if (!m_charId2Actors.ContainsKey(p1._0024IJC()))
 		{
-			m_charId2Actors.Add(_1._0024MIC(), _1);
+			m_charId2Actors.Add(p1._0024IJC(), p1);
 		}
 	}
 
@@ -434,7 +434,7 @@ public class ClimbTowerGame : IClimbTowerGame
 			ConfigDataClimbTowerDifficultyInfo configDataClimbTowerDifficultyInfo2 = ConfigDataLoader.Instance.GetConfigDataClimbTowerDifficultyInfo(configDataClimbTowerDifficultyInfo.UnlockDifficulty);
 			if (configDataClimbTowerDifficultyInfo2 != null)
 			{
-				m_dcBase._0024eVe(m_towerId, configDataClimbTowerDifficultyInfo2.ID);
+				m_dcBase._0024tWe(m_towerId, configDataClimbTowerDifficultyInfo2.ID);
 			}
 		}
 	}
@@ -446,7 +446,7 @@ public class ClimbTowerGame : IClimbTowerGame
 
 	public void AddBattleCount()
 	{
-		m_dcBase._0024lVe(m_towerId);
+		m_dcBase._0024axe(m_towerId);
 	}
 
 	public IEnumerable<int> GetUsedLimitators()
@@ -461,7 +461,7 @@ public class ClimbTowerGame : IClimbTowerGame
 
 	public ClimbTowerSingleGameInfo GetGameInfo()
 	{
-		return m_dcBase._0024yve(m_towerId);
+		return m_dcBase._0024nWe(m_towerId);
 	}
 
 	private int GetUsedLimitatorsCount()

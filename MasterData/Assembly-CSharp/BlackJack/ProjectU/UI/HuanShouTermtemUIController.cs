@@ -18,11 +18,11 @@ public class HuanShouTermtemUIController : UIControllerBase
 	[AutoBind("./Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_text;
 
-	public void ShowItem(int _1, int _1, SBSectHuanShouCrystalPlanInfo _1)
+	public void ShowItem(int p1, int p2, SBSectHuanShouCrystalPlanInfo p3)
 	{
-		m_termId = _1;
-		m_val = _1;
-		m_planInfo = _1;
+		m_termId = p1;
+		m_val = p2;
+		m_planInfo = p3;
 		ShowInternal();
 	}
 
@@ -31,12 +31,12 @@ public class HuanShouTermtemUIController : UIControllerBase
 		ConfigDataSBSectHuanShouCrystalTermInfo configDataSBSectHuanShouCrystalTermInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouCrystalTermInfo(m_termId);
 		PropertiesId value = PropertiesId.PropertiesId_Level;
 		SelfBuildHelper4HuanShou.s_TermFuncType2Property.TryGetValue(configDataSBSectHuanShouCrystalTermInfo.TermFuncType, out value);
-		string text = ConfigDataUtils._0024MGb(configDataSBSectHuanShouCrystalTermInfo.DescForNumStrKey);
+		string text = ConfigDataUtils._0024Shb(configDataSBSectHuanShouCrystalTermInfo.DescForNumStrKey);
 		if (configDataSBSectHuanShouCrystalTermInfo.TermGroup == SBSectHuanShouCrystalTermGroupType.SBSectHuanShouCrystalTermGroupType_Top)
 		{
 			if (configDataSBSectHuanShouCrystalTermInfo.m_rarity2EffectDict.TryGetValue((SBSectHuanShouCrystalTermRarity)m_val, out var value2))
 			{
-				text = ConfigDataUtils._0024MGb(value2.DescStrKey);
+				text = ConfigDataUtils._0024Shb(value2.DescStrKey);
 			}
 		}
 		else

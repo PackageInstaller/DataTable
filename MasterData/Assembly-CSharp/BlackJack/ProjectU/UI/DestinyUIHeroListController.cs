@@ -77,20 +77,20 @@ public class DestinyUIHeroListController : UIControllerBase
 		return m_HeroList.get_Item(m_curHeroIndex - m_HeroList.Count);
 	}
 
-	public void Show(int _1)
+	public void Show(int p1)
 	{
 		m_HeroList.Clear();
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		foreach (IStaticActor item2 in projectUPlayerContext.GamePlayer._0024QmD())
+		foreach (IStaticActor item2 in projectUPlayerContext.GamePlayer._0024SnD())
 		{
-			if (ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(item2._0024MIC()) != null && !projectUPlayerContext.GamePlayer._0024znD(item2._0024MIC(), out var _))
+			if (ConfigDataHelper.ConfigDataLoader.GetConfigDataCharacterInfo(item2._0024IJC()) != null && !projectUPlayerContext.GamePlayer._0024bOD(item2._0024IJC(), out var _))
 			{
 				CharacterShowInfo item = new CharacterShowInfo(item2 as StaticActor);
 				m_HeroList.Add(item);
 			}
 		}
 		m_characterSortType = CharacterSortType.Lv;
-		m_curChrId = _1;
+		m_curChrId = p1;
 		UpdateView();
 	}
 
@@ -102,12 +102,12 @@ public class DestinyUIHeroListController : UIControllerBase
 		UpdateSortInfo();
 	}
 
-	public int CalCurHeroIndex(int _1)
+	public int CalCurHeroIndex(int p1)
 	{
 		int result = -1;
 		for (int i = 0; i < m_HeroList.Count; i++)
 		{
-			if (_1 == m_HeroList.get_Item(i).m_confInfo.ID)
+			if (p1 == m_HeroList.get_Item(i).m_confInfo.ID)
 			{
 				return i;
 			}
@@ -125,11 +125,11 @@ public class DestinyUIHeroListController : UIControllerBase
 		m_heroCtrlPool.Deactive();
 		for (int i = 0; i < m_HeroList.Count; i++)
 		{
-			CharacterListItemUIController characterListItemUIController = m_heroCtrlPool.Allocate(out var );
+			CharacterListItemUIController characterListItemUIController = m_heroCtrlPool.Allocate(out var p);
 			if (characterListItemUIController != null)
 			{
 				characterListItemUIController.Initialize(m_HeroList.get_Item(i), i);
-				if ()
+				if (p)
 				{
 					characterListItemUIController.EventOnHeroItemClick = (Action<CharacterListItemUIController>)Delegate.Combine(characterListItemUIController.EventOnHeroItemClick, new Action<CharacterListItemUIController>(HeroIconClick));
 				}
@@ -139,11 +139,11 @@ public class DestinyUIHeroListController : UIControllerBase
 		List<CharacterListItemUIController> list = m_heroCtrlPool.GetList();
 		if (m_curHeroIndex < list.Count)
 		{
-			list.get_Item(m_curHeroIndex).SetSelect(_1: true);
+			list.get_Item(m_curHeroIndex).SetSelect(p1: true);
 		}
 	}
 
-	public GameObject GetHeroIconObj(int _1)
+	public GameObject GetHeroIconObj(int p1)
 	{
 		if (m_heroCtrlPool == null)
 		{
@@ -151,7 +151,7 @@ public class DestinyUIHeroListController : UIControllerBase
 		}
 		foreach (CharacterListItemUIController item in m_heroCtrlPool.GetList())
 		{
-			if (item.ShowInfo != null && item.ShowInfo.m_confInfo != null && item.ShowInfo.m_confInfo.ID == _1)
+			if (item.ShowInfo != null && item.ShowInfo.m_confInfo != null && item.ShowInfo.m_confInfo.ID == p1)
 			{
 				return item.gameObject;
 			}
@@ -180,32 +180,32 @@ public class DestinyUIHeroListController : UIControllerBase
 		}
 	}
 
-	private int HeroListItemCompare(CharacterShowInfo _1, CharacterShowInfo _1)
+	private int HeroListItemCompare(CharacterShowInfo p1, CharacterShowInfo p2)
 	{
 		int num = 0;
-		int num2 = (_1.m_confInfo.InitStar - _1.m_confInfo.InitStar) * m_isAscend;
+		int num2 = (p2.m_confInfo.InitStar - p1.m_confInfo.InitStar) * m_isAscend;
 		int num3 = 0;
-		int num4 = _1.m_confInfo.Rarity - _1.m_confInfo.Rarity;
+		int num4 = p2.m_confInfo.Rarity - p1.m_confInfo.Rarity;
 		num4 *= m_isAscend;
-		int num5 = _1.m_confInfo.ID - _1.m_confInfo.ID;
+		int num5 = p1.m_confInfo.ID - p2.m_confInfo.ID;
 		num5 *= m_isAscend;
-		if (_1.m_info != null && _1.m_info != null)
+		if (p1.m_info != null && p2.m_info != null)
 		{
-			num = _1.m_info._0024bFC() - _1.m_info._0024bFC();
+			num = p2.m_info._0024WgC() - p1.m_info._0024WgC();
 			num *= m_isAscend;
-			num2 = _1.m_info._0024BFC() - _1.m_info._0024BFC();
+			num2 = p2.m_info._0024xgC() - p1.m_info._0024xgC();
 			num2 *= m_isAscend;
-			IStaticActor staticActor = m_playerContext.GamePlayer._0024qmD(_1.m_info._0024MIC());
-			IStaticActor staticActor2 = m_playerContext.GamePlayer._0024qmD(_1.m_info._0024MIC());
-			num3 = (staticActor2._0024dJC() - staticActor._0024dJC()) * m_isAscend;
-			num4 = staticActor2._0024EFC() - staticActor._0024EFC();
-			int num6 = (int)staticActor._0024EFC();
-			int num7 = (int)staticActor2._0024EFC();
-			if (CharacterUtil.IsURLCollectionChr(staticActor._0024MIC()))
+			IStaticActor staticActor = m_playerContext.GamePlayer._0024snD(p1.m_info._0024IJC());
+			IStaticActor staticActor2 = m_playerContext.GamePlayer._0024snD(p2.m_info._0024IJC());
+			num3 = (staticActor2._0024AKC() - staticActor._0024AKC()) * m_isAscend;
+			num4 = staticActor2._0024aGC() - staticActor._0024aGC();
+			int num6 = (int)staticActor._0024aGC();
+			int num7 = (int)staticActor2._0024aGC();
+			if (CharacterUtil.IsURLCollectionChr(staticActor._0024IJC()))
 			{
 				num6++;
 			}
-			if (CharacterUtil.IsURLCollectionChr(staticActor2._0024MIC()))
+			if (CharacterUtil.IsURLCollectionChr(staticActor2._0024IJC()))
 			{
 				num7++;
 			}
@@ -315,7 +315,7 @@ public class DestinyUIHeroListController : UIControllerBase
 		{
 			return num4;
 		}
-		return _1.m_confInfo.ID - _1.m_confInfo.ID;
+		return p1.m_confInfo.ID - p2.m_confInfo.ID;
 	}
 
 	private void UpdateSortInfo()
@@ -323,19 +323,19 @@ public class DestinyUIHeroListController : UIControllerBase
 		string text = string.Empty;
 		if (m_characterSortType == CharacterSortType.Lv)
 		{
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_Level);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Character_Level);
 		}
 		else if (m_characterSortType == CharacterSortType.StarLv)
 		{
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_StarLv);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Character_StarLv);
 		}
 		else if (m_characterSortType == CharacterSortType.Rarity)
 		{
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_Rarity);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Character_Rarity);
 		}
 		else if (m_characterSortType == CharacterSortType.Power)
 		{
-			text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_Character_Power);
+			text = ConfigDataUtils._0024thb(StringTableId.StringTableId_Character_Power);
 		}
 		if (!string.IsNullOrEmpty(text))
 		{
@@ -360,42 +360,42 @@ public class DestinyUIHeroListController : UIControllerBase
 
 	public void CloseSortTypesPanel()
 	{
-		m_sortUIState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+		m_sortUIState.SetToUIStateExtra("Close", p2: false, p3: true, (bool p1) =>
 		{
 		});
 	}
 
-	private void HeroIconClick(CharacterListItemUIController _1)
+	private void HeroIconClick(CharacterListItemUIController p1)
 	{
 		List<CharacterListItemUIController> list = m_heroCtrlPool.GetList();
 		if (m_curHeroIndex < list.Count)
 		{
-			list.get_Item(m_curHeroIndex).SetSelect(_1: false);
+			list.get_Item(m_curHeroIndex).SetSelect(p1: false);
 		}
-		CharacterShowInfo showInfo = _1.ShowInfo;
-		m_curHeroIndex = _1.IndexCtrl;
-		m_curChrId = _1.ShowInfo.m_confInfo.ID;
-		_1.SetSelect(_1: true);
+		CharacterShowInfo showInfo = p1.ShowInfo;
+		m_curHeroIndex = p1.IndexCtrl;
+		m_curChrId = p1.ShowInfo.m_confInfo.ID;
+		p1.SetSelect(p1: true);
 		if (EventOnUpdateViewInListAndDetail != null)
 		{
 			EventOnUpdateViewInListAndDetail(showInfo.m_confInfo.ID);
 		}
 	}
 
-	private void OnOrderCb(UIControllerBase _1)
+	private void OnOrderCb(UIControllerBase p1)
 	{
 		m_isAscend = -m_isAscend;
 		UpdateView();
 	}
 
-	private void OnSortBtnCb(UIControllerBase _1)
+	private void OnSortBtnCb(UIControllerBase p1)
 	{
 		ShowSortGroupPanel();
 	}
 
-	private void OnlvSortToggleCb(UIControllerBase _1, bool _1)
+	private void OnlvSortToggleCb(UIControllerBase p1, bool p2)
 	{
-		if (_1 && m_characterSortType != CharacterSortType.Lv)
+		if (p2 && m_characterSortType != CharacterSortType.Lv)
 		{
 			m_characterSortType = CharacterSortType.Lv;
 			CloseSortTypesPanel();
@@ -403,9 +403,9 @@ public class DestinyUIHeroListController : UIControllerBase
 		}
 	}
 
-	private void OnStarLvSortToggleCb(UIControllerBase _1, bool _1)
+	private void OnStarLvSortToggleCb(UIControllerBase p1, bool p2)
 	{
-		if (_1 && m_characterSortType != CharacterSortType.StarLv)
+		if (p2 && m_characterSortType != CharacterSortType.StarLv)
 		{
 			m_characterSortType = CharacterSortType.StarLv;
 			CloseSortTypesPanel();
@@ -413,9 +413,9 @@ public class DestinyUIHeroListController : UIControllerBase
 		}
 	}
 
-	private void OnRaritySortToggleCb(UIControllerBase _1, bool _1)
+	private void OnRaritySortToggleCb(UIControllerBase p1, bool p2)
 	{
-		if (_1 && m_characterSortType != CharacterSortType.Rarity)
+		if (p2 && m_characterSortType != CharacterSortType.Rarity)
 		{
 			m_characterSortType = CharacterSortType.Rarity;
 			CloseSortTypesPanel();
@@ -423,9 +423,9 @@ public class DestinyUIHeroListController : UIControllerBase
 		}
 	}
 
-	private void OnPowerSortToggleCb(UIControllerBase _1, bool _1)
+	private void OnPowerSortToggleCb(UIControllerBase p1, bool p2)
 	{
-		if (_1 && m_characterSortType != CharacterSortType.Power)
+		if (p2 && m_characterSortType != CharacterSortType.Power)
 		{
 			m_characterSortType = CharacterSortType.Power;
 			CloseSortTypesPanel();

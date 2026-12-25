@@ -7,235 +7,235 @@ public class EqualityComparer
 {
 	public class DivineWeaponEnhanceGroupTypeComparer : IEqualityComparer<DivineWeaponEnhanceGroupType>
 	{
-		public bool Equals(DivineWeaponEnhanceGroupType _1, DivineWeaponEnhanceGroupType _1)
+		public bool Equals(DivineWeaponEnhanceGroupType p1, DivineWeaponEnhanceGroupType p2)
 		{
-			return _1 == _1;
+			return p1 == p2;
 		}
 
-		public int GetHashCode(DivineWeaponEnhanceGroupType _1)
+		public int GetHashCode(DivineWeaponEnhanceGroupType p1)
 		{
-			return (int)_1;
+			return (int)p1;
 		}
 	}
 
 	public class PropertiesIdComparer : IEqualityComparer<PropertiesId>
 	{
-		public bool Equals(PropertiesId _1, PropertiesId _1)
+		public bool Equals(PropertiesId p1, PropertiesId p2)
 		{
-			return _1 == _1;
+			return p1 == p2;
 		}
 
-		public int GetHashCode(PropertiesId _1)
+		public int GetHashCode(PropertiesId p1)
 		{
-			return (int)_1;
+			return (int)p1;
 		}
 	}
 
 	public class BufFuncTypeComparer : IEqualityComparer<BufFuncType>
 	{
-		public bool Equals(BufFuncType _1, BufFuncType _1)
+		public bool Equals(BufFuncType p1, BufFuncType p2)
 		{
-			return _1 == _1;
+			return p1 == p2;
 		}
 
-		public int GetHashCode(BufFuncType _1)
+		public int GetHashCode(BufFuncType p1)
 		{
-			return (int)_1;
+			return (int)p1;
 		}
 	}
 
 	public class CharacterEquipTypeComparer : IEqualityComparer<CharacterEquipType>
 	{
-		public bool Equals(CharacterEquipType _1, CharacterEquipType _1)
+		public bool Equals(CharacterEquipType p1, CharacterEquipType p2)
 		{
-			return _1 == _1;
+			return p1 == p2;
 		}
 
-		public int GetHashCode(CharacterEquipType _1)
+		public int GetHashCode(CharacterEquipType p1)
 		{
-			return (int)_1;
+			return (int)p1;
 		}
 	}
 
 	public class MissionTypeComparer : IEqualityComparer<MissionType>
 	{
-		public bool Equals(MissionType _1, MissionType _1)
+		public bool Equals(MissionType p1, MissionType p2)
 		{
-			return _1 == _1;
+			return p1 == p2;
 		}
 
-		public int GetHashCode(MissionType _1)
+		public int GetHashCode(MissionType p1)
 		{
-			return (int)_1;
+			return (int)p1;
 		}
 	}
 
 	public class MissionAcceptCondTypeComparer : IEqualityComparer<MissionAcceptCondType>
 	{
-		public bool Equals(MissionAcceptCondType _1, MissionAcceptCondType _1)
+		public bool Equals(MissionAcceptCondType p1, MissionAcceptCondType p2)
 		{
-			return _1 == _1;
+			return p1 == p2;
 		}
 
-		public int GetHashCode(MissionAcceptCondType _1)
+		public int GetHashCode(MissionAcceptCondType p1)
 		{
-			return (int)_1;
+			return (int)p1;
 		}
 	}
 
 	public class HomeBuildingTypeComparer : IEqualityComparer<HomeBuildingType>
 	{
-		public bool Equals(HomeBuildingType _1, HomeBuildingType _1)
+		public bool Equals(HomeBuildingType p1, HomeBuildingType p2)
 		{
-			return _1 == _1;
+			return p1 == p2;
 		}
 
-		public int GetHashCode(HomeBuildingType _1)
+		public int GetHashCode(HomeBuildingType p1)
 		{
-			return (int)_1;
+			return (int)p1;
 		}
 	}
 
 	public class BagTypeComparer : IEqualityComparer<BagType>
 	{
-		public bool Equals(BagType _1, BagType _1)
+		public bool Equals(BagType p1, BagType p2)
 		{
-			return _1 == _1;
+			return p1 == p2;
 		}
 
-		public int GetHashCode(BagType _1)
+		public int GetHashCode(BagType p1)
 		{
-			return (int)_1;
+			return (int)p1;
 		}
 	}
 
 	public class GameEventIdDefineComparer : IEqualityComparer<GameEventIdDefine>
 	{
-		public bool Equals(GameEventIdDefine _1, GameEventIdDefine _1)
+		public bool Equals(GameEventIdDefine p1, GameEventIdDefine p2)
 		{
-			return _1 == _1;
+			return p1 == p2;
 		}
 
-		public int GetHashCode(GameEventIdDefine _1)
+		public int GetHashCode(GameEventIdDefine p1)
 		{
-			return (int)_1;
+			return (int)p1;
 		}
 	}
 
 	public class EventCategoryComparer : IEqualityComparer<EventCategory>
 	{
-		public bool Equals(EventCategory _1, EventCategory _1)
+		public bool Equals(EventCategory p1, EventCategory p2)
 		{
-			return _1 == _1;
+			return p1 == p2;
 		}
 
-		public int GetHashCode(EventCategory _1)
+		public int GetHashCode(EventCategory p1)
 		{
-			return (int)_1;
+			return (int)p1;
 		}
 	}
 
 	public class GameFuncTypeComparer : IEqualityComparer<GameFunctionType>
 	{
-		public bool Equals(GameFunctionType _1, GameFunctionType _1)
+		public bool Equals(GameFunctionType p1, GameFunctionType p2)
 		{
-			return _1 == _1;
+			return p1 == p2;
 		}
 
-		public int GetHashCode(GameFunctionType _1)
+		public int GetHashCode(GameFunctionType p1)
 		{
-			return (int)_1;
+			return (int)p1;
 		}
 	}
 
 	public class SecretsCopyTypeComparer : IEqualityComparer<SecretsCopyType>
 	{
-		public bool Equals(SecretsCopyType _1, SecretsCopyType _1)
+		public bool Equals(SecretsCopyType p1, SecretsCopyType p2)
 		{
-			return _1 == _1;
+			return p1 == p2;
 		}
 
-		public int GetHashCode(SecretsCopyType _1)
+		public int GetHashCode(SecretsCopyType p1)
 		{
-			return (int)_1;
+			return (int)p1;
 		}
 	}
 
 	public class BattleTypeComparer : IEqualityComparer<BattleType>
 	{
-		public bool Equals(BattleType _1, BattleType _1)
+		public bool Equals(BattleType p1, BattleType p2)
 		{
-			return _1 == _1;
+			return p1 == p2;
 		}
 
-		public int GetHashCode(BattleType _1)
+		public int GetHashCode(BattleType p1)
 		{
-			return (int)_1;
+			return (int)p1;
 		}
 	}
 
 	public class FunTypeComparer : IEqualityComparer<GameFunctionType>
 	{
-		public bool Equals(GameFunctionType _1, GameFunctionType _1)
+		public bool Equals(GameFunctionType p1, GameFunctionType p2)
 		{
-			return _1 == _1;
+			return p1 == p2;
 		}
 
-		public int GetHashCode(GameFunctionType _1)
+		public int GetHashCode(GameFunctionType p1)
 		{
-			return (int)_1;
+			return (int)p1;
 		}
 	}
 
 	public class SouShenSelectCardPoolTypeComparer : IEqualityComparer<SouShenSelectCardPoolType>
 	{
-		public bool Equals(SouShenSelectCardPoolType _1, SouShenSelectCardPoolType _1)
+		public bool Equals(SouShenSelectCardPoolType p1, SouShenSelectCardPoolType p2)
 		{
-			return _1 == _1;
+			return p1 == p2;
 		}
 
-		public int GetHashCode(SouShenSelectCardPoolType _1)
+		public int GetHashCode(SouShenSelectCardPoolType p1)
 		{
-			return (int)_1;
+			return (int)p1;
 		}
 	}
 
 	public class EquipSeparatorTypeComparer : IEqualityComparer<EquipSeparatorType>
 	{
-		public bool Equals(EquipSeparatorType _1, EquipSeparatorType _1)
+		public bool Equals(EquipSeparatorType p1, EquipSeparatorType p2)
 		{
-			return _1 == _1;
+			return p1 == p2;
 		}
 
-		public int GetHashCode(EquipSeparatorType _1)
+		public int GetHashCode(EquipSeparatorType p1)
 		{
-			return (int)_1;
+			return (int)p1;
 		}
 	}
 
 	public class OperationalActivityTypeComparer : IEqualityComparer<OperationalActivityType>
 	{
-		public bool Equals(OperationalActivityType _1, OperationalActivityType _1)
+		public bool Equals(OperationalActivityType p1, OperationalActivityType p2)
 		{
-			return _1 == _1;
+			return p1 == p2;
 		}
 
-		public int GetHashCode(OperationalActivityType _1)
+		public int GetHashCode(OperationalActivityType p1)
 		{
-			return (int)_1;
+			return (int)p1;
 		}
 	}
 
 	public class ActorSignComparer : IEqualityComparer<ActorSign>
 	{
-		public bool Equals(ActorSign _1, ActorSign _1)
+		public bool Equals(ActorSign p1, ActorSign p2)
 		{
-			return _1 == _1;
+			return p1 == p2;
 		}
 
-		public int GetHashCode(ActorSign _1)
+		public int GetHashCode(ActorSign p1)
 		{
-			return (int)_1;
+			return (int)p1;
 		}
 	}
 

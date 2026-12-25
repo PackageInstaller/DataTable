@@ -20,19 +20,19 @@ public class SouShenCardGroupEditSpellItemUIController : ScrollItemBaseUIControl
 	[AutoBind("./Root/SkillGroup/SkillImage", AutoBindAttribute.InitState.NotInit, false)]
 	public Image m_headImg;
 
-	public void UpdateView(int _1, int _1, ENSouShenCardGroupCardType _1)
+	public void UpdateView(int p1, int p2, ENSouShenCardGroupCardType p3)
 	{
-		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(_1);
-		bool flag = SouShenCardGroupEditUtil.HaveCard(_1, _1);
-		Rarity cardRarity = SouShenCardGroupEditUtil.GetCardRarity(_1, _1);
-		string text = cardRarity switch
+		ConfigDataSouShenCardInfo configDataSouShenCardInfo = ConfigDataLoader.Instance.GetConfigDataSouShenCardInfo(p1);
+		bool flag = SouShenCardGroupEditUtil.HaveCard(p1, p3);
+		Rarity cardRarity = SouShenCardGroupEditUtil.GetCardRarity(p1, p3);
+		string p4 = cardRarity switch
 		{
 			Rarity.Rarity_SR => "SR", 
 			Rarity.Rarity_SSR => "SSR", 
 			_ => "R", 
 		};
 		m_haveStateCtrl.SetToUIStateExtra(flag ? "Normal" : "Gray");
-		m_charQuality.SetToUIStateExtra(text);
+		m_charQuality.SetToUIStateExtra(p4);
 		m_fxSSRStateCtrl.SetToUIStateExtra((flag && cardRarity == Rarity.Rarity_SSR) ? "Show" : "Hide");
 		m_headImg.sprite = AssetUtility.GetSprite(configDataSouShenCardInfo.RealIcon);
 	}

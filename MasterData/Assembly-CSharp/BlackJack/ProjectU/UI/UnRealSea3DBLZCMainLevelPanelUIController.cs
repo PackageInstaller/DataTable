@@ -52,15 +52,15 @@ public class UnRealSea3DBLZCMainLevelPanelUIController : UIControllerBase
 		m_rewardItemStateCtrls.Add(m_levelReward3);
 	}
 
-	public void UpdateLevel(int _1, ConfigDataUnrealSeaInfo _1)
+	public void UpdateLevel(int p1, ConfigDataUnrealSeaInfo p2)
 	{
-		SeaInfoCnf = _1;
-		m_title.text = _1.Name;
+		SeaInfoCnf = p2;
+		m_title.text = p2.Name;
 		m_infoTxt.text = SeaInfoCnf.Scenario;
-		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(_1);
-		bool flag = GameStaticVar.gamePlayer._0024OzD(_1.ID);
-		GameStaticVar.gamePlayer._0024PzD(configDataUnrealSeaSetting.ActivityID, _1.ID, out var _);
-		ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ((_1.BattleSectionId > 0) ? ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(_1.BattleSectionId) : null);
+		ConfigDataUnrealSeaSetting configDataUnrealSeaSetting = ConfigDataLoader.Instance.GetConfigDataUnrealSeaSetting(p1);
+		bool flag = GameStaticVar.gamePlayer._0024Qae(p2.ID);
+		GameStaticVar.gamePlayer._0024Rae(configDataUnrealSeaSetting.ActivityID, p2.ID, out var _);
+		ConfigDataUnrealSeaBattleSectionInfo configDataUnrealSeaBattleSectionInfo = ((p2.BattleSectionId > 0) ? ConfigDataLoader.Instance.GetConfigDataUnrealSeaBattleSectionInfo(p2.BattleSectionId) : null);
 		ConfigDataUnrealSeaLevelInfo configDataUnrealSeaLevelInfo = ((configDataUnrealSeaBattleSectionInfo != null && configDataUnrealSeaBattleSectionInfo.StartLevel > 0) ? ConfigDataLoader.Instance.GetConfigDataUnrealSeaLevelInfo(configDataUnrealSeaBattleSectionInfo.StartLevel) : null);
 		m_energyValueText.text = ((flag || configDataUnrealSeaLevelInfo == null) ? "0" : configDataUnrealSeaLevelInfo.FirstEnergySuccess.ToString());
 		m_energyGroup.SetActiveSafely(!flag);
@@ -68,23 +68,23 @@ public class UnRealSea3DBLZCMainLevelPanelUIController : UIControllerBase
 		{
 			return;
 		}
-		int num = (UnRealSea3DBLZCUtil.IsPermanentSetting(_1) ? configDataUnrealSeaLevelInfo.CommonFirstRewardDropId : configDataUnrealSeaLevelInfo.FirstRewardDropId);
-		bool num2 = m_dropId == num && _1 == SeaInfoCnf;
+		int num = (UnRealSea3DBLZCUtil.IsPermanentSetting(p1) ? configDataUnrealSeaLevelInfo.CommonFirstRewardDropId : configDataUnrealSeaLevelInfo.FirstRewardDropId);
+		bool num2 = m_dropId == num && p2 == SeaInfoCnf;
 		m_dropId = num;
 		if (num2)
 		{
 			return;
 		}
-		CommonLogicUtil.ConvertDropIdToBagItemBase(num, out var _3);
-		int num3 = Mathf.Min(m_rewardItemStateCtrls.Count, _3.Count);
+		CommonLogicUtil.ConvertDropIdToBagItemBase(num, out var p4);
+		int num3 = Mathf.Min(m_rewardItemStateCtrls.Count, p4.Count);
 		for (int i = 0; i < num3; i++)
 		{
-			BagItem bagItem = _3.get_Item(i);
+			BagItem bagItem = p4.get_Item(i);
 			CommonUIStateController commonUIStateController = m_rewardItemStateCtrls.get_Item(i);
 			CommonItemIconUIController componentInChildren = commonUIStateController.gameObject.GetComponentInChildren<CommonItemIconUIController>();
 			if (null == componentInChildren)
 			{
-				componentInChildren = CommonItemIconUIController.CreateItemIcon(commonUIStateController.transform, bagItem, true, true);
+				componentInChildren = CommonItemIconUIController.CreateItemIcon(commonUIStateController.transform, bagItem, p3: true, p4: true);
 			}
 			else
 			{
@@ -94,8 +94,8 @@ public class UnRealSea3DBLZCMainLevelPanelUIController : UIControllerBase
 		}
 		for (int j = num3; j < m_rewardItemStateCtrls.Count; j++)
 		{
-			m_rewardItemStateCtrls.get_Item(j).SetToUIStateExtra("Normal", true);
-			m_rewardItemStateCtrls.get_Item(j).SetActiveSafely(_1: false);
+			m_rewardItemStateCtrls.get_Item(j).SetToUIStateExtra("Normal", p2: true);
+			m_rewardItemStateCtrls.get_Item(j).SetActiveSafely(p2: false);
 		}
 	}
 }

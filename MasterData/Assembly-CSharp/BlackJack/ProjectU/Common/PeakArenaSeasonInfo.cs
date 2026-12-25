@@ -7,57 +7,57 @@ namespace BlackJack.ProjectU.Common;
 public class PeakArenaSeasonInfo
 {
 	[CompilerGenerated]
-	private int _0024QLA;
+	private int _0024JmA;
 
 	public DateTime FirstJoinRankingMatchDate = DateTime.MinValue;
 
 	[CompilerGenerated]
-	private DateTime _0024rLA;
+	private DateTime _0024kmA;
 
 	[CompilerGenerated]
-	private int _0024RLA;
+	private int _0024KmA;
 
 	[CompilerGenerated]
-	private PeakArenaMatchStats _0024sLA;
+	private PeakArenaMatchStats _0024lmA;
 
 	[CompilerGenerated]
-	private PeakArenaMatchStats _0024SLA;
+	private PeakArenaMatchStats _0024LmA;
 
 	[CompilerGenerated]
-	private List<string> _0024tLA;
+	private List<string> _0024mmA;
 
 	[CompilerGenerated]
-	private List<int> _0024TLA;
+	private List<int> _0024MmA;
 
 	[CompilerGenerated]
-	private Dictionary<int, int> _0024uLA;
+	private Dictionary<int, int> _0024nmA;
 
 	[CompilerGenerated]
-	private int _0024ULA;
+	private int _0024NmA;
 
 	[CompilerGenerated]
-	private PeakArenaBetInfo _0024vLA;
+	private PeakArenaBetInfo _0024omA;
 
 	[CompilerGenerated]
-	private bool _0024VLA;
+	private bool _0024OmA;
 
 	[CompilerGenerated]
-	private bool _0024wLA;
+	private bool _0024pmA;
 
 	[CompilerGenerated]
-	private bool _0024WLA;
+	private bool _0024PmA;
 
 	public int SeasonId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024QLA;
+			return _0024JmA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024QLA = value;
+			_0024JmA = value;
 		}
 	}
 
@@ -66,12 +66,12 @@ public class PeakArenaSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024rLA;
+			return _0024kmA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024rLA = value;
+			_0024kmA = value;
 		}
 	}
 
@@ -80,12 +80,12 @@ public class PeakArenaSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024RLA;
+			return _0024KmA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024RLA = value;
+			_0024KmA = value;
 		}
 	}
 
@@ -94,12 +94,12 @@ public class PeakArenaSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024sLA;
+			return _0024lmA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024sLA = value;
+			_0024lmA = value;
 		}
 	}
 
@@ -108,12 +108,12 @@ public class PeakArenaSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024SLA;
+			return _0024LmA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SLA = value;
+			_0024LmA = value;
 		}
 	}
 
@@ -122,12 +122,12 @@ public class PeakArenaSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024tLA;
+			return _0024mmA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tLA = value;
+			_0024mmA = value;
 		}
 	}
 
@@ -136,12 +136,12 @@ public class PeakArenaSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024TLA;
+			return _0024MmA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TLA = value;
+			_0024MmA = value;
 		}
 	}
 
@@ -150,12 +150,12 @@ public class PeakArenaSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024uLA;
+			return _0024nmA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024uLA = value;
+			_0024nmA = value;
 		}
 	}
 
@@ -164,12 +164,12 @@ public class PeakArenaSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024ULA;
+			return _0024NmA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024ULA = value;
+			_0024NmA = value;
 		}
 	}
 
@@ -178,12 +178,12 @@ public class PeakArenaSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024vLA;
+			return _0024omA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024vLA = value;
+			_0024omA = value;
 		}
 	}
 
@@ -192,12 +192,12 @@ public class PeakArenaSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024VLA;
+			return _0024OmA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024VLA = value;
+			_0024OmA = value;
 		}
 	}
 
@@ -206,12 +206,12 @@ public class PeakArenaSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024wLA;
+			return _0024pmA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024wLA = value;
+			_0024pmA = value;
 		}
 	}
 
@@ -220,12 +220,12 @@ public class PeakArenaSeasonInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024WLA;
+			return _0024PmA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024WLA = value;
+			_0024PmA = value;
 		}
 	}
 

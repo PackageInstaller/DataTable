@@ -105,9 +105,9 @@ public class InBattlePlayerSBVBeastInfoPreviewUI : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_mainUIState = GetComponent<CommonUIStateController>();
 		m_isOpen = false;
-		GameObject gameObject = UnityEngine.Object.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/SkillDescListUIPrefab.prefab"), transform);
-		m_skillDescUIController = GameObjectUtility.AddControllerToGameObject<SkillDescUIController>(gameObject);
-		m_skillDescUIController.SetActiveSafely(_1: false);
+		GameObject p = UnityEngine.Object.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/SkillDescListUIPrefab.prefab"), transform);
+		m_skillDescUIController = GameObjectUtility.AddControllerToGameObject<SkillDescUIController>(p);
+		m_skillDescUIController.SetActiveSafely(p2: false);
 		m_skillGroupBtn.OnClick.AddListener(OnSkillGroupBtnClick);
 		m_skillImages = new List<Image> { m_skill1, m_skill2, m_skill3 };
 		m_skillItemUiList = new List<InBattlePlayerSBVBeastInfoPreviewUISkillItemUI>();
@@ -121,41 +121,41 @@ public class InBattlePlayerSBVBeastInfoPreviewUI : UIControllerBase
 		m_jianglinText3 = UnityEngine.Object.Instantiate(m_jianglinText1, m_jianglinText1.transform.parent);
 	}
 
-	public void ShowAndUpdatePlayerBeastUI(bool _1)
+	public void ShowAndUpdatePlayerBeastUI(bool p1)
 	{
-		SBSectHuanShouPrefabInstance playerHuanShouPrefabInstance = SBVBeastHelper.GetPlayerHuanShouPrefabInstance(Singleton<BattleManager>.Instance.mainBattle._0024dyC(BattleStaticVar.hostTeamControllerId).m_prefabIndex);
+		SBSectHuanShouPrefabInstance playerHuanShouPrefabInstance = SBVBeastHelper.GetPlayerHuanShouPrefabInstance(Singleton<BattleManager>.Instance.mainBattle._0024DzC(BattleStaticVar.hostTeamControllerId).m_prefabIndex);
 		SetBeastData(playerHuanShouPrefabInstance);
 		RefreshBeastInfoUI();
-		ShowUI(_1: true, _1);
+		ShowUI(p1: true, p1);
 	}
 
-	public void HideUI(bool _1)
+	public void HideUI(bool p1)
 	{
-		ShowUI(_1: false, _1);
+		ShowUI(p1: false, p1);
 	}
 
-	private void SetBeastData(SBSectHuanShouPrefabInstance _1)
+	private void SetBeastData(SBSectHuanShouPrefabInstance p1)
 	{
-		m_huanShouPrefabInstance = _1;
+		m_huanShouPrefabInstance = p1;
 	}
 
-	private void ShowUI(bool _1, bool _1)
+	private void ShowUI(bool p1, bool p2)
 	{
-		if (!_1)
+		if (!p1)
 		{
 			if (m_isOpen)
 			{
-				m_mainUIState.SetToUIStateExtra("Close", _1, _1: true, delegate
+				m_mainUIState.SetToUIStateExtra("Close", p2, p3: true, (bool flag) =>
 				{
-					this.SetActiveSafely(_1: false);
+					this.SetActiveSafely(p2: false);
 				});
 				m_isOpen = false;
 			}
 		}
 		else if (!m_isOpen)
 		{
-			this.SetActiveSafely(_1: true);
-			m_mainUIState.SetToUIStateExtra("Show", _1);
+			this.SetActiveSafely(p2: true);
+			m_mainUIState.SetToUIStateExtra("Show", p2);
 			m_isOpen = true;
 		}
 	}
@@ -168,7 +168,7 @@ public class InBattlePlayerSBVBeastInfoPreviewUI : UIControllerBase
 		}
 		try
 		{
-			m_huanshouConfig = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(m_huanShouPrefabInstance._0024qme());
+			m_huanshouConfig = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouBaseInfo(m_huanShouPrefabInstance._0024fNe());
 			m_characterConfig = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_huanshouConfig.CharId);
 			RefreshBasicUI();
 			RefreshPropertyUI();
@@ -186,9 +186,9 @@ public class InBattlePlayerSBVBeastInfoPreviewUI : UIControllerBase
 		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_huanshouConfig.CharId);
 		m_beastIconImage.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterHeadIconPath());
 		m_nameText.text = m_characterConfig.Name;
-		m_levelText.text = m_huanShouPrefabInstance._0024Sme().ToString();
+		m_levelText.text = m_huanShouPrefabInstance._0024HNe().ToString();
 		m_hPValueProgress.fillAmount = 1f;
-		m_hpValueText.text = $"{m_huanShouPrefabInstance._0024vme().ToString()}/{m_huanShouPrefabInstance._0024vme().ToString()}";
+		m_hpValueText.text = $"{m_huanShouPrefabInstance._0024kNe().ToString()}/{m_huanShouPrefabInstance._0024kNe().ToString()}";
 		m_attackRangeText.text = m_huanShouPrefabInstance.HuanShouAttackRangeStr();
 		m_moveNumText.text = m_huanShouPrefabInstance.HuanShouMoveRange().ToString();
 		m_propertyImage.sprite = AssetUtility.GetSprite(CommonUtility.GetPropertyPath(configDataCharacterInfo.ActorSign));
@@ -196,17 +196,17 @@ public class InBattlePlayerSBVBeastInfoPreviewUI : UIControllerBase
 
 	private void RefreshPropertyUI()
 	{
-		m_atValueText.text = m_huanShouPrefabInstance._0024wme().ToString();
-		m_mgVlueText.text = m_huanShouPrefabInstance._0024yme().ToString();
-		m_dfValueText.text = m_huanShouPrefabInstance._0024xme().ToString();
-		m_mdValueText.text = m_huanShouPrefabInstance._0024zme().ToString();
-		m_crValueText.text = ((int)((float)(int)(long)m_huanShouPrefabInstance._0024aMe() / 10f)).ToString(CultureInfo.CurrentCulture);
+		m_atValueText.text = m_huanShouPrefabInstance._0024lNe().ToString();
+		m_mgVlueText.text = m_huanShouPrefabInstance._0024nNe().ToString();
+		m_dfValueText.text = m_huanShouPrefabInstance._0024mNe().ToString();
+		m_mdValueText.text = m_huanShouPrefabInstance._0024oNe().ToString();
+		m_crValueText.text = ((int)((float)(int)(long)m_huanShouPrefabInstance._0024pNe() / 10f)).ToString(CultureInfo.CurrentCulture);
 	}
 
 	private void RefreshSkillUI()
 	{
-		int num = m_characterConfig.StarSkillIdList.FirstOrDefault();
-		RefreshTalentIcon(num, m_talentImage);
+		int p = m_characterConfig.StarSkillIdList.FirstOrDefault();
+		RefreshTalentIcon(p, m_talentImage);
 		m_skillIdList.Clear();
 		m_skillIdList.AddRange(m_characterConfig.InitSkillIdList);
 		m_skillIdList.AddRange(m_characterConfig.InitPassiveSkillIdList);
@@ -216,31 +216,31 @@ public class InBattlePlayerSBVBeastInfoPreviewUI : UIControllerBase
 		}
 	}
 
-	private void RefreshTalentIcon(int _1, Image _1)
+	private void RefreshTalentIcon(int p1, Image p2)
 	{
 		try
 		{
-			if (SBSectMechanismUIUtil.GetSkillType(_1) == SkillTypeEnum.PositiveSkill)
+			if (SBSectMechanismUIUtil.GetSkillType(p1) == SkillTypeEnum.PositiveSkill)
 			{
-				ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(_1);
+				ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(p1);
 				if (configDataSkillInfo == null)
 				{
-					_1.SetActiveSafely(_1: false);
+					p2.SetActiveSafely(p2: false);
 					return;
 				}
-				_1.SetActiveSafely(_1: true);
-				_1.sprite = AssetUtility.GetSprite(configDataSkillInfo.Icon);
+				p2.SetActiveSafely(p2: true);
+				p2.sprite = AssetUtility.GetSprite(configDataSkillInfo.Icon);
 			}
 			else
 			{
-				ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1);
+				ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(p1);
 				if (configDataPassiveSkillInfo == null)
 				{
-					_1.SetActiveSafely(_1: false);
+					p2.SetActiveSafely(p2: false);
 					return;
 				}
-				_1.SetActiveSafely(_1: true);
-				_1.sprite = AssetUtility.GetSprite(configDataPassiveSkillInfo.Icon);
+				p2.SetActiveSafely(p2: true);
+				p2.sprite = AssetUtility.GetSprite(configDataPassiveSkillInfo.Icon);
 			}
 		}
 		catch (Exception ex)
@@ -251,7 +251,7 @@ public class InBattlePlayerSBVBeastInfoPreviewUI : UIControllerBase
 
 	private void OnSkillGroupBtnClick()
 	{
-		m_skillDescUIController.ShowBeastPreviewSkillDesc(m_huanShouPrefabInstance, _1: true);
+		m_skillDescUIController.ShowBeastPreviewSkillDesc(m_huanShouPrefabInstance, p2: true);
 	}
 
 	private void RefreshJiangLinText()

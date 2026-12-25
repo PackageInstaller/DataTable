@@ -78,13 +78,13 @@ public sealed class CardItemInfo : IMessage<CardItemInfo>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public CardItemInfo(CardItemInfo _1)
+	public CardItemInfo(CardItemInfo p1)
 		: this()
 	{
-		CardType_ = _1.CardType_;
-		CardId_ = _1.CardId_;
-		Num_ = _1.Num_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		CardType_ = p1.CardType_;
+		CardId_ = p1.CardId_;
+		Num_ = p1.Num_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class CardItemInfo : IMessage<CardItemInfo>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as CardItemInfo);
+		return Equals(p1 as CardItemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(CardItemInfo _1)
+	public bool Equals(CardItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (CardType != _1.CardType)
+		if (CardType != p1.CardType)
 		{
 			return false;
 		}
-		if (CardId != _1.CardId)
+		if (CardId != p1.CardId)
 		{
 			return false;
 		}
-		if (Num != _1.Num)
+		if (Num != p1.Num)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class CardItemInfo : IMessage<CardItemInfo>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (CardType != SouShenCardType.SouShenCardType_None)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteEnum((int)CardType);
+			p1.WriteRawTag(8);
+			p1.WriteEnum((int)CardType);
 		}
 		if (CardId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(CardId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(CardId);
 		}
 		if (Num != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Num);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Num);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class CardItemInfo : IMessage<CardItemInfo>, IMessage, IEquatable<
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CardItemInfo _1)
+	public void MergeFrom(CardItemInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.CardType != SouShenCardType.SouShenCardType_None)
+			if (p1.CardType != SouShenCardType.SouShenCardType_None)
 			{
-				CardType = _1.CardType;
+				CardType = p1.CardType;
 			}
-			if (_1.CardId != 0)
+			if (p1.CardId != 0)
 			{
-				CardId = _1.CardId;
+				CardId = p1.CardId;
 			}
-			if (_1.Num != 0)
+			if (p1.Num != 0)
 			{
-				Num = _1.Num;
+				Num = p1.Num;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				CardType_ = (SouShenCardType)_1.ReadEnum();
+				CardType_ = (SouShenCardType)p1.ReadEnum();
 				break;
 			case 16u:
-				CardId = _1.ReadInt32();
+				CardId = p1.ReadInt32();
 				break;
 			case 24u:
-				Num = _1.ReadInt32();
+				Num = p1.ReadInt32();
 				break;
 			}
 		}

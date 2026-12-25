@@ -96,19 +96,19 @@ public class ActorMorphEyeController : MonoBehaviour
 		m_shakeTime = GetShakeTime();
 	}
 
-	private void OnFadeFinish(int _1, float _1)
+	private void OnFadeFinish(int p1, float p2)
 	{
-		m_anim.SetOverrideValue(_1, 100f, _1);
+		m_anim.SetOverrideValue(p1, 100f, p2);
 	}
 
-	private void OnAnimStartPlay(ActorMorphAnimClipInfo _1, float _1, ActorMorphLayer _1)
+	private void OnAnimStartPlay(ActorMorphAnimClipInfo p1, float p2, ActorMorphLayer p3)
 	{
 		ActorMorphEyeInfo actorMorphEyeInfo = null;
-		if (_1 != null)
+		if (p1 != null)
 		{
 			for (int i = 0; i < m_customInfoList.Count; i++)
 			{
-				if (m_customInfoList.get_Item(i).clipName == _1.name)
+				if (m_customInfoList.get_Item(i).clipName == p1.name)
 				{
 					actorMorphEyeInfo = m_customInfoList.get_Item(i);
 					break;
@@ -127,60 +127,60 @@ public class ActorMorphEyeController : MonoBehaviour
 		m_curInfo = actorMorphEyeInfo;
 		if (!m_isWaiting)
 		{
+			string p4 = string.Empty;
+			string p5 = string.Empty;
 			string text = string.Empty;
 			string text2 = string.Empty;
-			string text3 = string.Empty;
-			string text4 = string.Empty;
 			if (m_preInfo != null)
 			{
-				text = m_preInfo.leftEyeBlendShapeName;
-				text2 = m_preInfo.rightEyeBlendShapeName;
+				p4 = m_preInfo.leftEyeBlendShapeName;
+				p5 = m_preInfo.rightEyeBlendShapeName;
 			}
 			if (m_curInfo != null)
 			{
-				text3 = m_curInfo.leftEyeBlendShapeName;
-				text4 = m_curInfo.rightEyeBlendShapeName;
-				AddEyeBlinkInfo(text3, m_defaultInfo.leftEyeBlendShapeName, m_curInfo.leftEyeMax);
-				AddEyeBlinkInfo(text4, m_defaultInfo.rightEyeBlendShapeName, m_curInfo.rightEyeMax);
+				text = m_curInfo.leftEyeBlendShapeName;
+				text2 = m_curInfo.rightEyeBlendShapeName;
+				AddEyeBlinkInfo(text, m_defaultInfo.leftEyeBlendShapeName, m_curInfo.leftEyeMax);
+				AddEyeBlinkInfo(text2, m_defaultInfo.rightEyeBlendShapeName, m_curInfo.rightEyeMax);
 			}
-			HandleActorFade(text, text3, m_defaultInfo.leftEyeBlendShapeName, _1);
-			HandleActorFade(text2, text4, m_defaultInfo.rightEyeBlendShapeName, _1);
+			HandleActorFade(p4, text, m_defaultInfo.leftEyeBlendShapeName, p2);
+			HandleActorFade(p5, text2, m_defaultInfo.rightEyeBlendShapeName, p2);
 		}
 	}
 
-	private void HandleActorFade(string _1, string _1, string _1, float _1)
+	private void HandleActorFade(string p1, string p2, string p3, float p4)
 	{
-		int blendShapeIndex = m_anim.GetBlendShapeIndex(_1);
+		int blendShapeIndex = m_anim.GetBlendShapeIndex(p1);
 		if (blendShapeIndex < 0)
 		{
-			blendShapeIndex = m_anim.GetBlendShapeIndex(_1);
+			blendShapeIndex = m_anim.GetBlendShapeIndex(p3);
 		}
-		int blendShapeIndex2 = m_anim.GetBlendShapeIndex(_1);
+		int blendShapeIndex2 = m_anim.GetBlendShapeIndex(p2);
 		if (blendShapeIndex2 < 0)
 		{
-			blendShapeIndex2 = m_anim.GetBlendShapeIndex(_1);
+			blendShapeIndex2 = m_anim.GetBlendShapeIndex(p3);
 		}
 		if (blendShapeIndex2 != blendShapeIndex)
 		{
 			if (blendShapeIndex >= 0)
 			{
-				ActorMorphFadeHandler fadeHandler = m_factorFadePool.GetFadeHandler(blendShapeIndex, _1: true);
-				fadeHandler.Start(blendShapeIndex, fadeHandler.curValue, 0f, _1);
+				ActorMorphFadeHandler fadeHandler = m_factorFadePool.GetFadeHandler(blendShapeIndex, p2: true);
+				fadeHandler.Start(blendShapeIndex, fadeHandler.curValue, 0f, p4);
 			}
 			if (blendShapeIndex2 >= 0)
 			{
-				ActorMorphFadeHandler fadeHandler2 = m_factorFadePool.GetFadeHandler(blendShapeIndex2, _1: true);
-				fadeHandler2.Start(blendShapeIndex2, fadeHandler2.curValue, 1f, _1);
+				ActorMorphFadeHandler fadeHandler2 = m_factorFadePool.GetFadeHandler(blendShapeIndex2, p2: true);
+				fadeHandler2.Start(blendShapeIndex2, fadeHandler2.curValue, 1f, p4);
 			}
 		}
 	}
 
-	private void AddEyeBlinkInfo(string _1, string _1, float _1)
+	private void AddEyeBlinkInfo(string p1, string p2, float p3)
 	{
-		int blendShapeIndex = m_anim.GetBlendShapeIndex(_1);
+		int blendShapeIndex = m_anim.GetBlendShapeIndex(p1);
 		if (blendShapeIndex < 0)
 		{
-			blendShapeIndex = m_anim.GetBlendShapeIndex(_1);
+			blendShapeIndex = m_anim.GetBlendShapeIndex(p2);
 			if (blendShapeIndex < 0)
 			{
 				return;
@@ -196,7 +196,7 @@ public class ActorMorphEyeController : MonoBehaviour
 		EyeBlickInfo item = new EyeBlickInfo
 		{
 			index = blendShapeIndex,
-			maxValue = _1
+			maxValue = p3
 		};
 		m_eyeBlinkInfoList.Add(item);
 	}
@@ -289,7 +289,7 @@ public class ActorMorphEyeController : MonoBehaviour
 		for (int i = 0; i < m_eyeBlinkInfoList.Count; i++)
 		{
 			EyeBlickInfo eyeBlickInfo = m_eyeBlinkInfoList.get_Item(i);
-			ActorMorphFadeHandler fadeHandler = m_factorFadePool.GetFadeHandler(eyeBlickInfo.index, _1: false);
+			ActorMorphFadeHandler fadeHandler = m_factorFadePool.GetFadeHandler(eyeBlickInfo.index, p2: false);
 			float num2 = num;
 			if (fadeHandler != null)
 			{

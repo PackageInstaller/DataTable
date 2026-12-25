@@ -5,36 +5,36 @@ namespace BlackJack.UtilityTools;
 
 public static class DictionaryExtensions
 {
-	public static bool IsNullOrEmpty<TK, TV>(this Dictionary<TK, TV> _1)
+	public static bool IsNullOrEmpty<TK, TV>(this Dictionary<TK, TV> p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			return !_1.Any();
+			return !p1.Any();
 		}
 		return true;
 	}
 
-	public static bool DictionaryEquals<TK, TV>(this Dictionary<TK, TV> _1, Dictionary<TK, TV> _1)
+	public static bool DictionaryEquals<TK, TV>(this Dictionary<TK, TV> p1, Dictionary<TK, TV> p2)
 	{
-		if (_1.IsNullOrEmpty() && _1.IsNullOrEmpty())
+		if (p1.IsNullOrEmpty() && p2.IsNullOrEmpty())
 		{
 			return true;
 		}
-		if (_1.IsNullOrEmpty() || _1.IsNullOrEmpty())
+		if (p1.IsNullOrEmpty() || p2.IsNullOrEmpty())
 		{
 			return false;
 		}
-		if (_1.Count != _1.Count)
+		if (p1.Count != p2.Count)
 		{
 			return false;
 		}
-		foreach (KeyValuePair<TK, TV> item in _1)
+		foreach (KeyValuePair<TK, TV> item in p1)
 		{
-			if (!_1.ContainsKey(item.Key))
+			if (!p2.ContainsKey(item.Key))
 			{
 				return false;
 			}
-			if (!item.Value.Equals(_1.get_Item(item.Key)))
+			if (!item.Value.Equals(p2.get_Item(item.Key)))
 			{
 				return false;
 			}

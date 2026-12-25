@@ -10,7 +10,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class FlopGameRandomStoreUITask(string _1) : UITask(typeof(FlopGameRandomStoreUITask).Name)
+public class FlopGameRandomStoreUITask(string p1) : UITask(typeof(FlopGameRandomStoreUITask).Name)
 {
 	public class RandomStoreItemData
 	{
@@ -22,31 +22,31 @@ public class FlopGameRandomStoreUITask(string _1) : UITask(typeof(FlopGameRandom
 
 		public Grid2D Pos { get; private set; }
 
-		public RandomStoreItemData(Grid2D _1, TearlessGateStoreItem _1)
+		public RandomStoreItemData(Grid2D p1, TearlessGateStoreItem p2)
 		{
-			Pos = _1;
-			ItemInfo = _1;
-			Config = ConfigDataLoader.Instance.GetConfigDataTearlessGateRandomStoreItemInfo(_1.StoreId);
+			Pos = p1;
+			ItemInfo = p2;
+			Config = ConfigDataLoader.Instance.GetConfigDataTearlessGateRandomStoreItemInfo(p2.StoreId);
 		}
 
-		public RandomStoreItemData(TearlessGateStoreItem _1)
+		public RandomStoreItemData(TearlessGateStoreItem p1)
 		{
-			ItemInfo = _1;
-			Config = ConfigDataLoader.Instance.GetConfigDataTearlessGateRandomStoreItemInfo(_1.StoreId);
+			ItemInfo = p1;
+			Config = ConfigDataLoader.Instance.GetConfigDataTearlessGateRandomStoreItemInfo(p1.StoreId);
 			Pos = Grid2D.Null;
 		}
 
 		public void UpdateInfo()
 		{
-			if (Grid2D._0024Bfb(Pos, Grid2D.Null))
+			if (Grid2D._0024HFb(Pos, Grid2D.Null))
 			{
-				ItemInfo = GameStaticVar.gamePlayer._0024SCD(Pos, ItemInfo.Id);
+				ItemInfo = GameStaticVar.gamePlayer._0024UDD(Pos, ItemInfo.Id);
 				return;
 			}
-			TearlessGateResidentShopInfo tearlessGateResidentShopInfo = GameStaticVar.gamePlayer._0024pCD()?.ResidentShopInfo;
+			TearlessGateResidentShopInfo tearlessGateResidentShopInfo = GameStaticVar.gamePlayer._0024rDD()?.ResidentShopInfo;
 			if (tearlessGateResidentShopInfo != null)
 			{
-				ItemInfo = tearlessGateResidentShopInfo.StoreItems.Find((TearlessGateStoreItem tearlessGateStoreItem) => tearlessGateStoreItem.Id == ItemInfo.Id);
+				ItemInfo = tearlessGateResidentShopInfo.StoreItems.Find((TearlessGateStoreItem p1) => p1.Id == ItemInfo.Id);
 			}
 		}
 	}
@@ -101,42 +101,42 @@ public class FlopGameRandomStoreUITask(string _1) : UITask(typeof(FlopGameRandom
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static FlopGameRandomStoreUITask StartUITask(UIIntent _1, TearlessGateGridInfo _1, Action _1)
+	public static FlopGameRandomStoreUITask StartUITask(UIIntent p1, TearlessGateGridInfo p2, Action p3)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FlopGameRandomStoreUITask).Name);
-		if (_1 == null || !(_1 is TearlessGateRandomShopGridInfo))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, typeof(FlopGameRandomStoreUITask).Name);
+		if (p2 == null || !(p2 is TearlessGateRandomShopGridInfo))
 		{
 			Debug.LogError("FlopGamerandomStoreUITask startUITask wrong gridInfo");
-			_1?.Invoke();
+			p3?.Invoke();
 			return null;
 		}
-		uIIntentReturnable.SetParam("TearlessGateGridInfo", _1);
-		uIIntentReturnable.SetParam("OnEnd", _1);
-		FlopGameRandomStoreUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as FlopGameRandomStoreUITask;
+		uIIntentReturnable.SetParam("TearlessGateGridInfo", p2);
+		uIIntentReturnable.SetParam("OnEnd", p3);
+		FlopGameRandomStoreUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as FlopGameRandomStoreUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start FlopGameRandomStoreUITask failed.");
-			_1?.Invoke();
+			p3?.Invoke();
 		}
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -201,7 +201,7 @@ public class FlopGameRandomStoreUITask(string _1) : UITask(typeof(FlopGameRandom
 		{
 			return;
 		}
-		foreach (TearlessGateStoreItem item in GameStaticVar.gamePlayer._0024sCD(m_currGridInfo.Pos))
+		foreach (TearlessGateStoreItem item in GameStaticVar.gamePlayer._0024uDD(m_currGridInfo.Pos))
 		{
 			RandomStoreItemData randomStoreItemData = new RandomStoreItemData(m_currGridInfo.Pos, item);
 			m_dataList.Add(randomStoreItemData);
@@ -210,7 +210,7 @@ public class FlopGameRandomStoreUITask(string _1) : UITask(typeof(FlopGameRandom
 				m_currencyList.Add(needItem.ItemId);
 			}
 		}
-		m_dataList.Sort((RandomStoreItemData randomStoreItemData2, RandomStoreItemData randomStoreItemData3) => (randomStoreItemData2.Config.DisplayOrder - randomStoreItemData3.Config.DisplayOrder != 0) ? (randomStoreItemData2.Config.DisplayOrder - randomStoreItemData3.Config.DisplayOrder) : (randomStoreItemData2.Config.ID - randomStoreItemData3.Config.ID));
+		m_dataList.Sort((RandomStoreItemData p1, RandomStoreItemData p2) => (p1.Config.DisplayOrder - p2.Config.DisplayOrder != 0) ? (p1.Config.DisplayOrder - p2.Config.DisplayOrder) : (p1.Config.ID - p2.Config.ID));
 	}
 
 	protected override void UpdateView()
@@ -219,7 +219,7 @@ public class FlopGameRandomStoreUITask(string _1) : UITask(typeof(FlopGameRandom
 		{
 			m_mainCtrl.InitView(m_currGridInfo, m_dataList, m_currencyList);
 			m_mainCtrl.UpdateCurrency();
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(true, false));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		else
 		{
@@ -227,20 +227,20 @@ public class FlopGameRandomStoreUITask(string _1) : UITask(typeof(FlopGameRandom
 		}
 	}
 
-	private void OnCloseButtonClicked(UIControllerBase _1)
+	private void OnCloseButtonClicked(UIControllerBase p1)
 	{
 		if (Event_OnEnd != null)
 		{
 			Event_OnEnd();
 			Event_OnEnd = null;
 		}
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(false, false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 		});
 	}
 
-	private void OnItemClicked(FlopGameRandomStoreItemUIController _1)
+	private void OnItemClicked(FlopGameRandomStoreItemUIController p1)
 	{
 		Debug.Log("FlopGameRandomStoreUITask OnItemClicked");
 		int err = 0;
@@ -248,15 +248,15 @@ public class FlopGameRandomStoreUITask(string _1) : UITask(typeof(FlopGameRandom
 		{
 			if (m_layerArray[1].State != SceneLayerBase.LayerState.InStack)
 			{
-				m_panelCtrl.UpdateView(_1.m_data, err == 0, _1.m_data.Config.NeedItems, (int num) => OnBuyButtonClicked(_1, num), () =>
+				m_panelCtrl.UpdateView(p1.m_data, err == 0, p1.m_data.Config.NeedItems, (int p3) => OnBuyButtonClicked(p1, p3), () =>
 				{
 					OnCloseItemPanel(null);
 				});
 				SceneManager.Instance.PushLayer(m_layerArray[1]);
-				PlayUIProcess(m_panelCtrl.GetShowOrCloseUIProcess(_1: true));
+				PlayUIProcess(m_panelCtrl.GetShowOrCloseUIProcess(p1: true));
 			}
 		};
-		if (GameStaticVar.gamePlayer._0024Fce(_1.m_data.Pos, _1.m_data.ItemInfo.Id, 1, out var _, out err))
+		if (GameStaticVar.gamePlayer._0024Hde(p1.m_data.Pos, p1.m_data.ItemInfo.Id, 1, out var _, out err))
 		{
 			action();
 		}
@@ -270,12 +270,12 @@ public class FlopGameRandomStoreUITask(string _1) : UITask(typeof(FlopGameRandom
 		}
 	}
 
-	private void OnCloseItemPanel(UIControllerBase _1)
+	private void OnCloseItemPanel(UIControllerBase p1)
 	{
 		Debug.Log("FlopGameRandomStoreUITask OnCloseItemPanel");
 		if (m_layerArray[1].State == SceneLayerBase.LayerState.InStack)
 		{
-			PlayUIProcess(m_panelCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+			PlayUIProcess(m_panelCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 			{
 				SceneManager.Instance.PopLayer(m_layerArray[1]);
 			});
@@ -283,13 +283,13 @@ public class FlopGameRandomStoreUITask(string _1) : UITask(typeof(FlopGameRandom
 		}
 	}
 
-	private bool OnBuyButtonClicked(FlopGameRandomStoreItemUIController _1, int _1)
+	private bool OnBuyButtonClicked(FlopGameRandomStoreItemUIController p1, int p2)
 	{
 		Debug.Log("FlopGameRandomStoreUITask OnBuyButtonClicked");
-		int _2 = 0;
-		if (GameStaticVar.gamePlayer._0024Fce(_1.m_data.Pos, _1.m_data.ItemInfo.Id, _1, out var _, out _2))
+		int p3 = 0;
+		if (GameStaticVar.gamePlayer._0024Hde(p1.m_data.Pos, p1.m_data.ItemInfo.Id, p2, out var _, out p3))
 		{
-			TearlessGateExchangeItemNetTask tearlessGateExchangeItemNetTask = new TearlessGateExchangeItemNetTask(_1.m_data.Pos, _1.m_data.ItemInfo.Id, _1);
+			TearlessGateExchangeItemNetTask tearlessGateExchangeItemNetTask = new TearlessGateExchangeItemNetTask(p1.m_data.Pos, p1.m_data.ItemInfo.Id, p2);
 			tearlessGateExchangeItemNetTask.EventOnStop += (Task task) =>
 			{
 				if (task is TearlessGateExchangeItemNetTask tearlessGateExchangeItemNetTask2)
@@ -302,34 +302,34 @@ public class FlopGameRandomStoreUITask(string _1) : UITask(typeof(FlopGameRandom
 					{
 						ShowRewardUITask.StartUITask(tearlessGateExchangeItemNetTask2.m_returnItems);
 					}
-					_1.m_data.UpdateInfo();
-					_1.UpdateView();
-					Singleton<EventManager>.Instance._0024vNb(EventID.Bag_ItemChange);
+					p1.m_data.UpdateInfo();
+					p1.UpdateView();
+					Singleton<EventManager>.Instance._0024bOb(EventID.Bag_ItemChange);
 					StartUpdatePipeLine();
 				}
 			};
 			return tearlessGateExchangeItemNetTask.Start();
 		}
-		CommonUtility.ShowErrorCodeStringInfo(_2);
+		CommonUtility.ShowErrorCodeStringInfo(p3);
 		return false;
 	}
 
-	private void OnCurrecnyClicked(FlopGameRandomStoreCurrencyUIController _1)
+	private void OnCurrecnyClicked(FlopGameRandomStoreCurrencyUIController p1)
 	{
-		if (_1 != null && _1.m_itemConfig != null)
+		if (p1 != null && p1.m_itemConfig != null)
 		{
-			ItemGetApproachUITask.StartUITask(_1.m_itemConfig.ItemType, _1.m_itemConfig.ID, m_currIntent);
+			ItemGetApproachUITask.StartUITask(p1.m_itemConfig.ItemType, p1.m_itemConfig.ID, m_currIntent);
 		}
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_GateRandomShop);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_currGridInfo = uIIntentCustom.GetClassParam<TearlessGateRandomShopGridInfo>("TearlessGateGridInfo");
 			Event_OnEnd = uIIntentCustom.GetClassParam<Action>("OnEnd");

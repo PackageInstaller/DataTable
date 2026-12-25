@@ -26,32 +26,32 @@ public class FengShenTrainEventGroupUIController : UIControllerBase
 
 		private event Action<int> EventOnButtonClick;
 
-		public void Init(int _1)
+		public void Init(int p1)
 		{
-			m_index = _1;
+			m_index = p1;
 			m_button.onClick.RemoveListener(OnButtonClick);
 			m_button.onClick.AddListener(OnButtonClick);
 			EventOnButtonClick = null;
 		}
 
-		public void SetToUIStateExtra(string _1)
+		public void SetToUIStateExtra(string p1)
 		{
-			m_stateCtrl.SetToUIStateExtra(_1);
+			m_stateCtrl.SetToUIStateExtra(p1);
 		}
 
-		public bool CheckCurrentUIState(string _1)
+		public bool CheckCurrentUIState(string p1)
 		{
-			return m_stateCtrl.CheckCurrentUIState(_1);
+			return m_stateCtrl.CheckCurrentUIState(p1);
 		}
 
-		public void AddClickListener(Action<int> _1)
+		public void AddClickListener(Action<int> p1)
 		{
-			EventOnButtonClick += _1;
+			EventOnButtonClick += p1;
 		}
 
-		public void SetButtonActive(bool _1)
+		public void SetButtonActive(bool p1)
 		{
-			m_button.interactable = _1;
+			m_button.interactable = p1;
 		}
 
 		private void OnButtonClick()
@@ -114,20 +114,20 @@ public class FengShenTrainEventGroupUIController : UIControllerBase
 		}
 		GameObjectUtility.AddControllerToGameObject<FengShenTrainEventToggleUIController>(m_eventToggleItemObj);
 		m_eventTogglePool.Setup(m_eventToggleItemObj, m_eventToggleRoot);
-		m_eventToggleItemObj.SetActiveSafely(_1: false);
+		m_eventToggleItemObj.SetActiveSafely(p2: false);
 		m_eventTextPool.Setup(m_eventDescText.gameObject, m_eventContent.gameObject);
-		m_eventDescText.SetActiveSafely(_1: false);
+		m_eventDescText.SetActiveSafely(p2: false);
 	}
 
-	public void InitEventEffectInfo(FengShenTrainingInfo _1)
+	public void InitEventEffectInfo(FengShenTrainingInfo p1)
 	{
 		StopAllCoroutines();
 		m_scrollRectClickArea.raycastTarget = true;
-		m_trainInfo = _1;
+		m_trainInfo = p1;
 		m_index = 0;
 		if (m_trainInfo.EventEffectGroups.Count > 0)
 		{
-			gameObject.SetActiveSafely(_1: true);
+			gameObject.SetActiveSafely(p2: true);
 			m_eventTextPool.Deactive();
 			m_eventTogglePool.Deactive();
 			m_eventToggleList.Clear();
@@ -135,33 +135,33 @@ public class FengShenTrainEventGroupUIController : UIControllerBase
 			for (int i = 0; i < m_trainInfo.EventEffectGroups.Count; i++)
 			{
 				ConfigDataFengShenEffectGroupInfo configDataFengShenEffectGroupInfo = ConfigDataLoader.Instance.GetConfigDataFengShenEffectGroupInfo(m_trainInfo.EventEffectGroups.get_Item(i).GroupId);
-				bool _2 = false;
-				FengShenTrainEventToggleUIController fengShenTrainEventToggleUIController = m_eventTogglePool.Allocate(out _2);
-				if (_2)
+				bool p2 = false;
+				FengShenTrainEventToggleUIController fengShenTrainEventToggleUIController = m_eventTogglePool.Allocate(out p2);
+				if (p2)
 				{
 					fengShenTrainEventToggleUIController.Init(i);
 					fengShenTrainEventToggleUIController.AddClickListener(OnEventToggleClick);
 				}
 				m_eventToggleList.Add(fengShenTrainEventToggleUIController);
-				_2 = false;
-				Text component = m_eventTextPool.Allocate(out _2).GetComponent<Text>();
+				p2 = false;
+				Text component = m_eventTextPool.Allocate(out p2).GetComponent<Text>();
 				component.SetTextSafely(configDataFengShenEffectGroupInfo.EffectDesc);
 				m_eventTextList.Add(component);
-				m_eventToggleList.get_Item(i).SetActiveSafely(_1: true);
-				m_eventToggleList.get_Item(i).SetButtonActive(_1: true);
+				m_eventToggleList.get_Item(i).SetActiveSafely(p2: true);
+				m_eventToggleList.get_Item(i).SetButtonActive(p1: true);
 			}
 			UpdateEventInfo();
 		}
 		else
 		{
-			gameObject.SetActiveSafely(_1: false);
+			gameObject.SetActiveSafely(p2: false);
 		}
 	}
 
-	private void UpdateEventInfo(bool _1 = true)
+	private void UpdateEventInfo(bool p1 = true)
 	{
 		ConfigDataLoader.Instance.GetConfigDataFengShenEffectGroupInfo(m_trainInfo.EventEffectGroups.get_Item(m_index).GroupId);
-		if (_1)
+		if (p1)
 		{
 			for (int i = 0; i < m_eventTextList.Count; i++)
 			{
@@ -171,11 +171,11 @@ public class FengShenTrainEventGroupUIController : UIControllerBase
 		int lifeTime = m_trainInfo.EventEffectGroups.get_Item(m_index).LifeTime;
 		if (lifeTime == 0)
 		{
-			m_eventReleaseDayText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Common_Remain) + ConfigDataUtils._0024nGb(StringTableId.StringTableId_Forever));
+			m_eventReleaseDayText.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_Common_Remain) + ConfigDataUtils._0024thb(StringTableId.StringTableId_Forever));
 		}
 		else
 		{
-			m_eventReleaseDayText.SetTextSafely(ConfigDataUtils._0024nGb(StringTableId.StringTableId_Common_Remain) + string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XFormat_X_Day), lifeTime));
+			m_eventReleaseDayText.SetTextSafely(ConfigDataUtils._0024thb(StringTableId.StringTableId_Common_Remain) + string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_XFormat_X_Day), lifeTime));
 		}
 		for (int j = 0; j < m_eventToggleList.Count; j++)
 		{
@@ -206,34 +206,34 @@ public class FengShenTrainEventGroupUIController : UIControllerBase
 		}
 	}
 
-	private void OnEventToggleClick(int _1)
+	private void OnEventToggleClick(int p1)
 	{
-		if (m_eventToggleList.IsIndexValid(_1) && m_eventTextList.IsIndexValid(_1) && _1 != m_index)
+		if (m_eventToggleList.IsIndexValid(p1) && m_eventTextList.IsIndexValid(p1) && p1 != m_index)
 		{
 			StopAllCoroutines();
-			StartCoroutine(DoPlayChangeEvent(_1, m_index));
+			StartCoroutine(DoPlayChangeEvent(p1, m_index));
 		}
 	}
 
-	private IEnumerator DoPlayChangeEvent(int _1, int _1)
+	private IEnumerator DoPlayChangeEvent(int p1, int p2)
 	{
 		m_scrollRect.StopMovement();
 		m_scrollRect.enabled = false;
 		m_scrollRectClickArea.raycastTarget = false;
 		for (int i = 0; i < m_eventToggleList.Count; i++)
 		{
-			m_eventToggleList.get_Item(i).SetButtonActive(_1: false);
+			m_eventToggleList.get_Item(i).SetButtonActive(p1: false);
 		}
 		float num = m_eventContent.anchoredPosition.x;
-		int beginIndex = ((_1 < _1) ? _1 : _1);
-		int endIndex = ((_1 < _1) ? _1 : _1);
+		int beginIndex = ((p2 < p1) ? p2 : p1);
+		int endIndex = ((p2 < p1) ? p1 : p2);
 		for (int j = beginIndex; j <= endIndex; j++)
 		{
-			m_eventTextList.get_Item(j).SetActiveSafely(_1: true);
+			m_eventTextList.get_Item(j).SetActiveSafely(p2: true);
 		}
-		if (_1 > _1)
+		if (p2 > p1)
 		{
-			for (int num2 = _1 - 1; num2 >= _1; num2--)
+			for (int num2 = p2 - 1; num2 >= p1; num2--)
 			{
 				num -= m_eventTextList.get_Item(num2).rectTransform.rect.width + m_eventLayout.spacing;
 			}
@@ -244,7 +244,7 @@ public class FengShenTrainEventGroupUIController : UIControllerBase
 		LayoutRebuilder.ForceRebuildLayoutImmediate(m_scrollRect.viewport);
 		float startX = m_eventContent.anchoredPosition.x;
 		float endX = 0f;
-		if (_1 < _1)
+		if (p2 < p1)
 		{
 			for (int k = beginIndex; k <= endIndex; k++)
 			{
@@ -277,18 +277,18 @@ public class FengShenTrainEventGroupUIController : UIControllerBase
 			if (num4 != m_index)
 			{
 				m_index = num4;
-				UpdateEventInfo(_1: false);
+				UpdateEventInfo(p1: false);
 			}
 			yield return null;
 		}
-		m_index = _1;
+		m_index = p1;
 		UpdateEventInfo();
 		anchoredPosition = m_eventContent.anchoredPosition;
 		anchoredPosition.x = 0f;
 		m_eventContent.anchoredPosition = anchoredPosition;
 		for (int m = 0; m < m_eventToggleList.Count; m++)
 		{
-			m_eventToggleList.get_Item(m).SetButtonActive(_1: true);
+			m_eventToggleList.get_Item(m).SetButtonActive(p1: true);
 		}
 		m_scrollRect.enabled = true;
 		m_scrollRect.StopMovement();

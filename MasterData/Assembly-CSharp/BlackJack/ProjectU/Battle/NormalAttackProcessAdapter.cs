@@ -29,7 +29,7 @@ public class NormalAttackProcessAdapter : AttackBaseProcessAdapter
 	protected override void OnInit()
 	{
 		base.OnInit();
-		m_isAttackerOwnerTeam = m_attackProcess.m_owner._0024GFC()._0024Uub();
+		m_isAttackerOwnerTeam = m_attackProcess.m_owner._0024cGC()._0024cvb();
 		m_hitProcess = FindActionProcessByProcessType(ProcessType.ProcessType_OnHit) as ActionProcessOnHit;
 		InitHitter();
 		m_canIgnoreDistance = false;
@@ -70,8 +70,8 @@ public class NormalAttackProcessAdapter : AttackBaseProcessAdapter
 		}
 		if (!string.IsNullOrEmpty(text))
 		{
-			DramaTimeline dramaTimeline = BattleHelper._0024Xub(m_attacker, text, m_skillAnnounceEfxIds, _1: false, attackProcess.Type);
-			sequenceProcessClip.Add(WaitDramaTimelineProcessClip.Create(dramaTimeline, _1: true, OnAnnounceEnd));
+			DramaTimeline p = BattleHelper._0024fvb(m_attacker, text, m_skillAnnounceEfxIds, p4: false, attackProcess.Type);
+			sequenceProcessClip.Add(WaitDramaTimelineProcessClip.Create(p, p2: true, OnAnnounceEnd));
 		}
 		if (!m_canIgnoreDistance)
 		{
@@ -91,12 +91,12 @@ public class NormalAttackProcessAdapter : AttackBaseProcessAdapter
 				AudioPlayUtility.Play3DSound(voice, m_attacker.soundRoot);
 			}));
 		}
-		sequenceProcessClip.Add(m_dramaHandler.GetDramaTimelineProcessClip(out var ));
-		sequenceProcessClip.Add(DelayProcessClip.Create(GetActionsInterval(), _1: true));
-		sequenceProcessClip.Add(NotifyActorCombatActNameProcessClip.Create(CombatActType.None, _1: false));
+		sequenceProcessClip.Add(m_dramaHandler.GetDramaTimelineProcessClip(out var p2));
+		sequenceProcessClip.Add(DelayProcessClip.Create(GetActionsInterval(), p2: true));
+		sequenceProcessClip.Add(NotifyActorCombatActNameProcessClip.Create(CombatActType.None, p2: false));
 		ParallelProcessClip parallelProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<ParallelProcessClip>();
 		parallelProcessClip.Add(sequenceProcessClip);
-		parallelProcessClip.Add(GetLastDramaFinishClip());
+		parallelProcessClip.Add(GetLastDramaFinishClip(p2));
 		return parallelProcessClip;
 	}
 
@@ -148,8 +148,8 @@ public class NormalAttackProcessAdapter : AttackBaseProcessAdapter
 	{
 		if (m_hitProcess != null && !(m_hitter != null))
 		{
-			int num = m_hitProcess.m_owner._0024AFC();
-			m_hitter = BattleSceneActorManager.Instance.GetSceneActor(num);
+			int p = m_hitProcess.m_owner._0024wgC();
+			m_hitter = BattleSceneActorManager.Instance.GetSceneActor(p);
 			m_isDodge = m_hitProcess.m_damageInfo.m_damageFlag == 2;
 		}
 	}
@@ -226,23 +226,23 @@ public class NormalAttackProcessAdapter : AttackBaseProcessAdapter
 					num += m_characterMotion.m_units.get_Item(i).m_motionDistance;
 				}
 			}
-			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(nextAttackProcess.m_owner._0024AFC());
+			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(nextAttackProcess.m_owner._0024wgC());
 			if (sceneActor != null)
 			{
 				ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(nextAttackProcess.m_skillId);
-				ConfigDataCharacterShowInfo configDataCharacterShowInfo = null;
+				ConfigDataCharacterShowInfo p = null;
 				if (m_attacker != null && m_attacker.BattleActorInfo != null)
 				{
-					configDataCharacterShowInfo = m_attacker.BattleActorInfo.CharacterShowInfo;
+					p = m_attacker.BattleActorInfo.CharacterShowInfo;
 				}
-				ConfigDataDramaBehavior configDataDramaBehavior = ConfigDataLoader.Instance.GetConfigDataDramaBehavior(BattleHelper._0024zub(configDataCharacterShowInfo, configDataSkillInfo, nextAttackProcess.Type));
-				return sceneActor.GetCharacterMotion(configDataDramaBehavior.Animation)._0024Btb(distancePreBattle + num - m_characterMotion.m_moveLength);
+				ConfigDataDramaBehavior configDataDramaBehavior = ConfigDataLoader.Instance.GetConfigDataDramaBehavior(BattleHelper._0024Gvb(p, configDataSkillInfo, nextAttackProcess.Type));
+				return sceneActor.GetCharacterMotion(configDataDramaBehavior.Animation)._0024jTb(distancePreBattle + num - m_characterMotion.m_moveLength);
 			}
 		}
 		return false;
 	}
 
-	public override float GetOnHitMoveLength(int _1)
+	public override float GetOnHitMoveLength(int p1)
 	{
 		if (m_characterMotion == null)
 		{
@@ -253,30 +253,30 @@ public class NormalAttackProcessAdapter : AttackBaseProcessAdapter
 		{
 			flag = nextAttackProcess.Type == ProcessType.ProcessType_NormalFightBack || nextAttackProcess.Type == ProcessType.ProcessType_NormalChasingStrike;
 		}
-		if ((_1 == m_characterMotion.m_units.Count - 1) & flag)
+		if ((p1 == m_characterMotion.m_units.Count - 1) & flag)
 		{
 			float num = 0f;
 			for (int i = 0; i < m_characterMotion.m_units.Count - 1; i++)
 			{
 				num += m_characterMotion.m_units.get_Item(i).m_motionDistance;
 			}
-			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(nextAttackProcess.m_owner._0024AFC());
+			SceneActorBase sceneActor = BattleSceneActorManager.Instance.GetSceneActor(nextAttackProcess.m_owner._0024wgC());
 			if (sceneActor != null)
 			{
 				ConfigDataSkillInfo configDataSkillInfo = ConfigDataLoader.Instance.GetConfigDataSkillInfo(nextAttackProcess.m_skillId);
-				ConfigDataCharacterShowInfo configDataCharacterShowInfo = null;
+				ConfigDataCharacterShowInfo p2 = null;
 				if (m_attacker != null && m_attacker.BattleActorInfo != null)
 				{
-					configDataCharacterShowInfo = m_attacker.BattleActorInfo.CharacterShowInfo;
+					p2 = m_attacker.BattleActorInfo.CharacterShowInfo;
 				}
-				ConfigDataDramaBehavior configDataDramaBehavior = ConfigDataLoader.Instance.GetConfigDataDramaBehavior(BattleHelper._0024zub(configDataCharacterShowInfo, configDataSkillInfo, nextAttackProcess.Type));
+				ConfigDataDramaBehavior configDataDramaBehavior = ConfigDataLoader.Instance.GetConfigDataDramaBehavior(BattleHelper._0024Gvb(p2, configDataSkillInfo, nextAttackProcess.Type));
 				CharacterMotion characterMotion = sceneActor.GetCharacterMotion(configDataDramaBehavior.Animation);
 				return m_distancePreBattle + num + characterMotion.SuitDistance - m_characterMotion.m_moveLength;
 			}
 		}
-		else if (_1 < m_characterMotion.m_units.Count - 1)
+		else if (p1 < m_characterMotion.m_units.Count - 1)
 		{
-			return m_characterMotion.m_units.get_Item(_1).m_motionDistance;
+			return m_characterMotion.m_units.get_Item(p1).m_motionDistance;
 		}
 		return 0f;
 	}

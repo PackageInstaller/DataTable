@@ -6,34 +6,34 @@ namespace BlackJack.ProjectU.Common;
 public class PlayerSimpleInfo
 {
 	[CompilerGenerated]
-	private string _0024JY;
+	private string _0024az;
 
 	[CompilerGenerated]
-	private string _0024kY;
+	private string _0024Az;
 
 	[CompilerGenerated]
-	private int _0024KY;
+	private int _0024bz;
 
 	[CompilerGenerated]
-	private long _0024lY;
+	private long _0024Bz;
 
 	[CompilerGenerated]
-	private long _0024LY;
+	private long _0024cz;
 
 	[CompilerGenerated]
-	private int _0024mY;
+	private int _0024Cz;
 
 	public string UserId
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024JY;
+			return _0024az;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024JY = value;
+			_0024az = value;
 		}
 	}
 
@@ -42,12 +42,12 @@ public class PlayerSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024kY;
+			return _0024Az;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024kY = value;
+			_0024Az = value;
 		}
 	}
 
@@ -56,12 +56,12 @@ public class PlayerSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024KY;
+			return _0024bz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024KY = value;
+			_0024bz = value;
 		}
 	}
 
@@ -70,12 +70,12 @@ public class PlayerSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024lY;
+			return _0024Bz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024lY = value;
+			_0024Bz = value;
 		}
 	}
 
@@ -84,12 +84,12 @@ public class PlayerSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024LY;
+			return _0024cz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024LY = value;
+			_0024cz = value;
 		}
 	}
 
@@ -99,12 +99,12 @@ public class PlayerSimpleInfo
 		[CompilerGenerated]
 		get
 		{
-			return _0024mY;
+			return _0024Cz;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024mY = value;
+			_0024Cz = value;
 		}
 	}
 }

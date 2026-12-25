@@ -12,10 +12,10 @@ public class BackFlowActivityMissionScoreGetRewardNetTask : NetWorkTaskBase
 
 	public List<BagItem> RewardItems { get; private set; }
 
-	public BackFlowActivityMissionScoreGetRewardNetTask(int _1)
-		: base(10f, true, false)
+	public BackFlowActivityMissionScoreGetRewardNetTask(int p1)
+		: base(10f, p2: true, p3: false)
 	{
-		m_index = _1;
+		m_index = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -43,15 +43,15 @@ public class BackFlowActivityMissionScoreGetRewardNetTask : NetWorkTaskBase
 		LBBackFlowOperationalActivityBase backFlowActivityBase = OperateBackFlowUtil.GetBackFlowActivityBase();
 		if (projectUPlayerContext != null && backFlowActivityBase != null)
 		{
-			flag |= projectUPlayerContext.SendBackFlowActivityMissionRewardReq(backFlowActivityBase._0024PIe(), m_index);
+			flag |= projectUPlayerContext.SendBackFlowActivityMissionRewardReq(backFlowActivityBase._0024Eke(), m_index);
 		}
 		return flag;
 	}
 
-	private void OnOperationalActivityGainRewardAck(int _1, List<BagItem> _1)
+	private void OnOperationalActivityGainRewardAck(int p1, List<BagItem> p2)
 	{
-		Result = _1;
-		RewardItems = _1;
+		Result = p1;
+		RewardItems = p2;
 		OnTransactionComplete();
 	}
 }

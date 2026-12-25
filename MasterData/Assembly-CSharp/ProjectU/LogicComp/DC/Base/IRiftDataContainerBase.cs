@@ -6,39 +6,39 @@ namespace ProjectU.LogicComp.DC.Base;
 
 public interface IRiftDataContainerBase
 {
-	bool IsSectionCompleted(int _1);
+	bool IsSectionCompleted(int p1);
 
-	void AddCompletedSection(int _1);
+	void AddCompletedSection(int p1);
 
 	List<int> GetCompleteSectionIds();
 
-	RiftChapterInfo GetChapterInfo(int _1);
+	RiftChapterInfo GetChapterInfo(int p1);
 
-	void AddChapterInfo(RiftChapterInfo _1);
+	void AddChapterInfo(RiftChapterInfo p1);
 
 	List<RiftChapterInfo> GetChapterInfos();
 
-	void UpdateChapterInfo(RiftChapterInfo _1);
+	void UpdateChapterInfo(RiftChapterInfo p1);
 
-	void AddGainedRewardIndex(int _1, int _1);
+	void AddGainedRewardIndex(int p1, int p2);
 
-	RiftBattleLevelInfo GetLevelInfoBySectionId(int _1);
+	RiftBattleLevelInfo GetLevelInfoBySectionId(int p1);
 
-	void AddLevelInfo(RiftBattleLevelInfo _1);
+	void AddLevelInfo(RiftBattleLevelInfo p1);
 
-	void UpdateLevelInfo(RiftBattleLevelInfo _1);
+	void UpdateLevelInfo(RiftBattleLevelInfo p1);
 
-	void CostBattleLevelChallengeNums(int _1, int _1);
+	void CostBattleLevelChallengeNums(int p1, int p2);
 
-	void UpdateBattleLevelGrade(int _1, RiftSectionGradeType _1);
+	void UpdateBattleLevelGrade(int p1, RiftSectionGradeType p2);
 
 	void ResetBattleLeveChallengeNums();
 
-	void RemoveCompletedSection(int _1);
+	void RemoveCompletedSection(int p1);
 
 	void ClearCompleteSections();
 
-	void RemoveCompleteChapter(int _1);
+	void RemoveCompleteChapter(int p1);
 
 	void ClearChapters();
 
@@ -46,15 +46,15 @@ public interface IRiftDataContainerBase
 
 	int GetLastTotalStarCountRank();
 
-	void SetLastTotalStarCountRank(int _1);
+	void SetLastTotalStarCountRank(int p1);
 
 	int GetTotalAchievementCount();
 
 	int GetLastTotalAchievementCountRank();
 
-	void SetLastTotalAchievementCountRank(int _1);
+	void SetLastTotalAchievementCountRank(int p1);
 
-	void AddTotalAchievementCount(int _1);
+	void AddTotalAchievementCount(int p1);
 
-	void SetTotalAchievementCount(int _1);
+	void SetTotalAchievementCount(int p1);
 }

@@ -24,125 +24,125 @@ public class OperateActivityUIUtil
 		return GetValidActivity(null);
 	}
 
-	public static bool GetValidActivity(List<ILBOperationalActivityBase> _1, bool _1 = true)
+	public static bool GetValidActivity(List<ILBOperationalActivityBase> p1, bool p2 = true)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return false;
 		}
 		bool result = false;
-		foreach (ILBOperationalActivityBase item in projectUPlayerContext.GamePlayer._0024tYD())
+		foreach (ILBOperationalActivityBase item in projectUPlayerContext.GamePlayer._0024vZD())
 		{
-			if (IsValidOperateActivity(item, _1))
+			if (IsValidOperateActivity(item, p2))
 			{
 				result = true;
-				_1?.Add(item);
+				p1?.Add(item);
 			}
 		}
 		return result;
 	}
 
-	public static bool IsValidActivity(ILBOperationalActivityBase _1, bool _1 = true)
+	public static bool IsValidActivity(ILBOperationalActivityBase p1, bool p2 = true)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return false;
 		}
-		if (_1 == null || _1._0024QIe() == null)
+		if (p1 == null || p1._0024Fke() == null)
 		{
 			return false;
 		}
-		if (_1 && (!_1._0024vIe(projectUPlayerContext.GetCurrServerTime()) || _1._0024UIe(projectUPlayerContext.GetCurrServerTime())))
+		if (p2 && (!p1._0024kke(projectUPlayerContext.GetCurrServerTime()) || p1._0024Jke(projectUPlayerContext.GetCurrServerTime())))
 		{
 			return false;
 		}
 		string channelID = Singleton<SDKProxy>.Instance.GetChannelID();
-		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_OperationalActivity, _1._0024pIe(), _1: false, string.IsNullOrEmpty(channelID) ? null : channelID))
+		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_OperationalActivity, p1._0024eke(), p3: false, string.IsNullOrEmpty(channelID) ? null : channelID))
 		{
 			return false;
 		}
-		if (!IsActivityUnLock(_1))
+		if (!IsActivityUnLock(p1))
 		{
 			return false;
 		}
-		ConfigDataOperationalPanelParam configDataOperationalPanelParam = ConfigDataLoader.Instance.GetConfigDataOperationalPanelParam(_1._0024QIe().PanelParam);
-		if (configDataOperationalPanelParam.PanelClose == OperationalPanelCloseType.OperationalPanelCloseType_Complete && (IsActivityCompleted(_1) || IsActivityRewarded(_1)))
+		ConfigDataOperationalPanelParam configDataOperationalPanelParam = ConfigDataLoader.Instance.GetConfigDataOperationalPanelParam(p1._0024Fke().PanelParam);
+		if (configDataOperationalPanelParam.PanelClose == OperationalPanelCloseType.OperationalPanelCloseType_Complete && (IsActivityCompleted(p1) || IsActivityRewarded(p1)))
 		{
 			return false;
 		}
-		if (configDataOperationalPanelParam.PanelClose == OperationalPanelCloseType.OperationalPanelCloseType_GetReward && IsActivityRewarded(_1))
+		if (configDataOperationalPanelParam.PanelClose == OperationalPanelCloseType.OperationalPanelCloseType_GetReward && IsActivityRewarded(p1))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public static bool IsActivityOpen(ILBOperationalActivityBase _1)
+	public static bool IsActivityOpen(ILBOperationalActivityBase p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return false;
 		}
-		if (_1 == null || _1._0024QIe() == null)
+		if (p1 == null || p1._0024Fke() == null)
 		{
 			return false;
 		}
-		if (!_1._0024vIe(projectUPlayerContext.GetCurrServerTime()) || _1._0024UIe(projectUPlayerContext.GetCurrServerTime()))
+		if (!p1._0024kke(projectUPlayerContext.GetCurrServerTime()) || p1._0024Jke(projectUPlayerContext.GetCurrServerTime()))
 		{
 			return false;
 		}
 		string channelID = Singleton<SDKProxy>.Instance.GetChannelID();
-		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_OperationalActivity, _1._0024pIe(), _1: false, string.IsNullOrEmpty(channelID) ? null : channelID))
+		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_OperationalActivity, p1._0024eke(), p3: false, string.IsNullOrEmpty(channelID) ? null : channelID))
 		{
 			return false;
 		}
-		if (!IsActivityUnLock(_1))
+		if (!IsActivityUnLock(p1))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public static bool IsActivityRunning(ILBOperationalActivityBase _1)
+	public static bool IsActivityRunning(ILBOperationalActivityBase p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return false;
 		}
-		if (_1 == null || _1._0024QIe() == null)
+		if (p1 == null || p1._0024Fke() == null)
 		{
 			return false;
 		}
-		if (!_1._0024VIe(projectUPlayerContext.GetCurrServerTime()) || _1._0024uIe(projectUPlayerContext.GetCurrServerTime()))
+		if (!p1._0024Kke(projectUPlayerContext.GetCurrServerTime()) || p1._0024jke(projectUPlayerContext.GetCurrServerTime()))
 		{
 			return false;
 		}
 		string channelID = Singleton<SDKProxy>.Instance.GetChannelID();
-		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_OperationalActivity, _1._0024pIe(), _1: false, string.IsNullOrEmpty(channelID) ? null : channelID))
+		if (UIUtility.CheckFunctionGMTClose(LockedGameFunction.LockedGameFunction_OperationalActivity, p1._0024eke(), p3: false, string.IsNullOrEmpty(channelID) ? null : channelID))
 		{
 			return false;
 		}
-		if (!IsActivityUnLock(_1))
+		if (!IsActivityUnLock(p1))
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public static bool IsActivityOpen(int _1, bool _1 = false)
+	public static bool IsActivityOpen(int p1, bool p2 = false)
 	{
-		ILBOperationalActivityBase activityInfo = GetActivityInfo(_1);
+		ILBOperationalActivityBase activityInfo = GetActivityInfo(p1);
 		if (activityInfo == null)
 		{
-			if (_1)
+			if (p2)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 			}
 			return false;
 		}
-		if (activityInfo != null && !activityInfo._0024tIe(GameStaticVar.playerContext.GetCurrServerTime()))
+		if (activityInfo != null && !activityInfo._0024ike(GameStaticVar.playerContext.GetCurrServerTime()))
 		{
-			if (_1)
+			if (p2)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 			}
@@ -151,77 +151,77 @@ public class OperateActivityUIUtil
 		return true;
 	}
 
-	public static bool IsValidOperateActivity(ILBOperationalActivityBase _1, bool _1 = true)
+	public static bool IsValidOperateActivity(ILBOperationalActivityBase p1, bool p2 = true)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return false;
 		}
-		if (_1 == null || _1._0024QIe() == null)
+		if (p1 == null || p1._0024Fke() == null)
 		{
 			return false;
 		}
-		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_ShareActivity || _1._0024qIe() == OperationalActivityType.OperationalActivityType_BackFlow)
+		if (p1._0024fke() == OperationalActivityType.OperationalActivityType_ShareActivity || p1._0024fke() == OperationalActivityType.OperationalActivityType_BackFlow)
 		{
 			return false;
 		}
-		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_PlayerLevelUp && _1._0024QIe().ActivityClientType == OperationalActivityType.OperationalActivityType_PlayerLevelUp)
+		if (p1._0024fke() == OperationalActivityType.OperationalActivityType_PlayerLevelUp && p1._0024Fke().ActivityClientType == OperationalActivityType.OperationalActivityType_PlayerLevelUp)
 		{
 			return false;
 		}
-		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_CharacterSkinReClaim && !GameStaticVar.gamePlayer._0024Zae(_1._0024PIe(), out var _))
+		if (p1._0024fke() == OperationalActivityType.OperationalActivityType_CharacterSkinReClaim && !GameStaticVar.gamePlayer._0024BBe(p1._0024Eke(), out var _))
 		{
 			return false;
 		}
-		if (_1._0024QIe().ShowPlayerLevel > projectUPlayerContext.GamePlayer._0024uiD())
+		if (p1._0024Fke().ShowPlayerLevel > projectUPlayerContext.GamePlayer._0024wjD())
 		{
 			return false;
 		}
-		if (IsPastActivity(_1._0024pIe()))
+		if (IsPastActivity(p1._0024eke()))
 		{
 			return false;
 		}
-		return IsValidActivity(_1, _1);
+		return IsValidActivity(p1, p2);
 	}
 
-	public static ILBOperationalActivityBase GetActivityInfo(OperationalActivityType _1)
-	{
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
-		{
-			return null;
-		}
-		return projectUPlayerContext.GamePlayer._0024xYD(_1);
-	}
-
-	public static ILBOperationalActivityBase GetActivityInfo(int _1)
+	public static ILBOperationalActivityBase GetActivityInfo(OperationalActivityType p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return null;
 		}
-		return projectUPlayerContext.GamePlayer._0024VYD(_1);
+		return projectUPlayerContext.GamePlayer._0024zZD(p1);
 	}
 
-	public static ILBOperationalActivityBase GetActivityInfo(ulong _1)
+	public static ILBOperationalActivityBase GetActivityInfo(int p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return null;
 		}
-		return projectUPlayerContext.GamePlayer._0024vYD(_1);
+		return projectUPlayerContext.GamePlayer._0024XZD(p1);
 	}
 
-	public static int GetMissionIndex(ILBOperationalActivityBase _1, ActivityParam _1)
+	public static ILBOperationalActivityBase GetActivityInfo(ulong p1)
 	{
-		if (_1 == null || _1 == null)
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
+		{
+			return null;
+		}
+		return projectUPlayerContext.GamePlayer._0024xZD(p1);
+	}
+
+	public static int GetMissionIndex(ILBOperationalActivityBase p1, ActivityParam p2)
+	{
+		if (p1 == null || p2 == null)
 		{
 			return -1;
 		}
-		RepeatedField<ActivityParam> operationalActivityParms = _1._0024QIe().OperationalActivityParms;
+		RepeatedField<ActivityParam> operationalActivityParms = p1._0024Fke().OperationalActivityParms;
 		int result = -1;
 		for (int i = 0; i < operationalActivityParms.Count; i++)
 		{
-			if (operationalActivityParms.get_Item(i) == _1)
+			if (operationalActivityParms.get_Item(i) == p2)
 			{
 				result = i;
 				break;
@@ -230,15 +230,15 @@ public class OperateActivityUIUtil
 		return result;
 	}
 
-	public static int GetMissionProgress(ILBOperationalActivityBase _1, ActivityParam _1)
+	public static int GetMissionProgress(ILBOperationalActivityBase p1, ActivityParam p2)
 	{
-		ILBMissionOperationalActivityBase iLBMissionOperationalActivityBase = _1 as ILBMissionOperationalActivityBase;
-		int missionIndex = GetMissionIndex(_1, _1);
+		ILBMissionOperationalActivityBase iLBMissionOperationalActivityBase = p1 as ILBMissionOperationalActivityBase;
+		int missionIndex = GetMissionIndex(p1, p2);
 		if (missionIndex < 0 || iLBMissionOperationalActivityBase == null)
 		{
 			return 0;
 		}
-		List<EmbedMissionInfoForClient> list = iLBMissionOperationalActivityBase._0024NIe();
+		List<EmbedMissionInfoForClient> list = iLBMissionOperationalActivityBase._0024Cke();
 		if (missionIndex >= list.Count)
 		{
 			return 0;
@@ -246,26 +246,26 @@ public class OperateActivityUIUtil
 		return list.get_Item(missionIndex).Progress;
 	}
 
-	public static List<BagItem> GetRewardItems(ILBOperationalActivityBase _1, ActivityParam _1)
+	public static List<BagItem> GetRewardItems(ILBOperationalActivityBase p1, ActivityParam p2)
 	{
-		int missionIndex = GetMissionIndex(_1, _1);
-		if (missionIndex >= 0 && missionIndex < _1._0024QIe().Reward.Count)
+		int missionIndex = GetMissionIndex(p1, p2);
+		if (missionIndex >= 0 && missionIndex < p1._0024Fke().Reward.Count)
 		{
-			CommonLogicUtil.ConvertDropIdToBagItemBase(_1._0024QIe().Reward.get_Item(missionIndex), out var _2);
-			return _2;
+			CommonLogicUtil.ConvertDropIdToBagItemBase(p1._0024Fke().Reward.get_Item(missionIndex), out var p3);
+			return p3;
 		}
 		return null;
 	}
 
-	public static OperationalActivityMissionStatus GetMissionStatus(ILBOperationalActivityBase _1, ActivityParam _1)
+	public static OperationalActivityMissionStatus GetMissionStatus(ILBOperationalActivityBase p1, ActivityParam p2)
 	{
-		ILBMissionOperationalActivityBase iLBMissionOperationalActivityBase = _1 as ILBMissionOperationalActivityBase;
-		int missionIndex = GetMissionIndex(_1, _1);
+		ILBMissionOperationalActivityBase iLBMissionOperationalActivityBase = p1 as ILBMissionOperationalActivityBase;
+		int missionIndex = GetMissionIndex(p1, p2);
 		if (missionIndex < 0 || iLBMissionOperationalActivityBase == null)
 		{
 			return OperationalActivityMissionStatus.Completed;
 		}
-		List<EmbedMissionInfoForClient> list = iLBMissionOperationalActivityBase._0024NIe();
+		List<EmbedMissionInfoForClient> list = iLBMissionOperationalActivityBase._0024Cke();
 		if (missionIndex >= list.Count)
 		{
 			return OperationalActivityMissionStatus.Completed;
@@ -273,15 +273,15 @@ public class OperateActivityUIUtil
 		return list.get_Item(missionIndex).Status;
 	}
 
-	public static bool CanMissionGetReward(ILBOperationalActivityBase _1, ActivityParam _1)
+	public static bool CanMissionGetReward(ILBOperationalActivityBase p1, ActivityParam p2)
 	{
-		ILBMissionOperationalActivityBase iLBMissionOperationalActivityBase = _1 as ILBMissionOperationalActivityBase;
-		int missionIndex = GetMissionIndex(_1, _1);
+		ILBMissionOperationalActivityBase iLBMissionOperationalActivityBase = p1 as ILBMissionOperationalActivityBase;
+		int missionIndex = GetMissionIndex(p1, p2);
 		if (missionIndex < 0 || iLBMissionOperationalActivityBase == null)
 		{
 			return false;
 		}
-		List<EmbedMissionInfoForClient> list = iLBMissionOperationalActivityBase._0024NIe();
+		List<EmbedMissionInfoForClient> list = iLBMissionOperationalActivityBase._0024Cke();
 		if (missionIndex >= list.Count)
 		{
 			return false;
@@ -289,15 +289,15 @@ public class OperateActivityUIUtil
 		return list.get_Item(missionIndex).Status == OperationalActivityMissionStatus.Completed;
 	}
 
-	public static EmbedMissionInfoForClient GetMissionInfoForClient(ILBOperationalActivityBase _1, ActivityParam _1)
+	public static EmbedMissionInfoForClient GetMissionInfoForClient(ILBOperationalActivityBase p1, ActivityParam p2)
 	{
-		ILBMissionOperationalActivityBase iLBMissionOperationalActivityBase = _1 as ILBMissionOperationalActivityBase;
-		int missionIndex = GetMissionIndex(_1, _1);
+		ILBMissionOperationalActivityBase iLBMissionOperationalActivityBase = p1 as ILBMissionOperationalActivityBase;
+		int missionIndex = GetMissionIndex(p1, p2);
 		if (missionIndex < 0 || iLBMissionOperationalActivityBase == null)
 		{
 			return null;
 		}
-		List<EmbedMissionInfoForClient> list = iLBMissionOperationalActivityBase._0024NIe();
+		List<EmbedMissionInfoForClient> list = iLBMissionOperationalActivityBase._0024Cke();
 		if (missionIndex >= list.Count)
 		{
 			return null;
@@ -305,14 +305,14 @@ public class OperateActivityUIUtil
 		return list.get_Item(missionIndex);
 	}
 
-	public static bool CanMissionRewardSelect(ILBOperationalActivityBase _1, ActivityParam _1)
+	public static bool CanMissionRewardSelect(ILBOperationalActivityBase p1, ActivityParam p2)
 	{
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = _1._0024QIe();
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = p1._0024Fke();
 		if (configDataOperationalActivityInfo == null)
 		{
 			return false;
 		}
-		int missionIndex = GetMissionIndex(_1, _1);
+		int missionIndex = GetMissionIndex(p1, p2);
 		if (configDataOperationalActivityInfo.IsRechargeRebatesMultiRewardMode(missionIndex))
 		{
 			return true;
@@ -320,21 +320,21 @@ public class OperateActivityUIUtil
 		return false;
 	}
 
-	public static bool IsActivityCompleted(ILBOperationalActivityBase _1)
+	public static bool IsActivityCompleted(ILBOperationalActivityBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return true;
 		}
-		if (GetActivityClientLogicType(_1) == OperationalActivityType.OperationalActivityType_RechargeBenefit)
+		if (GetActivityClientLogicType(p1) == OperationalActivityType.OperationalActivityType_RechargeBenefit)
 		{
 			return true;
 		}
-		if (!(_1 is ILBMissionOperationalActivityBase iLBMissionOperationalActivityBase))
+		if (!(p1 is ILBMissionOperationalActivityBase iLBMissionOperationalActivityBase))
 		{
 			return true;
 		}
-		foreach (EmbedMissionInfoForClient item in iLBMissionOperationalActivityBase._0024NIe())
+		foreach (EmbedMissionInfoForClient item in iLBMissionOperationalActivityBase._0024Cke())
 		{
 			if (item.Status == OperationalActivityMissionStatus.UnCompleted)
 			{
@@ -344,20 +344,20 @@ public class OperateActivityUIUtil
 		return true;
 	}
 
-	public static bool IsActivityRewarded(ILBOperationalActivityBase _1)
+	public static bool IsActivityRewarded(ILBOperationalActivityBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return true;
 		}
-		switch (GetActivityClientLogicType(_1))
+		switch (GetActivityClientLogicType(p1))
 		{
 		case OperationalActivityType.OperationalActivityType_RechargeBenefit:
-			if (!(_1 is LBRechargeBenefitOperationalActivityBase lBRechargeBenefitOperationalActivityBase) || lBRechargeBenefitOperationalActivityBase._0024ydc() == null)
+			if (!(p1 is LBRechargeBenefitOperationalActivityBase lBRechargeBenefitOperationalActivityBase) || lBRechargeBenefitOperationalActivityBase._0024mec() == null)
 			{
 				return true;
 			}
-			if (lBRechargeBenefitOperationalActivityBase._0024ydc() is RechargeBenefitOperationActivityInfo { LinkInfo: not null } rechargeBenefitOperationActivityInfo)
+			if (lBRechargeBenefitOperationalActivityBase._0024mec() is RechargeBenefitOperationActivityInfo { LinkInfo: not null } rechargeBenefitOperationActivityInfo)
 			{
 				return !rechargeBenefitOperationActivityInfo.LinkInfo.IsCanGet;
 			}
@@ -365,12 +365,12 @@ public class OperateActivityUIUtil
 		case OperationalActivityType.OperationalActivityType_WeekFund:
 		{
 			ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-			FundInfo fundInfo = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024dUD() : null);
+			FundInfo fundInfo = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024fVD() : null);
 			if (fundInfo == null)
 			{
 				return true;
 			}
-			if (!fundInfo.IsActive && projectUPlayerContext.GetCurrServerTime() >= _1._0024sIe())
+			if (!fundInfo.IsActive && projectUPlayerContext.GetCurrServerTime() >= p1._0024hke())
 			{
 				return true;
 			}
@@ -388,9 +388,9 @@ public class OperateActivityUIUtil
 		case OperationalActivityType.OperationalActivityType_AlipayActivity:
 		{
 			int num = 0;
-			if (_1._0024QIe().OperationalActivityParms.Count > 1)
+			if (p1._0024Fke().OperationalActivityParms.Count > 1)
 			{
-				num = _1._0024QIe().OperationalActivityParms.get_Item(1).P1;
+				num = p1._0024Fke().OperationalActivityParms.get_Item(1).P1;
 			}
 			if (num <= 0)
 			{
@@ -399,19 +399,19 @@ public class OperateActivityUIUtil
 			return IsGiftStoreItemSellOut(num);
 		}
 		case OperationalActivityType.OperationalActivityType_ShenLinJinDanZengLi:
-			return (_1 as ILBJinDanZengLiOperationalActivityBase)._0024Cje();
+			return (p1 as ILBJinDanZengLiOperationalActivityBase)._0024Rke();
 		case OperationalActivityType.OperationalActivityType_AccumulateSelectCard:
-			if (_1 is ILBAccumulateSelectCardOperationalActivityBase iLBAccumulateSelectCardOperationalActivityBase)
+			if (p1 is ILBAccumulateSelectCardOperationalActivityBase iLBAccumulateSelectCardOperationalActivityBase)
 			{
-				return iLBAccumulateSelectCardOperationalActivityBase._0024BIe();
+				return iLBAccumulateSelectCardOperationalActivityBase._0024QJe();
 			}
 			return true;
 		default:
-			if (!(_1 is ILBMissionOperationalActivityBase iLBMissionOperationalActivityBase))
+			if (!(p1 is ILBMissionOperationalActivityBase iLBMissionOperationalActivityBase))
 			{
 				return true;
 			}
-			foreach (EmbedMissionInfoForClient item2 in iLBMissionOperationalActivityBase._0024NIe())
+			foreach (EmbedMissionInfoForClient item2 in iLBMissionOperationalActivityBase._0024Cke())
 			{
 				if (item2.Status != OperationalActivityMissionStatus.GetReward)
 				{
@@ -422,15 +422,15 @@ public class OperateActivityUIUtil
 		}
 	}
 
-	public static bool IsActivityCanOperate(ILBOperationalActivityBase _1)
+	public static bool IsActivityCanOperate(ILBOperationalActivityBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		foreach (ActivityParam operationalActivityParm in _1._0024QIe().OperationalActivityParms)
+		foreach (ActivityParam operationalActivityParm in p1._0024Fke().OperationalActivityParms)
 		{
-			if (IsMissionUnLock(_1, operationalActivityParm) && GetMissionStatus(_1, operationalActivityParm) == OperationalActivityMissionStatus.UnCompleted)
+			if (IsMissionUnLock(p1, operationalActivityParm) && GetMissionStatus(p1, operationalActivityParm) == OperationalActivityMissionStatus.UnCompleted)
 			{
 				return true;
 			}
@@ -438,32 +438,32 @@ public class OperateActivityUIUtil
 		return false;
 	}
 
-	public static bool IsActivityCanGetReward(ILBOperationalActivityBase _1)
+	public static bool IsActivityCanGetReward(ILBOperationalActivityBase p1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1 == null || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null)
+		if (p1 == null || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null)
 		{
 			return false;
 		}
-		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_RechargeBenefit)
+		if (p1._0024fke() == OperationalActivityType.OperationalActivityType_RechargeBenefit)
 		{
-			if (!(_1 is LBRechargeBenefitOperationalActivityBase lBRechargeBenefitOperationalActivityBase) || lBRechargeBenefitOperationalActivityBase._0024ydc() == null)
+			if (!(p1 is LBRechargeBenefitOperationalActivityBase lBRechargeBenefitOperationalActivityBase) || lBRechargeBenefitOperationalActivityBase._0024mec() == null)
 			{
 				return false;
 			}
-			if (lBRechargeBenefitOperationalActivityBase._0024ydc() is RechargeBenefitOperationActivityInfo { LinkInfo: not null } rechargeBenefitOperationActivityInfo)
+			if (lBRechargeBenefitOperationalActivityBase._0024mec() is RechargeBenefitOperationActivityInfo { LinkInfo: not null } rechargeBenefitOperationActivityInfo)
 			{
 				return rechargeBenefitOperationActivityInfo.LinkInfo.IsCanGet;
 			}
 			return false;
 		}
-		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_DiceTable)
+		if (p1._0024fke() == OperationalActivityType.OperationalActivityType_DiceTable)
 		{
 			return RotaryTableUtils.IsCycleRewardCanGet();
 		}
-		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_WeekFund)
+		if (p1._0024fke() == OperationalActivityType.OperationalActivityType_WeekFund)
 		{
-			FundInfo fundInfo = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024dUD() : null);
+			FundInfo fundInfo = ((projectUPlayerContext != null && projectUPlayerContext.GamePlayer != null) ? projectUPlayerContext.GamePlayer._0024fVD() : null);
 			if (fundInfo == null)
 			{
 				return false;
@@ -477,41 +477,41 @@ public class OperateActivityUIUtil
 			}
 			return false;
 		}
-		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_GuildConvene)
+		if (p1._0024fke() == OperationalActivityType.OperationalActivityType_GuildConvene)
 		{
-			return GuildCallUIController.HasRewardToGet(_1);
+			return GuildCallUIController.HasRewardToGet(p1);
 		}
-		if (_1._0024QIe().ActivityClientType == OperationalActivityType.OperationalActivityType_LimitTimeDiscount)
+		if (p1._0024Fke().ActivityClientType == OperationalActivityType.OperationalActivityType_LimitTimeDiscount)
 		{
-			if (!projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_OperationalActivity, _1._0024pIe()))
+			if (!projectUPlayerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_OperationalActivity, p1._0024eke()))
 			{
-				projectUPlayerContext.GamePlayer._0024bZd(GameFunctionType.GameFunctionType_OperationalActivity, _1._0024pIe());
+				projectUPlayerContext.GamePlayer._0024dAD(GameFunctionType.GameFunctionType_OperationalActivity, p1._0024eke());
 				return true;
 			}
-			List<int> _2 = null;
-			projectUPlayerContext.GamePlayer._0024BZd(GameFunctionType.GameFunctionType_OperationalActivity, _1._0024pIe(), out _2);
-			foreach (ActivityParam operationalActivityParm in _1._0024QIe().OperationalActivityParms)
+			List<int> p2 = null;
+			projectUPlayerContext.GamePlayer._0024DAD(GameFunctionType.GameFunctionType_OperationalActivity, p1._0024eke(), out p2);
+			foreach (ActivityParam operationalActivityParm in p1._0024Fke().OperationalActivityParms)
 			{
-				if (projectUPlayerContext.GamePlayer._0024LzD(operationalActivityParm.P1, out var _) && (_2 == null || !_2.Contains(operationalActivityParm.P1)))
+				if (projectUPlayerContext.GamePlayer._0024Nae(operationalActivityParm.P1, out var _) && (p2 == null || !p2.Contains(operationalActivityParm.P1)))
 				{
 					return true;
 				}
 			}
 			return false;
 		}
-		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_RechargeSign)
+		if (p1._0024fke() == OperationalActivityType.OperationalActivityType_RechargeSign)
 		{
-			LBRechargeSignOperationalActivityBase lBRechargeSignOperationalActivityBase = _1 as LBRechargeSignOperationalActivityBase;
-			foreach (ActivityParam operationalActivityParm2 in lBRechargeSignOperationalActivityBase._0024QIe().OperationalActivityParms)
+			LBRechargeSignOperationalActivityBase lBRechargeSignOperationalActivityBase = p1 as LBRechargeSignOperationalActivityBase;
+			foreach (ActivityParam operationalActivityParm2 in lBRechargeSignOperationalActivityBase._0024Fke().OperationalActivityParms)
 			{
 				ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(operationalActivityParm2.P1);
-				if (configDataGiftStoreItemInfo == null || !lBRechargeSignOperationalActivityBase._0024Eje(configDataGiftStoreItemInfo.GiftParams1))
+				if (configDataGiftStoreItemInfo == null || !lBRechargeSignOperationalActivityBase._0024Tke(configDataGiftStoreItemInfo.GiftParams1))
 				{
 					continue;
 				}
 				for (int i = 1; i < 10; i++)
 				{
-					if (lBRechargeSignOperationalActivityBase._0024Fje(configDataGiftStoreItemInfo.GiftParams1, i) && !lBRechargeSignOperationalActivityBase._0024hje(configDataGiftStoreItemInfo.GiftParams1, i))
+					if (lBRechargeSignOperationalActivityBase._0024Uke(configDataGiftStoreItemInfo.GiftParams1, i) && !lBRechargeSignOperationalActivityBase._0024wke(configDataGiftStoreItemInfo.GiftParams1, i))
 					{
 						return true;
 					}
@@ -519,28 +519,28 @@ public class OperateActivityUIUtil
 			}
 			return false;
 		}
-		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_LinearGift)
+		if (p1._0024fke() == OperationalActivityType.OperationalActivityType_LinearGift)
 		{
-			LBLinearGiftOperationalActivityBase obj = _1 as LBLinearGiftOperationalActivityBase;
-			int _4 = 0;
-			foreach (LinearGiftItem item2 in obj._0024dje())
+			LBLinearGiftOperationalActivityBase obj = p1 as LBLinearGiftOperationalActivityBase;
+			int p4 = 0;
+			foreach (LinearGiftItem item2 in obj._0024ske())
 			{
-				if (item2.IsFree && item2.IsUnlocked && !item2.HasBought && projectUPlayerContext.GamePlayer._0024LzD(item2.GiftId, out _4))
+				if (item2.IsFree && item2.IsUnlocked && !item2.HasBought && projectUPlayerContext.GamePlayer._0024Nae(item2.GiftId, out p4))
 				{
 					return true;
 				}
 			}
 			return false;
 		}
-		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_ShenLinJinDanZengLi)
+		if (p1._0024fke() == OperationalActivityType.OperationalActivityType_ShenLinJinDanZengLi)
 		{
 			foreach (KeyValuePair<int, ConfigDataJinDanZengLiInfo> item3 in ConfigDataLoader.Instance.GetAllConfigDataJinDanZengLiInfo())
 			{
 				ConfigDataJinDanZengLiInfo value = item3.Value;
-				if (value.RelatedActivityId == _1._0024pIe())
+				if (value.RelatedActivityId == p1._0024eke())
 				{
-					ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024mxD(value.MissionId);
-					if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024tHe())
+					ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = projectUPlayerContext.GamePlayer._0024oyD(value.MissionId);
+					if (iLBGamePlayerProcessingMissionBase != null && iLBGamePlayerProcessingMissionBase._0024ije())
 					{
 						return true;
 					}
@@ -548,22 +548,22 @@ public class OperateActivityUIUtil
 			}
 			return false;
 		}
-		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_AccumulateSelectCard)
+		if (p1._0024fke() == OperationalActivityType.OperationalActivityType_AccumulateSelectCard)
 		{
-			ILBAccumulateSelectCardOperationalActivityBase iLBAccumulateSelectCardOperationalActivityBase = _1 as ILBAccumulateSelectCardOperationalActivityBase;
-			foreach (AccumulateSelectCardPhaseInfo item4 in iLBAccumulateSelectCardOperationalActivityBase._0024CIe())
+			ILBAccumulateSelectCardOperationalActivityBase iLBAccumulateSelectCardOperationalActivityBase = p1 as ILBAccumulateSelectCardOperationalActivityBase;
+			foreach (AccumulateSelectCardPhaseInfo item4 in iLBAccumulateSelectCardOperationalActivityBase._0024RJe())
 			{
-				if (iLBAccumulateSelectCardOperationalActivityBase._0024cIe(item4.PhaseId, AccumulateSelectCardReceiveRewardType.PhaseReward, out var _5))
+				if (iLBAccumulateSelectCardOperationalActivityBase._0024rJe(item4.PhaseId, AccumulateSelectCardReceiveRewardType.PhaseReward, out var p5))
 				{
 					return true;
 				}
 				foreach (AccumulateSelectCardMilestoneInfo milestoneInfo in item4.MilestoneInfos)
 				{
-					if (iLBAccumulateSelectCardOperationalActivityBase._0024cIe(milestoneInfo.MilestoneId, AccumulateSelectCardReceiveRewardType.MilestoneReward, out _5))
+					if (iLBAccumulateSelectCardOperationalActivityBase._0024rJe(milestoneInfo.MilestoneId, AccumulateSelectCardReceiveRewardType.MilestoneReward, out p5))
 					{
 						return true;
 					}
-					if (iLBAccumulateSelectCardOperationalActivityBase._0024cIe(milestoneInfo.MilestoneId, AccumulateSelectCardReceiveRewardType.MilestoneNodeReward, out _5))
+					if (iLBAccumulateSelectCardOperationalActivityBase._0024rJe(milestoneInfo.MilestoneId, AccumulateSelectCardReceiveRewardType.MilestoneNodeReward, out p5))
 					{
 						return true;
 					}
@@ -571,34 +571,34 @@ public class OperateActivityUIUtil
 			}
 			return false;
 		}
-		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_CliqueChallengeSMatchOPATShow)
+		if (p1._0024fke() == OperationalActivityType.OperationalActivityType_CliqueChallengeSMatchOPATShow)
 		{
 			return JianghuPracticeUtil.UpdateSMatchActivityRedPoint(() =>
 			{
 				OperateActivityUITask.UpdateRedPoint();
-			}, true, false);
+			}, p2: true, p3: false);
 		}
-		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_AccumulateDaysLogin && _1._0024QIe().ActivityClientType == OperationalActivityType.OperationalActivityType_AccumulateDaysLoginV2)
+		if (p1._0024fke() == OperationalActivityType.OperationalActivityType_AccumulateDaysLogin && p1._0024Fke().ActivityClientType == OperationalActivityType.OperationalActivityType_AccumulateDaysLoginV2)
 		{
-			return OPATPanelSevenDayUIController_V2.HasRedPoint(_1);
+			return OPATPanelSevenDayUIController_V2.HasRedPoint(p1);
 		}
-		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_SelectWishJewelry)
+		if (p1._0024fke() == OperationalActivityType.OperationalActivityType_SelectWishJewelry)
 		{
-			return WishJewelryUIUtil.CanClaimGiftItems(_1._0024pIe());
+			return WishJewelryUIUtil.CanClaimGiftItems(p1._0024eke());
 		}
-		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_GDTribulationChallenge)
+		if (p1._0024fke() == OperationalActivityType.OperationalActivityType_GDTribulationChallenge)
 		{
 			GDTribulationMainUtil.UpdateGDTribulationChallengeRedPoint();
-			string text = Singleton<RedPointSystem>.Instance._0024spb(RedPointSystem.E_UIList.E_MAIN_GDTribulation_EntryId_JiYiChallenge_Reward, GDTribulationMainUtil.GetCurEntryId());
-			return Singleton<RedPointSystem>.Instance._0024Ppb(text) > 0;
+			string p6 = Singleton<RedPointSystem>.Instance._0024ZPb(RedPointSystem.E_UIList.E_MAIN_GDTribulation_EntryId_JiYiChallenge_Reward, GDTribulationMainUtil.GetCurEntryId());
+			return Singleton<RedPointSystem>.Instance._0024xPb(p6) > 0;
 		}
-		if (!(_1 is ILBMissionOperationalActivityBase))
+		if (!(p1 is ILBMissionOperationalActivityBase))
 		{
 			return false;
 		}
-		foreach (ActivityParam operationalActivityParm3 in _1._0024QIe().OperationalActivityParms)
+		foreach (ActivityParam operationalActivityParm3 in p1._0024Fke().OperationalActivityParms)
 		{
-			if (GetMissionStatus(_1, operationalActivityParm3) == OperationalActivityMissionStatus.Completed)
+			if (GetMissionStatus(p1, operationalActivityParm3) == OperationalActivityMissionStatus.Completed)
 			{
 				return true;
 			}
@@ -606,31 +606,31 @@ public class OperateActivityUIUtil
 		return false;
 	}
 
-	public static bool IsActivityDailyRedMark(ILBOperationalActivityBase _1, bool _1)
+	public static bool IsActivityDailyRedMark(ILBOperationalActivityBase p1, bool p2)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1 == null || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null)
+		if (p1 == null || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null)
 		{
 			return false;
 		}
-		return !_1;
+		return !p2;
 	}
 
-	public static bool IsActivityWeekRedMark(ILBOperationalActivityBase _1)
+	public static bool IsActivityWeekRedMark(ILBOperationalActivityBase p1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1 == null || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null)
+		if (p1 == null || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null)
 		{
 			return false;
 		}
-		ConfigDataOperationalPanelParam configDataOperationalPanelParam = ConfigDataLoader.Instance.GetConfigDataOperationalPanelParam(_1._0024QIe().PanelParam);
+		ConfigDataOperationalPanelParam configDataOperationalPanelParam = ConfigDataLoader.Instance.GetConfigDataOperationalPanelParam(p1._0024Fke().PanelParam);
 		if (configDataOperationalPanelParam != null && configDataOperationalPanelParam.RedMark == OperationalRedmarkType.OperationalRedmarkType_Week)
 		{
-			bool flag = projectUPlayerContext.GamePlayer._0024BZd(GameFunctionType.GameFunctionType_OperationalActivity, _1._0024pIe(), out var _2);
+			bool flag = projectUPlayerContext.GamePlayer._0024DAD(GameFunctionType.GameFunctionType_OperationalActivity, p1._0024eke(), out var p2);
 			DateTime currServerTime = projectUPlayerContext.GetCurrServerTime();
-			if (flag && _2 != null && _2.Count >= 4)
+			if (flag && p2 != null && p2.Count >= 4)
 			{
-				DateTime dateTime = new DateTime(_2.get_Item(0), _2.get_Item(1), _2.get_Item(2), _2.get_Item(3), 0, 0);
+				DateTime dateTime = new DateTime(p2.get_Item(0), p2.get_Item(1), p2.get_Item(2), p2.get_Item(3), 0, 0);
 				DateTime dateTime2 = new DateTime(currServerTime.Year, currServerTime.Month, currServerTime.Day, configDataOperationalPanelParam.RedMarkParam.get_Item(1), 0, 0);
 				if (currServerTime < dateTime2)
 				{
@@ -649,34 +649,34 @@ public class OperateActivityUIUtil
 		return false;
 	}
 
-	public static bool IsActivityUnLock(ILBOperationalActivityBase _1)
+	public static bool IsActivityUnLock(ILBOperationalActivityBase p1)
 	{
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || _1 == null)
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || p1 == null)
 		{
 			return false;
 		}
 		ConditionInfo conditionInfo = new ConditionInfo();
-		int _2;
-		switch (GetActivityClientLogicType(_1))
+		int p2;
+		switch (GetActivityClientLogicType(p1))
 		{
 		case OperationalActivityType.OperationalActivityType_FirstRechargeGift:
-			if (_1._0024QIe() == null || _1._0024QIe().OperationalActivityParms == null || _1._0024QIe().OperationalActivityParms.Count < 1)
+			if (p1._0024Fke() == null || p1._0024Fke().OperationalActivityParms == null || p1._0024Fke().OperationalActivityParms.Count < 1)
 			{
 				return true;
 			}
 			conditionInfo.CondType = ConditionType.ConditionType_PlayerLevel;
-			conditionInfo.P1 = _1._0024QIe().OperationalActivityParms.get_Item(0).P2;
-			return ConditionDescribe.IsConditionMatch(conditionInfo, out _2);
+			conditionInfo.P1 = p1._0024Fke().OperationalActivityParms.get_Item(0).P2;
+			return ConditionDescribe.IsConditionMatch(conditionInfo, out p2);
 		case OperationalActivityType.OperationalActivityType_MonthCardBuy:
 		{
-			if (_1._0024QIe() == null || _1._0024QIe().OperationalActivityParms == null || _1._0024QIe().OperationalActivityParms.Count < 1)
+			if (p1._0024Fke() == null || p1._0024Fke().OperationalActivityParms == null || p1._0024Fke().OperationalActivityParms.Count < 1)
 			{
 				return true;
 			}
 			conditionInfo.CondType = ConditionType.ConditionType_PlayerLevel;
-			conditionInfo.P1 = _1._0024QIe().OperationalActivityParms.get_Item(0).P2;
-			ILBOperationalActivityBase iLBOperationalActivityBase = projectUPlayerContext.GamePlayer._0024xYD(OperationalActivityType.OperationalActivityType_FirstRechargeGift);
-			if (ConditionDescribe.IsConditionMatch(conditionInfo, out _2))
+			conditionInfo.P1 = p1._0024Fke().OperationalActivityParms.get_Item(0).P2;
+			ILBOperationalActivityBase iLBOperationalActivityBase = projectUPlayerContext.GamePlayer._0024zZD(OperationalActivityType.OperationalActivityType_FirstRechargeGift);
+			if (ConditionDescribe.IsConditionMatch(conditionInfo, out p2))
 			{
 				if (iLBOperationalActivityBase != null)
 				{
@@ -688,7 +688,7 @@ public class OperateActivityUIUtil
 		}
 		case OperationalActivityType.OperationalActivityType_AlipayActivity:
 		{
-			ConfigDataOperationalActivityExtension configDataOperationalActivityExtension = ConfigDataLoader.Instance.GetConfigDataOperationalActivityExtension(_1._0024QIe().ID);
+			ConfigDataOperationalActivityExtension configDataOperationalActivityExtension = ConfigDataLoader.Instance.GetConfigDataOperationalActivityExtension(p1._0024Fke().ID);
 			if (configDataOperationalActivityExtension == null)
 			{
 				return true;
@@ -704,36 +704,36 @@ public class OperateActivityUIUtil
 		}
 	}
 
-	public static bool IsMissionUnLock(ILBOperationalActivityBase _1, ActivityParam _1)
+	public static bool IsMissionUnLock(ILBOperationalActivityBase p1, ActivityParam p2)
 	{
-		if (_1 == null || _1 == null)
+		if (p1 == null || p2 == null)
 		{
 			return true;
 		}
 		ConditionInfo conditionInfo = new ConditionInfo();
-		int _2;
-		switch (_1._0024qIe())
+		int p3;
+		switch (p1._0024fke())
 		{
 		case OperationalActivityType.OperationalActivityType_PlayerLevelUp:
 			conditionInfo.CondType = ConditionType.ConditionType_PlayerLevel;
-			conditionInfo.P1 = _1.P1;
-			return ConditionDescribe.IsConditionMatch(conditionInfo, out _2);
+			conditionInfo.P1 = p2.P1;
+			return ConditionDescribe.IsConditionMatch(conditionInfo, out p3);
 		case OperationalActivityType.OperationalActivityType_Survey:
 			conditionInfo.CondType = ConditionType.ConditionType_PlayerLevel;
-			conditionInfo.P1 = _1.P2;
-			return ConditionDescribe.IsConditionMatch(conditionInfo, out _2);
+			conditionInfo.P1 = p2.P2;
+			return ConditionDescribe.IsConditionMatch(conditionInfo, out p3);
 		default:
 			return true;
 		}
 	}
 
-	public static string GetMissionUIState(ILBOperationalActivityBase _1)
+	public static string GetMissionUIState(ILBOperationalActivityBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return string.Empty;
 		}
-		return _1._0024qIe() switch
+		return p1._0024fke() switch
 		{
 			OperationalActivityType.OperationalActivityType_PlayerLevelUp => "Blue", 
 			OperationalActivityType.OperationalActivityType_RechargeRebates => "Red", 
@@ -741,40 +741,40 @@ public class OperateActivityUIUtil
 		};
 	}
 
-	public static bool IsAlipayActivity(ILBOperationalActivityBase _1)
+	public static bool IsAlipayActivity(ILBOperationalActivityBase p1)
 	{
-		if (_1 == null || _1._0024qIe() != OperationalActivityType.OperationalActivityType_WindowJump)
+		if (p1 == null || p1._0024fke() != OperationalActivityType.OperationalActivityType_WindowJump)
 		{
 			return false;
 		}
-		if (_1._0024QIe().OperationalActivityParms.Count < 1)
+		if (p1._0024Fke().OperationalActivityParms.Count < 1)
 		{
 			return false;
 		}
-		if (_1._0024QIe().OperationalActivityParms.get_Item(0).P1 != 33)
+		if (p1._0024Fke().OperationalActivityParms.get_Item(0).P1 != 33)
 		{
 			return false;
 		}
 		return true;
 	}
 
-	public static bool IsGiftStoreItemSellOut(int _1)
+	public static bool IsGiftStoreItemSellOut(int p1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(_1);
+		ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(p1);
 		if (projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null || configDataGiftStoreItemInfo == null)
 		{
 			return true;
 		}
-		GiftStoreItem giftStoreItem = projectUPlayerContext.GamePlayer._0024lzD(_1);
-		ConfigDataGiftStoreItemInfo _2 = null;
-		GiftStoreItem _3 = null;
-		return StoreGiftWareItem.IsGiftItemSellOut(giftStoreItem, configDataGiftStoreItemInfo, ref _2, ref _3);
+		GiftStoreItem p2 = projectUPlayerContext.GamePlayer._0024nae(p1);
+		ConfigDataGiftStoreItemInfo p3 = null;
+		GiftStoreItem p4 = null;
+		return StoreGiftWareItem.IsGiftItemSellOut(p2, configDataGiftStoreItemInfo, ref p3, ref p4);
 	}
 
-	public static bool isRightPlatform(int _1)
+	public static bool isRightPlatform(int p1)
 	{
-		if (_1 == 0)
+		if (p1 == 0)
 		{
 			return true;
 		}
@@ -795,49 +795,49 @@ public class OperateActivityUIUtil
 			num = 7;
 			break;
 		}
-		return (_1 & num) != 0;
+		return (p1 & num) != 0;
 	}
 
-	public static bool IsPastActivity(int _1)
+	public static bool IsPastActivity(int p1)
 	{
-		return GetActivityInfo(_1)?._0024QIe().IsResident ?? false;
+		return GetActivityInfo(p1)?._0024Fke().IsResident ?? false;
 	}
 
-	public static bool IsPastActivityUnlocked(int _1)
+	public static bool IsPastActivityUnlocked(int p1)
 	{
-		if (!IsPastActivity(_1))
+		if (!IsPastActivity(p1))
 		{
 			return false;
 		}
-		return GetActivityInfo(_1)._0024XIe();
+		return GetActivityInfo(p1)._0024Mke();
 	}
 
-	public static bool IsPastActivityGameFuncOpen(int _1, bool _1 = false)
+	public static bool IsPastActivityGameFuncOpen(int p1, bool p2 = false)
 	{
-		ILBOperationalActivityBase activityInfo = GetActivityInfo(_1);
-		GameFunctionType gameFuncType = UnchartedUIUtility.AdaptGameFunctionType(activityInfo._0024qIe());
+		ILBOperationalActivityBase activityInfo = GetActivityInfo(p1);
+		GameFunctionType gameFuncType = UnchartedUIUtility.AdaptGameFunctionType(activityInfo._0024fke());
 		if (gameFuncType == GameFunctionType.GameFunctionType_None)
 		{
 			return true;
 		}
-		if (!GameStaticVar.gamePlayer._0024bUD(gameFuncType, out var _2))
+		if (!GameStaticVar.gamePlayer._0024dVD(gameFuncType, out var p3))
 		{
-			if (_1)
+			if (p2)
 			{
-				if (_2 == 2006)
+				if (p3 == 2006)
 				{
 					foreach (ConditionInfo item in ConfigDataLoader.Instance.GetAllConfigDataGameFunctionOpenInfo().FirstOrDefault((KeyValuePair<int, ConfigDataGameFunctionOpenInfo> keyValuePair) => keyValuePair.Value.GameFunctionType == gameFuncType).Value.OpenCondition)
 					{
 						if (item.CondType == ConditionType.ConditionType_PlayerLevel)
 						{
-							TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OperationalItem), item.P1));
+							TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_OperationalItem), item.P1));
 							break;
 						}
 					}
 				}
 				else
 				{
-					TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+					TipWindowUITask.ShowTipWindow(p3, TipWindowUITask.TipType.Normal);
 				}
 			}
 			return false;
@@ -848,13 +848,13 @@ public class OperateActivityUIUtil
 	public static List<int> GetPastActivityUnlockItemIdList()
 	{
 		List<int> list = new List<int>();
-		foreach (ILBOperationalActivityBase item in GameStaticVar.gamePlayer._0024tYD())
+		foreach (ILBOperationalActivityBase item in GameStaticVar.gamePlayer._0024vZD())
 		{
-			if (!item._0024QIe().IsResident)
+			if (!item._0024Fke().IsResident)
 			{
 				continue;
 			}
-			foreach (ItemInfo item2 in item._0024QIe().ResidentUnlockItem)
+			foreach (ItemInfo item2 in item._0024Fke().ResidentUnlockItem)
 			{
 				if (!list.Contains(item2.ItemId))
 				{
@@ -868,107 +868,112 @@ public class OperateActivityUIUtil
 	public static List<int> GetPastActivityList()
 	{
 		List<int> list = new List<int>();
-		foreach (ILBOperationalActivityBase item in GameStaticVar.gamePlayer._0024tYD())
+		foreach (ILBOperationalActivityBase item in GameStaticVar.gamePlayer._0024vZD())
 		{
-			if (item._0024QIe().IsResident)
+			if (item._0024Fke().IsResident)
 			{
-				list.Add(item._0024pIe());
+				list.Add(item._0024eke());
 			}
 		}
 		return list;
 	}
 
-	public static OperationalActivityType GetActivityServerType(ILBOperationalActivityBase _1)
+	public static OperationalActivityType GetActivityServerType(ILBOperationalActivityBase p1)
 	{
-		return _1?._0024qIe() ?? OperationalActivityType.OperationalActivityType_None;
+		return p1?._0024fke() ?? OperationalActivityType.OperationalActivityType_None;
 	}
 
-	public static OperationalActivityType GetActivityClientLogicType(ILBOperationalActivityBase _1)
+	public static OperationalActivityType GetActivityClientLogicType(ILBOperationalActivityBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return OperationalActivityType.OperationalActivityType_None;
 		}
-		OperationalActivityType operationalActivityType = _1._0024qIe();
+		OperationalActivityType operationalActivityType = p1._0024fke();
 		if (operationalActivityType == OperationalActivityType.OperationalActivityType_WindowJump)
 		{
-			if (_1._0024QIe().ActivityClientType != OperationalActivityType.OperationalActivityType_WindowJump)
+			if (p1._0024Fke().ActivityClientType != OperationalActivityType.OperationalActivityType_WindowJump)
 			{
-				return _1._0024QIe().ActivityClientType;
+				return p1._0024Fke().ActivityClientType;
 			}
-			if (_1._0024QIe().OperationalActivityParms.Count > 0 && Enum.IsDefined(typeof(OperationalActivityType), _1._0024QIe().OperationalActivityParms.get_Item(0).P1))
+			if (p1._0024Fke().OperationalActivityParms.Count > 0 && Enum.IsDefined(typeof(OperationalActivityType), p1._0024Fke().OperationalActivityParms.get_Item(0).P1))
 			{
-				return (OperationalActivityType)_1._0024QIe().OperationalActivityParms.get_Item(0).P1;
+				return (OperationalActivityType)p1._0024Fke().OperationalActivityParms.get_Item(0).P1;
 			}
 		}
 		return operationalActivityType;
 	}
 
-	public static OperationalActivityType GetActivityClientControllerType(ILBOperationalActivityBase _1)
+	public static OperationalActivityType GetActivityClientControllerType(ILBOperationalActivityBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return OperationalActivityType.OperationalActivityType_None;
 		}
-		OperationalActivityType activityClientType = _1._0024QIe().ActivityClientType;
-		if (activityClientType == OperationalActivityType.OperationalActivityType_WindowJump && _1._0024QIe().OperationalActivityParms.Count > 0 && Enum.IsDefined(typeof(OperationalActivityType), _1._0024QIe().OperationalActivityParms.get_Item(0).P1))
+		OperationalActivityType activityClientType = p1._0024Fke().ActivityClientType;
+		if (activityClientType == OperationalActivityType.OperationalActivityType_WindowJump && p1._0024Fke().OperationalActivityParms.Count > 0 && Enum.IsDefined(typeof(OperationalActivityType), p1._0024Fke().OperationalActivityParms.get_Item(0).P1))
 		{
-			return (OperationalActivityType)_1._0024QIe().OperationalActivityParms.get_Item(0).P1;
+			return (OperationalActivityType)p1._0024Fke().OperationalActivityParms.get_Item(0).P1;
 		}
 		return activityClientType;
 	}
 
-	public static void JumpToSelectCard(OperationalActivityType _1, UIIntent _1, Action _1)
+	public static void JumpToSelectCard(OperationalActivityType p1, UIIntent p2, Action p3, int p4 = -1)
 	{
-		ILBOperationalActivityBase activityInfo = GetActivityInfo(_1);
-		if (activityInfo == null || activityInfo._0024QIe() == null || activityInfo._0024QIe().OperationalActivityParms.Count == 0)
+		ILBOperationalActivityBase activityCamp = null;
+		if (p4 > 0)
+		{
+			activityCamp = GetActivityInfo(p4);
+		}
+		if (activityCamp == null)
+		{
+			activityCamp = GetActivityInfo(p1);
+		}
+		if (activityCamp == null || activityCamp._0024Fke() == null || activityCamp._0024Fke().OperationalActivityParms.Count == 0)
 		{
 			Debug.LogError("activitycamp == null || activitycamp.GetConfig() == null || activitycamp.GetConfig().OperationalActivityParms.Count == 0");
 			return;
 		}
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = activityInfo._0024QIe();
-		int selectCardPoolId = ((IsActivityOpen(activityInfo) && configDataOperationalActivityInfo.OperationalActivityParms.Count > 0) ? configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P2 : 0);
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = activityCamp._0024Fke();
+		int selectCardPoolId = ((IsActivityOpen(activityCamp) && configDataOperationalActivityInfo.OperationalActivityParms.Count > 0) ? configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P2 : 0);
+		if (p1 == OperationalActivityType.OperationalActivityType_FreeTenSelect && selectCardPoolId > 0 && !GameStaticVar.gamePlayer._0024ByD(selectCardPoolId))
+		{
+			int num = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(selectCardPoolId)?.CustomActivePool.FirstOrDefault(GameStaticVar.gamePlayer._0024ByD) ?? 0;
+			if (num > 0)
+			{
+				selectCardPoolId = num;
+			}
+		}
 		Action jumpAction = () =>
 		{
 			CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 			{
-				SelectCardUITask.StartTask(_1, () =>
+				SelectCardUITask.StartTask(p2, () =>
 				{
 					UIUtility.UITaskLoadAllResCompleted(typeof(SelectCardUITask));
-					if (_1 != null)
+					if (p3 != null)
 					{
-						_1();
+						p3();
 					}
 				}, selectCardPoolId);
 			});
 		};
-		ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(selectCardPoolId);
-		if (selectCardPoolId > 0 && configDataCardPoolInfo != null && configDataCardPoolInfo.NeedManualUnlock && GameStaticVar.gamePlayer._0024dxD(selectCardPoolId, out var _))
+		Queue<int> unlockPoolIds = new Queue<int>(from num2 in configDataOperationalActivityInfo.OperationalActivityParms.Select((ActivityParam activityParam) => activityParam.P2).Distinct()
+			where IsActivityOpen(activityCamp) && num2 > 0 && GameStaticVar.gamePlayer._0024fyD(num2, out var _)
+			select num2);
+		if (unlockPoolIds.Count > 0)
 		{
-			ConfigDataOperationalActivityExtension configDataOperationalActivityExtension = ConfigDataLoader.Instance.GetConfigDataOperationalActivityExtension(activityInfo._0024pIe());
+			ConfigDataOperationalActivityExtension configDataOperationalActivityExtension = ConfigDataLoader.Instance.GetConfigDataOperationalActivityExtension(activityCamp._0024eke());
 			MessageBox.Show((configDataOperationalActivityExtension != null) ? ((StringTableId)Enum.Parse(typeof(StringTableId), configDataOperationalActivityExtension.StrParam1)) : StringTableId.StringTableId_ManualUnlockCardPoolTip, () =>
 			{
-				ActivityCampNetTask activityCampNetTask = new ActivityCampNetTask(selectCardPoolId);
-				activityCampNetTask.EventOnStop += (Task task) =>
+				UnlockActivityCardPools(unlockPoolIds, () =>
 				{
-					if (!(task is ActivityCampNetTask activityCampNetTask2))
+					if (GameStaticVar.gamePlayer._0024byD(selectCardPoolId) <= GameStaticVar.playerContext.GetCurrServerTime())
 					{
-						TipWindowUITask.ShowTipWindow(-99, TipWindowUITask.TipType.Normal);
+						selectCardPoolId = 0;
 					}
-					else if (activityCampNetTask2.Result != 0)
-					{
-						TipWindowUITask.ShowTipWindow(activityCampNetTask2.Result, TipWindowUITask.TipType.Normal);
-					}
-					else
-					{
-						if (GameStaticVar.gamePlayer._0024zWD(selectCardPoolId) <= GameStaticVar.playerContext.GetCurrServerTime())
-						{
-							selectCardPoolId = 0;
-						}
-						jumpAction();
-					}
-				};
-				activityCampNetTask.Start();
+					jumpAction();
+				});
 			}, null);
 		}
 		else
@@ -977,50 +982,143 @@ public class OperateActivityUIUtil
 		}
 	}
 
-	public static void SetSelectCardButtonState(int _1, CommonUIStateController _1)
+	private static void UnlockActivityCardPools(Queue<int> p1, Action p2)
 	{
-		if (_1 == null)
+		if (p1.Count == 0)
+		{
+			p2();
+			return;
+		}
+		ActivityCampNetTask activityCampNetTask = new ActivityCampNetTask(p1.Dequeue());
+		activityCampNetTask.EventOnStop += (Task task) =>
+		{
+			if (!(task is ActivityCampNetTask activityCampNetTask2))
+			{
+				TipWindowUITask.ShowTipWindow(-99, TipWindowUITask.TipType.Normal);
+			}
+			else if (activityCampNetTask2.Result != 0)
+			{
+				TipWindowUITask.ShowTipWindow(activityCampNetTask2.Result, TipWindowUITask.TipType.Normal);
+			}
+			else
+			{
+				UnlockActivityCardPools(p1, p2);
+			}
+		};
+		activityCampNetTask.Start();
+	}
+
+	public static void SetSelectCardButtonState(int p1, CommonUIStateController p2)
+	{
+		if (p2 == null)
 		{
 			return;
 		}
-		_1.SetActiveSafely(_1: true);
-		_1.SetToUIStateExtra("Name2");
-		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(_1);
+		p2.SetActiveSafely(p2: true);
+		p2.SetToUIStateExtra("Name2");
+		ConfigDataOperationalActivityInfo configDataOperationalActivityInfo = ConfigDataLoader.Instance.GetConfigDataOperationalActivityInfo(p1);
 		if (configDataOperationalActivityInfo != null && configDataOperationalActivityInfo.OperationalActivityParms.Count != 0)
 		{
-			int p = configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P2;
-			ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(p);
-			int _2;
+			int p3 = configDataOperationalActivityInfo.OperationalActivityParms.get_Item(0).P2;
+			ConfigDataCardPoolInfo configDataCardPoolInfo = ConfigDataLoader.Instance.GetConfigDataCardPoolInfo(p3);
+			int p4;
 			if (configDataCardPoolInfo == null)
 			{
-				Debug.LogError("cardPoolConf == null: " + p);
+				Debug.LogError("cardPoolConf == null: " + p3);
 			}
-			else if (configDataCardPoolInfo.NeedManualUnlock && GameStaticVar.gamePlayer._0024dxD(p, out _2))
+			else if (configDataCardPoolInfo.NeedManualUnlock && GameStaticVar.gamePlayer._0024fyD(p3, out p4))
 			{
-				_1.SetToUIStateExtra("Name1");
+				p2.SetToUIStateExtra("Name1");
 			}
-			else if (GameStaticVar.gamePlayer._0024zWD(p) <= GameStaticVar.playerContext.GetCurrServerTime())
+			else if (GameStaticVar.gamePlayer._0024byD(p3) <= GameStaticVar.playerContext.GetCurrServerTime())
 			{
-				_1.SetActiveSafely(_1: false);
+				p2.SetActiveSafely(p2: false);
 			}
 		}
 	}
 
-	public static bool OperateActivityJump(ILBOperationalActivityBase _1, ActivityParam _1, UIIntent _1, Action _1 = null)
+	public static bool OpenPaidActivity(int p1, UIIntent p2, Action<bool> p3 = null, Action p4 = null, ulong p5 = 0uL)
 	{
-		bool result = true;
-		switch (_1._0024qIe())
+		UnityEngine.Debug.LogFormat("OpenPaidActivity activityId={0}", p1);
+		ILBOperationalActivityBase iLBOperationalActivityBase = ((p5 == 0L) ? GetActivityInfo(p1) : GameStaticVar.gamePlayer._0024xZD(p5));
+		if (p1 <= 0 || iLBOperationalActivityBase == null || iLBOperationalActivityBase._0024eke() != p1 || !IsActivityOpen(iLBOperationalActivityBase) || iLBOperationalActivityBase._0024Fke().ShowPlayerLevel > GameStaticVar.gamePlayer._0024wjD() || !iLBOperationalActivityBase._0024ike(GameStaticVar.playerContext.GetCurrServerTime()))
+		{
+			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
+			return false;
+		}
+		switch (iLBOperationalActivityBase._0024fke())
 		{
 		case OperationalActivityType.OperationalActivityType_FateTurntableActivity:
-			TurnTableUtil.OpenTurnTablePanel(_1, _1);
+			if (iLBOperationalActivityBase._0024Fke().OperationalActivityParms.Count == 0)
+			{
+				UnityEngine.Debug.LogErrorFormat("OpenPaidActivity missing turntable params: {0}", p1);
+				return false;
+			}
+			break;
+		case OperationalActivityType.OperationalActivityType_SelectWishJewelry:
+			if (!WishJewelryUIUtil.IsFuncOpen(p1: true, p1))
+			{
+				return false;
+			}
+			break;
+		case OperationalActivityType.OperationalActivityType_EnchantmentScrollSelect:
+			if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_EnchantmentScrollSelect))
+			{
+				return false;
+			}
+			break;
+		default:
+			UnityEngine.Debug.LogErrorFormat("OpenPaidActivity unsupported activity: {0}", p1);
+			return false;
+		}
+		p3?.Invoke(iLBOperationalActivityBase._0024fke() == OperationalActivityType.OperationalActivityType_FateTurntableActivity);
+		switch (iLBOperationalActivityBase._0024fke())
+		{
+		case OperationalActivityType.OperationalActivityType_FateTurntableActivity:
+			TurnTableUtil.OpenTurnTablePanel(iLBOperationalActivityBase, p2);
+			break;
+		case OperationalActivityType.OperationalActivityType_SelectWishJewelry:
+			if (WishJewelryUITask.StartUITask(p2, p1) == null)
+			{
+				if (p2 != null)
+				{
+					UIManager.Instance.StartUITask(p2);
+				}
+				return false;
+			}
+			break;
+		case OperationalActivityType.OperationalActivityType_EnchantmentScrollSelect:
+			if (EnScrollDrawUITask.StartTask(p2, p1) == null)
+			{
+				if (p2 != null)
+				{
+					UIManager.Instance.StartUITask(p2);
+				}
+				return false;
+			}
+			break;
+		}
+		SetRedPoint(iLBOperationalActivityBase);
+		UpdateRedPoint();
+		p4?.Invoke();
+		return true;
+	}
+
+	public static bool OperateActivityJump(ILBOperationalActivityBase p1, ActivityParam p2, UIIntent p3, Action p4 = null)
+	{
+		bool result = true;
+		switch (p1._0024fke())
+		{
+		case OperationalActivityType.OperationalActivityType_FateTurntableActivity:
+			TurnTableUtil.OpenTurnTablePanel(p1, p3);
 			break;
 		case OperationalActivityType.OperationalActivityType_SelectCard:
 		{
-			int num2 = _1?.P1 ?? 0;
+			int p6 = p2?.P1 ?? 0;
 			WindowJumpIntent windowJumpIntent = new WindowJumpIntent();
-			windowJumpIntent.PushParam(num2);
-			windowJumpIntent.m_prevIntent = _1;
-			WindowJump.JumpTo(GameFunctionType.GameFunctionType_Raffle, windowJumpIntent, true);
+			windowJumpIntent.PushParam(p6);
+			windowJumpIntent.m_prevIntent = p3;
+			WindowJump.JumpTo(GameFunctionType.GameFunctionType_Raffle, windowJumpIntent, p3: true);
 			break;
 		}
 		case OperationalActivityType.OperationalActivityType_UnrealSea:
@@ -1028,172 +1126,175 @@ public class OperateActivityUIUtil
 		case OperationalActivityType.OperationalActivityType_LibaiStory:
 		case OperationalActivityType.OperationalActivityType_UnrealSeaSanGuo:
 		case OperationalActivityType.OperationalActivityType_TaiWuXiShuai:
-			JumpToUnrealSea(_1, _1, _1);
+			JumpToUnrealSea(p1, p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_StrangeMaze:
-			JumpToStrangeMaze(_1, _1);
+			JumpToStrangeMaze(p1, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_StrangeMaze2:
-			JumpToStrangeMaze2(_1, _1);
+			JumpToStrangeMaze2(p1, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_MotseTheroy:
 		case OperationalActivityType.OperationalActivityType_MoziYunNiHeJi:
-			JumpToMozi(_1, _1, _1);
+			JumpToMozi(p1, p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_OldRegion:
-			JumpToChasm(_1, _1, _1);
+			JumpToChasm(p1, p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_Buddha:
-			JumpToBuddha(_1, _1, _1);
+			JumpToBuddha(p1, p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_DiceTable:
-			JumpToDiceTable(_1, _1);
+			JumpToDiceTable(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_WindowJump:
 		case OperationalActivityType.OperationalActivityType_FaBaoChallenge:
 		case OperationalActivityType.OperationalActivityType_FengShen:
 		case OperationalActivityType.OperationalActivityType_SimulationGame:
-			GeneralJump(_1, _1, _1, _1);
+			GeneralJump(p1, p2, p3, p4);
+			break;
+		case OperationalActivityType.OperationalActivityType_MajorBattleField:
+			MajorBattleFieldEntryUITask.StartUITask(p3, p1._0024eke(), p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_XianJian:
-			JumpToXianJian(_1, _1);
+			JumpToXianJian(p1, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_BattlePass:
-			JumpToBattlePass(_1, _1, _1);
+			JumpToBattlePass(p1, p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_ClimbTower:
-			JumpToXuanYuanSword(_1, _1, _1);
+			JumpToXuanYuanSword(p1, p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_QianNv:
 			JumpToQianNv(null);
 			break;
 		case OperationalActivityType.OperationalActivityType_SpringFestival:
-			CampCharacterActivityEntry.EnterActivity(_1, _1);
+			CampCharacterActivityEntry.EnterActivity(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_EnchantmentScrollSelect:
-			JumpToEnScrollDraw(_1._0024pIe(), _1);
+			JumpToEnScrollDraw(p1._0024eke(), p3);
 			break;
 		case OperationalActivityType.OperationalActivityType_BaoQingTian:
-			result = JumpToBaoQingTian(_1);
+			result = JumpToBaoQingTian(p3);
 			break;
 		case OperationalActivityType.OperationalActivityType_BossChallengeEx:
-			JumpToNewBossChanllenge(_1, _1);
+			JumpToNewBossChanllenge(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_CliqueChallenge:
-			JumpToJianghu(_1, _1);
+			JumpToJianghu(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_GreenSnake:
-			JumpToGreenSnake(_1, _1);
+			JumpToGreenSnake(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_PinBallMachine:
-			JumpToPinBallMachine(_1._0024QIe().OperationalActivityParms.get_Item(0).P1, _1, _1);
+			JumpToPinBallMachine(p1._0024Fke().OperationalActivityParms.get_Item(0).P1, p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_SwordCompetition:
 		case OperationalActivityType.OperationalActivityType_SwordCompetitionNewChapter:
-			JumpToYiJianLu(_1);
+			JumpToYiJianLu(p3);
 			break;
 		case OperationalActivityType.OperationalActivityType_TianDiZhanJi:
-			JumpToTianDiZhanJi(_1);
+			JumpToTianDiZhanJi(p3);
 			break;
 		case OperationalActivityType.OperationalActivityType_QuShuiLiuShang:
-			JumpToQuShuiLiuShang(_1);
+			JumpToQuShuiLiuShang(p3);
 			break;
 		case OperationalActivityType.OperationalActivityType_DunHuang:
-			JumpToDunHuang(_1);
+			JumpToDunHuang(p3);
 			break;
 		case OperationalActivityType.OperationalActivityType_TearLessGate:
-			JumpToFlopGame(_1, _1);
+			JumpToFlopGame(p3, p1);
 			break;
 		case OperationalActivityType.OperationalActivityType_YunShan:
-			JumpToYunShanActivity(_1, _1);
+			JumpToYunShanActivity(p1, p3);
 			break;
 		case OperationalActivityType.OperationalActivityType_SouShenMain:
-			JumpToSouShen(_1, _1);
+			JumpToSouShen(p1, p3);
 			break;
 		case OperationalActivityType.OperationalActivityType_XiyouStory:
-			JumpToXiYou(_1, _1);
+			JumpToXiYou(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_XiyouRogue:
-			JumpToXiYouRogue(_1, _1);
+			JumpToXiYouRogue(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_RiftReview:
-			JumpToRiftReview(_1, _1);
+			JumpToRiftReview(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_JiuruCompanion:
-			JumpToJiuRuCompanion(_1, _1);
+			JumpToJiuRuCompanion(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_NanKeYiMeng:
-			JumpToNankeDreamMain(_1, _1);
+			JumpToNankeDreamMain(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_EightDiagram:
-			JumpToEightDiagram(_1, _1);
+			JumpToEightDiagram(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_AbyssReappear:
-			JumpToWangZhiYuan(_1._0024pIe(), _1, _1);
+			JumpToWangZhiYuan(p1._0024eke(), p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_FengShenStory:
-			JumpToFengShenStoryMain(_1, _1);
+			JumpToFengShenStoryMain(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_CloudGallery:
-			JumpToCloudGallery(_1, _1);
+			JumpToCloudGallery(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_Crossword:
-			JumpToCrossword(_1, _1);
+			JumpToCrossword(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_SoulAbyssNewHardShow:
-			JumpToSoulAbyssNewHard(_1._0024pIe(), _1, _1);
+			JumpToSoulAbyssNewHard(p1._0024eke(), p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_SuHunShow:
-			JumpToSuHun(_1, _1);
+			JumpToSuHun(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_AccumulateDaysLogin:
-			JumpToOperateActivityUITask(_1, _1, _1);
+			JumpToOperateActivityUITask(p1, p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_SelectWishJewelry:
-			JumpToWishJewelry(_1, _1);
+			JumpToWishJewelry(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_GDTribulation:
-			JumpToGDTribulation(_1, _1, _1);
+			JumpToGDTribulation(p1, p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_RelicBattle:
-			JumpToRelicBattle(_1, _1, _1);
+			JumpToRelicBattle(p1, p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_CTriditionalStyle:
-			JumpToCTriditionalStyle(_1, _1, _1);
+			JumpToCTriditionalStyle(p1, p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_CollectionPanelShow:
-			JumpToCollectPanelShow(_1, _1, _1);
+			JumpToCollectPanelShow(p1, p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_RiftChallenge:
 		case OperationalActivityType.OperationalActivityType_RiftNewChapter:
-			JumpToRiftChallenge(_1, _1, _1);
+			JumpToRiftChallenge(p1, p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_BotGame:
-			JumpToBotGame(_1, _1);
+			JumpToBotGame(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_WuDaoCup:
-			JumpToWuDaoCup(_1, _1, _1);
+			JumpToWuDaoCup(p1, p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_JiuRuPro:
-			JumpToJiuRuPro(_1, _1);
+			JumpToJiuRuPro(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_CelebrityStory:
-			JumpToCelebrityStory(_1, _1);
+			JumpToCelebrityStory(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_BotGameAssistance:
-			JumpToBotGameAssist(_1, _1);
+			JumpToBotGameAssist(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_UnrealSeaAnniversary:
-			JumpToUnrealSea(_1, _1, _1);
+			JumpToUnrealSea(p1, p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_SixXuanXu:
 		{
-			int num = _1?.P1 ?? 0;
-			SixXuanXuMainUITask.StartUITask(_1, num, (bool flag) =>
+			int p5 = p2?.P1 ?? 0;
+			SixXuanXuMainUITask.StartUITask(p3, p5, (bool flag) =>
 			{
 				if (flag)
 				{
-					_1?.Invoke();
+					p4?.Invoke();
 				}
 			});
 			break;
@@ -1205,17 +1306,17 @@ public class OperateActivityUIUtil
 		return result;
 	}
 
-	public static bool JumpToUnrealSea(ILBOperationalActivityBase _1, UIIntent _1, Action _1)
+	public static bool JumpToUnrealSea(ILBOperationalActivityBase p1, UIIntent p2, Action p3)
 	{
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_UnrealSea, out _2))
+		int p4 = 0;
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_UnrealSea, out p4))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_UnrealSea);
 			return false;
 		}
 		foreach (KeyValuePair<int, ConfigDataUnrealSeaSetting> item in ConfigDataLoader.Instance.GetAllConfigDataUnrealSeaSetting())
 		{
-			if (item.Value.ActivityID != _1._0024pIe())
+			if (item.Value.ActivityID != p1._0024eke())
 			{
 				continue;
 			}
@@ -1223,39 +1324,39 @@ public class OperateActivityUIUtil
 			if (item.Value.UI == UnrealSeaUI.UnrealSeaUI_Default)
 			{
 				flag = false;
-				UnRealSeaManualUITask.StartUITask(_1._0024pIe(), 0, _1, null, (bool flag2) =>
+				UnRealSeaManualUITask.StartUITask(p1._0024eke(), 0, p2, null, (bool flag2) =>
 				{
 					if (flag2)
 					{
-						_1?.Invoke();
+						p3?.Invoke();
 					}
 				});
 			}
 			else if (item.Value.UI == UnrealSeaUI.UnrealSeaUI_Simple)
 			{
-				UnRealSeaManualUITask_V2.StartUITask(_1._0024pIe(), _1);
+				UnRealSeaManualUITask_V2.StartUITask(p1._0024eke(), p2);
 			}
 			else if (item.Value.UI == UnrealSeaUI.UnrealSeaUI_ThreeCostPreHeat)
 			{
-				UnRealSeaManualUITask_3CPreHeat.StartUITask(_1._0024pIe(), _1);
+				UnRealSeaManualUITask_3CPreHeat.StartUITask(p1._0024eke(), p2);
 			}
 			else if (item.Value.UI == UnrealSeaUI.UnrealSeaUI_ActivityCamp)
 			{
-				flag = CommonUITask.Instance.EnterActivityCamp(_1._0024pIe());
+				flag = CommonUITask.Instance.EnterActivityCamp(p1._0024eke());
 			}
 			else if (item.Value.UI == UnrealSeaUI.UnrealSeaUI_ZhongQiu)
 			{
-				MidAutumnActivityUtils.EnterMidAutomn(MidAutumnActivityVersion.OB33, _1._0024pIe(), _1);
+				MidAutumnActivityUtils.EnterMidAutomn(MidAutumnActivityVersion.OB33, p1._0024eke(), p2);
 			}
 			else if (item.Value.UI == UnrealSeaUI.UnrealSeaUI_OB39)
 			{
-				GaoHuangJunMainUITask.StartUITask(_1, _1._0024pIe());
+				GaoHuangJunMainUITask.StartUITask(p2, p1._0024eke());
 			}
 			else if (item.Value.UI == UnrealSeaUI.UnrealSeaUI_DianCang)
 			{
 				CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 				{
-					ULRCollectActivityUITask.StartUITaskByActivityId(_1._0024pIe(), _1, () =>
+					ULRCollectActivityUITask.StartUITaskByActivityId(p1._0024eke(), p2, () =>
 					{
 						UIUtility.UITaskLoadAllResCompleted(typeof(ULRCollectActivityUITask));
 					});
@@ -1263,111 +1364,111 @@ public class OperateActivityUIUtil
 			}
 			else if (item.Value.UI == UnrealSeaUI.UnrealSeaUI_ShenMo)
 			{
-				UnrealSeaShenMoUITask.StartUITaskByActivityId(_1, _1._0024pIe());
+				UnrealSeaShenMoUITask.StartUITaskByActivityId(p2, p1._0024eke());
 			}
 			else if (item.Value.UI == UnrealSeaUI.UnrealSeaUI_LiBai)
 			{
 				flag = false;
-				UnRealSeaLiBaiUITask.StartUITask(_1, _1._0024pIe(), () =>
+				UnRealSeaLiBaiUITask.StartUITask(p2, p1._0024eke(), () =>
 				{
-					if (_1 != null)
+					if (p3 != null)
 					{
-						_1();
+						p3();
 					}
 				});
 			}
 			else if (item.Value.UI == UnrealSeaUI.UnrealSeaUI_BLZC)
 			{
 				flag = false;
-				UnRealSea3DBLZCMainUITask.StartUITask(_1, _1._0024pIe(), () =>
+				UnRealSea3DBLZCMainUITask.StartUITask(p2, p1._0024eke(), () =>
 				{
-					if (_1 != null)
+					if (p3 != null)
 					{
-						_1();
+						p3();
 					}
 				});
 			}
 			else if (item.Value.UI == UnrealSeaUI.UnrealSeaUI_SanGuoXHCM)
 			{
 				flag = false;
-				UnRealSeaSanGuoXHCMUITask.StartUITask(_1, _1._0024pIe(), () =>
+				UnRealSeaSanGuoXHCMUITask.StartUITask(p2, p1._0024eke(), () =>
 				{
-					if (_1 != null)
+					if (p3 != null)
 					{
-						_1();
+						p3();
 					}
 				});
 			}
 			else if (item.Value.UI == UnrealSeaUI.UnrealSeaUI_TaiWu)
 			{
 				flag = false;
-				TaiWuUnrealSeaUITask.StartUITask(_1, _1._0024pIe(), () =>
+				TaiWuUnrealSeaUITask.StartUITask(p2, p1._0024eke(), () =>
 				{
-					if (_1 != null)
+					if (p3 != null)
 					{
-						_1();
+						p3();
 					}
 				});
 			}
 			else if (item.Value.UI == UnrealSeaUI.UnrealSeaUI_CTriditionalStyle)
 			{
-				CTriditionalStyleStoryUITask.StartUITaskByActivityId(_1, _1._0024pIe());
+				CTriditionalStyleStoryUITask.StartUITaskByActivityId(p2, p1._0024eke());
 			}
 			else
 			{
-				CommonUITask.Instance.EnterMLScene(_1._0024pIe(), _1);
+				CommonUITask.Instance.EnterMLScene(p1._0024eke(), p2);
 			}
-			if (flag && _1 != null)
+			if (flag && p3 != null)
 			{
-				_1();
+				p3();
 			}
 			break;
 		}
 		return true;
 	}
 
-	public static void JumpToStrangeMaze(ILBOperationalActivityBase _1, Action _1)
+	public static void JumpToStrangeMaze(ILBOperationalActivityBase p1, Action p2)
 	{
 		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_NewYear))
 		{
 			CommonUITask.Instance.EnterMazeMap();
-			_1?.Invoke();
+			p2?.Invoke();
 		}
 	}
 
-	public static void JumpToStrangeMaze2(ILBOperationalActivityBase _1, Action _1)
+	public static void JumpToStrangeMaze2(ILBOperationalActivityBase p1, Action p2)
 	{
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_StrangeMaze2, out _2))
+		int p3 = 0;
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_StrangeMaze2, out p3))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_StrangeMaze2);
 			return;
 		}
 		CommonUITask.Instance.EnterStrangeMaze2();
-		_1?.Invoke();
+		p2?.Invoke();
 	}
 
-	public static void JumpToMozi(ILBOperationalActivityBase _1, UIIntent _1, Action _1)
+	public static void JumpToMozi(ILBOperationalActivityBase p1, UIIntent p2, Action p3)
 	{
-		int _2 = 0;
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_Mozi, out _2))
+		int p4 = 0;
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_Mozi, out p4))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_Mozi);
 		}
-		else if (MoziRoadUtils.IsActivityOpen(_1._0024pIe()))
+		else if (MoziRoadUtils.IsActivityOpen(p1._0024eke()))
 		{
-			MoziRoadUITask.EnterMoziRoad(_1, _1, MoziRoadUITask.StartUIType.Default, _1._0024pIe());
+			MoziRoadUITask.EnterMoziRoad(p2, p3, MoziRoadUITask.StartUIType.Default, p1._0024eke());
 		}
 	}
 
-	public static void JumpToChasm(ILBOperationalActivityBase _1, UIIntent _1, Action _1)
+	public static void JumpToChasm(ILBOperationalActivityBase p1, UIIntent p2, Action p3)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return;
 		}
-		int _2 = 0;
-		if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_Chasm, out _2))
+		int p4 = 0;
+		if (!projectUPlayerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_Chasm, out p4))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_Chasm);
 		}
@@ -1380,16 +1481,16 @@ public class OperateActivityUIUtil
 			CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 			{
 				CommonUITask.Instance.HideFadeOutLoadingFadeIn();
-				ChasmUITask.StartTask(_1);
-				if (_1 != null)
+				ChasmUITask.StartTask(p2);
+				if (p3 != null)
 				{
-					_1();
+					p3();
 				}
 			});
 		}
 	}
 
-	public static void JumpToBuddha(ILBOperationalActivityBase _1, UIIntent _1, Action _1)
+	public static void JumpToBuddha(ILBOperationalActivityBase p1, UIIntent p2, Action p3)
 	{
 		if (!BuddhaUIUtil.CanOpen())
 		{
@@ -1397,61 +1498,61 @@ public class OperateActivityUIUtil
 		}
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
-			BuddhaUITask.StartTaskFromActivity(_1._0024pIe(), _1, null, (bool flag) =>
+			BuddhaUITask.StartTaskFromActivity(p1._0024eke(), p2, null, (bool flag) =>
 			{
 				if (flag)
 				{
 					CommonUITask.Instance.HideFadeOutLoadingFadeIn();
-					_1?.Invoke();
+					p3?.Invoke();
 				}
 			});
 		});
 	}
 
-	public static void JumpToDiceTable(UIIntent _1, Action _1)
+	public static void JumpToDiceTable(UIIntent p1, Action p2)
 	{
-		if (!RotaryTableUtils.CanEnterDice(_1: true))
+		if (!RotaryTableUtils.CanEnterDice(p1: true))
 		{
 			return;
 		}
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
 			CommonUITask.Instance.HideFadeOutLoadingFadeIn();
-			RotaryTableUtils.StartUITask(_1);
-			if (_1 != null)
+			RotaryTableUtils.StartUITask(p1);
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}
 
-	public static void JumpToXianJian(ILBOperationalActivityBase _1, Action _1)
+	public static void JumpToXianJian(ILBOperationalActivityBase p1, Action p2)
 	{
 		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_XianJian))
 		{
 			CommonUITask.Instance.FirstEnterXianJianCamp();
-			_1?.Invoke();
+			p2?.Invoke();
 		}
 	}
 
-	public static void JumpToBattlePass(ILBOperationalActivityBase _1, UIIntent _1, Action _1 = null)
+	public static void JumpToBattlePass(ILBOperationalActivityBase p1, UIIntent p2, Action p3 = null)
 	{
 		if (BattlePassUtil.IsBattlePassOpen())
 		{
 			CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 			{
 				CommonUITask.Instance.HideFadeOutLoadingFadeIn();
-				BattlePassUITask.StartUITask(_1);
-				if (_1 != null)
+				BattlePassUITask.StartUITask(p2);
+				if (p3 != null)
 				{
-					_1();
+					p3();
 				}
 			});
 			return;
 		}
-		int _2 = 0;
-		GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_BattlePass, out _2);
-		if (_2 != 2006)
+		int p4 = 0;
+		GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_BattlePass, out p4);
+		if (p4 != 2006)
 		{
 			return;
 		}
@@ -1459,13 +1560,13 @@ public class OperateActivityUIUtil
 		{
 			if (item.CondType == ConditionType.ConditionType_PlayerLevel)
 			{
-				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OperationalItem), item.P1));
+				TipWindowUITask.ShowTipWindow(string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_OperationalItem), item.P1));
 				break;
 			}
 		}
 	}
 
-	public static void JumpToXuanYuanSword(ILBOperationalActivityBase _1, UIIntent _1, Action _1 = null)
+	public static void JumpToXuanYuanSword(ILBOperationalActivityBase p1, UIIntent p2, Action p3 = null)
 	{
 		if (!XuanYuanSwordMainUtil.IsXuanYuanSwordOpen())
 		{
@@ -1474,163 +1575,163 @@ public class OperateActivityUIUtil
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
 			CommonUITask.Instance.HideFadeOutLoadingFadeIn();
-			XuanYuanSwordMainUITask.StartUITask(_1, _1: true);
-			if (_1 != null)
+			XuanYuanSwordMainUITask.StartUITask(p2, p2: true);
+			if (p3 != null)
 			{
-				_1();
+				p3();
 			}
 		});
 	}
 
-	public static void JumpToQianNv(Action _1)
+	public static void JumpToQianNv(Action p1)
 	{
 		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_QianNv))
 		{
 			ILBOperationalActivityBase activityInfo = GetActivityInfo(OperationalActivityType.OperationalActivityType_QianNv);
-			if (activityInfo != null && CommonUITask.Instance.EnterActivityCamp(activityInfo._0024pIe()))
+			if (activityInfo != null && CommonUITask.Instance.EnterActivityCamp(activityInfo._0024eke()))
 			{
-				_1?.Invoke();
+				p1?.Invoke();
 			}
 		}
 	}
 
-	public static void JumpToEnScrollDraw(int _1, UIIntent _1)
+	public static void JumpToEnScrollDraw(int p1, UIIntent p2)
 	{
 		if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_EnchantmentScrollSelect))
 		{
-			EnScrollDrawUITask.StartTask(_1, _1);
+			EnScrollDrawUITask.StartTask(p2, p1);
 		}
 	}
 
-	public static bool JumpToBaoQingTian(UIIntent _1)
+	public static bool JumpToBaoQingTian(UIIntent p1)
 	{
 		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_BaoQingTian))
 		{
 			return false;
 		}
-		CommonUITask.Instance.EnterBaoQT(_1);
+		CommonUITask.Instance.EnterBaoQT(p1);
 		return true;
 	}
 
-	public static void JumpToNewBossChanllenge(UIIntent _1, Action _1)
+	public static void JumpToNewBossChanllenge(UIIntent p1, Action p2)
 	{
-		if (!NewBossChallengeUtils.IsNewBossChallengeOpen(_1: true))
+		if (!NewBossChallengeUtils.IsNewBossChallengeOpen(p1: true))
 		{
 			return;
 		}
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
-			NewBossChallengeUITask.StartTask(_1, () =>
+			NewBossChallengeUITask.StartTask(p1, () =>
 			{
 				UIUtility.UITaskLoadAllResCompleted(typeof(NewBossChallengeUITask));
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1();
+					p2();
 				}
 			});
 		});
 	}
 
-	public static void JumpToJianghu(UIIntent _1, Action _1 = null)
+	public static void JumpToJianghu(UIIntent p1, Action p2 = null)
 	{
-		if (!JianghuPracticeUtil.IsFuncOpen(_1: true))
+		if (!JianghuPracticeUtil.IsFuncOpen(p1: true))
 		{
 			return;
 		}
-		JianghuPracticeMainUITask.StartUITask(_1, () =>
+		JianghuPracticeMainUITask.StartUITask(p1, () =>
 		{
 			UIUtility.UITaskLoadAllResCompleted(typeof(JianghuPracticeMainUITask));
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}
 
-	public static void JumpToJianghuShouji(UIIntent _1, Action _1 = null)
+	public static void JumpToJianghuShouji(UIIntent p1, Action p2 = null)
 	{
 		if (!JianghuPracticeUtil.IsFuncOpen() || (!JianghuPracticeUtil.IsSweepTypeShow(2) && !JianghuPracticeUtil.IsSweepTypeShow(3)))
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_JiangHuLimitCollectLockTip);
 			return;
 		}
-		JianghuPracticeMainUITask.StartUITask(_1, () =>
+		JianghuPracticeMainUITask.StartUITask(p1, () =>
 		{
 			UIUtility.UITaskLoadAllResCompleted(typeof(JianghuPracticeMainUITask));
 			UITaskBase uITaskBase = UIManager.Instance.FindUITaskWithName(JianghuPracticeMainUITask.TaskName);
 			JianghuPracticeUtil.EnterSweepTask(2, uITaskBase.CurrentIntent);
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}
 
-	public static void JumpToGreenSnake(UIIntent _1, Action _1 = null)
+	public static void JumpToGreenSnake(UIIntent p1, Action p2 = null)
 	{
-		if (GreenSnakeUtils.IsActivityEnd(_1: true))
+		if (GreenSnakeUtils.IsActivityEnd(p1: true))
 		{
 			return;
 		}
-		GreenSnakeEntryUITask.StartTask(_1, () =>
+		GreenSnakeEntryUITask.StartTask(p1, () =>
 		{
 			UIUtility.UITaskLoadAllResCompleted(typeof(GreenSnakeEntryUITask));
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}
 
-	public static void JumpToXiYou(UIIntent _1, Action _1 = null)
+	public static void JumpToXiYou(UIIntent p1, Action p2 = null)
 	{
-		if (XiYouUtils.IsActivityEnd(_1: true))
+		if (XiYouUtils.IsActivityEnd(p1: true))
 		{
 			return;
 		}
-		XiYouUtils.EnterXiYouEntry(_1, () =>
+		XiYouUtils.EnterXiYouEntry(p1, () =>
 		{
 			UIUtility.UITaskLoadAllResCompleted(typeof(XiYouEntryUITask));
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}
 
-	public static void JumpToRiftReview(UIIntent _1, Action _1 = null)
+	public static void JumpToRiftReview(UIIntent p1, Action p2 = null)
 	{
-		if (!RiftReviewUtils.IsActivityOpen(_1: true))
+		if (!RiftReviewUtils.IsActivityOpen(p1: true))
 		{
 			return;
 		}
-		RiftReviewUITask.StartUITask(_1, () =>
+		RiftReviewUITask.StartUITask(p1, () =>
 		{
 			UIUtility.UITaskLoadAllResCompleted(typeof(RiftReviewUITask));
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}
 
-	public static void JumpToEightDiagram(UIIntent _1, Action _1 = null)
+	public static void JumpToEightDiagram(UIIntent p1, Action p2 = null)
 	{
-		if (!EightDiagramUtils.IsActivityOpen(_1: true))
+		if (!EightDiagramUtils.IsActivityOpen(p1: true))
 		{
 			return;
 		}
-		EightDiagramUITask.StartUITask(_1, () =>
+		EightDiagramUITask.StartUITask(p1, () =>
 		{
 			UIUtility.UITaskLoadAllResCompleted(typeof(EightDiagramUITask));
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}
 
-	public static void JumpToXiYouRogue(UIIntent _1, Action _1 = null)
+	public static void JumpToXiYouRogue(UIIntent p1, Action p2 = null)
 	{
 		if (!XiYouRogueEnterUITask.IsRogueOpen())
 		{
@@ -1638,19 +1739,19 @@ public class OperateActivityUIUtil
 		}
 		if (!XiYouRogueUIUtil.IsVeteran())
 		{
-			XiYouBeginnerTipUITask.StartUITask(_1, _1);
+			XiYouBeginnerTipUITask.StartUITask(p1, p2);
 			return;
 		}
-		XiYouRogueEnterUITask.StartRogue(_1, (bool flag) =>
+		XiYouRogueEnterUITask.StartRogue(p1, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}
 
-	public static void JumpToPinBallMachine(int _1, UIIntent _1, Action _1)
+	public static void JumpToPinBallMachine(int p1, UIIntent p2, Action p3)
 	{
 		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_PinBallMachine))
 		{
@@ -1659,167 +1760,167 @@ public class OperateActivityUIUtil
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
 			CommonUITask.Instance.HideFadeOutLoadingFadeIn();
-			if (CatBlindBoxUITask.StartUITask(_1, _1) != null && _1 != null)
+			if (CatBlindBoxUITask.StartUITask(p1, p2) != null && p3 != null)
 			{
-				_1();
+				p3();
 			}
 		});
 	}
 
-	public static void JumpToYiJianLu(UIIntent _1, Action _1 = null)
+	public static void JumpToYiJianLu(UIIntent p1, Action p2 = null)
 	{
-		if (!YiJianLuHelper.CheckOpen(_1: true))
+		if (!YiJianLuHelper.CheckOpen(p1: true))
 		{
 			return;
 		}
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
 			CommonUITask.Instance.HideFadeOutLoadingFadeIn();
-			if (YiJianLuMainUITask.StartTask(_1) != null && _1 != null)
+			if (YiJianLuMainUITask.StartTask(p1) != null && p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}
 
-	public static void JumpToTianDiZhanJi(UIIntent _1, Action _1 = null)
+	public static void JumpToTianDiZhanJi(UIIntent p1, Action p2 = null)
 	{
-		if (!TianDiZhanJiUtils.IsFuncOpen() || !TianDiZhanJiUtils.IsActivityOpen(_1: true))
+		if (!TianDiZhanJiUtils.IsFuncOpen() || !TianDiZhanJiUtils.IsActivityOpen(p1: true))
 		{
 			return;
 		}
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
 			CommonUITask.Instance.HideFadeOutLoadingFadeIn();
-			if (TianDiZhanJiUITask.StartTask(_1) != null && _1 != null)
+			if (TianDiZhanJiUITask.StartTask(p1) != null && p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}
 
-	public static void JumpToQuShuiLiuShang(UIIntent _1, Action _1 = null)
+	public static void JumpToQuShuiLiuShang(UIIntent p1, Action p2 = null)
 	{
-		if (!QuShuiLiuShangUIHelper.CheckOpen(_1: true))
+		if (!QuShuiLiuShangUIHelper.CheckOpen(p1: true))
 		{
 			return;
 		}
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
-			QuShuiLiuShangUITask.StartUITask(_1, () =>
+			QuShuiLiuShangUITask.StartUITask(p1, () =>
 			{
 				UIUtility.UITaskLoadAllResCompleted(typeof(QuShuiLiuShangUITask));
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1();
+					p2();
 				}
 			});
 		});
 	}
 
-	public static void JumpToDunHuang(UIIntent _1, Action _1 = null)
+	public static void JumpToDunHuang(UIIntent p1, Action p2 = null)
 	{
-		if (!DunHuangHelper.IsActivityOpen(_1: true))
+		if (!DunHuangHelper.IsActivityOpen(p1: true))
 		{
 			return;
 		}
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
-			DunHuangMainUITask.StartUITask(_1, () =>
+			DunHuangMainUITask.StartUITask(p1, () =>
 			{
 				UIUtility.UITaskLoadAllResCompleted(typeof(DunHuangMainUITask));
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1();
+					p2();
 				}
 			});
 		});
 	}
 
-	public static void JumpToFabaoChallenge(UIIntent _1, ILBOperationalActivityBase _1, Action _1 = null)
+	public static void JumpToFabaoChallenge(UIIntent p1, ILBOperationalActivityBase p2, Action p3 = null)
 	{
 		if (!FaBaoChallengeUtil.CanOpen())
 		{
 			return;
 		}
 		int difficult = FaBaoChallengeUtil.GetDifficult();
-		FaBaoChallengeUITask.StartUITask(_1, difficult, 0, (bool flag) =>
+		FaBaoChallengeUITask.StartUITask(p1, difficult, 0, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p3 != null)
 			{
-				_1();
+				p3();
 			}
 		});
 	}
 
-	public static void JumpToFengShenGame(UIIntent _1, ILBOperationalActivityBase _1, Action _1 = null)
+	public static void JumpToFengShenGame(UIIntent p1, ILBOperationalActivityBase p2, Action p3 = null)
 	{
-		FengShenGameMainUITask.StartUITask(_1, (bool flag) =>
+		FengShenGameMainUITask.StartUITask(p1, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p3 != null)
 			{
-				_1();
+				p3();
 			}
 		});
 	}
 
-	public static void JumpToFlopGame(UIIntent _1, ILBOperationalActivityBase _1, Action _1 = null)
+	public static void JumpToFlopGame(UIIntent p1, ILBOperationalActivityBase p2, Action p3 = null)
 	{
-		if (!FlopGameUtils.CheckFlopOpen(_1: true))
+		if (!FlopGameUtils.CheckFlopOpen(p1: true))
 		{
 			return;
 		}
-		ActivityParam confId = _1._0024QIe().OperationalActivityParms.get_Item(0);
+		ActivityParam confId = p2._0024Fke().OperationalActivityParms.get_Item(0);
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
-			FlopGameEntryUITask.StartUITask(_1, () =>
+			FlopGameEntryUITask.StartUITask(p1, () =>
 			{
 				UIUtility.UITaskLoadAllResCompleted(typeof(FlopGameEntryUITask));
-				if (_1 != null)
+				if (p3 != null)
 				{
-					_1();
+					p3();
 				}
 			}, confId.P2);
 		});
 	}
 
-	public static void JumpToYunShanActivity(ILBOperationalActivityBase _1, UIIntent _1, Action _1 = null)
+	public static void JumpToYunShanActivity(ILBOperationalActivityBase p1, UIIntent p2, Action p3 = null)
 	{
-		if (!YunShanBigMapUIUtil.IsYunShanOpen(_1: true))
+		if (!YunShanBigMapUIUtil.IsYunShanOpen(p1: true))
 		{
 			return;
 		}
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
 			CommonUITask.Instance.HideFadeOutLoadingFadeIn();
-			YunShanBigMapUIUtil.EnterYunShanActivity(_1);
-			if (_1 != null)
+			YunShanBigMapUIUtil.EnterYunShanActivity(p2);
+			if (p3 != null)
 			{
-				_1();
+				p3();
 			}
 		});
 	}
 
-	public static void JumpToSouShen(ILBOperationalActivityBase _1, UIIntent _1, Action _1 = null)
+	public static void JumpToSouShen(ILBOperationalActivityBase p1, UIIntent p2, Action p3 = null)
 	{
-		if (!SouShenUIUtility.IsSouShenOpen(_1: true))
+		if (!SouShenUIUtility.IsSouShenOpen(p1: true))
 		{
 			return;
 		}
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
 			CommonUITask.Instance.HideFadeOutLoadingFadeIn();
-			SouShenUIUtility.EnterSouShenMap(_1, () =>
+			SouShenUIUtility.EnterSouShenMap(p2, () =>
 			{
-				if (_1 != null)
+				if (p3 != null)
 				{
-					_1();
+					p3();
 				}
 			});
 		});
 	}
 
-	public static void JumpToAbyssChallenge(UIIntent _1, Action _1 = null)
+	public static void JumpToAbyssChallenge(UIIntent p1, Action p2 = null)
 	{
 		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_AbysslChallenge))
 		{
@@ -1828,57 +1929,57 @@ public class OperateActivityUIUtil
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
 			CommonUITask.Instance.HideFadeOutLoadingFadeIn();
-			if (SoulAbyssUITask.StartTask(_1) != null && _1 != null)
+			if (SoulAbyssUITask.StartTask(p1) != null && p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}
 
-	public static void JumpToJiuRuCompanion(UIIntent _1, Action _1 = null)
+	public static void JumpToJiuRuCompanion(UIIntent p1, Action p2 = null)
 	{
-		if (!JiuRuCompanionUtils.IsOpen(_1: true))
+		if (!JiuRuCompanionUtils.IsOpen(p1: true))
 		{
 			return;
 		}
-		JiuRuCompanionUITask.StartUITask(_1, 0, 0, (bool flag) =>
+		JiuRuCompanionUITask.StartUITask(p1, 0, 0, (bool flag) =>
 		{
 			if (flag)
 			{
-				_1?.Invoke();
+				p2?.Invoke();
 			}
 		});
 	}
 
-	public static void JumpToOldRegion(UIIntent _1, Action _1 = null)
+	public static void JumpToOldRegion(UIIntent p1, Action p2 = null)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_OldRegion))
 		{
 			return;
 		}
-		int _2 = 0;
-		if (!projectUPlayerContext.GamePlayer._0024bUD(GameFunctionType.GameFunctionType_OldRegionBattle, out _2))
+		int p3 = 0;
+		if (!projectUPlayerContext.GamePlayer._0024dVD(GameFunctionType.GameFunctionType_OldRegionBattle, out p3))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p3);
 			return;
 		}
-		if (!projectUPlayerContext.GamePlayer._0024Oyd().HasValue)
+		if (!projectUPlayerContext.GamePlayer._0024Qzd().HasValue)
 		{
 			using Dictionary<int, ConfigDataOldRegionInfo>.Enumerator enumerator = ConfigDataLoader.Instance.GetAllConfigDataOldRegionInfo().GetEnumerator();
 			if (enumerator.MoveNext())
 			{
 				KeyValuePair<int, ConfigDataOldRegionInfo> current = enumerator.Current;
-				string format = ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityTime);
-				string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
+				string format = ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityTime);
+				string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_UnchartedActivityDateTimeFormat);
 				TipWindowUITask.ShowTipWindow(string.Format(format, current.Value.BeginDateTime.ToString(text), current.Value.EndDateTime.ToString(text)));
 				return;
 			}
 		}
-		OldRegionUITask.StartUITask(_1);
-		_1?.Invoke();
+		OldRegionUITask.StartUITask(p1);
+		p2?.Invoke();
 	}
 
-	public static void JumpToPeakArena(UIIntent _1, Action _1 = null)
+	public static void JumpToPeakArena(UIIntent p1, Action p2 = null)
 	{
 		if (!PeakArenaUtils.IsFuncOpen())
 		{
@@ -1887,34 +1988,34 @@ public class OperateActivityUIUtil
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
 			CommonUITask.Instance.HideFadeOutLoadingFadeIn();
-			PeakArenaUITask.StartUITask(_1);
-			if (_1 != null)
+			PeakArenaUITask.StartUITask(p1);
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}
 
-	public static void JumpToExchangeStore(UIIntent _1, ConfigDataOperationalActivityInfo _1, Action _1 = null)
+	public static void JumpToExchangeStore(UIIntent p1, ConfigDataOperationalActivityInfo p2, Action p3 = null)
 	{
-		if (_1 == null || _1.OperationalActivityParms.Count == 0)
+		if (p2 == null || p2.OperationalActivityParms.Count == 0)
 		{
 			Debug.LogError("活动商店id为空！JumpToExchangeStore");
 			return;
 		}
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
-			if (ActivityStoreExchangeUITask.StartTask(_1.OperationalActivityParms.get_Item(0).P1, _1, () =>
+			if (ActivityStoreExchangeUITask.StartTask(p2.OperationalActivityParms.get_Item(0).P1, p1, () =>
 			{
 				UIUtility.UITaskLoadAllResCompleted(typeof(ActivityStoreExchangeUITask));
-			}) != null && _1 != null)
+			}) != null && p3 != null)
 			{
-				_1();
+				p3();
 			}
 		});
 	}
 
-	public static void JumpToSoulMerge(UIIntent _1, Action _1 = null)
+	public static void JumpToSoulMerge(UIIntent p1, Action p2 = null)
 	{
 		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_SoulMerge) || !UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SoulRemakeFunc))
 		{
@@ -1923,15 +2024,15 @@ public class OperateActivityUIUtil
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
 			CommonUITask.Instance.HideFadeOutLoadingFadeIn();
-			SoulMergeUITask.StartTask(_1);
-			if (_1 != null)
+			SoulMergeUITask.StartTask(p1);
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}
 
-	public static void JumpToSuHun(UIIntent _1, Action _1 = null)
+	public static void JumpToSuHun(UIIntent p1, Action p2 = null)
 	{
 		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_Suhun))
 		{
@@ -1940,338 +2041,338 @@ public class OperateActivityUIUtil
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
 			CommonUITask.Instance.HideFadeOutLoadingFadeIn();
-			SoulMergeUITask.StartTask(_1, SoulMergeUITask.SoulMergeUIType.Su);
-			if (_1 != null)
+			SoulMergeUITask.StartTask(p1, SoulMergeUITask.SoulMergeUIType.Su);
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}
 
-	public static void JumpToUnchart(int _1, UIIntent _1, Action _1 = null)
+	public static void JumpToUnchart(int p1, UIIntent p2, Action p3 = null)
 	{
 		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SpiritLight))
 		{
 			return;
 		}
-		SecretsTopType secretsTopType = SecretsTopType.SecretsTopType_Unknow;
-		if (Enum.IsDefined(typeof(SecretsTopType), _1))
+		SecretsTopType p4 = SecretsTopType.SecretsTopType_Unknow;
+		if (Enum.IsDefined(typeof(SecretsTopType), p1))
 		{
-			secretsTopType = (SecretsTopType)_1;
+			p4 = (SecretsTopType)p1;
 		}
-		UnchartedUITask.StartTask(_1, secretsTopType, () =>
+		UnchartedUITask.StartTask(p2, p4, () =>
 		{
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1();
+				p3();
 			}
 			UIManager.Instance.FindUITaskWithName(typeof(UnchartedUITask).Name)?.ReturnFromRedirectPipLineOnLoadAllResCompleted();
 		});
 	}
 
-	public static void JumpToFreshLevel(UIIntent _1, Action _1 = null)
+	public static void JumpToFreshLevel(UIIntent p1, Action p2 = null)
 	{
-		if (!FreshLevelActivityUITask.IsFreshLevelOpen(_1: true))
+		if (!FreshLevelActivityUITask.IsFreshLevelOpen(p1: true))
 		{
 			return;
 		}
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
-			FreshLevelActivityUITask.StartTask(_1, () =>
+			FreshLevelActivityUITask.StartTask(p1, () =>
 			{
 				UIUtility.UITaskLoadAllResCompleted(typeof(FreshLevelActivityUITask));
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1();
+					p2();
 				}
 			});
 		});
 	}
 
-	public static void JumpToSelfBuildMain(UIIntent _1, Action _1 = null)
+	public static void JumpToSelfBuildMain(UIIntent p1, Action p2 = null)
 	{
 		if (SBSectHomeUIUtil.CheckFunctionIsOff(GameFunctionType.GameFunctionType_SelfBuildSect))
 		{
 			return;
 		}
-		SBSectHomeUITask.StartUITask(_1, (bool flag) =>
+		SBSectHomeUITask.StartUITask(p1, (bool flag) =>
 		{
-			if (flag && _1 != null)
+			if (flag && p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}
 
-	public static void JumpToNankeDreamMain(UIIntent _1, Action _1 = null)
+	public static void JumpToNankeDreamMain(UIIntent p1, Action p2 = null)
 	{
-		if (!NankeDreamUtils.IsActivityOpen(_1: true))
+		if (!NankeDreamUtils.IsActivityOpen(p1: true))
 		{
 			return;
 		}
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
-			NankeDreamMainUITask.StartUITask(_1, () =>
+			NankeDreamMainUITask.StartUITask(p1, () =>
 			{
 				UIUtility.UITaskLoadAllResCompleted(typeof(NankeDreamMainUITask));
 			}, (bool flag) =>
 			{
-				if (flag && _1 != null)
+				if (flag && p2 != null)
 				{
-					_1();
+					p2();
 				}
 			});
 		});
 	}
 
-	public static void JumpToFengShenStoryMain(UIIntent _1, Action _1 = null)
+	public static void JumpToFengShenStoryMain(UIIntent p1, Action p2 = null)
 	{
-		if (!FengShenYanYiPlotUtil.IsActivityOpen(_1: true))
+		if (!FengShenYanYiPlotUtil.IsActivityOpen(p1: true))
 		{
 			return;
 		}
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
-			FengShenYanYiPlotMainUITask.StartUITask(_1, 0, _1: false, _1: false, () =>
+			FengShenYanYiPlotMainUITask.StartUITask(p1, 0, p3: false, p4: false, () =>
 			{
 				UIUtility.UITaskLoadAllResCompleted(typeof(FengShenYanYiPlotMainUITask));
-				_1?.Invoke();
+				p2?.Invoke();
 			});
 		});
 	}
 
-	public static void JumpToCloudGallery(UIIntent _1, Action _1 = null)
+	public static void JumpToCloudGallery(UIIntent p1, Action p2 = null)
 	{
-		if (!CloudGalleryHelper.IsCloudGalleryOpen(_1: true) || !CloudGalleryHelper.CurrentEntryId().HasValue)
+		if (!CloudGalleryHelper.IsCloudGalleryOpen(p1: true) || !CloudGalleryHelper.CurrentEntryId().HasValue)
 		{
 			return;
 		}
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
-			CloudGalleryMainUITask.StartUITask(_1, (bool flag) =>
+			CloudGalleryMainUITask.StartUITask(p1, (bool flag) =>
 			{
 				UIUtility.UITaskLoadAllResCompleted(typeof(CloudGalleryMainUITask));
-				if (flag && _1 != null)
+				if (flag && p2 != null)
 				{
-					_1();
+					p2();
 				}
 			});
 		});
 	}
 
-	public static void JumpToCrossword(UIIntent _1, Action _1 = null)
+	public static void JumpToCrossword(UIIntent p1, Action p2 = null)
 	{
-		if (!CrosswordUtil.IsCrosswordOpen(_1: true))
+		if (!CrosswordUtil.IsCrosswordOpen(p1: true))
 		{
 			return;
 		}
-		CrosswordMainUITask.StartUITask(_1, () =>
+		CrosswordMainUITask.StartUITask(p1, () =>
 		{
 			UIUtility.UITaskLoadAllResCompleted(typeof(CrosswordMainUITask));
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 		});
 	}
 
-	public static UITask JumpToActivityIntegrationEntry(ILBOperationalActivityBase _1, UIIntent _1, Action _1 = null)
+	public static UITask JumpToActivityIntegrationEntry(ILBOperationalActivityBase p1, UIIntent p2, Action p3 = null)
 	{
-		if (_1 == null || !_1._0024XIe())
+		if (p1 == null || !p1._0024Mke())
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ActivityNotOpen);
 			return null;
 		}
-		int p = _1._0024QIe().OperationalActivityParms.get_Item(0).P2;
-		int _2 = 0;
-		if (GameStaticVar.gamePlayer._0024KAe(_1._0024pIe(), out _2, ActivtyOpenLimitFlag.InOperation))
+		int p4 = p1._0024Fke().OperationalActivityParms.get_Item(0).P2;
+		int p5 = 0;
+		if (GameStaticVar.gamePlayer._0024MBe(p1._0024eke(), out p5, ActivtyOpenLimitFlag.InOperation))
 		{
-			return ActivityIntegrationEntryUITask.StartUITask(p, _1, (bool flag) =>
+			return ActivityIntegrationEntryUITask.StartUITask(p4, p2, (bool flag) =>
 			{
-				if (flag && _1 != null)
+				if (flag && p3 != null)
 				{
-					_1();
+					p3();
 				}
 			});
 		}
-		TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+		TipWindowUITask.ShowTipWindow(p5, TipWindowUITask.TipType.Normal);
 		return null;
 	}
 
-	public static void JumpToWangZhiYuan(int _1, UIIntent _1, Action _1 = null)
+	public static void JumpToWangZhiYuan(int p1, UIIntent p2, Action p3 = null)
 	{
-		int _2 = 0;
-		if (GameStaticVar.gamePlayer._0024kAe(OperationalActivityType.OperationalActivityType_AbyssReappear, out _2, ActivtyOpenLimitFlag.InOperation))
+		int p4 = 0;
+		if (GameStaticVar.gamePlayer._0024mBe(OperationalActivityType.OperationalActivityType_AbyssReappear, out p4, ActivtyOpenLimitFlag.InOperation))
 		{
 			CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 			{
-				if (WangZhiYuanUITask.StartUITask(_1, _1, () =>
+				if (WangZhiYuanUITask.StartUITask(p1, p2, () =>
 				{
 					UIUtility.UITaskLoadAllResCompleted(typeof(WangZhiYuanUITask));
-				}) != null && _1 != null)
+				}) != null && p3 != null)
 				{
-					_1();
+					p3();
 				}
 			});
 		}
 		else
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p4, TipWindowUITask.TipType.Normal);
 		}
 	}
 
-	public static void JumpToSoulAbyssNewHard(int _1, UIIntent _1, Action _1 = null)
+	public static void JumpToSoulAbyssNewHard(int p1, UIIntent p2, Action p3 = null)
 	{
-		if (SoulAbyssNewHardUtil.IsFuncOpen(_1: true))
+		if (SoulAbyssNewHardUtil.IsFuncOpen(p1: true))
 		{
-			SoulAbyssNewHardUITask.StartUITask(_1);
-			_1?.Invoke();
+			SoulAbyssNewHardUITask.StartUITask(p2);
+			p3?.Invoke();
 		}
 	}
 
-	public static void JumpToWishJewelry(UIIntent _1, Action _1 = null)
+	public static void JumpToWishJewelry(UIIntent p1, Action p2 = null)
 	{
-		if (WishJewelryUIUtil.IsFuncOpen(_1: true))
+		if (WishJewelryUIUtil.IsFuncOpen(p1: true))
 		{
-			WishJewelryUITask.StartUITask(_1);
-			_1?.Invoke();
+			WishJewelryUITask.StartUITask(p1);
+			p2?.Invoke();
 		}
 	}
 
-	public static void JumpToGDTribulation(ILBOperationalActivityBase _1, UIIntent _1, Action _1 = null)
+	public static void JumpToGDTribulation(ILBOperationalActivityBase p1, UIIntent p2, Action p3 = null)
 	{
-		if (!GDTribulationMainUtil.IsFuncOpen(GDTribulationMainUtil.GetCurEntryId(), _1: true))
+		if (!GDTribulationMainUtil.IsFuncOpen(GDTribulationMainUtil.GetCurEntryId(), p2: true))
 		{
 			return;
 		}
-		GDTribulationMainUtil.StartMainUITaskCheckDialog(_1, GDTribulationMainUtil.GetCurEntryId(), (bool flag) =>
+		GDTribulationMainUtil.StartMainUITaskCheckDialog(p2, GDTribulationMainUtil.GetCurEntryId(), (bool flag) =>
 		{
 			if (flag)
 			{
-				_1?.Invoke();
+				p3?.Invoke();
 			}
 		});
 	}
 
-	public static void JumpToRiftChallenge(ILBOperationalActivityBase _1, UIIntent _1, Action _1 = null)
+	public static void JumpToRiftChallenge(ILBOperationalActivityBase p1, UIIntent p2, Action p3 = null)
 	{
-		if (_1 == null || _1._0024QIe() == null)
+		if (p1 == null || p1._0024Fke() == null)
 		{
 			return;
 		}
-		if (_1._0024QIe().ActivityType == OperationalActivityType.OperationalActivityType_RiftChallenge)
+		if (p1._0024Fke().ActivityType == OperationalActivityType.OperationalActivityType_RiftChallenge)
 		{
-			int num = 3201;
+			int p4 = 3201;
 			foreach (KeyValuePair<int, ConfigDataAchievementActivityExtInfo> item in ConfigDataLoader.Instance.GetAllConfigDataAchievementActivityExtInfo())
 			{
-				if (item.Key == _1._0024pIe() && item.Value.Params.Count > 0)
+				if (item.Key == p1._0024eke() && item.Value.Params.Count > 0)
 				{
-					num = item.Value.Params.get_Item(0);
+					p4 = item.Value.Params.get_Item(0);
 					break;
 				}
 			}
-			RiftUITask.StartTask(_1, num, () =>
+			RiftUITask.StartTask(p2, p4, () =>
 			{
 				UIUtility.UITaskLoadAllResCompleted(typeof(RiftUITask));
-				if (_1 != null)
+				if (p3 != null)
 				{
-					_1();
+					p3();
 				}
 			});
 		}
 		else
 		{
-			if (_1._0024QIe().ActivityType != OperationalActivityType.OperationalActivityType_RiftNewChapter)
+			if (p1._0024Fke().ActivityType != OperationalActivityType.OperationalActivityType_RiftNewChapter)
 			{
 				return;
 			}
-			RiftUnrealSeaUITask.StartUITaskByActivityId(_1._0024pIe(), _1, 0, () =>
+			RiftUnrealSeaUITask.StartUITaskByActivityId(p1._0024eke(), p2, 0, () =>
 			{
 				UIUtility.UITaskLoadAllResCompleted(typeof(RiftUnrealSeaUITask));
-				if (_1 != null)
+				if (p3 != null)
 				{
-					_1();
+					p3();
 				}
 			});
 		}
 	}
 
-	public static void JumpToRelicBattle(ILBOperationalActivityBase _1, UIIntent _1, Action _1 = null)
+	public static void JumpToRelicBattle(ILBOperationalActivityBase p1, UIIntent p2, Action p3 = null)
 	{
-		if (!RelicBattleMainUtil.IsFuncOpen(_1: true))
+		if (!RelicBattleMainUtil.IsFuncOpen(p1: true))
 		{
 			return;
 		}
-		RelicBattleMainUITask.StartUITask(_1, RelicBattleMainUtil.GetCurEntryId(), (bool flag) =>
+		RelicBattleMainUITask.StartUITask(p2, RelicBattleMainUtil.GetCurEntryId(), (bool flag) =>
 		{
 			if (flag)
 			{
-				_1?.Invoke();
+				p3?.Invoke();
 			}
 		});
 	}
 
-	public static void JumpToCTriditionalStyle(ILBOperationalActivityBase _1, UIIntent _1, Action _1 = null)
+	public static void JumpToCTriditionalStyle(ILBOperationalActivityBase p1, UIIntent p2, Action p3 = null)
 	{
-		if (!CTriditionalStyleUtil.IsFuncOpen(_1: true))
+		if (!CTriditionalStyleUtil.IsFuncOpen(p1: true))
 		{
 			return;
 		}
-		if (!GameStaticVar.gamePlayer._0024KAe(_1._0024pIe(), out var _2, ActivtyOpenLimitFlag.InOperation))
+		if (!GameStaticVar.gamePlayer._0024MBe(p1._0024eke(), out var p4, ActivtyOpenLimitFlag.InOperation))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p4, TipWindowUITask.TipType.Normal);
 			return;
 		}
-		ConfigDataCTriditionalStyleEntryInfo entryConfigByActivityId = ConfigDataCTriditionalStyleEntryInfo.GetEntryConfigByActivityId(_1._0024pIe());
+		ConfigDataCTriditionalStyleEntryInfo entryConfigByActivityId = ConfigDataCTriditionalStyleEntryInfo.GetEntryConfigByActivityId(p1._0024eke());
 		if (entryConfigByActivityId == null)
 		{
-			Debug.LogErrorFormat("OperateActivityUIUtil.JumpToCTriditionalStyle entry config not found, activityId={0}", _1._0024pIe());
+			Debug.LogErrorFormat("OperateActivityUIUtil.JumpToCTriditionalStyle entry config not found, activityId={0}", p1._0024eke());
 		}
 		else
 		{
-			CTriditionalStyleUtil.StartUITask(_1, entryConfigByActivityId.ID);
-			_1?.Invoke();
+			CTriditionalStyleUtil.StartUITask(p2, entryConfigByActivityId.ID);
+			p3?.Invoke();
 		}
 	}
 
-	public static void JumpToCollectPanelShow(ILBOperationalActivityBase _1, UIIntent _1, Action _1 = null)
+	public static void JumpToCollectPanelShow(ILBOperationalActivityBase p1, UIIntent p2, Action p3 = null)
 	{
-		ActivityParam valueSafely = _1._0024QIe().OperationalActivityParms.GetValueSafely(0);
+		ActivityParam valueSafely = p1._0024Fke().OperationalActivityParms.GetValueSafely(0);
 		if (valueSafely != null)
 		{
-			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024VYD(valueSafely.P2);
-			if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024qIe() != OperationalActivityType.OperationalActivityType_CollectionPanelShow)
+			ILBOperationalActivityBase iLBOperationalActivityBase = GameStaticVar.gamePlayer._0024XZD(valueSafely.P2);
+			if (iLBOperationalActivityBase != null && iLBOperationalActivityBase._0024fke() != OperationalActivityType.OperationalActivityType_CollectionPanelShow)
 			{
-				OperateActivityJump(iLBOperationalActivityBase, null, _1, _1);
+				OperateActivityJump(iLBOperationalActivityBase, null, p2, p3);
 			}
 		}
 	}
 
-	public static void JumpToBotGame(UIIntent _1, Action _1 = null)
+	public static void JumpToBotGame(UIIntent p1, Action p2 = null)
 	{
-		if (GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_BotGame, out var _))
+		if (GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_BotGame, out var _))
 		{
-			BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024UkD();
+			BotGameGSEntryInfo botGameGSEntryInfo = GameStaticVar.gamePlayer._0024WlD();
 			if (botGameGSEntryInfo != null)
 			{
-				BotGameMainEntryUITask.StartUITask(botGameGSEntryInfo._0024tfb(GameStaticVar.gamePlayer._0024NTd()), _1);
-				_1?.Invoke();
+				BotGameMainEntryUITask.StartUITask(botGameGSEntryInfo._0024zFb(GameStaticVar.gamePlayer._0024PUd()), p1);
+				p2?.Invoke();
 			}
 		}
 	}
 
-	public static void JumpToWuDaoCup(ILBOperationalActivityBase _1, UIIntent _1, Action _1 = null)
+	public static void JumpToWuDaoCup(ILBOperationalActivityBase p1, UIIntent p2, Action p3 = null)
 	{
-		if (_1 == null || !(GameStaticVar.gamePlayer is GamePlayer gamePlayer))
+		if (p1 == null || !(GameStaticVar.gamePlayer is GamePlayer gamePlayer))
 		{
 			return;
 		}
-		ConfigDataWuDaoCupEntryInfo configDataWuDaoCupEntryInfo = gamePlayer._0024lXB(_1._0024pIe());
+		ConfigDataWuDaoCupEntryInfo configDataWuDaoCupEntryInfo = gamePlayer._0024WyB(p1._0024eke());
 		if (configDataWuDaoCupEntryInfo == null)
 		{
-			configDataWuDaoCupEntryInfo = WuDaoCupUtility.GetOpenEntryConfig(0, _1: true);
+			configDataWuDaoCupEntryInfo = WuDaoCupUtility.GetOpenEntryConfig(0, p2: true);
 		}
-		else if (!WuDaoCupUtility.IsFuncOpen(_1: true))
+		else if (!WuDaoCupUtility.IsFuncOpen(p1: true))
 		{
 			return;
 		}
@@ -2279,220 +2380,220 @@ public class OperateActivityUIUtil
 		{
 			return;
 		}
-		if (!gamePlayer._0024HXB(configDataWuDaoCupEntryInfo.ID, out var _2))
+		if (!gamePlayer._0024tyB(configDataWuDaoCupEntryInfo.ID, out var p4))
 		{
-			CommonUtility.ShowErrorCodeStringInfo(_2);
+			CommonUtility.ShowErrorCodeStringInfo(p4);
 			return;
 		}
-		WuDaoCupMainUITask.StartUITask(_1, configDataWuDaoCupEntryInfo.ID, (bool flag) =>
+		WuDaoCupMainUITask.StartUITask(p2, configDataWuDaoCupEntryInfo.ID, (bool flag) =>
 		{
 			if (flag)
 			{
-				_1?.Invoke();
+				p3?.Invoke();
 			}
 		});
 	}
 
-	public static void JumpToJiuRuPro(UIIntent _1, Action _1 = null)
+	public static void JumpToJiuRuPro(UIIntent p1, Action p2 = null)
 	{
-		if (JiuRuProUtility.IsJiuRuProOpen(_1: true) && JiuRuProUITask.StartUITask(_1) != null)
+		if (JiuRuProUtility.IsJiuRuProOpen(p1: true) && JiuRuProUITask.StartUITask(p1) != null)
 		{
-			_1?.Invoke();
+			p2?.Invoke();
 		}
 	}
 
-	public static void JumpToCelebrityStory(UIIntent _1, Action _1 = null)
+	public static void JumpToCelebrityStory(UIIntent p1, Action p2 = null)
 	{
-		if (CelebrifyStoryUtility.IsCelebrifyStoryOpen(_1: true))
+		if (CelebrifyStoryUtility.IsCelebrifyStoryOpen(p1: true))
 		{
-			CelebrifyStoryMainUITask.StartUITask(_1);
-			_1?.Invoke();
+			CelebrifyStoryMainUITask.StartUITask(p1);
+			p2?.Invoke();
 		}
 	}
 
-	public static void JumpToBotGameAssist(UIIntent _1, Action _1 = null)
+	public static void JumpToBotGameAssist(UIIntent p1, Action p2 = null)
 	{
-		if (!BotGameAssistUIUtil.IsFuncOpen(_1: true))
+		if (!BotGameAssistUIUtil.IsFuncOpen(p1: true))
 		{
 			return;
 		}
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
-			BotGameAssistMainUITask.StartUITask(_1, () =>
+			BotGameAssistMainUITask.StartUITask(p1, () =>
 			{
 				UIUtility.UITaskLoadAllResCompleted(typeof(BotGameAssistMainUITask));
-				if (_1 != null)
+				if (p2 != null)
 				{
-					_1();
+					p2();
 				}
 			});
 		});
 	}
 
-	public static void JumpToPvPLobby(UIIntent _1, Action _1 = null)
+	public static void JumpToPvPLobby(UIIntent p1, Action p2 = null)
 	{
 		if (PVPLobbyUtils.IsFuncOpen())
 		{
-			PVPLobbyMainUITask.StartUITask(_1);
-			_1?.Invoke();
+			PVPLobbyMainUITask.StartUITask(p1);
+			p2?.Invoke();
 		}
 	}
 
-	public static void JumpToOperateActivityUITask(ILBOperationalActivityBase _1, UIIntent _1, Action _1 = null)
+	public static void JumpToOperateActivityUITask(ILBOperationalActivityBase p1, UIIntent p2, Action p3 = null)
 	{
-		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_OperationalActivity, _1: false))
+		if (!UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_OperationalActivity, p2: false))
 		{
 			CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_OperationalActivity);
 			return;
 		}
-		OperateActivityUITask.StartTask(_1, _1, () =>
+		OperateActivityUITask.StartTask(p2, p1, () =>
 		{
 			UIUtility.UITaskLoadAllResCompleted(typeof(OperateActivityUITask));
-			if (_1 != null)
+			if (p3 != null)
 			{
-				_1();
+				p3();
 			}
 		});
 	}
 
-	public static void GeneralJump(ILBOperationalActivityBase _1, ActivityParam _1, UIIntent _1, Action _1)
+	public static void GeneralJump(ILBOperationalActivityBase p1, ActivityParam p2, UIIntent p3, Action p4)
 	{
-		if (_1 == null || _1._0024QIe() == null)
+		if (p1 == null || p1._0024Fke() == null)
 		{
 			return;
 		}
-		RepeatedField<ActivityParam> operationalActivityParms = _1._0024QIe().OperationalActivityParms;
-		switch (GetActivityClientLogicType(_1))
+		RepeatedField<ActivityParam> operationalActivityParms = p1._0024Fke().OperationalActivityParms;
+		switch (GetActivityClientLogicType(p1))
 		{
 		case OperationalActivityType.OperationalActivityType_RiftNew:
 		{
 			WindowJumpIntent windowJumpIntent2 = new WindowJumpIntent();
-			windowJumpIntent2.m_prevIntent = _1;
-			WindowJump.JumpTo(GameFunctionType.GameFunctionType_Rift, windowJumpIntent2, true);
+			windowJumpIntent2.m_prevIntent = p3;
+			WindowJump.JumpTo(GameFunctionType.GameFunctionType_Rift, windowJumpIntent2, p3: true);
 			break;
 		}
 		case OperationalActivityType.OperationalActivityType_OldRegionNew:
-			JumpToOldRegion(_1, _1);
+			JumpToOldRegion(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_PeakArena:
-			JumpToPeakArena(_1, _1);
+			JumpToPeakArena(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_DiceTable:
-			JumpToDiceTable(_1, _1);
+			JumpToDiceTable(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_HeroSkin:
-			WindowJump.JumpToStore(StoreId.StoreId_SkinHero, 0, _1, _1: true, -1, -1, _1.P3);
+			WindowJump.JumpToStore(StoreId.StoreId_SkinHero, 0, p3, p4: true, -1, -1, p2.P3);
 			break;
 		case OperationalActivityType.OperationalActivityType_SoulRemake:
-			JumpToSoulMerge(_1, _1);
+			JumpToSoulMerge(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_RechargeStore:
-			WindowJump.JumpToStore(StoreId.StoreId_RechargeActivity, 0, _1);
+			WindowJump.JumpToStore(StoreId.StoreId_RechargeActivity, 0, p3);
 			break;
 		case OperationalActivityType.OperationalActivityType_JiuruTower:
-			WindowJump.JumpTo(GameFunctionType.GameFunctionType_JiuruTower, null, true);
+			WindowJump.JumpTo(GameFunctionType.GameFunctionType_JiuruTower, null, p3: true);
 			break;
 		case OperationalActivityType.OperationalActivityType_Store:
 		{
 			int num = ((operationalActivityParms != null && operationalActivityParms.Count > 0) ? operationalActivityParms.get_Item(0).P2 : (-1));
-			int num2 = ((operationalActivityParms != null && operationalActivityParms.Count > 0) ? operationalActivityParms.get_Item(0).P3 : (-1));
-			StoreId storeId = StoreId.StoreId_OldWorldClassic;
+			int p5 = ((operationalActivityParms != null && operationalActivityParms.Count > 0) ? operationalActivityParms.get_Item(0).P3 : (-1));
+			StoreId p6 = StoreId.StoreId_OldWorldClassic;
 			if (Enum.IsDefined(typeof(StoreId), num))
 			{
-				storeId = (StoreId)num;
+				p6 = (StoreId)num;
 			}
-			WindowJump.JumpToStore(storeId, 0, _1, _1: true, -1, -1, num2);
+			WindowJump.JumpToStore(p6, 0, p3, p4: true, -1, -1, p5);
 			break;
 		}
 		case OperationalActivityType.OperationalActivityType_Delegate:
 		{
-			int num3 = ((operationalActivityParms != null && operationalActivityParms.Count > 0) ? operationalActivityParms.get_Item(0).P2 : 0);
-			if (WindowJump.CanOpenJumpFunction(GameFunctionType.GameFunctionType_DelegateMission, num3, 0, _1: true))
+			int num2 = ((operationalActivityParms != null && operationalActivityParms.Count > 0) ? operationalActivityParms.get_Item(0).P2 : 0);
+			if (WindowJump.CanOpenJumpFunction(GameFunctionType.GameFunctionType_DelegateMission, num2, 0, p4: true))
 			{
 				WindowJumpIntent windowJumpIntent2 = new WindowJumpIntent();
-				windowJumpIntent2.PushParam(num3);
-				windowJumpIntent2.m_prevIntent = _1;
+				windowJumpIntent2.PushParam(num2);
+				windowJumpIntent2.m_prevIntent = p3;
 				WindowJump.JumpTo(GameFunctionType.GameFunctionType_DelegateMission, windowJumpIntent2);
 			}
 			break;
 		}
 		case OperationalActivityType.OperationalActivityType_Uncharted:
-			JumpToUnchart((operationalActivityParms != null && operationalActivityParms.Count > 0) ? operationalActivityParms.get_Item(0).P2 : 0, _1, _1);
+			JumpToUnchart((operationalActivityParms != null && operationalActivityParms.Count > 0) ? operationalActivityParms.get_Item(0).P2 : 0, p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_CliqueChallenge:
-			JumpToJianghu(_1, _1);
+			JumpToJianghu(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_AbysslChallenge:
-			JumpToAbyssChallenge(_1, _1);
+			JumpToAbyssChallenge(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_PinBallMachine:
-			JumpToPinBallMachine((operationalActivityParms == null || operationalActivityParms.Count <= 0) ? 1 : operationalActivityParms.get_Item(0).P1, _1, _1);
+			JumpToPinBallMachine((operationalActivityParms == null || operationalActivityParms.Count <= 0) ? 1 : operationalActivityParms.get_Item(0).P1, p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_SwordCompetition:
 		case OperationalActivityType.OperationalActivityType_SwordCompetitionNewChapter:
-			JumpToYiJianLu(_1, _1);
+			JumpToYiJianLu(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_TianDiZhanJi:
-			JumpToTianDiZhanJi(_1, _1);
+			JumpToTianDiZhanJi(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_QuShuiLiuShang:
-			JumpToQuShuiLiuShang(_1, _1);
+			JumpToQuShuiLiuShang(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_TearLessGate:
-			JumpToFlopGame(_1, _1, _1);
+			JumpToFlopGame(p3, p1, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_DunHuang:
-			JumpToDunHuang(_1, _1);
+			JumpToDunHuang(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_FreshLevel:
-			JumpToFreshLevel(_1, _1);
+			JumpToFreshLevel(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_SelfBuildMain:
-			JumpToSelfBuildMain(_1, _1);
+			JumpToSelfBuildMain(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_FaBaoChallenge:
-			JumpToFabaoChallenge(_1, _1, _1);
+			JumpToFabaoChallenge(p3, p1, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_FengShen:
-			JumpToFengShenGame(_1, _1, _1);
+			JumpToFengShenGame(p3, p1, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_SouShenMain:
-			JumpToSouShen(null, _1, _1);
+			JumpToSouShen(null, p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_SouShenPVPMain:
 		{
 			WindowJumpIntent windowJumpIntent = new WindowJumpIntent();
-			windowJumpIntent.m_prevIntent = _1;
-			WindowJump.JumpTo(GameFunctionType.GameFunctionType_SouShenPVPFast, windowJumpIntent, true);
+			windowJumpIntent.m_prevIntent = p3;
+			WindowJump.JumpTo(GameFunctionType.GameFunctionType_SouShenPVPFast, windowJumpIntent, p3: true);
 			break;
 		}
 		case OperationalActivityType.OperationalActivityType_JiangHuShouJi:
-			JumpToJianghuShouji(_1, _1);
+			JumpToJianghuShouji(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_XiyouRogue:
-			JumpToXiYouRogue(_1, _1);
+			JumpToXiYouRogue(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_ExchangeStore:
-			JumpToExchangeStore(_1, _1._0024QIe(), _1);
+			JumpToExchangeStore(p3, p1._0024Fke(), p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_DoubleRecharge:
-			WindowJump.JumpToStore(StoreId.StoreId_RechargeActivity, 0, _1);
+			WindowJump.JumpToStore(StoreId.StoreId_RechargeActivity, 0, p3);
 			break;
 		case OperationalActivityType.OperationalActivityType_SoulAbyssNewHardShow:
-			JumpToSoulAbyssNewHard(_1._0024pIe(), _1, _1);
+			JumpToSoulAbyssNewHard(p1._0024eke(), p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_SuHunShow:
-			JumpToSuHun(_1, _1);
+			JumpToSuHun(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_SelectWishJewelry:
-			JumpToWishJewelry(_1, _1);
+			JumpToWishJewelry(p3, p4);
 			break;
 		case OperationalActivityType.OperationalActivityType_SimulationGame:
-			SimulationGameEntryUITask.StartUITask(_1, (bool flag) =>
+			SimulationGameEntryUITask.StartUITask(p3, (bool flag) =>
 			{
-				if (flag && _1 != null)
+				if (flag && p4 != null)
 				{
-					_1();
+					p4();
 				}
 			});
 			break;
@@ -2506,7 +2607,7 @@ public class OperateActivityUIUtil
 			return;
 		}
 		bool flag = false;
-		foreach (ILBOperationalActivityBase item in projectUPlayerContext.GamePlayer._0024tYD())
+		foreach (ILBOperationalActivityBase item in projectUPlayerContext.GamePlayer._0024vZD())
 		{
 			if (HaveRedPointForRedSetting(item))
 			{
@@ -2514,27 +2615,27 @@ public class OperateActivityUIUtil
 				break;
 			}
 		}
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_OPERATEACTIVITY, flag ? 1 : 0);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_OPERATEACTIVITY, flag ? 1 : 0);
 	}
 
-	public static bool HaveRedPoint(ILBOperationalActivityBase _1)
+	public static bool HaveRedPoint(ILBOperationalActivityBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || !IsValidOperateActivity(_1))
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || !IsValidOperateActivity(p1))
 		{
 			return false;
 		}
-		bool flag = projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_OperationalActivity, _1._0024pIe());
-		flag |= projectUPlayerContext.GamePlayer._0024BZd(GameFunctionType.GameFunctionType_OperationalActivity, _1._0024pIe(), out var _);
-		switch (ConfigDataLoader.Instance.GetConfigDataOperationalPanelParam(_1._0024QIe().PanelParam).RedMark)
+		bool flag = projectUPlayerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_OperationalActivity, p1._0024eke());
+		flag |= projectUPlayerContext.GamePlayer._0024DAD(GameFunctionType.GameFunctionType_OperationalActivity, p1._0024eke(), out var _);
+		switch (ConfigDataLoader.Instance.GetConfigDataOperationalPanelParam(p1._0024Fke().PanelParam).RedMark)
 		{
 		case OperationalRedmarkType.OperationalRedmarkType_Mission:
 			if (flag)
 			{
-				return IsActivityCanGetReward(_1);
+				return IsActivityCanGetReward(p1);
 			}
 			return true;
 		case OperationalRedmarkType.OperationalRedmarkType_New:
@@ -2542,15 +2643,15 @@ public class OperateActivityUIUtil
 		case OperationalRedmarkType.OperationalRedmarkType_NotComplete:
 			if (flag)
 			{
-				return IsActivityCanOperate(_1);
+				return IsActivityCanOperate(p1);
 			}
 			return true;
 		case OperationalRedmarkType.OperationalRedmarkType_Daily:
-			return IsActivityDailyRedMark(_1, flag);
+			return IsActivityDailyRedMark(p1, flag);
 		case OperationalRedmarkType.OperationalRedmarkType_Week:
 			if (flag)
 			{
-				return IsActivityWeekRedMark(_1);
+				return IsActivityWeekRedMark(p1);
 			}
 			return true;
 		default:
@@ -2558,21 +2659,21 @@ public class OperateActivityUIUtil
 		}
 	}
 
-	public static bool HaveRedPointForRedSetting(ILBOperationalActivityBase _1)
+	public static bool HaveRedPointForRedSetting(ILBOperationalActivityBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || !IsValidOperateActivity(_1))
+		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) || !IsValidOperateActivity(p1))
 		{
 			return false;
 		}
-		bool flag = projectUPlayerContext.GamePlayer._0024vzd(GameFunctionType.GameFunctionType_OperationalActivity, _1._0024pIe());
-		flag |= projectUPlayerContext.GamePlayer._0024BZd(GameFunctionType.GameFunctionType_OperationalActivity, _1._0024pIe(), out var _);
-		ConfigDataOperationalPanelParam configDataOperationalPanelParam = ConfigDataLoader.Instance.GetConfigDataOperationalPanelParam(_1._0024QIe().PanelParam);
-		PlayerBasicRedPointInfo playerBasicRedPointInfo = GameStaticVar.gamePlayer._0024UjD();
-		if (playerBasicRedPointInfo._0024rkb())
+		bool flag = projectUPlayerContext.GamePlayer._0024xaD(GameFunctionType.GameFunctionType_OperationalActivity, p1._0024eke());
+		flag |= projectUPlayerContext.GamePlayer._0024DAD(GameFunctionType.GameFunctionType_OperationalActivity, p1._0024eke(), out var _);
+		ConfigDataOperationalPanelParam configDataOperationalPanelParam = ConfigDataLoader.Instance.GetConfigDataOperationalPanelParam(p1._0024Fke().PanelParam);
+		PlayerBasicRedPointInfo playerBasicRedPointInfo = GameStaticVar.gamePlayer._0024WkD();
+		if (playerBasicRedPointInfo._0024xKb())
 		{
 			return false;
 		}
@@ -2583,7 +2684,7 @@ public class OperateActivityUIUtil
 			case OperationalRedmarkType.OperationalRedmarkType_Mission:
 				if (flag)
 				{
-					return IsActivityCanGetReward(_1);
+					return IsActivityCanGetReward(p1);
 				}
 				return true;
 			case OperationalRedmarkType.OperationalRedmarkType_New:
@@ -2591,15 +2692,15 @@ public class OperateActivityUIUtil
 			case OperationalRedmarkType.OperationalRedmarkType_NotComplete:
 				if (flag)
 				{
-					return IsActivityCanOperate(_1);
+					return IsActivityCanOperate(p1);
 				}
 				return true;
 			case OperationalRedmarkType.OperationalRedmarkType_Daily:
-				return IsActivityDailyRedMark(_1, flag);
+				return IsActivityDailyRedMark(p1, flag);
 			case OperationalRedmarkType.OperationalRedmarkType_Week:
 				if (flag)
 				{
-					return IsActivityWeekRedMark(_1);
+					return IsActivityWeekRedMark(p1);
 				}
 				return true;
 			}
@@ -2608,234 +2709,234 @@ public class OperateActivityUIUtil
 		{
 			if (configDataOperationalPanelParam.RedMark == OperationalRedmarkType.OperationalRedmarkType_Mission)
 			{
-				return IsActivityCanGetReward(_1);
+				return IsActivityCanGetReward(p1);
 			}
 			return false;
 		}
 		return false;
 	}
 
-	public static void SetRedPoint(ILBOperationalActivityBase _1)
+	public static void SetRedPoint(ILBOperationalActivityBase p1)
 	{
-		if (_1 != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
+		if (p1 != null && GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext)
 		{
-			ConfigDataOperationalPanelParam configDataOperationalPanelParam = ConfigDataLoader.Instance.GetConfigDataOperationalPanelParam(_1._0024QIe().PanelParam);
+			ConfigDataOperationalPanelParam configDataOperationalPanelParam = ConfigDataLoader.Instance.GetConfigDataOperationalPanelParam(p1._0024Fke().PanelParam);
 			if (configDataOperationalPanelParam != null && configDataOperationalPanelParam.RedMark == OperationalRedmarkType.OperationalRedmarkType_Week)
 			{
 				DateTime currServerTime = projectUPlayerContext.GetCurrServerTime();
-				projectUPlayerContext.GamePlayer._0024bZd(GameFunctionType.GameFunctionType_OperationalActivity, _1._0024pIe());
-				List<int> list = new List<int> { currServerTime.Year, currServerTime.Month, currServerTime.Day, currServerTime.Hour };
-				projectUPlayerContext.GamePlayer._0024AZd(GameFunctionType.GameFunctionType_OperationalActivity, _1._0024pIe(), list);
+				projectUPlayerContext.GamePlayer._0024dAD(GameFunctionType.GameFunctionType_OperationalActivity, p1._0024eke());
+				List<int> p2 = new List<int> { currServerTime.Year, currServerTime.Month, currServerTime.Day, currServerTime.Hour };
+				projectUPlayerContext.GamePlayer._0024CAD(GameFunctionType.GameFunctionType_OperationalActivity, p1._0024eke(), p2);
 			}
 			else
 			{
-				projectUPlayerContext.GamePlayer._0024Xzd(GameFunctionType.GameFunctionType_OperationalActivity, _1._0024pIe());
+				projectUPlayerContext.GamePlayer._0024ZaD(GameFunctionType.GameFunctionType_OperationalActivity, p1._0024eke());
 			}
 		}
 	}
 
-	public static void SetLimitTimeDiscountRedPoint(ILBOperationalActivityBase _1)
+	public static void SetLimitTimeDiscountRedPoint(ILBOperationalActivityBase p1)
 	{
 		ProjectUPlayerContext projectUPlayerContext = GameManager.Instance.PlayerContext as ProjectUPlayerContext;
-		if (_1 == null || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null || _1._0024QIe().ActivityClientType != OperationalActivityType.OperationalActivityType_LimitTimeDiscount)
+		if (p1 == null || projectUPlayerContext == null || projectUPlayerContext.GamePlayer == null || p1._0024Fke().ActivityClientType != OperationalActivityType.OperationalActivityType_LimitTimeDiscount)
 		{
 			return;
 		}
-		List<int> _2 = null;
-		projectUPlayerContext.GamePlayer._0024BZd(GameFunctionType.GameFunctionType_OperationalActivity, _1._0024pIe(), out _2);
-		if (_2 == null)
+		List<int> p2 = null;
+		projectUPlayerContext.GamePlayer._0024DAD(GameFunctionType.GameFunctionType_OperationalActivity, p1._0024eke(), out p2);
+		if (p2 == null)
 		{
-			_2 = new List<int>();
+			p2 = new List<int>();
 		}
-		foreach (ActivityParam operationalActivityParm in _1._0024QIe().OperationalActivityParms)
+		foreach (ActivityParam operationalActivityParm in p1._0024Fke().OperationalActivityParms)
 		{
-			if (projectUPlayerContext.GamePlayer._0024LzD(operationalActivityParm.P1, out var _) && !_2.Contains(operationalActivityParm.P1))
+			if (projectUPlayerContext.GamePlayer._0024Nae(operationalActivityParm.P1, out var _) && !p2.Contains(operationalActivityParm.P1))
 			{
-				_2.Add(operationalActivityParm.P1);
+				p2.Add(operationalActivityParm.P1);
 			}
 		}
-		projectUPlayerContext.GamePlayer._0024bZd(GameFunctionType.GameFunctionType_OperationalActivity, _1._0024pIe());
-		projectUPlayerContext.GamePlayer._0024AZd(GameFunctionType.GameFunctionType_OperationalActivity, _1._0024pIe(), _2);
+		projectUPlayerContext.GamePlayer._0024dAD(GameFunctionType.GameFunctionType_OperationalActivity, p1._0024eke());
+		projectUPlayerContext.GamePlayer._0024CAD(GameFunctionType.GameFunctionType_OperationalActivity, p1._0024eke(), p2);
 	}
 
-	public static string GetMissionItemText(ILBOperationalActivityBase _1, ActivityParam _1)
+	public static string GetMissionItemText(ILBOperationalActivityBase p1, ActivityParam p2)
 	{
-		if (_1 == null || _1 == null)
+		if (p1 == null || p2 == null)
 		{
 			return string.Empty;
 		}
-		return _1._0024qIe() switch
+		return p1._0024fke() switch
 		{
-			OperationalActivityType.OperationalActivityType_AccumulateDaysLogin => string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OperationalAccumulateDaysLoginItem), _1.P1), 
-			OperationalActivityType.OperationalActivityType_PlayerLevelUp => string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OperationalPlayerLevelUpItem), ""), 
-			OperationalActivityType.OperationalActivityType_RechargeRebates => string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityRebates), ""), 
-			OperationalActivityType.OperationalActivityType_Survey => string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OperationalItem), _1.P2), 
+			OperationalActivityType.OperationalActivityType_AccumulateDaysLogin => string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_OperationalAccumulateDaysLoginItem), p2.P1), 
+			OperationalActivityType.OperationalActivityType_PlayerLevelUp => string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_OperationalPlayerLevelUpItem), ""), 
+			OperationalActivityType.OperationalActivityType_RechargeRebates => string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityRebates), ""), 
+			OperationalActivityType.OperationalActivityType_Survey => string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_OperationalItem), p2.P2), 
 			_ => string.Empty, 
 		};
 	}
 
-	public static string GetMissionItemText2(ILBOperationalActivityBase _1, ActivityParam _1)
+	public static string GetMissionItemText2(ILBOperationalActivityBase p1, ActivityParam p2)
 	{
-		if (_1 == null || _1 == null)
+		if (p1 == null || p2 == null)
 		{
 			return string.Empty;
 		}
-		switch (_1._0024qIe())
+		switch (p1._0024fke())
 		{
 		case OperationalActivityType.OperationalActivityType_Survey:
 		{
-			int num = GetMissionIndex(_1, _1) + 1;
-			return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_OperationalSurveyItem), num);
+			int num = GetMissionIndex(p1, p2) + 1;
+			return string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_OperationalSurveyItem), num);
 		}
 		case OperationalActivityType.OperationalActivityType_PlayerLevelUp:
-			return _1.P1.ToString();
+			return p2.P1.ToString();
 		case OperationalActivityType.OperationalActivityType_RechargeRebates:
-			return ((float)_1.P1 / 100f).ToString();
+			return ((float)p2.P1 / 100f).ToString();
 		default:
 			return string.Empty;
 		}
 	}
 
-	public static string GetActivityBannerText(ILBOperationalActivityBase _1)
+	public static string GetActivityBannerText(ILBOperationalActivityBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return string.Empty;
 		}
-		if (_1._0024qIe() == OperationalActivityType.OperationalActivityType_AccumulateDaysLogin)
+		if (p1._0024fke() == OperationalActivityType.OperationalActivityType_AccumulateDaysLogin)
 		{
-			if (!(_1 is LBMissionOperationalActivityBase lBMissionOperationalActivityBase) || lBMissionOperationalActivityBase._0024rdc().Count < 1)
+			if (!(p1 is LBMissionOperationalActivityBase lBMissionOperationalActivityBase) || lBMissionOperationalActivityBase._0024fec().Count < 1)
 			{
 				return string.Empty;
 			}
-			List<OperationalActivityEmbedMission> list = lBMissionOperationalActivityBase._0024rdc();
+			List<OperationalActivityEmbedMission> list = lBMissionOperationalActivityBase._0024fec();
 			return list.get_Item(list.Count - 1).Progress.ToString();
 		}
 		return string.Empty;
 	}
 
-	public static void SetTimeGroup(Transform _1, ILBOperationalActivityBase _1, string _1 = null)
+	public static void SetTimeGroup(Transform p1, ILBOperationalActivityBase p2, string p3 = null)
 	{
-		if (!(null == _1) && _1 != null)
+		if (!(null == p1) && p2 != null)
 		{
-			ConfigDataLoader.Instance.GetConfigDataOperationalPanelParam(_1._0024QIe().PanelParam);
-			CommonUIStateController component = _1.GetComponent<CommonUIStateController>();
-			Text component2 = _1.Find("ValueText").GetComponent<Text>();
-			if (null != component && !string.IsNullOrEmpty(_1))
+			ConfigDataLoader.Instance.GetConfigDataOperationalPanelParam(p2._0024Fke().PanelParam);
+			CommonUIStateController component = p1.GetComponent<CommonUIStateController>();
+			Text component2 = p1.Find("ValueText").GetComponent<Text>();
+			if (null != component && !string.IsNullOrEmpty(p3))
 			{
-				component.SetToUIStateExtra(_1);
+				component.SetToUIStateExtra(p3);
 			}
-			component2.text = GetTimeStr(_1);
+			component2.text = GetTimeStr(p2);
 		}
 	}
 
-	public static string GetTimeStr(ILBOperationalActivityBase _1)
+	public static string GetTimeStr(ILBOperationalActivityBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return string.Empty;
 		}
-		DateTime dateTime = _1._0024RIe();
-		DateTime dateTime2 = _1._0024sIe();
-		return GetTimeStr(dateTime, dateTime2);
+		DateTime p2 = p1._0024Gke();
+		DateTime p3 = p1._0024hke();
+		return GetTimeStr(p2, p3);
 	}
 
-	public static string GetTimeEndStr(ILBOperationalActivityBase _1)
+	public static string GetTimeEndStr(ILBOperationalActivityBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return string.Empty;
 		}
-		DateTime dateTime = _1._0024sIe();
-		string arg = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day) + " {2:D2}:{3:D2}", dateTime.Month, dateTime.Day, dateTime.TimeOfDay.Hours, dateTime.TimeOfDay.Minutes);
-		return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityEndTip), arg);
+		DateTime dateTime = p1._0024hke();
+		string arg = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day) + " {2:D2}:{3:D2}", dateTime.Month, dateTime.Day, dateTime.TimeOfDay.Hours, dateTime.TimeOfDay.Minutes);
+		return string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityEndTip), arg);
 	}
 
-	public static string GetTimeStr(DateTime _1, DateTime _1)
+	public static string GetTimeStr(DateTime p1, DateTime p2)
 	{
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day);
-		string arg = string.Format(text + " {2:D2}:{3:D2}", _1.Month, _1.Day, _1.TimeOfDay.Hours, _1.TimeOfDay.Minutes);
-		string arg2 = string.Format(text + " {2:D2}:{3:D2}", _1.Month, _1.Day, _1.TimeOfDay.Hours, _1.TimeOfDay.Minutes);
-		return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityTime), arg, arg2);
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day);
+		string arg = string.Format(text + " {2:D2}:{3:D2}", p1.Month, p1.Day, p1.TimeOfDay.Hours, p1.TimeOfDay.Minutes);
+		string arg2 = string.Format(text + " {2:D2}:{3:D2}", p2.Month, p2.Day, p2.TimeOfDay.Hours, p2.TimeOfDay.Minutes);
+		return string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityTime), arg, arg2);
 	}
 
-	public static string GetTimeStrWithoutPrefix(DateTime _1, DateTime _1)
+	public static string GetTimeStrWithoutPrefix(DateTime p1, DateTime p2)
 	{
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day);
-		string arg = string.Format(text + " {2:D2}:{3:D2}", _1.Month, _1.Day, _1.TimeOfDay.Hours, _1.TimeOfDay.Minutes);
-		string arg2 = string.Format(text + " {2:D2}:{3:D2}", _1.Month, _1.Day, _1.TimeOfDay.Hours, _1.TimeOfDay.Minutes);
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day);
+		string arg = string.Format(text + " {2:D2}:{3:D2}", p1.Month, p1.Day, p1.TimeOfDay.Hours, p1.TimeOfDay.Minutes);
+		string arg2 = string.Format(text + " {2:D2}:{3:D2}", p2.Month, p2.Day, p2.TimeOfDay.Hours, p2.TimeOfDay.Minutes);
 		return $"{arg}-{arg2}";
 	}
 
-	public static string GetActivityTimeDurationWithoutPrefix(ILBOperationalActivityBase _1)
+	public static string GetActivityTimeDurationWithoutPrefix(ILBOperationalActivityBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return string.Empty;
 		}
-		DateTime dateTime = _1._0024RIe();
-		DateTime dateTime2 = _1._0024sIe();
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day);
+		DateTime dateTime = p1._0024Gke();
+		DateTime dateTime2 = p1._0024hke();
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day);
 		string arg = string.Format(text + " {2:D2}:{3:D2}", dateTime.Month, dateTime.Day, dateTime.TimeOfDay.Hours, dateTime.TimeOfDay.Minutes);
 		string arg2 = string.Format(text + " {2:D2}:{3:D2}", dateTime2.Month, dateTime2.Day, dateTime2.TimeOfDay.Hours, dateTime2.TimeOfDay.Minutes);
 		return $"{arg}-{arg2}";
 	}
 
-	public static string GetRewardTimeStr(ILBOperationalActivityBase _1)
+	public static string GetRewardTimeStr(ILBOperationalActivityBase p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return string.Empty;
 		}
-		DateTime dateTime = _1._0024RIe();
-		DateTime dateTime2 = _1._0024SIe();
-		string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day);
+		DateTime dateTime = p1._0024Gke();
+		DateTime dateTime2 = p1._0024Hke();
+		string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_XYFormat_X_Month_Y_Day);
 		string arg = string.Format(text + " {2:D2}:{3:D2}", dateTime.Month, dateTime.Day, dateTime.TimeOfDay.Hours, dateTime.TimeOfDay.Minutes);
 		string arg2 = string.Format(text + " {2:D2}:{3:D2}", dateTime2.Month, dateTime2.Day, dateTime2.TimeOfDay.Hours, dateTime2.TimeOfDay.Minutes);
-		return string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_ActivityRewardTime), arg, arg2);
+		return string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_ActivityRewardTime), arg, arg2);
 	}
 
-	public static void SetItemGroup(Transform _1, ILBOperationalActivityBase _1, ActivityParam _1)
+	public static void SetItemGroup(Transform p1, ILBOperationalActivityBase p2, ActivityParam p3)
 	{
-		List<BagItem> rewardItems = GetRewardItems(_1, _1);
-		SetItemGroup(_1, rewardItems);
+		List<BagItem> rewardItems = GetRewardItems(p2, p3);
+		SetItemGroup(p1, rewardItems);
 	}
 
-	public static void SetItemGroup(Transform _1, List<ItemInfo> _1)
+	public static void SetItemGroup(Transform p1, List<ItemInfo> p2)
 	{
-		int num = _1?.Count ?? 0;
-		GameObjectUtility.SetGameObjectChildrenActiveCount(_1.gameObject, num);
+		int num = p2?.Count ?? 0;
+		GameObjectUtility.SetGameObjectChildrenActiveCount(p1.gameObject, num);
 		CommonItemIconUIController commonItemIconUIController = null;
 		for (int i = 0; i < num; i++)
 		{
-			commonItemIconUIController = ((_1.childCount > i) ? _1.GetChild(i).GetComponent<CommonItemIconUIController>() : UIUtility.AttachCommonItemIconCtrl(_1, true, false));
+			commonItemIconUIController = ((p1.childCount > i) ? p1.GetChild(i).GetComponent<CommonItemIconUIController>() : UIUtility.AttachCommonItemIconCtrl(p1, p2: true, p3: false));
 			if (null != commonItemIconUIController)
 			{
 				commonItemIconUIController.RegisterDefaultItemClick();
-				commonItemIconUIController.SetItemInfo(_1.get_Item(i));
+				commonItemIconUIController.SetItemInfo(p2.get_Item(i));
 			}
 		}
 	}
 
-	public static void SetItemGroup(Transform _1, List<BagItem> _1)
+	public static void SetItemGroup(Transform p1, List<BagItem> p2)
 	{
-		int num = _1?.Count ?? 0;
-		GameObjectUtility.SetGameObjectChildrenActiveCount(_1.gameObject, num);
+		int num = p2?.Count ?? 0;
+		GameObjectUtility.SetGameObjectChildrenActiveCount(p1.gameObject, num);
 		CommonItemIconUIController commonItemIconUIController = null;
 		for (int i = 0; i < num; i++)
 		{
-			commonItemIconUIController = ((_1.childCount > i) ? _1.GetChild(i).GetComponent<CommonItemIconUIController>() : UIUtility.AttachCommonItemIconCtrl(_1, true, false));
+			commonItemIconUIController = ((p1.childCount > i) ? p1.GetChild(i).GetComponent<CommonItemIconUIController>() : UIUtility.AttachCommonItemIconCtrl(p1, p2: true, p3: false));
 			if (null != commonItemIconUIController)
 			{
 				commonItemIconUIController.RegisterDefaultItemClick();
-				commonItemIconUIController.SetItemInfo(_1.get_Item(i));
+				commonItemIconUIController.SetItemInfo(p2.get_Item(i));
 			}
 		}
 	}
 
-	public static bool IsGiftExpired(int _1)
+	public static bool IsGiftExpired(int p1)
 	{
-		ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(_1);
+		ConfigDataGiftStoreItemInfo configDataGiftStoreItemInfo = ConfigDataLoader.Instance.GetConfigDataGiftStoreItemInfo(p1);
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext projectUPlayerContext) || configDataGiftStoreItemInfo == null)
 		{
 			return false;

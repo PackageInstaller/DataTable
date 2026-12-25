@@ -67,9 +67,9 @@ public class XYSHeroItemUIController : BaseHeroItemUIController
 
 	public event Action<XYSHeroItemUIController> EventOnHeroItemDetailBtnClick;
 
-	public override void InitByHeroInfo(IHeroItemInfo _1)
+	public override void InitByHeroInfo(IHeroItemInfo p1)
 	{
-		base.InitByHeroInfo(_1);
+		base.InitByHeroInfo(p1);
 		SetStar(m_heroItemInfo.HeroStar);
 		m_watchButton.OnClick.RemoveAllListeners();
 		EventOnHeroItemDetailBtnClick = null;
@@ -82,20 +82,20 @@ public class XYSHeroItemUIController : BaseHeroItemUIController
 		});
 	}
 
-	public override void SetSelect(bool _1)
+	public override void SetSelect(bool p1)
 	{
-		m_isSelect = _1;
-		m_frontSelectImage.SetActiveSafely(_1);
+		m_isSelect = p1;
+		m_frontSelectImage.SetActiveSafely(p1);
 	}
 
-	protected override void SetStar(int _1)
+	protected override void SetStar(int p1)
 	{
-		m_star6.SetActiveSafely(_1 > 5);
-		m_star5.SetActiveSafely(_1 > 4);
-		m_star4.SetActiveSafely(_1 > 3);
-		m_star3.SetActiveSafely(_1 > 2);
-		m_star2.SetActiveSafely(_1 > 1);
-		m_star1.SetActiveSafely(_1 > 0);
-		Debug.Log("设置星级:" + _1);
+		m_star6.SetActiveSafely(p1 > 5);
+		m_star5.SetActiveSafely(p1 > 4);
+		m_star4.SetActiveSafely(p1 > 3);
+		m_star3.SetActiveSafely(p1 > 2);
+		m_star2.SetActiveSafely(p1 > 1);
+		m_star1.SetActiveSafely(p1 > 0);
+		Debug.Log("设置星级:" + p1);
 	}
 }

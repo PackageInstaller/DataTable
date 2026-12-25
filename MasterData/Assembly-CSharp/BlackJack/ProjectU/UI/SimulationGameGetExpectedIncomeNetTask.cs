@@ -8,9 +8,9 @@ public sealed class SimulationGameGetExpectedIncomeNetTask : NetWorkTaskBase<Sim
 
 	public int ExpectedIncome { get; private set; }
 
-	public SimulationGameGetExpectedIncomeNetTask(int _1)
+	public SimulationGameGetExpectedIncomeNetTask(int p1)
 	{
-		EntryId = _1;
+		EntryId = p1;
 		m_autoRetry = false;
 	}
 
@@ -26,10 +26,10 @@ public sealed class SimulationGameGetExpectedIncomeNetTask : NetWorkTaskBase<Sim
 		GameStaticVar.playerContext.EventOnSimulationGameGetExpectedIncomeAck -= OnSimulationGameGetExpectedIncomeAck;
 	}
 
-	private void OnSimulationGameGetExpectedIncomeAck(int _1, int _1, int _1)
+	private void OnSimulationGameGetExpectedIncomeAck(int p1, int p2, int p3)
 	{
-		Result = _1;
-		ExpectedIncome = _1;
+		Result = p1;
+		ExpectedIncome = p3;
 		Stop();
 	}
 

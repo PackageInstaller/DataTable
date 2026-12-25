@@ -37,24 +37,24 @@ public class HuanShouPrayPointItemUIController : UIControllerBase
 		m_button.onClick.AddListener(OnButtonClick);
 	}
 
-	public void UpdateItem(int _1, int _1)
+	public void UpdateItem(int p1, int p2)
 	{
-		m_prayPointId = _1;
-		bool flag = !GameStaticVar.gamePlayer._0024xde(_1);
+		m_prayPointId = p1;
+		bool flag = !GameStaticVar.gamePlayer._0024FEe(p1);
 		CommonUIStateController stateCtrl = m_stateCtrl;
-		string text;
+		string p3;
 		if (flag)
 		{
-			text = "Gray";
+			p3 = "Gray";
 		}
 		else
 		{
-			text = ((_1 == _1) ? "Selected" : "Normal");
+			p3 = ((p2 == p1) ? "Selected" : "Normal");
 		}
-		stateCtrl.SetToUIStateExtra(text);
-		ConfigDataSBSectHuanShouPrayPointInfo configDataSBSectHuanShouPrayPointInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouPrayPointInfo(_1);
+		stateCtrl.SetToUIStateExtra(p3);
+		ConfigDataSBSectHuanShouPrayPointInfo configDataSBSectHuanShouPrayPointInfo = ConfigDataLoader.Instance.GetConfigDataSBSectHuanShouPrayPointInfo(p1);
 		m_image.sprite = AssetUtility.GetSprite(configDataSBSectHuanShouPrayPointInfo.Image);
-		m_nameText.text = ConfigDataUtils._0024MGb(configDataSBSectHuanShouPrayPointInfo.NameStrKey);
+		m_nameText.text = ConfigDataUtils._0024Shb(configDataSBSectHuanShouPrayPointInfo.NameStrKey);
 	}
 
 	private void OnButtonClick()

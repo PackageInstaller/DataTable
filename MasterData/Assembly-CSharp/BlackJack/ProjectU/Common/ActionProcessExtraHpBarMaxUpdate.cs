@@ -8,8 +8,8 @@ public class ActionProcessExtraHpBarMaxUpdate : ActionProcess
 
 	public int m_hpCur;
 
-	public ActionProcessExtraHpBarMaxUpdate(int _1)
-		: base(_1)
+	public ActionProcessExtraHpBarMaxUpdate(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_ExtraHpBarMaxUpdate;
 	}

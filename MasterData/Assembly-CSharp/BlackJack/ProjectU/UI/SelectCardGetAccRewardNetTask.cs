@@ -18,12 +18,12 @@ public class SelectCardGetAccRewardNetTask : NetWorkTaskBase
 
 	private int m_toId;
 
-	public SelectCardGetAccRewardNetTask(int _1, bool _1 = false, int _1 = 0, int _1 = 0)
+	public SelectCardGetAccRewardNetTask(int p1, bool p2 = false, int p3 = 0, int p4 = 0)
 	{
-		m_exchangeId = _1;
-		m_isNewConf = _1;
-		m_fromId = _1;
-		m_toId = _1;
+		m_exchangeId = p1;
+		m_isNewConf = p2;
+		m_fromId = p3;
+		m_toId = p4;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -41,12 +41,12 @@ public class SelectCardGetAccRewardNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnCardPoolExchangeAck(int _1, int _1, List<BagItem> _1)
+	private void OnCardPoolExchangeAck(int p1, int p2, List<BagItem> p3)
 	{
 		Stop();
 		if (onGetRwd != null)
 		{
-			onGetRwd(_1, _1);
+			onGetRwd(p1, p3);
 		}
 	}
 

@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class ShilipoGameDataContainer : ShilipoGameDataContainerBase, IShilipoGameDataContainer, IShilipoGameDataContainerBase
 {
-	private ShilipoGameDataSection _0024jgb;
+	private ShilipoGameDataSection _0024GGb;
 
-	public override void _0024cfD(ShilipoGameDataSectionBase _1)
+	public override void _0024egD(ShilipoGameDataSectionBase p1)
 	{
-		base._0024cfD(_1);
-		_0024jgb = _1 as ShilipoGameDataSection;
+		base._0024egD(p1);
+		_0024GGb = p1 as ShilipoGameDataSection;
 	}
 }

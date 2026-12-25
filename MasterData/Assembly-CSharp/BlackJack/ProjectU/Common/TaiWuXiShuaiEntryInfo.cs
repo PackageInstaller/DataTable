@@ -28,19 +28,19 @@ public sealed class TaiWuXiShuaiEntryInfo
 	public HashSet<int> ReceivedTreasureNodeIds;
 
 	[CompilerGenerated]
-	private TaiWuXiShuaiCaptureSessionInfo _0024XSA;
+	private TaiWuXiShuaiCaptureSessionInfo _0024QtA;
 
 	public TaiWuXiShuaiCaptureSessionInfo CurCaptureSeason
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024XSA;
+			return _0024QtA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024XSA = value;
+			_0024QtA = value;
 		}
 	}
 

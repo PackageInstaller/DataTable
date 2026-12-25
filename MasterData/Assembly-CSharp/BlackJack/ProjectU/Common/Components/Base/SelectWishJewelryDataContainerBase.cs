@@ -4,45 +4,45 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public class SelectWishJewelryDataContainerBase : ISelectWishJewelryDataContainerBase
 {
-	private SelectWishJewelryDataSectionBase _0024HSb;
+	private SelectWishJewelryDataSectionBase _0024etb;
 
-	public virtual void _0024xED(SelectWishJewelryDataSectionBase _1)
+	public virtual void _0024zFD(SelectWishJewelryDataSectionBase p1)
 	{
-		_0024HSb = _1;
+		_0024etb = p1;
 	}
 
-	public WishJewelryPoolInfo _0024QfE(int _1, bool _1 = false)
+	public WishJewelryPoolInfo _0024hGE(int p1, bool p2 = false)
 	{
-		if (_0024HSb.PoolInfos == null)
+		if (_0024etb.PoolInfos == null)
 		{
-			_0024HSb.PoolInfos = new Dictionary<int, WishJewelryPoolInfo>();
+			_0024etb.PoolInfos = new Dictionary<int, WishJewelryPoolInfo>();
 		}
-		if (!_0024HSb.PoolInfos.TryGetValue(_1, out var value))
+		if (!_0024etb.PoolInfos.TryGetValue(p1, out var value))
 		{
 			value = null;
-			if (_1)
+			if (p2)
 			{
-				value = new WishJewelryPoolInfo(_1);
-				_0024HSb.PoolInfos.set_Item(value.Id, value);
-				_0024HSb._0024uGd();
+				value = new WishJewelryPoolInfo(p1);
+				_0024etb.PoolInfos.set_Item(value.Id, value);
+				_0024etb._0024wHd();
 			}
 		}
 		return value;
 	}
 
-	public void _0024rfE(int _1, int _1)
+	public void _0024HGE(int p1, int p2)
 	{
-		_0024QfE(_1, _1: true).CurTrackItemId = _1;
-		_0024HSb._0024uGd();
+		_0024hGE(p1, p2: true).CurTrackItemId = p2;
+		_0024etb._0024wHd();
 	}
 
-	public void _0024RfE(int _1)
+	public void _0024iGE(int p1)
 	{
-		WishJewelryPoolInfo wishJewelryPoolInfo = _0024QfE(_1);
+		WishJewelryPoolInfo wishJewelryPoolInfo = _0024hGE(p1);
 		if (wishJewelryPoolInfo != null)
 		{
 			wishJewelryPoolInfo.IsClosed = true;
-			_0024HSb._0024uGd();
+			_0024etb._0024wHd();
 		}
 	}
 }

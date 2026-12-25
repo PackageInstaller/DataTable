@@ -45,27 +45,27 @@ public class EightDiagramDetailUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIStateController, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_mainUIStateController, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(GameObject _1, ConfigDataEightDiagramAssistInfo _1, bool _1)
+	public void UpdateView(GameObject p1, ConfigDataEightDiagramAssistInfo p2, bool p3)
 	{
-		if (_1 != null)
+		if (p2 != null)
 		{
-			UpdateUIInfo(_1, _1);
-			UpdatePanelPos(_1);
+			UpdateUIInfo(p2, p3);
+			UpdatePanelPos(p1);
 		}
 	}
 
-	private void UpdatePanelPos(GameObject _1)
+	private void UpdatePanelPos(GameObject p1)
 	{
-		if (!(_1 == null))
+		if (!(p1 == null))
 		{
 			RectTransform component = m_diagramUIStateCtrl.GetComponent<RectTransform>();
-			Vector3 position = _1.transform.position;
+			Vector3 position = p1.transform.position;
 			if (position.x <= 0f && position.y >= 0f)
 			{
 				component.pivot = new Vector2(0f, 1f);
@@ -86,27 +86,27 @@ public class EightDiagramDetailUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateUIInfo(ConfigDataEightDiagramAssistInfo _1, bool _1)
+	private void UpdateUIInfo(ConfigDataEightDiagramAssistInfo p1, bool p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(_1.ID);
-		m_assistNameText.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.SceneNameStrKey);
-		if (_1)
+		ConfigDataBattleAssistInfo configDataBattleAssistInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(p1.ID);
+		m_assistNameText.text = ConfigDataUtils._0024Shb(configDataBattleAssistInfo.SceneNameStrKey);
+		if (p2)
 		{
-			m_diagramUIStateCtrl.SetToUIStateExtra("Lock", true);
+			m_diagramUIStateCtrl.SetToUIStateExtra("Lock", p2: true);
 			StringBuilder stringBuilder = new StringBuilder();
-			for (int i = 0; i < _1.HardBufList.Count; i++)
+			for (int i = 0; i < p1.HardBufList.Count; i++)
 			{
-				int num = _1.HardBufList.get_Item(i);
-				foreach (int param in ConfigDataLoader.Instance.GetConfigDataEightDiagramAssistBufInfo(num).ParamList)
+				int p3 = p1.HardBufList.get_Item(i);
+				foreach (int param in ConfigDataLoader.Instance.GetConfigDataEightDiagramAssistBufInfo(p3).ParamList)
 				{
-					string value = ConfigDataUtils._0024MGb(ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(param).AssistDescStrKey);
+					string value = ConfigDataUtils._0024Shb(ConfigDataLoader.Instance.GetConfigDataBattleAssistInfo(param).AssistDescStrKey);
 					stringBuilder.AppendLine(value);
 				}
-				if (i != _1.HardBufList.Count - 1)
+				if (i != p1.HardBufList.Count - 1)
 				{
 					stringBuilder.AppendLine();
 				}
@@ -117,21 +117,21 @@ public class EightDiagramDetailUIController : UIControllerBase
 		}
 		else
 		{
-			m_diagramUIStateCtrl.SetToUIStateExtra("Normal", true);
+			m_diagramUIStateCtrl.SetToUIStateExtra("Normal", p2: true);
 			string icon = configDataBattleAssistInfo.Icon;
 			if (!string.IsNullOrEmpty(icon))
 			{
 				m_assistIconImage.sprite = AssetUtility.GetSprite(icon);
 			}
-			m_assistDescText.text = ConfigDataUtils._0024MGb(configDataBattleAssistInfo.AssistDescStrKey);
+			m_assistDescText.text = ConfigDataUtils._0024Shb(configDataBattleAssistInfo.AssistDescStrKey);
 		}
 		UpdateAssistItem(configDataBattleAssistInfo);
 	}
 
-	private void UpdateAssistItem(ConfigDataBattleAssistInfo _1)
+	private void UpdateAssistItem(ConfigDataBattleAssistInfo p1)
 	{
-		m_itemCtrlList.get_Item(0).UpdateInfo(_1.EyeCharacter);
-		ConfigDataBattleAssistActiveCondGroupInfo configDataBattleAssistActiveCondGroupInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistActiveCondGroupInfo(_1.AssistActiveCondGroup);
+		m_itemCtrlList.get_Item(0).UpdateInfo(p1.EyeCharacter);
+		ConfigDataBattleAssistActiveCondGroupInfo configDataBattleAssistActiveCondGroupInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistActiveCondGroupInfo(p1.AssistActiveCondGroup);
 		ConfigDataBattleAssistActiveCondInfo configDataBattleAssistActiveCondInfo = ConfigDataLoader.Instance.GetConfigDataBattleAssistActiveCondInfo(configDataBattleAssistActiveCondGroupInfo.ActiveCondList.get_Item(0));
 		m_itemCtrlList.get_Item(1).UpdateInfo(configDataBattleAssistActiveCondInfo);
 		ConfigDataBattleAssistActiveCondInfo configDataBattleAssistActiveCondInfo2 = ConfigDataLoader.Instance.GetConfigDataBattleAssistActiveCondInfo(configDataBattleAssistActiveCondGroupInfo.ActiveCondList.get_Item(1));

@@ -11,7 +11,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public class ULRCollectSoundUITask(string _1) : UITask(typeof(ULRCollectSoundUITask).Name)
+public class ULRCollectSoundUITask(string p1) : UITask(typeof(ULRCollectSoundUITask).Name)
 {
 	protected enum PipeLineStateMaskType
 	{
@@ -81,33 +81,33 @@ public class ULRCollectSoundUITask(string _1) : UITask(typeof(ULRCollectSoundUIT
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static bool IsOpen(bool _1 = false)
+	public static bool IsOpen(bool p1 = false)
 	{
 		bool result = true;
-		if (!GameStaticVar.gamePlayer._0024bUD(GameFunctionType.GameFunctionType_ULRCollectSound, out var _))
+		if (!GameStaticVar.gamePlayer._0024dVD(GameFunctionType.GameFunctionType_ULRCollectSound, out var _))
 		{
-			if (_1)
+			if (p1)
 			{
 				CommonUtility.ShoGameFunctionOpenMessage(GameFunctionType.GameFunctionType_ULRCollectSound);
 			}
 			result = false;
 		}
-		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_ULRSound, _1))
+		if (UIUtility.CheckFunctionGMTClose(ClientFuncEntry.ClientFuncEntry_ULRSound, p1))
 		{
 			result = false;
 		}
 		return result;
 	}
 
-	public static ULRCollectSoundUITask StartUITask(int _1, UIIntent _1)
+	public static ULRCollectSoundUITask StartUITask(int p1, UIIntent p2)
 	{
-		if (!IsOpen(_1: true))
+		if (!IsOpen(p1: true))
 		{
 			return null;
 		}
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(ULRCollectSoundUITask).Name);
-		uIIntentReturnable.SetParam(ParamKey_InitBoxId, _1);
-		ULRCollectSoundUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, true) as ULRCollectSoundUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, typeof(ULRCollectSoundUITask).Name);
+		uIIntentReturnable.SetParam(ParamKey_InitBoxId, p1);
+		ULRCollectSoundUITask obj = UIManager.Instance.StartUITask(uIIntentReturnable, p2: true) as ULRCollectSoundUITask;
 		if (obj == null)
 		{
 			Debug.LogError("start ULRCollectSoundUITask failed.");
@@ -115,25 +115,25 @@ public class ULRCollectSoundUITask(string _1) : UITask(typeof(ULRCollectSoundUIT
 		return obj;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
 		RegisterNetEvent();
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		InitPipeLineCtx(_1);
-		return base.OnResume(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -245,7 +245,7 @@ public class ULRCollectSoundUITask(string _1) : UITask(typeof(ULRCollectSoundUIT
 		}
 		if (m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume)
 		{
-			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: true));
 		}
 		if (!IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType.SwitchMode))
 		{
@@ -262,82 +262,82 @@ public class ULRCollectSoundUITask(string _1) : UITask(typeof(ULRCollectSoundUIT
 		}
 	}
 
-	private void OnBackButtonClick(UIControllerBase _1)
+	private void OnBackButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("ULRCollectSoundUITask.OnBackButtonClick");
 		PlayVoice(0);
-		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetShowOrCloseUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			ReturnPrevUITask();
 			Pause();
 		});
 	}
 
-	private void OnDescButtonClick(UIControllerBase _1)
+	private void OnDescButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("ULRCollectSoundUITask.OnDescButtonClick");
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_ULRCollectSound);
 	}
 
-	private void OnBoxItemSelect(int _1)
+	private void OnBoxItemSelect(int p1)
 	{
 		Debug.Log("ULRCollectSoundUITask.OnBoxItemSelect");
-		if (m_currMode == "VoiceListMode" || m_selectedBoxId == _1)
+		if (m_currMode == "VoiceListMode" || m_selectedBoxId == p1)
 		{
 			return;
 		}
-		m_selectedBoxId = _1;
-		if (new List<ULRBoxInfo>(GameStaticVar.gamePlayer._0024DDD()).Find((ULRBoxInfo uLRBoxInfo) => uLRBoxInfo.BoxId == _1) == null)
+		m_selectedBoxId = p1;
+		if (new List<ULRBoxInfo>(GameStaticVar.gamePlayer._0024FED()).Find((ULRBoxInfo uLRBoxInfo) => uLRBoxInfo.BoxId == p1) == null)
 		{
 			PlayVoice(0);
 			return;
 		}
-		ConfigDataULRBoxInfo configDataULRBoxInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxInfo(_1);
+		ConfigDataULRBoxInfo configDataULRBoxInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxInfo(p1);
 		if (configDataULRBoxInfo != null)
 		{
 			m_mainCtrl.ResetCdRot();
-			PlayVoice(configDataULRBoxInfo.PreviewCDId, _1: true);
+			PlayVoice(configDataULRBoxInfo.PreviewCDId, p2: true);
 		}
 	}
 
-	private void OnBoxItemClick(int _1)
+	private void OnBoxItemClick(int p1)
 	{
 		Debug.Log("ULRCollectSoundUITask.OnBoxItemClick");
 		if (!(m_currMode == "VoiceListMode"))
 		{
-			if (m_selectedBoxId != _1)
+			if (m_selectedBoxId != p1)
 			{
-				m_discListCtrl.SetBoxItemCenter(_1);
+				m_discListCtrl.SetBoxItemCenter(p1);
 				return;
 			}
-			if (new List<ULRBoxInfo>(GameStaticVar.gamePlayer._0024DDD()).Find((ULRBoxInfo uLRBoxInfo) => uLRBoxInfo.BoxId == _1) == null)
+			if (new List<ULRBoxInfo>(GameStaticVar.gamePlayer._0024FED()).Find((ULRBoxInfo uLRBoxInfo) => uLRBoxInfo.BoxId == p1) == null)
 			{
 				TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_ULRSoundDiscLockTip);
 				return;
 			}
 			m_currMode = "VoiceListMode";
-			m_selectedBoxId = _1;
+			m_selectedBoxId = p1;
 			EnablePipelineStateMask(PipeLineStateMaskType.SwitchMode);
 			StartUpdatePipeLine();
 		}
 	}
 
-	private void OnVoiceItemClick(int _1)
+	private void OnVoiceItemClick(int p1)
 	{
 		Debug.Log("ULRCollectSoundUITask.OnVoiceItemClick");
-		PlayVoice(_1);
+		PlayVoice(p1);
 	}
 
-	private void PlayVoice(int _1, bool _1 = false)
+	private void PlayVoice(int p1, bool p2 = false)
 	{
 		Debug.Log("ULRCollectSoundUITask.OnPlayVoice");
-		if (m_playingVoiceId == _1 && _1 != 0 && !_1)
+		if (m_playingVoiceId == p1 && p1 != 0 && !p2)
 		{
 			return;
 		}
 		ConfigDataULRBoxInfo configDataULRBoxInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxInfo(m_selectedBoxId);
-		ConfigDataULRBoxCDVoiceInfo configDataULRBoxCDVoiceInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxCDVoiceInfo(_1);
-		if (_1 == 0 || configDataULRBoxInfo == null || !configDataULRBoxInfo.CDContents.Contains(_1) || configDataULRBoxCDVoiceInfo == null)
+		ConfigDataULRBoxCDVoiceInfo configDataULRBoxCDVoiceInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxCDVoiceInfo(p1);
+		if (p1 == 0 || configDataULRBoxInfo == null || !configDataULRBoxInfo.CDContents.Contains(p1) || configDataULRBoxCDVoiceInfo == null)
 		{
 			StopVoice();
 			m_isPlaying = false;
@@ -348,21 +348,21 @@ public class ULRCollectSoundUITask(string _1) : UITask(typeof(ULRCollectSoundUIT
 			if (m_voiceListCtrl != null && m_currMode == "VoiceListMode")
 			{
 				m_voiceListCtrl.OnVoicePlay(0, 0f);
-				m_voiceListCtrl.LockProcessBar(_1: true);
+				m_voiceListCtrl.LockProcessBar(p1: true);
 			}
 			return;
 		}
 		m_isPlaying = true;
-		m_playingVoiceId = _1;
+		m_playingVoiceId = p1;
 		m_playTime = 0f;
-		m_totalTime = UIRCollectSoundUtils.GetVoiceLength(_1);
+		m_totalTime = UIRCollectSoundUtils.GetVoiceLength(p1);
 		configDataULRBoxInfo.CDContents.IndexOf(m_playingVoiceId);
 		StopVoice();
 		m_akPlayingId = AudioManager4Wwise.Instance.PlayVoice(configDataULRBoxCDVoiceInfo.VoiceAsset, null, null, 0);
 		if (m_voiceListCtrl != null && m_currMode == "VoiceListMode")
 		{
 			m_voiceListCtrl.OnVoicePlay(m_playingVoiceId, m_totalTime);
-			m_voiceListCtrl.LockProcessBar(_1: false);
+			m_voiceListCtrl.LockProcessBar(p1: false);
 		}
 		m_mainCtrl.OnPlayVoice(m_selectedBoxId);
 	}
@@ -386,11 +386,11 @@ public class ULRCollectSoundUITask(string _1) : UITask(typeof(ULRCollectSoundUIT
 		}
 		else
 		{
-			PlayVoice(m_playingVoiceId, _1: true);
+			PlayVoice(m_playingVoiceId, p2: true);
 		}
 	}
 
-	private void OnPlayNextVoice(UIControllerBase _1 = null)
+	private void OnPlayNextVoice(UIControllerBase p1 = null)
 	{
 		Debug.Log("ULRCollectSoundUITask.OnPlayNextVoice");
 		ConfigDataULRBoxInfo configDataULRBoxInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxInfo(m_selectedBoxId);
@@ -401,11 +401,11 @@ public class ULRCollectSoundUITask(string _1) : UITask(typeof(ULRCollectSoundUIT
 			return;
 		}
 		int num = configDataULRBoxInfo.CDContents.IndexOf(m_playingVoiceId);
-		int num2 = (configDataULRBoxInfo.CDContents.IsIndexValid(num + 1) ? configDataULRBoxInfo.CDContents.get_Item(num + 1) : 0);
-		PlayVoice(num2);
+		int p2 = (configDataULRBoxInfo.CDContents.IsIndexValid(num + 1) ? configDataULRBoxInfo.CDContents.get_Item(num + 1) : 0);
+		PlayVoice(p2);
 	}
 
-	private void OnPlayPreVoice(UIControllerBase _1)
+	private void OnPlayPreVoice(UIControllerBase p1)
 	{
 		Debug.Log("ULRCollectSoundUITask.OnPlayPreVoice");
 		ConfigDataULRBoxInfo configDataULRBoxInfo = ConfigDataLoader.Instance.GetConfigDataULRBoxInfo(m_selectedBoxId);
@@ -416,11 +416,11 @@ public class ULRCollectSoundUITask(string _1) : UITask(typeof(ULRCollectSoundUIT
 			return;
 		}
 		int num = configDataULRBoxInfo.CDContents.IndexOf(m_playingVoiceId);
-		int num2 = (configDataULRBoxInfo.CDContents.IsIndexValid(num - 1) ? configDataULRBoxInfo.CDContents.get_Item(num - 1) : 0);
-		PlayVoice(num2);
+		int p2 = (configDataULRBoxInfo.CDContents.IsIndexValid(num - 1) ? configDataULRBoxInfo.CDContents.get_Item(num - 1) : 0);
+		PlayVoice(p2);
 	}
 
-	private void OnVoiceProcessButtonClick(UIControllerBase _1)
+	private void OnVoiceProcessButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("ULRCollectSoundUITask.OnVoiceProcessButtonClick");
 		if (m_playingVoiceId != 0 && m_akPlayingId != 0 && m_voiceListCtrl != null)
@@ -438,21 +438,21 @@ public class ULRCollectSoundUITask(string _1) : UITask(typeof(ULRCollectSoundUIT
 		}
 	}
 
-	private void OnVoiceSeekTo(float _1)
+	private void OnVoiceSeekTo(float p1)
 	{
 		Debug.Log("ULRCollectSoundUITask.OnVoiceSeekTo");
 		if (m_playingVoiceId != 0 && m_akPlayingId != 0)
 		{
-			m_playTime = _1;
-			AkSoundEngine.SeekOnEvent(ConfigDataLoader.Instance.GetConfigDataULRBoxCDVoiceInfo(m_playingVoiceId).VoiceAsset, null, (int)(_1 * 1000f), in_bSeekToNearestMarker: false, m_akPlayingId);
+			m_playTime = p1;
+			AkSoundEngine.SeekOnEvent(ConfigDataLoader.Instance.GetConfigDataULRBoxCDVoiceInfo(m_playingVoiceId).VoiceAsset, null, (int)(p1 * 1000f), in_bSeekToNearestMarker: false, m_akPlayingId);
 			if (m_voiceListCtrl != null && m_currMode == "VoiceListMode")
 			{
-				m_voiceListCtrl.OnVoiceSeekTo(_1);
+				m_voiceListCtrl.OnVoiceSeekTo(p1);
 			}
 		}
 	}
 
-	private void OnDiscListButtonClick(UIControllerBase _1)
+	private void OnDiscListButtonClick(UIControllerBase p1)
 	{
 		Debug.Log("ULRCollectSoundUITask.OnDiscListButtonClick");
 		if (!(m_currMode == "DiscListMode"))
@@ -494,9 +494,9 @@ public class ULRCollectSoundUITask(string _1) : UITask(typeof(ULRCollectSoundUIT
 		}
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_selectedBoxId = uIIntentCustom.GetStructParam<int>(ParamKey_InitBoxId);
 		}
@@ -511,13 +511,13 @@ public class ULRCollectSoundUITask(string _1) : UITask(typeof(ULRCollectSoundUIT
 	{
 	}
 
-	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType _1)
+	protected bool IsPipelineStateMaskNeedUpdate(PipeLineStateMaskType p1)
 	{
-		return m_currPipeLineCtx.IsNeedUpdate((int)_1);
+		return m_currPipeLineCtx.IsNeedUpdate((int)p1);
 	}
 
-	protected void EnablePipelineStateMask(PipeLineStateMaskType _1)
+	protected void EnablePipelineStateMask(PipeLineStateMaskType p1)
 	{
-		GetPipeLineCtx().AddUpdateMask((int)_1);
+		GetPipeLineCtx().AddUpdateMask((int)p1);
 	}
 }

@@ -67,9 +67,9 @@ public class HeroWayPointView : UIControllerBase
 
 	private ProjectUPlayerContext m_playerContext => GameManager.Instance.PlayerContext as ProjectUPlayerContext;
 
-	private static void Log(string _1)
+	private static void Log(string p1)
 	{
-		Debug.Log("[HeroWayPointView] " + _1);
+		Debug.Log("[HeroWayPointView] " + p1);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -106,17 +106,17 @@ public class HeroWayPointView : UIControllerBase
 		m_carriageSG.startingAnimation = "side";
 	}
 
-	public void SetClickListener(Action<UIControllerBase> _1)
+	public void SetClickListener(Action<UIControllerBase> p1)
 	{
-		SetButtonClickListener("m_btn", _1);
+		SetButtonClickListener("m_btn", p1);
 	}
 
-	public void Show(int _1, UILineRenderer _1, Dictionary<HomeTravelEventPoolType, TravelStageVO> _1, DateTime _1, DateTime _1)
+	public void Show(int p1, UILineRenderer p2, Dictionary<HomeTravelEventPoolType, TravelStageVO> p3, DateTime p4, DateTime p5)
 	{
-		m_cityId = _1;
-		m_stageDic = _1;
-		m_finalEndDt = _1;
-		m_curDt = _1;
+		m_cityId = p1;
+		m_stageDic = p3;
+		m_finalEndDt = p5;
+		m_curDt = p4;
 		GetCurrentStage(out m_curStage, out m_stageDuration, out m_stageDurationAt);
 		if (m_curStage == HomeTravelEventPoolType.HomeTravelEventPoolType_None)
 		{
@@ -124,13 +124,13 @@ public class HeroWayPointView : UIControllerBase
 			Hide();
 			return;
 		}
-		m_moveable.Play(new TravelPathMoveableData(_1, (float)m_stageDuration, (float)m_stageDurationAt, IsForward), ShowInternal);
+		m_moveable.Play(new TravelPathMoveableData(p2, (float)m_stageDuration, (float)m_stageDurationAt, IsForward), ShowInternal);
 		Log($"{gameObject.name}: stage {m_curStage}, {m_moveable.DurationStartAt}s / {m_moveable.Duration}s");
 	}
 
 	private void ShowInternal()
 	{
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		m_canvasGroup.SetAlpha(1f);
 		m_btn.interactable = true;
 		m_canvasGroup.blocksRaycasts = true;
@@ -141,12 +141,12 @@ public class HeroWayPointView : UIControllerBase
 
 	public void Hide()
 	{
-		gameObject.SetActiveSafely(_1: true);
+		gameObject.SetActiveSafely(p2: true);
 		m_canvasGroup.SetAlpha(0f);
 		SetClickListener(null);
 		m_btn.interactable = false;
 		m_canvasGroup.blocksRaycasts = false;
-		m_carriageSpine.SetActiveSafely(_1: false);
+		m_carriageSpine.SetActiveSafely(p2: false);
 		m_moveable.Stop();
 		m_running = false;
 	}
@@ -162,7 +162,7 @@ public class HeroWayPointView : UIControllerBase
 		return num;
 	}
 
-	public void GetCurrentStage(out HomeTravelEventPoolType _1, out double _1, out double _1)
+	public void GetCurrentStage(out HomeTravelEventPoolType p1, out double p2, out double p3)
 	{
 		DateTime dateTime = m_curDt;
 		if (dateTime < m_stageDic.get_Item(HomeTravelEventPoolType.HomeTravelEventPoolType_Start).StartDt)
@@ -173,32 +173,32 @@ public class HeroWayPointView : UIControllerBase
 		{
 			dateTime = m_finalEndDt;
 		}
-		_1 = HomeTravelEventPoolType.HomeTravelEventPoolType_None;
-		_1 = 0.0;
-		_1 = 0.0;
+		p1 = HomeTravelEventPoolType.HomeTravelEventPoolType_None;
+		p2 = 0.0;
+		p3 = 0.0;
 		for (int i = 1; i <= 4; i++)
 		{
 			HomeTravelEventPoolType homeTravelEventPoolType = (HomeTravelEventPoolType)i;
 			TravelStageVO travelStageVO = m_stageDic.get_Item(homeTravelEventPoolType);
 			if (m_stageDic.ContainsKey(homeTravelEventPoolType) && dateTime >= travelStageVO.StartDt && dateTime < travelStageVO.EndDt)
 			{
-				_1 = homeTravelEventPoolType;
-				_1 = travelStageVO.GetDuration();
+				p1 = homeTravelEventPoolType;
+				p2 = travelStageVO.GetDuration();
 				if (homeTravelEventPoolType == HomeTravelEventPoolType.HomeTravelEventPoolType_Arrive || homeTravelEventPoolType == HomeTravelEventPoolType.HomeTravelEventPoolType_Play)
 				{
-					_1 = _1;
+					p3 = p2;
 				}
 				else
 				{
-					_1 = (dateTime - travelStageVO.StartDt).TotalSeconds;
+					p3 = (dateTime - travelStageVO.StartDt).TotalSeconds;
 				}
-				if (_1 < 0.0)
+				if (p3 < 0.0)
 				{
-					_1 = 0.0;
+					p3 = 0.0;
 				}
-				if (_1 > _1)
+				if (p3 > p2)
 				{
-					_1 = _1;
+					p3 = p2;
 				}
 				break;
 			}
@@ -207,8 +207,8 @@ public class HeroWayPointView : UIControllerBase
 
 	public HomeTravelEventPoolType GetCurrentStage()
 	{
-		GetCurrentStage(out var , out var _, out var _);
-		return ;
+		GetCurrentStage(out var p, out var _, out var _);
+		return p;
 	}
 
 	public void Update()
@@ -247,10 +247,10 @@ public class HeroWayPointView : UIControllerBase
 		TravelPathDirection pathDirection = m_moveable.GetPathDirection(IsForward);
 		if (pathDirection == TravelPathDirection.None)
 		{
-			m_carriageSpine.SetActiveSafely(_1: false);
+			m_carriageSpine.SetActiveSafely(p2: false);
 			return;
 		}
-		m_carriageSpine.SetActiveSafely(_1: true);
+		m_carriageSpine.SetActiveSafely(p2: true);
 		m_carriageSpine.transform.SetLocalScaleX((pathDirection != TravelPathDirection.LeftToRight) ? 1 : (-1));
 		string carriageSpineAnimNameByPathDirection = TravelUIUtility.GetCarriageSpineAnimNameByPathDirection(pathDirection);
 		m_carriageSG.AnimationState.SetAnimation(0, carriageSpineAnimNameByPathDirection, loop: true);
@@ -265,7 +265,7 @@ public class HeroWayPointView : UIControllerBase
 		}
 		else
 		{
-			m_txtTimer.text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_HomeTravelLoc10);
+			m_txtTimer.text = ConfigDataUtils._0024thb(StringTableId.StringTableId_HomeTravelLoc10);
 		}
 	}
 }

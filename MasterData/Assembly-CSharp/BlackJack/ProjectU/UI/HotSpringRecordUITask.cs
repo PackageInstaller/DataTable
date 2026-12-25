@@ -7,7 +7,7 @@ using BlackJack.ProjectU.Utility;
 
 namespace BlackJack.ProjectU.UI;
 
-public class HotSpringRecordUITask(string _1) : UITask("HotSpringRecordUITask")
+public class HotSpringRecordUITask(string p1) : UITask("HotSpringRecordUITask")
 {
 	private readonly LayerDesc[] m_layerDescArray = new LayerDesc[1]
 	{
@@ -47,12 +47,12 @@ public class HotSpringRecordUITask(string _1) : UITask("HotSpringRecordUITask")
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static HotSpringRecordUITask StartUITask(int _1, UIIntent _1 = null, Action _1 = null, Action<bool> _1 = null, Action _1 = null)
+	public static HotSpringRecordUITask StartUITask(int p1, UIIntent p2 = null, Action p3 = null, Action<bool> p4 = null, Action p5 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "HotSpringRecordUITask");
-		uIIntentReturnable.SetParam("RoleID", _1);
-		uIIntentReturnable.SetParam("ParamKey4OnClose", _1);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1, _1) is HotSpringRecordUITask result))
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p2, "HotSpringRecordUITask");
+		uIIntentReturnable.SetParam("RoleID", p1);
+		uIIntentReturnable.SetParam("ParamKey4OnClose", p5);
+		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3, p4) is HotSpringRecordUITask result))
 		{
 			Debug.LogError("start HotSpringRecordUITask failure");
 			return null;
@@ -60,10 +60,10 @@ public class HotSpringRecordUITask(string _1) : UITask("HotSpringRecordUITask")
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
-		return base.OnStart(_1, _1);
+		InitPipeLineCtx(p1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnPause()
@@ -72,11 +72,11 @@ public class HotSpringRecordUITask(string _1) : UITask("HotSpringRecordUITask")
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitPipeLineCtx(_1);
+		InitPipeLineCtx(p1);
 		RegisterEvent();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -116,7 +116,7 @@ public class HotSpringRecordUITask(string _1) : UITask("HotSpringRecordUITask")
 		{
 			PlayUIProcess(m_mainUICtrl.CreateUIProcess());
 		}
-		HotSpringRoleInfo hotSpringRoleInfo = m_playerContext.GamePlayer._0024eXd(m_roleID);
+		HotSpringRoleInfo hotSpringRoleInfo = m_playerContext.GamePlayer._0024gYd(m_roleID);
 		if (hotSpringRoleInfo == null)
 		{
 			hotSpringRoleInfo = new HotSpringRoleInfo
@@ -127,9 +127,9 @@ public class HotSpringRecordUITask(string _1) : UITask("HotSpringRecordUITask")
 		m_mainUICtrl.UpdateView(hotSpringRoleInfo);
 	}
 
-	private void InitPipeLineCtx(UIIntent _1)
+	private void InitPipeLineCtx(UIIntent p1)
 	{
-		if (_1 is UIIntentCustom uIIntentCustom)
+		if (p1 is UIIntentCustom uIIntentCustom)
 		{
 			m_roleID = uIIntentCustom.GetStructParam<int>("RoleID");
 			m_onClose = uIIntentCustom.GetClassParam<Action>("ParamKey4OnClose");
@@ -158,9 +158,9 @@ public class HotSpringRecordUITask(string _1) : UITask("HotSpringRecordUITask")
 		}
 	}
 
-	private void OnCloseBtnClicked(UIControllerBase _1)
+	private void OnCloseBtnClicked(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainUICtrl.CreateUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainUICtrl.CreateUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			Pause();
 			if (m_onClose != null)
@@ -170,20 +170,20 @@ public class HotSpringRecordUITask(string _1) : UITask("HotSpringRecordUITask")
 		});
 	}
 
-	private void OnBoxButtonClick(int _1, int _1)
+	private void OnBoxButtonClick(int p1, int p2)
 	{
-		HotSpringGetRoleFeelingRewardNetwork hotSpringGetRoleFeelingRewardNetwork = new HotSpringGetRoleFeelingRewardNetwork(_1, _1);
+		HotSpringGetRoleFeelingRewardNetwork hotSpringGetRoleFeelingRewardNetwork = new HotSpringGetRoleFeelingRewardNetwork(p1, p2);
 		hotSpringGetRoleFeelingRewardNetwork.Start();
 		hotSpringGetRoleFeelingRewardNetwork.EventOnStop += (Task task) =>
 		{
 			HotSpringGetRoleFeelingRewardNetwork hotSpringGetRoleFeelingRewardNetwork2 = task as HotSpringGetRoleFeelingRewardNetwork;
 			if (hotSpringGetRoleFeelingRewardNetwork2 != null && hotSpringGetRoleFeelingRewardNetwork2.Result == 0)
 			{
-				ShowRewardUITask.StartUITask(hotSpringGetRoleFeelingRewardNetwork2.Rewards, _1: false, () =>
+				ShowRewardUITask.StartUITask(hotSpringGetRoleFeelingRewardNetwork2.Rewards, p2: false, () =>
 				{
 					HotSpringGameUtil.UpdateRedPoint();
 					m_mainUICtrl.UpdateRedPoint();
-					Singleton<EventManager>.Instance._0024vNb(EventID.HotSpringGameRewardUpgrade);
+					Singleton<EventManager>.Instance._0024bOb(EventID.HotSpringGameRewardUpgrade);
 				});
 			}
 			else

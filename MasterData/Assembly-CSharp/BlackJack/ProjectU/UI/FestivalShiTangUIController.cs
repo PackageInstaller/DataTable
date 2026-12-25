@@ -84,39 +84,39 @@ public class FestivalShiTangUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess GetShowUIProcess(bool _1)
+	public UIProcess GetShowUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Show", _1: false, _1));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Show", p3: false, p1));
 	}
 
-	public UIProcess GetCloseUIProcess(bool _1 = false)
+	public UIProcess GetCloseUIProcess(bool p1 = false)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Close", _1));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, "Close", p1));
 	}
 
-	public UIProcess GetPanelUIProcess(bool _1 = false)
+	public UIProcess GetPanelUIProcess(bool p1 = false)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_contentPanelStateCtrl, _1 ? "Close" : "Show"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_contentPanelStateCtrl, p1 ? "Close" : "Show"));
 	}
 
-	public void UpdatePanel(bool _1, int _1, List<ConfigDataUnrealSeaInfo> _1)
+	public void UpdatePanel(bool p1, int p2, List<ConfigDataUnrealSeaInfo> p3)
 	{
-		m_settingId = _1;
-		for (int i = 0; i < _1.Count && i < m_levelItems.Count; i++)
+		m_settingId = p2;
+		for (int i = 0; i < p3.Count && i < m_levelItems.Count; i++)
 		{
 			FestivalShiTangItemUIController festivalShiTangItemUIController = m_levelItems.get_Item(i);
-			ConfigDataUnrealSeaInfo configDataUnrealSeaInfo = _1.get_Item(i);
-			festivalShiTangItemUIController.UpdateLevel(_1, configDataUnrealSeaInfo);
+			ConfigDataUnrealSeaInfo p4 = p3.get_Item(i);
+			festivalShiTangItemUIController.UpdateLevel(p2, p4);
 		}
 	}
 
-	public void UpdateSelectLevel(ConfigDataUnrealSeaInfo _1, bool _1 = true)
+	public void UpdateSelectLevel(ConfigDataUnrealSeaInfo p1, bool p2 = true)
 	{
 		int num = -1;
 		for (int num2 = m_levelItems.Count - 1; num2 >= 0; num2--)
 		{
 			FestivalShiTangItemUIController festivalShiTangItemUIController = m_levelItems.get_Item(num2);
-			if (festivalShiTangItemUIController.SeaInfoCnf == _1)
+			if (festivalShiTangItemUIController.SeaInfoCnf == p1)
 			{
 				num = num2;
 				SelectLevelItem(festivalShiTangItemUIController);
@@ -126,11 +126,11 @@ public class FestivalShiTangUIController : UIControllerBase
 		m_startStateCtrl.SetToUIStateExtra((num >= 0) ? "Normal" : "Gray");
 	}
 
-	public void UpdateContentPanel(ConfigDataUnrealSeaInfo _1)
+	public void UpdateContentPanel(ConfigDataUnrealSeaInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			ConfigDataFestiveShiTang configDataFestiveShiTang = ConfigDataLoader.Instance.GetConfigDataFestiveShiTang(_1.ID);
+			ConfigDataFestiveShiTang configDataFestiveShiTang = ConfigDataLoader.Instance.GetConfigDataFestiveShiTang(p1.ID);
 			if (configDataFestiveShiTang != null)
 			{
 				m_panelBottomTxt.SetTextSafely(configDataFestiveShiTang.PageBottom);
@@ -143,26 +143,26 @@ public class FestivalShiTangUIController : UIControllerBase
 		}
 	}
 
-	private void OnLevelItemClick(FestivalShiTangItemUIController _1)
+	private void OnLevelItemClick(FestivalShiTangItemUIController p1)
 	{
 		if (OnLevelClick != null)
 		{
-			OnLevelClick(_1.SeaInfoCnf);
+			OnLevelClick(p1.SeaInfoCnf);
 		}
 	}
 
-	private void SelectLevelItem(FestivalShiTangItemUIController _1)
+	private void SelectLevelItem(FestivalShiTangItemUIController p1)
 	{
-		if (!(m_selectedLevelItem == _1))
+		if (!(m_selectedLevelItem == p1))
 		{
-			if (m_selectedLevelItem != _1 && null != m_selectedLevelItem)
+			if (m_selectedLevelItem != p1 && null != m_selectedLevelItem)
 			{
-				m_selectedLevelItem.SetSelected(_1: false);
+				m_selectedLevelItem.SetSelected(p1: false);
 			}
-			m_selectedLevelItem = _1;
+			m_selectedLevelItem = p1;
 			if (null != m_selectedLevelItem)
 			{
-				m_selectedLevelItem.SetSelected(_1: true);
+				m_selectedLevelItem.SetSelected(p1: true);
 			}
 		}
 	}

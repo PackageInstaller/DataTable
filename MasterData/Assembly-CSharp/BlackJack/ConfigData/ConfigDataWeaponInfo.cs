@@ -112,15 +112,15 @@ public sealed class ConfigDataWeaponInfo : IMessage<ConfigDataWeaponInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataWeaponInfo(ConfigDataWeaponInfo _1)
+	public ConfigDataWeaponInfo(ConfigDataWeaponInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ResPath1_ = _1.ResPath1_;
-		SocketType1_ = _1.SocketType1_;
-		ResPath2_ = _1.ResPath2_;
-		SocketType2_ = _1.SocketType2_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ResPath1_ = p1.ResPath1_;
+		SocketType1_ = p1.SocketType1_;
+		ResPath2_ = p1.ResPath2_;
+		SocketType2_ = p1.SocketType2_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,43 +130,43 @@ public sealed class ConfigDataWeaponInfo : IMessage<ConfigDataWeaponInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataWeaponInfo);
+		return Equals(p1 as ConfigDataWeaponInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataWeaponInfo _1)
+	public bool Equals(ConfigDataWeaponInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ResPath1 != _1.ResPath1)
+		if (ResPath1 != p1.ResPath1)
 		{
 			return false;
 		}
-		if (SocketType1 != _1.SocketType1)
+		if (SocketType1 != p1.SocketType1)
 		{
 			return false;
 		}
-		if (ResPath2 != _1.ResPath2)
+		if (ResPath2 != p1.ResPath2)
 		{
 			return false;
 		}
-		if (SocketType2 != _1.SocketType2)
+		if (SocketType2 != p1.SocketType2)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,36 +207,36 @@ public sealed class ConfigDataWeaponInfo : IMessage<ConfigDataWeaponInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ResPath1.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(ResPath1);
+			p1.WriteRawTag(26);
+			p1.WriteString(ResPath1);
 		}
 		if (SocketType1 != CharacterSocketType.CharacterSocketType_None)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)SocketType1);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)SocketType1);
 		}
 		if (ResPath2.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(ResPath2);
+			p1.WriteRawTag(42);
+			p1.WriteString(ResPath2);
 		}
 		if (SocketType2 != CharacterSocketType.CharacterSocketType_None)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteEnum((int)SocketType2);
+			p1.WriteRawTag(48);
+			p1.WriteEnum((int)SocketType2);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -272,59 +272,59 @@ public sealed class ConfigDataWeaponInfo : IMessage<ConfigDataWeaponInfo>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataWeaponInfo _1)
+	public void MergeFrom(ConfigDataWeaponInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.ResPath1.Length != 0)
+			if (p1.ResPath1.Length != 0)
 			{
-				ResPath1 = _1.ResPath1;
+				ResPath1 = p1.ResPath1;
 			}
-			if (_1.SocketType1 != CharacterSocketType.CharacterSocketType_None)
+			if (p1.SocketType1 != CharacterSocketType.CharacterSocketType_None)
 			{
-				SocketType1 = _1.SocketType1;
+				SocketType1 = p1.SocketType1;
 			}
-			if (_1.ResPath2.Length != 0)
+			if (p1.ResPath2.Length != 0)
 			{
-				ResPath2 = _1.ResPath2;
+				ResPath2 = p1.ResPath2;
 			}
-			if (_1.SocketType2 != CharacterSocketType.CharacterSocketType_None)
+			if (p1.SocketType2 != CharacterSocketType.CharacterSocketType_None)
 			{
-				SocketType2 = _1.SocketType2;
+				SocketType2 = p1.SocketType2;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				ResPath1 = string.Intern(_1.ReadString());
+				ResPath1 = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				SocketType1_ = (CharacterSocketType)_1.ReadEnum();
+				SocketType1_ = (CharacterSocketType)p1.ReadEnum();
 				break;
 			case 42u:
-				ResPath2 = string.Intern(_1.ReadString());
+				ResPath2 = string.Intern(p1.ReadString());
 				break;
 			case 48u:
-				SocketType2_ = (CharacterSocketType)_1.ReadEnum();
+				SocketType2_ = (CharacterSocketType)p1.ReadEnum();
 				break;
 			}
 		}

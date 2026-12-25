@@ -63,13 +63,13 @@ public sealed class BuddhaBattleStartReq : IMessage<BuddhaBattleStartReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public BuddhaBattleStartReq(BuddhaBattleStartReq _1)
+	public BuddhaBattleStartReq(BuddhaBattleStartReq p1)
 		: this()
 	{
-		LevelId_ = _1.LevelId_;
-		OurAffixIds_ = _1.OurAffixIds_.Clone();
-		EnemyAffixIds_ = _1.EnemyAffixIds_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		LevelId_ = p1.LevelId_;
+		OurAffixIds_ = p1.OurAffixIds_.Clone();
+		EnemyAffixIds_ = p1.EnemyAffixIds_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -79,35 +79,35 @@ public sealed class BuddhaBattleStartReq : IMessage<BuddhaBattleStartReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as BuddhaBattleStartReq);
+		return Equals(p1 as BuddhaBattleStartReq);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(BuddhaBattleStartReq _1)
+	public bool Equals(BuddhaBattleStartReq p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (LevelId != _1.LevelId)
+		if (LevelId != p1.LevelId)
 		{
 			return false;
 		}
-		if (!OurAffixIds_.Equals(_1.OurAffixIds_))
+		if (!OurAffixIds_.Equals(p1.OurAffixIds_))
 		{
 			return false;
 		}
-		if (!EnemyAffixIds_.Equals(_1.EnemyAffixIds_))
+		if (!EnemyAffixIds_.Equals(p1.EnemyAffixIds_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -134,18 +134,18 @@ public sealed class BuddhaBattleStartReq : IMessage<BuddhaBattleStartReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (LevelId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(LevelId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(LevelId);
 		}
-		OurAffixIds_.WriteTo(_1, _repeated_OurAffixIds_codec);
-		EnemyAffixIds_.WriteTo(_1, _repeated_EnemyAffixIds_codec);
+		OurAffixIds_.WriteTo(p1, _repeated_OurAffixIds_codec);
+		EnemyAffixIds_.WriteTo(p1, _repeated_EnemyAffixIds_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,41 +167,41 @@ public sealed class BuddhaBattleStartReq : IMessage<BuddhaBattleStartReq>, IMess
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(BuddhaBattleStartReq _1)
+	public void MergeFrom(BuddhaBattleStartReq p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.LevelId != 0)
+			if (p1.LevelId != 0)
 			{
-				LevelId = _1.LevelId;
+				LevelId = p1.LevelId;
 			}
-			OurAffixIds_.Add(_1.OurAffixIds_);
-			EnemyAffixIds_.Add(_1.EnemyAffixIds_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			OurAffixIds_.Add(p1.OurAffixIds_);
+			EnemyAffixIds_.Add(p1.EnemyAffixIds_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				LevelId = _1.ReadInt32();
+				LevelId = p1.ReadInt32();
 				break;
 			case 16u:
 			case 18u:
-				OurAffixIds_.AddEntriesFrom(_1, _repeated_OurAffixIds_codec);
+				OurAffixIds_.AddEntriesFrom(p1, _repeated_OurAffixIds_codec);
 				break;
 			case 24u:
 			case 26u:
-				EnemyAffixIds_.AddEntriesFrom(_1, _repeated_EnemyAffixIds_codec);
+				EnemyAffixIds_.AddEntriesFrom(p1, _repeated_EnemyAffixIds_codec);
 				break;
 			}
 		}

@@ -4,15 +4,15 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerHomeFlowerPoolBase
 {
-	bool _0024Rbe(int _1, out int _1);
+	bool _0024Tce(int p1, out int p2);
 
-	void _0024sbe(int _1);
+	void _0024uce(int p1);
 
-	void _0024Sbe(int _1);
+	void _0024Uce(int p1);
 
-	bool _0024tbe(int _1, out int _1);
+	bool _0024vce(int p1, out int p2);
 
-	void _0024Tbe(out List<BagItem> _1);
+	void _0024Vce(out List<BagItem> p1);
 
-	IEnumerable<int> _0024ube();
+	IEnumerable<int> _0024wce();
 }

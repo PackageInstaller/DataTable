@@ -124,61 +124,61 @@ public class MissionUIController : UIControllerBase
 		m_dailyScoreCtrl.EventOnGetDailyScoreMissionReward += OnDailyScoreMissionCompleteButtonClick;
 	}
 
-	public void SetToggleState(MissionType _1)
+	public void SetToggleState(MissionType p1)
 	{
-		m_missionType = _1;
+		m_missionType = p1;
 		m_isUpdatePanelInfo = false;
-		m_dailyToggle.isOn = _1 == MissionType.MissionType_DailyMission;
-		m_challengeToggle.isOn = _1 == MissionType.MissionType_Challenge;
-		m_achievementToggle.isOn = _1 == MissionType.MissionType_Achievements;
+		m_dailyToggle.isOn = p1 == MissionType.MissionType_DailyMission;
+		m_challengeToggle.isOn = p1 == MissionType.MissionType_Challenge;
+		m_achievementToggle.isOn = p1 == MissionType.MissionType_Achievements;
 		m_isUpdatePanelInfo = true;
 	}
 
-	public void UpdateView(List<ILBGamePlayerProcessingMissionBase> _1, List<int> _1, bool _1 = false)
+	public void UpdateView(List<ILBGamePlayerProcessingMissionBase> p1, List<int> p2, bool p3 = false)
 	{
 		m_missions.Clear();
-		foreach (ILBGamePlayerProcessingMissionBase item2 in _1)
+		foreach (ILBGamePlayerProcessingMissionBase item2 in p1)
 		{
-			int item = item2._0024SHe();
+			int item = item2._0024Hje();
 			if (m_missions.Contains(item))
 			{
 				Debug.LogError("[DailyMisisonError] 任务列表中任务重复, MissionID: " + item);
 				break;
 			}
-			if (_1.Contains(item))
+			if (p2.Contains(item))
 			{
 				Debug.LogError("[DailyMisisonError] 已完成和进行中的任务重复, MissionID: " + item);
 				break;
 			}
 			m_missions.Add(item);
 		}
-		m_allProcessingMissions = _1;
-		m_allCompletedMissions = _1;
-		UpdateInfo(m_missionType, 0, _1: true, _1);
+		m_allProcessingMissions = p1;
+		m_allCompletedMissions = p2;
+		UpdateInfo(m_missionType, 0, p3: true, p3);
 		int dailyMissionCanGetRewardCount = MissionUITask.GetDailyMissionCanGetRewardCount();
-		int count = m_allProcessingMissions.FindAll((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) => iLBGamePlayerProcessingMissionBase._0024RHe().MissionType == MissionType.MissionType_Achievements && iLBGamePlayerProcessingMissionBase._0024tHe()).Count;
-		int count2 = m_allProcessingMissions.FindAll((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) => iLBGamePlayerProcessingMissionBase._0024RHe().MissionType == MissionType.MissionType_Challenge && iLBGamePlayerProcessingMissionBase._0024tHe()).Count;
+		int count = m_allProcessingMissions.FindAll((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) => iLBGamePlayerProcessingMissionBase._0024Gje().MissionType == MissionType.MissionType_Achievements && iLBGamePlayerProcessingMissionBase._0024ije()).Count;
+		int count2 = m_allProcessingMissions.FindAll((ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase) => iLBGamePlayerProcessingMissionBase._0024Gje().MissionType == MissionType.MissionType_Challenge && iLBGamePlayerProcessingMissionBase._0024ije()).Count;
 		int scoreMissionCanGetRewardCount = GetScoreMissionCanGetRewardCount();
 		dailyMissionCanGetRewardCount += scoreMissionCanGetRewardCount;
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_MISSION_DAILY, dailyMissionCanGetRewardCount);
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_MISSION_ACHIEVEMENT, count);
-		Singleton<RedPointSystem>.Instance._0024Qpb(RedPointSystem.E_UIList.E_MAIN_MISSION_CHALLENGE, count2);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_MISSION_DAILY, dailyMissionCanGetRewardCount);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_MISSION_ACHIEVEMENT, count);
+		Singleton<RedPointSystem>.Instance._0024yPb(RedPointSystem.E_UIList.E_MAIN_MISSION_CHALLENGE, count2);
 	}
 
 	public UIProcess CreateShowUIProcess()
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Show", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_commonUIState, "Show", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateInfo(MissionType _1, int _1 = 0, bool _1 = true, bool _1 = false)
+	public void UpdateInfo(MissionType p1, int p2 = 0, bool p3 = true, bool p4 = false)
 	{
 		if (!m_isUpdatePanelInfo)
 		{
 			return;
 		}
-		m_missionType = _1;
-		m_panelUIState.SetToUIStateExtra(_1 switch
+		m_missionType = p1;
+		m_panelUIState.SetToUIStateExtra(p1 switch
 		{
 			MissionType.MissionType_Achievements => "Achievement", 
 			MissionType.MissionType_DailyMission => "Daily", 
@@ -191,19 +191,19 @@ public class MissionUIController : UIControllerBase
 		m_processeMissionsDic.Clear();
 		foreach (ILBGamePlayerProcessingMissionBase allProcessingMission in m_allProcessingMissions)
 		{
-			ConfigDataMissionInfo configDataMissionInfo = allProcessingMission._0024RHe();
-			if (configDataMissionInfo == null || configDataMissionInfo.MissionType != _1 || (!allProcessingMission._0024tHe() && configDataMissionInfo.IsClientHide))
+			ConfigDataMissionInfo configDataMissionInfo = allProcessingMission._0024Gje();
+			if (configDataMissionInfo == null || configDataMissionInfo.MissionType != p1 || (!allProcessingMission._0024ije() && configDataMissionInfo.IsClientHide))
 			{
 				continue;
 			}
-			if (allProcessingMission._0024tHe())
+			if (allProcessingMission._0024ije())
 			{
 				int groupId = configDataMissionInfo.GroupId;
 				if (groupId != 0)
 				{
 					if (m_completeMissionsDic.ContainsKey(groupId))
 					{
-						if (m_completeMissionsDic.TryGetValue(groupId, out var value) && value._0024SHe() > configDataMissionInfo.ID)
+						if (m_completeMissionsDic.TryGetValue(groupId, out var value) && value._0024Hje() > configDataMissionInfo.ID)
 						{
 							m_completeMissionsDic.set_Item(groupId, allProcessingMission);
 						}
@@ -224,7 +224,7 @@ public class MissionUIController : UIControllerBase
 			{
 				if (m_processeMissionsDic.ContainsKey(groupId2))
 				{
-					if (m_processeMissionsDic.TryGetValue(groupId2, out var value2) && value2._0024SHe() > configDataMissionInfo.ID)
+					if (m_processeMissionsDic.TryGetValue(groupId2, out var value2) && value2._0024Hje() > configDataMissionInfo.ID)
 					{
 						m_processeMissionsDic.set_Item(groupId2, allProcessingMission);
 					}
@@ -261,18 +261,18 @@ public class MissionUIController : UIControllerBase
 		if (m_missionType != MissionType.MissionType_DailyMission)
 		{
 			m_verticalScrollRect.totalCount = totalCount;
-			m_verticalScrollRect.RefillCells(_1, _1);
+			m_verticalScrollRect.RefillCells(p2, p3);
 		}
 		else
 		{
 			m_dailyVerticalScrollRect.totalCount = totalCount;
-			m_dailyVerticalScrollRect.RefillCells(_1, _1);
+			m_dailyVerticalScrollRect.RefillCells(p2, p3);
 		}
 		int num = GetScoreMissionCanGetRewardCount() + m_completedMissions.Count;
 		m_getAllRewardButton.SetActiveSafely(m_missionType == MissionType.MissionType_DailyMission && num > 0);
 		if (m_missionType == MissionType.MissionType_DailyMission)
 		{
-			m_dailyScoreCtrl.UpdateView(_1);
+			m_dailyScoreCtrl.UpdateView(p4);
 		}
 	}
 
@@ -288,14 +288,14 @@ public class MissionUIController : UIControllerBase
 		return num2;
 	}
 
-	public static bool CangetDailyMissionScore(int _1)
+	public static bool CangetDailyMissionScore(int p1)
 	{
 		if (!(GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext))
 		{
 			return false;
 		}
-		bool flag = projectUPlayerContext.GamePlayer._0024Gyd(_1);
-		bool flag2 = projectUPlayerContext.GamePlayer._0024gyd() >= _1;
+		bool flag = projectUPlayerContext.GamePlayer._0024Izd(p1);
+		bool flag2 = projectUPlayerContext.GamePlayer._0024izd() >= p1;
 		return !flag & flag2;
 	}
 
@@ -305,26 +305,26 @@ public class MissionUIController : UIControllerBase
 		{
 			return null;
 		}
-		return ConfigDataDailyMissionScoreRewardInfo.GetRewardInfo(projectUPlayerContext.GamePlayer._0024sXD());
+		return ConfigDataDailyMissionScoreRewardInfo.GetRewardInfo(projectUPlayerContext.GamePlayer._0024uYD());
 	}
 
-	private int Compare(ILBGamePlayerProcessingMissionBase _1, ILBGamePlayerProcessingMissionBase _1)
+	private int Compare(ILBGamePlayerProcessingMissionBase p1, ILBGamePlayerProcessingMissionBase p2)
 	{
-		return _1._0024RHe().SortId - _1._0024RHe().SortId;
+		return p1._0024Gje().SortId - p2._0024Gje().SortId;
 	}
 
-	private void OnPoolObjectCreated(string _1, GameObject _1)
+	private void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		MissionItemUIController component = _1.gameObject.GetComponent<MissionItemUIController>();
+		MissionItemUIController component = p2.gameObject.GetComponent<MissionItemUIController>();
 		component.Init();
 		component.RegisterItemGetRewardEvent(OnMissionCompleteButtonClick);
 		component.RegisterItemGoToButtonClickEvent(OnMissionItemGoToButtonClick);
 		component.RegisterItemNeedFillEvent(OnMissionItemNeedFill);
 	}
 
-	private void OnMissionItemNeedFill(UIControllerBase _1)
+	private void OnMissionItemNeedFill(UIControllerBase p1)
 	{
-		MissionItemUIController missionItemUIController = _1 as MissionItemUIController;
+		MissionItemUIController missionItemUIController = p1 as MissionItemUIController;
 		if (missionItemUIController == null)
 		{
 			return;
@@ -332,14 +332,14 @@ public class MissionUIController : UIControllerBase
 		int itemIndex = missionItemUIController.ScrollItemCtrl.ItemIndex;
 		if (itemIndex < m_completedMissions.Count)
 		{
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase = m_completedMissions.get_Item(itemIndex);
-			missionItemUIController.UpdateView(iLBGamePlayerProcessingMissionBase);
+			ILBGamePlayerProcessingMissionBase p2 = m_completedMissions.get_Item(itemIndex);
+			missionItemUIController.UpdateView(p2);
 			return;
 		}
 		if (itemIndex < m_completedMissions.Count + m_processingMissions.Count)
 		{
-			ILBGamePlayerProcessingMissionBase iLBGamePlayerProcessingMissionBase2 = m_processingMissions.get_Item(itemIndex - m_completedMissions.Count);
-			missionItemUIController.UpdateView(iLBGamePlayerProcessingMissionBase2);
+			ILBGamePlayerProcessingMissionBase p3 = m_processingMissions.get_Item(itemIndex - m_completedMissions.Count);
+			missionItemUIController.UpdateView(p3);
 			return;
 		}
 		if (itemIndex < m_completedMissions.Count + m_processingMissions.Count + m_completedMissionInfos.Count)
@@ -351,33 +351,33 @@ public class MissionUIController : UIControllerBase
 		throw new IndexOutOfRangeException("任务列表下标溢出！");
 	}
 
-	private void OnMissionCompleteButtonClick(int _1)
+	private void OnMissionCompleteButtonClick(int p1)
 	{
 		if (EventOnGetMissionReward != null)
 		{
-			EventOnGetMissionReward(_1);
+			EventOnGetMissionReward(p1);
 		}
 	}
 
-	private void OnDailyScoreMissionCompleteButtonClick(int _1)
+	private void OnDailyScoreMissionCompleteButtonClick(int p1)
 	{
 		if (EventOnGetDailyScoreMissionReward != null)
 		{
-			EventOnGetDailyScoreMissionReward(_1);
+			EventOnGetDailyScoreMissionReward(p1);
 		}
 	}
 
-	private void OnMissionItemGoToButtonClick(int _1)
+	private void OnMissionItemGoToButtonClick(int p1)
 	{
 		if (EventOnGoToButtonClick != null)
 		{
-			EventOnGoToButtonClick(_1);
+			EventOnGoToButtonClick(p1);
 		}
 	}
 
-	private void OnDailyToggleClick(UIControllerBase _1, bool _1)
+	private void OnDailyToggleClick(UIControllerBase p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
 			UpdateInfo(MissionType.MissionType_DailyMission);
 			if (EventOnToggleClick != null)
@@ -387,9 +387,9 @@ public class MissionUIController : UIControllerBase
 		}
 	}
 
-	private void OnChallengeToggleClick(UIControllerBase _1, bool _1)
+	private void OnChallengeToggleClick(UIControllerBase p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
 			UpdateInfo(MissionType.MissionType_Challenge);
 			if (EventOnToggleClick != null)
@@ -399,9 +399,9 @@ public class MissionUIController : UIControllerBase
 		}
 	}
 
-	private void OnAchievementToggleClick(UIControllerBase _1, bool _1)
+	private void OnAchievementToggleClick(UIControllerBase p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
 			UpdateInfo(MissionType.MissionType_Achievements);
 			if (EventOnToggleClick != null)

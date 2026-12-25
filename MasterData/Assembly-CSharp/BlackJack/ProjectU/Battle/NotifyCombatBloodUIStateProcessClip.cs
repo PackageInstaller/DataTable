@@ -7,16 +7,16 @@ public class NotifyCombatBloodUIStateProcessClip : ProcessClip
 {
 	public bool isOwnerTeam;
 
-	public static NotifyCombatBloodUIStateProcessClip Create(bool _1)
+	public static NotifyCombatBloodUIStateProcessClip Create(bool p1)
 	{
 		NotifyCombatBloodUIStateProcessClip notifyCombatBloodUIStateProcessClip = Singleton<ClassPoolManager>.Instance.Fetch<NotifyCombatBloodUIStateProcessClip>();
-		notifyCombatBloodUIStateProcessClip.isOwnerTeam = _1;
+		notifyCombatBloodUIStateProcessClip.isOwnerTeam = p1;
 		return notifyCombatBloodUIStateProcessClip;
 	}
 
 	protected override void OnStartClip()
 	{
-		Singleton<EventManager>.Instance._0024VNb(EventID.CombatBloodPositionChange, isOwnerTeam);
+		Singleton<EventManager>.Instance._0024BOb(EventID.CombatBloodPositionChange, isOwnerTeam);
 		End();
 	}
 }

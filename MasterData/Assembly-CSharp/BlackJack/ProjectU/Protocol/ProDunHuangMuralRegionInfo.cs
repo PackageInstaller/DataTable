@@ -78,13 +78,13 @@ public sealed class ProDunHuangMuralRegionInfo : IMessage<ProDunHuangMuralRegion
 	}
 
 	[DebuggerNonUserCode]
-	public ProDunHuangMuralRegionInfo(ProDunHuangMuralRegionInfo _1)
+	public ProDunHuangMuralRegionInfo(ProDunHuangMuralRegionInfo p1)
 		: this()
 	{
-		RegionId_ = _1.RegionId_;
-		SelectedColorId_ = _1.SelectedColorId_;
-		CurrentColor_ = ((_1.CurrentColor_ != null) ? _1.CurrentColor_.Clone() : null);
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		RegionId_ = p1.RegionId_;
+		SelectedColorId_ = p1.SelectedColorId_;
+		CurrentColor_ = ((p1.CurrentColor_ != null) ? p1.CurrentColor_.Clone() : null);
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ProDunHuangMuralRegionInfo : IMessage<ProDunHuangMuralRegion
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProDunHuangMuralRegionInfo);
+		return Equals(p1 as ProDunHuangMuralRegionInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProDunHuangMuralRegionInfo _1)
+	public bool Equals(ProDunHuangMuralRegionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (RegionId != _1.RegionId)
+		if (RegionId != p1.RegionId)
 		{
 			return false;
 		}
-		if (SelectedColorId != _1.SelectedColorId)
+		if (SelectedColorId != p1.SelectedColorId)
 		{
 			return false;
 		}
-		if (!object.Equals(CurrentColor, _1.CurrentColor))
+		if (!object.Equals(CurrentColor, p1.CurrentColor))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ProDunHuangMuralRegionInfo : IMessage<ProDunHuangMuralRegion
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (RegionId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(RegionId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(RegionId);
 		}
 		if (SelectedColorId != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(SelectedColorId);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SelectedColorId);
 		}
 		if (CurrentColor_ != null)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteMessage(CurrentColor);
+			p1.WriteRawTag(26);
+			p1.WriteMessage(CurrentColor);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,54 +202,54 @@ public sealed class ProDunHuangMuralRegionInfo : IMessage<ProDunHuangMuralRegion
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProDunHuangMuralRegionInfo _1)
+	public void MergeFrom(ProDunHuangMuralRegionInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.RegionId != 0)
+		if (p1.RegionId != 0)
 		{
-			RegionId = _1.RegionId;
+			RegionId = p1.RegionId;
 		}
-		if (_1.SelectedColorId != 0)
+		if (p1.SelectedColorId != 0)
 		{
-			SelectedColorId = _1.SelectedColorId;
+			SelectedColorId = p1.SelectedColorId;
 		}
-		if (_1.CurrentColor_ != null)
+		if (p1.CurrentColor_ != null)
 		{
 			if (CurrentColor_ == null)
 			{
 				CurrentColor_ = new ProDunHuangPaintColorRGBInfo();
 			}
-			CurrentColor.MergeFrom(_1.CurrentColor);
+			CurrentColor.MergeFrom(p1.CurrentColor);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				RegionId = _1.ReadInt32();
+				RegionId = p1.ReadInt32();
 				break;
 			case 16u:
-				SelectedColorId = _1.ReadInt32();
+				SelectedColorId = p1.ReadInt32();
 				break;
 			case 26u:
 				if (CurrentColor_ == null)
 				{
 					CurrentColor_ = new ProDunHuangPaintColorRGBInfo();
 				}
-				_1.ReadMessage(CurrentColor_);
+				p1.ReadMessage(CurrentColor_);
 				break;
 			}
 		}

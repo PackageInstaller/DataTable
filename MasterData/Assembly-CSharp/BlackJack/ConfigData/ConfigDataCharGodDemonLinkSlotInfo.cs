@@ -68,15 +68,15 @@ public sealed class ConfigDataCharGodDemonLinkSlotInfo : IMessage<ConfigDataChar
 	[DebuggerNonUserCode]
 	public RepeatedField<int> RatioInfos => RatioInfos_;
 
-	public ConfigDataGodDemonLinkSlotRatioInfo GetRatioByParam(Rarity _1, int _1)
+	public ConfigDataGodDemonLinkSlotRatioInfo GetRatioByParam(Rarity p1, int p2)
 	{
-		if (!m_ratioInfos.TryGetValue(_1, out var value))
+		if (!m_ratioInfos.TryGetValue(p1, out var value))
 		{
 			return null;
 		}
 		foreach (ConfigDataGodDemonLinkSlotRatioInfo item in value)
 		{
-			if (item.Star == _1)
+			if (item.Star == p2)
 			{
 				return item;
 			}
@@ -84,18 +84,18 @@ public sealed class ConfigDataCharGodDemonLinkSlotInfo : IMessage<ConfigDataChar
 		return null;
 	}
 
-	public void SetRatioInfo(ConfigDataGodDemonLinkSlotRatioInfo _1)
+	public void SetRatioInfo(ConfigDataGodDemonLinkSlotRatioInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (!m_ratioInfos.TryGetValue(_1.Rarity, out var value))
+			if (!m_ratioInfos.TryGetValue(p1.Rarity, out var value))
 			{
 				value = new List<ConfigDataGodDemonLinkSlotRatioInfo>();
-				m_ratioInfos.set_Item(_1.Rarity, value);
+				m_ratioInfos.set_Item(p1.Rarity, value);
 			}
-			if (!value.Contains(_1))
+			if (!value.Contains(p1))
 			{
-				value.Add(_1);
+				value.Add(p1);
 			}
 		}
 	}
@@ -104,7 +104,7 @@ public sealed class ConfigDataCharGodDemonLinkSlotInfo : IMessage<ConfigDataChar
 	{
 		foreach (List<ConfigDataGodDemonLinkSlotRatioInfo> value in m_ratioInfos.Values)
 		{
-			value.Sort((ConfigDataGodDemonLinkSlotRatioInfo configDataGodDemonLinkSlotRatioInfo, ConfigDataGodDemonLinkSlotRatioInfo configDataGodDemonLinkSlotRatioInfo2) => configDataGodDemonLinkSlotRatioInfo.Star - configDataGodDemonLinkSlotRatioInfo2.Star);
+			value.Sort((ConfigDataGodDemonLinkSlotRatioInfo p1, ConfigDataGodDemonLinkSlotRatioInfo p2) => p1.Star - p2.Star);
 		}
 	}
 
@@ -114,13 +114,13 @@ public sealed class ConfigDataCharGodDemonLinkSlotInfo : IMessage<ConfigDataChar
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCharGodDemonLinkSlotInfo(ConfigDataCharGodDemonLinkSlotInfo _1)
+	public ConfigDataCharGodDemonLinkSlotInfo(ConfigDataCharGodDemonLinkSlotInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		UnLockStar_ = _1.UnLockStar_;
-		RatioInfos_ = _1.RatioInfos_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		UnLockStar_ = p1.UnLockStar_;
+		RatioInfos_ = p1.RatioInfos_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -130,35 +130,35 @@ public sealed class ConfigDataCharGodDemonLinkSlotInfo : IMessage<ConfigDataChar
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCharGodDemonLinkSlotInfo);
+		return Equals(p1 as ConfigDataCharGodDemonLinkSlotInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCharGodDemonLinkSlotInfo _1)
+	public bool Equals(ConfigDataCharGodDemonLinkSlotInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (UnLockStar != _1.UnLockStar)
+		if (UnLockStar != p1.UnLockStar)
 		{
 			return false;
 		}
-		if (!RatioInfos_.Equals(_1.RatioInfos_))
+		if (!RatioInfos_.Equals(p1.RatioInfos_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -188,22 +188,22 @@ public sealed class ConfigDataCharGodDemonLinkSlotInfo : IMessage<ConfigDataChar
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (UnLockStar != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(UnLockStar);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(UnLockStar);
 		}
-		RatioInfos_.WriteTo(_1, _repeated_RatioInfos_codec);
+		RatioInfos_.WriteTo(p1, _repeated_RatioInfos_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -228,24 +228,24 @@ public sealed class ConfigDataCharGodDemonLinkSlotInfo : IMessage<ConfigDataChar
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCharGodDemonLinkSlotInfo _1)
+	public void MergeFrom(ConfigDataCharGodDemonLinkSlotInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.UnLockStar != 0)
+		if (p1.UnLockStar != 0)
 		{
-			UnLockStar = _1.UnLockStar;
+			UnLockStar = p1.UnLockStar;
 		}
 		if (RatioInfos_ == CommonFields.DefaultInts)
 		{
 			RatioInfos_ = CommonFields.TempInts;
-			RatioInfos_.Add(_1.RatioInfos_);
+			RatioInfos_.Add(p1.RatioInfos_);
 			if (RatioInfos_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -257,34 +257,34 @@ public sealed class ConfigDataCharGodDemonLinkSlotInfo : IMessage<ConfigDataChar
 		}
 		else
 		{
-			RatioInfos_.Add(_1.RatioInfos_);
+			RatioInfos_.Add(p1.RatioInfos_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				UnLockStar = _1.ReadInt32();
+				UnLockStar = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (RatioInfos_ == CommonFields.DefaultInts)
 				{
 					RatioInfos_ = CommonFields.TempInts;
-					RatioInfos_.AddEntriesFrom(_1, _repeated_RatioInfos_codec);
+					RatioInfos_.AddEntriesFrom(p1, _repeated_RatioInfos_codec);
 					if (RatioInfos_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -296,7 +296,7 @@ public sealed class ConfigDataCharGodDemonLinkSlotInfo : IMessage<ConfigDataChar
 				}
 				else
 				{
-					RatioInfos_.AddEntriesFrom(_1, _repeated_RatioInfos_codec);
+					RatioInfos_.AddEntriesFrom(p1, _repeated_RatioInfos_codec);
 				}
 				break;
 			}

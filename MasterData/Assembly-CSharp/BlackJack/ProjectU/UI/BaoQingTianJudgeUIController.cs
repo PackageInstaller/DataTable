@@ -103,26 +103,26 @@ public class BaoQingTianJudgeUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_reviewGroup.gameObject.SetActiveSafely(_1: false);
-		m_reasoningButton.gameObject.SetActiveSafely(_1: false);
-		m_openCountButton.gameObject.SetActiveSafely(_1: false);
-		m_tipsText.gameObject.SetActiveSafely(_1: false);
-		m_processTips.gameObject.SetActiveSafely(_1: false);
-		m_openCountTips.gameObject.SetActiveSafely(_1: false);
+		m_reviewGroup.gameObject.SetActiveSafely(p2: false);
+		m_reasoningButton.gameObject.SetActiveSafely(p2: false);
+		m_openCountButton.gameObject.SetActiveSafely(p2: false);
+		m_tipsText.gameObject.SetActiveSafely(p2: false);
+		m_processTips.gameObject.SetActiveSafely(p2: false);
+		m_openCountTips.gameObject.SetActiveSafely(p2: false);
 		m_questionGameObjects = new List<GameObject> { m_question1, m_question2, m_question3, m_question4 };
 		m_optionGroupGameObjects = new List<GameObject> { m_optionGroup1, m_optionGroup2, m_optionGroup3, m_optionGroup4 };
 	}
 
-	public void SetYIYIController(BaoQIngTianJudgeYIYI3DController _1, BaoQingTianJudgeYIYIExpressionUIController _1)
+	public void SetYIYIController(BaoQIngTianJudgeYIYI3DController p1, BaoQingTianJudgeYIYIExpressionUIController p2)
 	{
-		m_yiyiController = _1;
+		m_yiyiController = p1;
 		Camera componentInParent = gameObject.GetComponentInParent<Camera>();
 		if (componentInParent != null)
 		{
 			Vector3 vector = componentInParent.WorldToScreenPoint(m_modelDummy.transform.position);
-			_1.SetPosition(vector);
+			p1.SetPosition(vector);
 		}
-		m_yiyiExpressionController = _1;
+		m_yiyiExpressionController = p2;
 		if (m_yiyiExpressionController != null)
 		{
 			Vector3 vector2 = componentInParent.WorldToScreenPoint(m_expressionEffectDummy.transform.position);
@@ -130,27 +130,27 @@ public class BaoQingTianJudgeUIController : UIControllerBase
 		}
 	}
 
-	public UIProcess CreateShowPanelState(bool _1)
+	public UIProcess CreateShowPanelState(bool p1)
 	{
-		UIPlayingEffectInfo[] array = new UIPlayingEffectInfo[2]
+		UIPlayingEffectInfo[] p2 = new UIPlayingEffectInfo[2]
 		{
-			new UIPlayingEffectInfo(m_commonUIStateController, _1 ? "Show" : "close", false, true),
+			new UIPlayingEffectInfo(m_commonUIStateController, p1 ? "Show" : "close", p3: false, p4: true),
 			new UIPlayingEffectInfo(m_upGroup, "Option")
 		};
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, array);
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, p2);
 	}
 
-	public UIProcess CreateJudgeResultState(bool _1)
+	public UIProcess CreateJudgeResultState(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_upGroup, _1 ? "Success" : "Defeat");
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_upGroup, p1 ? "Success" : "Defeat");
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void SetYIYIExpression(YIYIPlayState _1)
+	public void SetYIYIExpression(YIYIPlayState p1)
 	{
 		if (m_yiyiExpressionController != null)
 		{
-			m_yiyiExpressionController.SetYIYIExpression(_1);
+			m_yiyiExpressionController.SetYIYIExpression(p1);
 		}
 	}
 
@@ -159,9 +159,9 @@ public class BaoQingTianJudgeUIController : UIControllerBase
 		m_upGroup.SetToUIStateExtra("Option");
 	}
 
-	public void InitOptions(List<ConfigDataBaoQingTianQuestionClueInfo> _1, int _1)
+	public void InitOptions(List<ConfigDataBaoQingTianQuestionClueInfo> p1, int p2)
 	{
-		if (_1 <= 0)
+		if (p2 <= 0)
 		{
 			return;
 		}
@@ -170,7 +170,7 @@ public class BaoQingTianJudgeUIController : UIControllerBase
 		foreach (BaoQingTianJudgeOptionIDParam baoQingTianJudgeOptionIDParam in componentsInChildren)
 		{
 			ConfigDataBaoQingTianQuestionClueInfo configDataBaoQingTianQuestionClueInfo = ConfigDataLoader.Instance.GetConfigDataBaoQingTianQuestionClueInfo(baoQingTianJudgeOptionIDParam.m_optionId);
-			if (configDataBaoQingTianQuestionClueInfo != null && configDataBaoQingTianQuestionClueInfo.CaseId == _1)
+			if (configDataBaoQingTianQuestionClueInfo != null && configDataBaoQingTianQuestionClueInfo.CaseId == p2)
 			{
 				BaoQingTianOptionUIController baoQingTianOptionUIController = GameObjectUtility.AddControllerToGameObject<BaoQingTianOptionUIController>(baoQingTianJudgeOptionIDParam.gameObject);
 				m_optionControllerList.Add(baoQingTianOptionUIController);
@@ -178,7 +178,7 @@ public class BaoQingTianJudgeUIController : UIControllerBase
 			}
 			else
 			{
-				baoQingTianJudgeOptionIDParam.SetActiveSafely(_1: false);
+				baoQingTianJudgeOptionIDParam.SetActiveSafely(p2: false);
 			}
 		}
 	}
@@ -191,14 +191,14 @@ public class BaoQingTianJudgeUIController : UIControllerBase
 		}
 	}
 
-	public void InitQuestions(List<ConfigDataBaoQingTianQuestionInfo> _1)
+	public void InitQuestions(List<ConfigDataBaoQingTianQuestionInfo> p1)
 	{
 		m_questionControllerList.Clear();
 		int i;
-		for (i = 0; i < _1.Count && i < m_questionGameObjects.Count; i++)
+		for (i = 0; i < p1.Count && i < m_questionGameObjects.Count; i++)
 		{
 			BaoQingTianQuestionUIController baoQingTianQuestionUIController = GameObjectUtility.AddControllerToGameObject<BaoQingTianQuestionUIController>(m_questionGameObjects.get_Item(i));
-			baoQingTianQuestionUIController.InitItem(_1.get_Item(i));
+			baoQingTianQuestionUIController.InitItem(p1.get_Item(i));
 			m_questionControllerList.Add(baoQingTianQuestionUIController);
 			baoQingTianQuestionUIController.SetButtonClickListener("m_buttonEx", OnQuestionClick);
 			if (!baoQingTianQuestionUIController.IsComplete)
@@ -216,7 +216,7 @@ public class BaoQingTianJudgeUIController : UIControllerBase
 		}
 		for (; i < m_questionGameObjects.Count; i++)
 		{
-			m_questionGameObjects.get_Item(i).SetActiveSafely(_1: false);
+			m_questionGameObjects.get_Item(i).SetActiveSafely(p2: false);
 		}
 	}
 
@@ -225,7 +225,7 @@ public class BaoQingTianJudgeUIController : UIControllerBase
 		foreach (BaoQingTianQuestionUIController questionController in m_questionControllerList)
 		{
 			questionController.gameObject.SetActiveSafely(questionController.IsUnlock);
-			questionController.UpdateItem(_1: false);
+			questionController.UpdateItem(p1: false);
 		}
 	}
 
@@ -242,32 +242,32 @@ public class BaoQingTianJudgeUIController : UIControllerBase
 		}
 		if (baoQingTianQuestionUIController == null)
 		{
-			baoQingTianQuestionUIController = m_questionControllerList.Find((BaoQingTianQuestionUIController baoQingTianQuestionUIController2) => baoQingTianQuestionUIController2.IsComplete);
+			baoQingTianQuestionUIController = m_questionControllerList.Find((BaoQingTianQuestionUIController p1) => p1.IsComplete);
 		}
 		return baoQingTianQuestionUIController;
 	}
 
-	public void UpdateButtonAndTopTips(BaoQingTianQuestionUIController _1)
+	public void UpdateButtonAndTopTips(BaoQingTianQuestionUIController p1)
 	{
-		m_reviewGroup.gameObject.SetActiveSafely(_1: false);
-		m_reasoningButton.gameObject.SetActiveSafely(_1: false);
-		m_openCountButton.gameObject.SetActiveSafely(_1: false);
-		m_tipsText.gameObject.SetActiveSafely(_1: false);
-		m_processTips.gameObject.SetActiveSafely(_1: false);
-		m_openCountTips.gameObject.SetActiveSafely(_1: false);
+		m_reviewGroup.gameObject.SetActiveSafely(p2: false);
+		m_reasoningButton.gameObject.SetActiveSafely(p2: false);
+		m_openCountButton.gameObject.SetActiveSafely(p2: false);
+		m_tipsText.gameObject.SetActiveSafely(p2: false);
+		m_processTips.gameObject.SetActiveSafely(p2: false);
+		m_openCountTips.gameObject.SetActiveSafely(p2: false);
 		SetYIYIExpression(YIYIPlayState.Normal);
-		BaoQingTianCaseInfo baoQingTianCaseInfo = GameStaticVar.gamePlayer._0024NiD(_1.m_config.CaseId);
+		BaoQingTianCaseInfo baoQingTianCaseInfo = GameStaticVar.gamePlayer._0024PjD(p1.m_config.CaseId);
 		if (baoQingTianCaseInfo != null && baoQingTianCaseInfo.IsCompletedCourtBattle && baoQingTianCaseInfo.Config.BattleSceneId != 0)
 		{
-			m_reviewGroup.gameObject.SetActiveSafely(_1: true);
+			m_reviewGroup.gameObject.SetActiveSafely(p2: true);
 			m_yiyiController.SetYIYIState(YIYIPlayState.Completed);
 		}
 		else if (IsAllQuestionComplete(baoQingTianCaseInfo))
 		{
 			if (baoQingTianCaseInfo != null && baoQingTianCaseInfo.Config.BattleSceneId != 0)
 			{
-				m_openCountTips.SetActiveSafely(_1: true);
-				m_openCountButton.gameObject.SetActiveSafely(_1: true);
+				m_openCountTips.SetActiveSafely(p2: true);
+				m_openCountButton.gameObject.SetActiveSafely(p2: true);
 				m_yiyiController.SetYIYIState(YIYIPlayState.Completed);
 			}
 			else
@@ -275,22 +275,22 @@ public class BaoQingTianJudgeUIController : UIControllerBase
 				m_yiyiController.SetYIYIState(YIYIPlayState.Completed);
 			}
 		}
-		else if (_1.IsComplete)
+		else if (p1.IsComplete)
 		{
 			m_yiyiController.SetYIYIState(YIYIPlayState.Normal);
 		}
-		else if (_1.m_clue.Count == _1.m_config.AnswerList.Count)
+		else if (p1.m_clue.Count == p1.m_config.AnswerList.Count)
 		{
-			m_tipsText.gameObject.SetActiveSafely(_1: true);
-			m_reasoningButton.gameObject.SetActiveSafely(_1: true);
+			m_tipsText.gameObject.SetActiveSafely(p2: true);
+			m_reasoningButton.gameObject.SetActiveSafely(p2: true);
 			m_reasoningButton.gameObject.GetComponent<CommonUIStateController>().SetToUIStateExtra("Show");
 			SetYIYIExpression(YIYIPlayState.Filled);
 			m_yiyiController.SetYIYIState(YIYIPlayState.Filled);
 		}
-		else if (_1.m_clue.Count < _1.m_config.AnswerList.Count)
+		else if (p1.m_clue.Count < p1.m_config.AnswerList.Count)
 		{
-			m_processTips.gameObject.SetActiveSafely(_1: true);
-			m_processTips.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_BaoQingTianJudgeTip), UIUtility.GetChineseNumbers(_1.AnswerNum)) + $" {_1.m_clue.Count}/{_1.AnswerNum}";
+			m_processTips.gameObject.SetActiveSafely(p2: true);
+			m_processTips.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_BaoQingTianJudgeTip), UIUtility.GetChineseNumbers(p1.AnswerNum)) + $" {p1.m_clue.Count}/{p1.AnswerNum}";
 			m_yiyiController.SetYIYIState(YIYIPlayState.Normal);
 		}
 		else
@@ -299,15 +299,15 @@ public class BaoQingTianJudgeUIController : UIControllerBase
 		}
 	}
 
-	private bool IsAllQuestionComplete(BaoQingTianCaseInfo _1)
+	private bool IsAllQuestionComplete(BaoQingTianCaseInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
 		foreach (BaoQingTianQuestionUIController questionController in m_questionControllerList)
 		{
-			BaoQingTianQuestionInfo baoQingTianQuestionInfo = _1._0024WDb(questionController.m_config.ID);
+			BaoQingTianQuestionInfo baoQingTianQuestionInfo = p1._0024cEb(questionController.m_config.ID);
 			if (baoQingTianQuestionInfo == null || !baoQingTianQuestionInfo.IsCompleted)
 			{
 				return false;
@@ -316,23 +316,23 @@ public class BaoQingTianJudgeUIController : UIControllerBase
 		return true;
 	}
 
-	private BaoQingTianOptionUIController GetOption(int _1)
+	private BaoQingTianOptionUIController GetOption(int p1)
 	{
-		return m_optionControllerList.Find((BaoQingTianOptionUIController baoQingTianOptionUIController) => baoQingTianOptionUIController.ID == _1);
+		return m_optionControllerList.Find((BaoQingTianOptionUIController baoQingTianOptionUIController) => baoQingTianOptionUIController.ID == p1);
 	}
 
-	private void OnOptionClick(UIControllerBase _1)
+	private void OnOptionClick(UIControllerBase p1)
 	{
-		BaoQingTianOptionUIController baoQingTianOptionUIController = _1 as BaoQingTianOptionUIController;
+		BaoQingTianOptionUIController baoQingTianOptionUIController = p1 as BaoQingTianOptionUIController;
 		if (baoQingTianOptionUIController != null && EventOnOptionClick != null)
 		{
 			EventOnOptionClick(baoQingTianOptionUIController);
 		}
 	}
 
-	private void OnQuestionClick(UIControllerBase _1)
+	private void OnQuestionClick(UIControllerBase p1)
 	{
-		BaoQingTianQuestionUIController baoQingTianQuestionUIController = _1 as BaoQingTianQuestionUIController;
+		BaoQingTianQuestionUIController baoQingTianQuestionUIController = p1 as BaoQingTianQuestionUIController;
 		if (baoQingTianQuestionUIController != null && EventOnQuestionClick != null)
 		{
 			EventOnQuestionClick(baoQingTianQuestionUIController);

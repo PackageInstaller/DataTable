@@ -31,23 +31,23 @@ public class JiuRuTowerSweepUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<JiuRuTowerSweepItemUIController>(m_sweepItemPrefab);
 		m_itemPool.Setup(m_sweepItemPrefab, m_sweepItemRoot);
-		m_sweepItemPrefab.SetActiveSafely(_1: false);
+		m_sweepItemPrefab.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(int _1, Dictionary<int, ItemInfo> _1, Dictionary<int, List<int>> _1, JiuruTowerType _1)
+	public void UpdatePanel(int p1, Dictionary<int, ItemInfo> p2, Dictionary<int, List<int>> p3, JiuruTowerType p4)
 	{
 		m_itemPool.Deactive();
-		List<int> list = new List<int>(_1.Keys);
-		ConfigDataJiuruTowerInfo tower = JiuRuTowerUtil.GetTowerInfoByTowerType(_1);
+		List<int> list = new List<int>(p3.Keys);
+		ConfigDataJiuruTowerInfo tower = JiuRuTowerUtil.GetTowerInfoByTowerType(p4);
 		list.Sort((int num, int num2) =>
 		{
-			bool flag = _1 >= _1.get_Item(num).get_Item(0);
-			bool flag2 = _1 >= _1.get_Item(num2).get_Item(0);
+			bool flag = p1 >= p3.get_Item(num).get_Item(0);
+			bool flag2 = p1 >= p3.get_Item(num2).get_Item(0);
 			if (flag != flag2)
 			{
 				if (!flag)
@@ -58,7 +58,7 @@ public class JiuRuTowerSweepUIController : UIControllerBase
 			}
 			if (!flag && !flag2)
 			{
-				return _1.get_Item(num).get_Item(0) - _1.get_Item(num2).get_Item(0);
+				return p3.get_Item(num).get_Item(0) - p3.get_Item(num2).get_Item(0);
 			}
 			int num3 = tower.SweepItemUnlockSortOrder.IndexOf(num);
 			int num4 = tower.SweepItemUnlockSortOrder.IndexOf(num2);
@@ -66,21 +66,21 @@ public class JiuRuTowerSweepUIController : UIControllerBase
 		});
 		foreach (int item in list)
 		{
-			JiuRuTowerSweepItemUIController jiuRuTowerSweepItemUIController = m_itemPool.Allocate(out var _2);
-			if (_2)
+			JiuRuTowerSweepItemUIController jiuRuTowerSweepItemUIController = m_itemPool.Allocate(out var p5);
+			if (p5)
 			{
 				jiuRuTowerSweepItemUIController.Init();
 				jiuRuTowerSweepItemUIController.EventOnSweepItemClick += OnItemSweepButtonClick;
 			}
-			jiuRuTowerSweepItemUIController.UpdateItem(_1, _1.get_Item(item), _1.get_Item(item));
+			jiuRuTowerSweepItemUIController.UpdateItem(p1, p2.get_Item(item), p3.get_Item(item));
 		}
 	}
 
-	private void OnItemSweepButtonClick(UIControllerBase _1)
+	private void OnItemSweepButtonClick(UIControllerBase p1)
 	{
 		if (EventOnSweepItemClick != null)
 		{
-			EventOnSweepItemClick(_1);
+			EventOnSweepItemClick(p1);
 		}
 	}
 }

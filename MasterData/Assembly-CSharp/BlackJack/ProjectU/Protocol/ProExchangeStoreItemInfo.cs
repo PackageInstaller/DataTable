@@ -61,12 +61,12 @@ public sealed class ProExchangeStoreItemInfo : IMessage<ProExchangeStoreItemInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ProExchangeStoreItemInfo(ProExchangeStoreItemInfo _1)
+	public ProExchangeStoreItemInfo(ProExchangeStoreItemInfo p1)
 		: this()
 	{
-		StoreItemId_ = _1.StoreItemId_;
-		SellNum_ = _1.SellNum_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		StoreItemId_ = p1.StoreItemId_;
+		SellNum_ = p1.SellNum_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -76,31 +76,31 @@ public sealed class ProExchangeStoreItemInfo : IMessage<ProExchangeStoreItemInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProExchangeStoreItemInfo);
+		return Equals(p1 as ProExchangeStoreItemInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProExchangeStoreItemInfo _1)
+	public bool Equals(ProExchangeStoreItemInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (StoreItemId != _1.StoreItemId)
+		if (StoreItemId != p1.StoreItemId)
 		{
 			return false;
 		}
-		if (SellNum != _1.SellNum)
+		if (SellNum != p1.SellNum)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -129,21 +129,21 @@ public sealed class ProExchangeStoreItemInfo : IMessage<ProExchangeStoreItemInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (StoreItemId != 0)
 		{
-			_1.WriteRawTag(8);
-			_1.WriteInt32(StoreItemId);
+			p1.WriteRawTag(8);
+			p1.WriteInt32(StoreItemId);
 		}
 		if (SellNum != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(SellNum);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(SellNum);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -167,38 +167,38 @@ public sealed class ProExchangeStoreItemInfo : IMessage<ProExchangeStoreItemInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProExchangeStoreItemInfo _1)
+	public void MergeFrom(ProExchangeStoreItemInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.StoreItemId != 0)
+			if (p1.StoreItemId != 0)
 			{
-				StoreItemId = _1.StoreItemId;
+				StoreItemId = p1.StoreItemId;
 			}
-			if (_1.SellNum != 0)
+			if (p1.SellNum != 0)
 			{
-				SellNum = _1.SellNum;
+				SellNum = p1.SellNum;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 8u:
-				StoreItemId = _1.ReadInt32();
+				StoreItemId = p1.ReadInt32();
 				break;
 			case 16u:
-				SellNum = _1.ReadInt32();
+				SellNum = p1.ReadInt32();
 				break;
 			}
 		}

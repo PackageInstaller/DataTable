@@ -7,9 +7,9 @@ public class EightDiagramResetNetTask : NetWorkTaskBase
 {
 	public int m_levelId;
 
-	public EightDiagramResetNetTask(int _1)
+	public EightDiagramResetNetTask(int p1)
 	{
-		m_levelId = _1;
+		m_levelId = p1;
 	}
 
 	protected override void RegisterNetworkEvent()
@@ -27,9 +27,9 @@ public class EightDiagramResetNetTask : NetWorkTaskBase
 		}
 	}
 
-	protected void OnEightDiagramLevelResetAck(int _1)
+	protected void OnEightDiagramLevelResetAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 

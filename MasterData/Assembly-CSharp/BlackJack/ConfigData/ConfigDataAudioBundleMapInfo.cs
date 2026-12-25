@@ -78,13 +78,13 @@ public sealed class ConfigDataAudioBundleMapInfo : IMessage<ConfigDataAudioBundl
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataAudioBundleMapInfo(ConfigDataAudioBundleMapInfo _1)
+	public ConfigDataAudioBundleMapInfo(ConfigDataAudioBundleMapInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SheetName_ = _1.SheetName_;
-		BundleName_ = _1.BundleName_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SheetName_ = p1.SheetName_;
+		BundleName_ = p1.BundleName_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -94,35 +94,35 @@ public sealed class ConfigDataAudioBundleMapInfo : IMessage<ConfigDataAudioBundl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataAudioBundleMapInfo);
+		return Equals(p1 as ConfigDataAudioBundleMapInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataAudioBundleMapInfo _1)
+	public bool Equals(ConfigDataAudioBundleMapInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SheetName != _1.SheetName)
+		if (SheetName != p1.SheetName)
 		{
 			return false;
 		}
-		if (BundleName != _1.BundleName)
+		if (BundleName != p1.BundleName)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -155,26 +155,26 @@ public sealed class ConfigDataAudioBundleMapInfo : IMessage<ConfigDataAudioBundl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SheetName.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(SheetName);
+			p1.WriteRawTag(26);
+			p1.WriteString(SheetName);
 		}
 		if (BundleName.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(BundleName);
+			p1.WriteRawTag(34);
+			p1.WriteString(BundleName);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -202,45 +202,45 @@ public sealed class ConfigDataAudioBundleMapInfo : IMessage<ConfigDataAudioBundl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataAudioBundleMapInfo _1)
+	public void MergeFrom(ConfigDataAudioBundleMapInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.SheetName.Length != 0)
+			if (p1.SheetName.Length != 0)
 			{
-				SheetName = _1.SheetName;
+				SheetName = p1.SheetName;
 			}
-			if (_1.BundleName.Length != 0)
+			if (p1.BundleName.Length != 0)
 			{
-				BundleName = _1.BundleName;
+				BundleName = p1.BundleName;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				SheetName = string.Intern(_1.ReadString());
+				SheetName = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				BundleName = string.Intern(_1.ReadString());
+				BundleName = string.Intern(p1.ReadString());
 				break;
 			}
 		}

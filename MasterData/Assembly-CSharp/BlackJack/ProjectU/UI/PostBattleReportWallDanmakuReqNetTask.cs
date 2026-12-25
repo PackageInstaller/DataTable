@@ -11,10 +11,10 @@ public class PostBattleReportWallDanmakuReqNetTask : NetWorkTaskBase
 
 	private PostDanmakuEntry m_postDanmaku;
 
-	public PostBattleReportWallDanmakuReqNetTask(ulong _1, PostDanmakuEntry _1)
+	public PostBattleReportWallDanmakuReqNetTask(ulong p1, PostDanmakuEntry p2)
 	{
-		m_instanceId = _1;
-		m_postDanmaku = _1;
+		m_instanceId = p1;
+		m_postDanmaku = p2;
 	}
 
 	public DanmakuEntry GetDanmakuEntry()
@@ -22,7 +22,7 @@ public class PostBattleReportWallDanmakuReqNetTask : NetWorkTaskBase
 		return new DanmakuEntry
 		{
 			Content = m_content,
-			UserId = m_playerContext.GamePlayer._0024ojD()
+			UserId = m_playerContext.GamePlayer._0024qkD()
 		};
 	}
 
@@ -44,10 +44,10 @@ public class PostBattleReportWallDanmakuReqNetTask : NetWorkTaskBase
 		m_playerContext.EventOnBattleReportWallBattleRecordLevelDanmakuPostAck -= OnMessagePostAck;
 	}
 
-	protected void OnMessagePostAck(int _1, string _1)
+	protected void OnMessagePostAck(int p1, string p2)
 	{
-		Result = _1;
-		m_content = _1;
+		Result = p1;
+		m_content = p2;
 		if (Result != 0)
 		{
 			CommonUtility.ShowErrorCodeStringInfo(Result);

@@ -34,16 +34,16 @@ public class TianDiJiItemUIController : UIControllerBase
 		SetButtonClickListener("m_button", OnButtonClick);
 	}
 
-	public void UpdateItem(TianDiCollectFunType _1, bool _1, float _1, bool _1)
+	public void UpdateItem(TianDiCollectFunType p1, bool p2, float p3, bool p4)
 	{
-		m_funcType = _1;
-		m_newTip.SetActiveSafely(_1);
-		m_processText.SetTextSafely($"{(int)(_1 * 100f)}%");
-		m_processImage.fillAmount = Mathf.Clamp01(_1);
-		m_yongBingTip.SetActiveSafely(_1);
+		m_funcType = p1;
+		m_newTip.SetActiveSafely(p2);
+		m_processText.SetTextSafely($"{(int)(p3 * 100f)}%");
+		m_processImage.fillAmount = Mathf.Clamp01(p3);
+		m_yongBingTip.SetActiveSafely(p4);
 	}
 
-	private void OnButtonClick(UIControllerBase _1)
+	private void OnButtonClick(UIControllerBase p1)
 	{
 		if (EventOnButtonClick != null)
 		{

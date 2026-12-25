@@ -42,9 +42,9 @@ public class JiuRuProRankUIController : RankingListUIController
 		m_selfItemCtrl.EventOnPlayerStrongCharClick = OnSelfDetailBtnClick;
 	}
 
-	protected override void OnPoolObjectCreated(string _1, GameObject _1)
+	protected override void OnPoolObjectCreated(string p1, GameObject p2)
 	{
-		JiuRuProRankListItemController component = _1.GetComponent<JiuRuProRankListItemController>();
+		JiuRuProRankListItemController component = p2.GetComponent<JiuRuProRankListItemController>();
 		component.Init(component);
 		component.EventOnUIItemNeedFill = OnUIItemNeedFill;
 		component.EventOnUIItemClick = OnUIItemClick;
@@ -52,30 +52,30 @@ public class JiuRuProRankUIController : RankingListUIController
 		component.EventOnFormationButtonClick += OnFormationButtonClick;
 	}
 
-	protected override void OnUIItemNeedFill(UIControllerBase _1)
+	protected override void OnUIItemNeedFill(UIControllerBase p1)
 	{
-		base.OnUIItemNeedFill(_1);
+		base.OnUIItemNeedFill(p1);
 	}
 
-	public void UpdateRankingList(RankingListType _1, RankingListInfo _1)
+	public void UpdateRankingList(RankingListType p1, RankingListInfo p2)
 	{
-		m_formationRoot.SetActiveSafely(_1: false);
-		ShowRankingList(_1, _1);
+		m_formationRoot.SetActiveSafely(p2: false);
+		ShowRankingList(p2, p1);
 	}
 
-	public void ShowLevelPass(UserSummary _1, List<CharSimpleInfo> _1, GameObject _1)
+	public void ShowLevelPass(UserSummary p1, List<CharSimpleInfo> p2, GameObject p3)
 	{
-		m_levelPassInfoCtrl.Show(_1, _1, _1);
+		m_levelPassInfoCtrl.Show(p1, p2, p3);
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(StateCtrl, _1 ? "Open" : "Close", false, true));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(StateCtrl, p1 ? "Open" : "Close", p3: false, p4: true));
 	}
 
-	private void OnPlayerStrongCharClick(UIControllerBase _1)
+	private void OnPlayerStrongCharClick(UIControllerBase p1)
 	{
-		RankingListItemController rankingListItemController = _1 as RankingListItemController;
+		RankingListItemController rankingListItemController = p1 as RankingListItemController;
 		RankingListPlayerInfo rankingListPlayerInfo = ((m_rankingListInfo != null && m_rankingListInfo.PlayerList.Count > rankingListItemController.ItemIndex) ? m_rankingListInfo.PlayerList.get_Item(rankingListItemController.ItemIndex) : null);
 		if (rankingListPlayerInfo != null && EventOnPlayerStrongCharClick != null)
 		{
@@ -83,27 +83,27 @@ public class JiuRuProRankUIController : RankingListUIController
 		}
 	}
 
-	private void OnSelfDetailBtnClick(UIControllerBase _1)
+	private void OnSelfDetailBtnClick(UIControllerBase p1)
 	{
 		if (EventOnPlayerStrongCharClick != null)
 		{
-			EventOnPlayerStrongCharClick(GameStaticVar.gamePlayer._0024gyD(), m_selfItemCtrl.CharImage.gameObject);
+			EventOnPlayerStrongCharClick(GameStaticVar.gamePlayer._0024izD(), m_selfItemCtrl.CharImage.gameObject);
 		}
 	}
 
-	private void OnFormationButtonClick(UserSummary _1, GameObject _1)
+	private void OnFormationButtonClick(UserSummary p1, GameObject p2)
 	{
 		if (EventOnFormationButtonClick != null)
 		{
-			EventOnFormationButtonClick(_1, _1);
+			EventOnFormationButtonClick(p1, p2);
 		}
 	}
 
-	private void OnPassHeroIconClick(UserSummary _1, CharSimpleInfo _1)
+	private void OnPassHeroIconClick(UserSummary p1, CharSimpleInfo p2)
 	{
 		if (EventOnPassHeroIconClick != null)
 		{
-			EventOnPassHeroIconClick(_1, _1);
+			EventOnPassHeroIconClick(p1, p2);
 		}
 	}
 }

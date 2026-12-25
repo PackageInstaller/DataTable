@@ -30,16 +30,16 @@ public class HuanShouInfoHeadItemUIController : UIControllerBase
 
 	public event Action<HuanShouInfoHeadItemUIController> EventOnClick;
 
-	public void ShowItem(ConfigDataSBSectHuanShouBaseInfo _1, bool _1)
+	public void ShowItem(ConfigDataSBSectHuanShouBaseInfo p1, bool p2)
 	{
-		m_huanShouConf = _1;
-		IsUnLock = _1;
+		m_huanShouConf = p1;
+		IsUnLock = p2;
 		ShowInternal();
 	}
 
-	public void SetSelect(bool _1)
+	public void SetSelect(bool p1)
 	{
-		m_selectImage.SetActiveSafely(_1);
+		m_selectImage.SetActiveSafely(p1);
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -58,7 +58,7 @@ public class HuanShouInfoHeadItemUIController : UIControllerBase
 
 	private void ShowInternal()
 	{
-		SetSelect(_1: false);
+		SetSelect(p1: false);
 		m_monsterImage.sprite = AssetUtility.GetSprite(m_huanShouConf.HeadImage);
 		m_text.text = "";
 		m_ctrl.SetToUIStateExtra(IsUnLock ? "Available" : "Lock");

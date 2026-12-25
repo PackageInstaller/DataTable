@@ -11,7 +11,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class CTriditionalStyleMainUITask(string _1) : UITask(typeof(CTriditionalStyleMainUITask).Name)
+public sealed class CTriditionalStyleMainUITask(string p1) : UITask(typeof(CTriditionalStyleMainUITask).Name)
 {
 	private int m_entryId;
 
@@ -60,26 +60,26 @@ public sealed class CTriditionalStyleMainUITask(string _1) : UITask(typeof(CTrid
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
 	[ConsoleMethod("gfui", "国风玩法主界面", new string[] { })]
-	public static CTriditionalStyleMainUITask StartUITask(UIIntent _1, int _1, Action _1 = null)
+	public static CTriditionalStyleMainUITask StartUITask(UIIntent p1, int p2, Action p3 = null)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "CTriditionalStyleMainUITask");
-		uIIntentReturnable.SetParam("EntryId", _1);
-		return UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) as CTriditionalStyleMainUITask;
+		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, "CTriditionalStyleMainUITask");
+		uIIntentReturnable.SetParam("EntryId", p2);
+		return UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, p3) as CTriditionalStyleMainUITask;
 	}
 
-	private void ExtractParams(UIIntentCustom _1)
+	private void ExtractParams(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_entryId = _1.GetStructParam<int>("EntryId");
+			m_entryId = p1.GetStructParam<int>("EntryId");
 		}
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParams(_1 as UIIntentCustom);
+		ExtractParams(p1 as UIIntentCustom);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
 	protected override void OnStop()
@@ -92,11 +92,11 @@ public sealed class CTriditionalStyleMainUITask(string _1) : UITask(typeof(CTrid
 		base.OnPause();
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		ExtractParams(_1 as UIIntentCustom);
+		ExtractParams(p1 as UIIntentCustom);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	protected override bool IsNeedUpdateDataCache()
@@ -106,7 +106,7 @@ public sealed class CTriditionalStyleMainUITask(string _1) : UITask(typeof(CTrid
 
 	protected override void UpdateDataCache()
 	{
-		m_entryInfo = GameStaticVar.gamePlayer._0024ClD(m_entryId);
+		m_entryInfo = GameStaticVar.gamePlayer._0024EmD(m_entryId);
 	}
 
 	protected override bool IsNeedLoadDynamicRes()
@@ -152,9 +152,9 @@ public sealed class CTriditionalStyleMainUITask(string _1) : UITask(typeof(CTrid
 
 	protected override void UpdateView()
 	{
-		bool flag = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
+		bool p = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
 		m_rankCtrl.HideCompletedLevelInfo();
-		m_mainCtrl.ShowUI(m_entryInfo, flag);
+		m_mainCtrl.ShowUI(m_entryInfo, p);
 	}
 
 	protected override void PostUpdateView()
@@ -181,15 +181,15 @@ public sealed class CTriditionalStyleMainUITask(string _1) : UITask(typeof(CTrid
 
 	private void OnRankingClick()
 	{
-		ShowOrHideLayer(_1: true, m_layerArray[1]);
+		ShowOrHideLayer(p1: true, m_layerArray[1]);
 		m_rankCtrl.ShowUI(m_entryInfo.Id);
 	}
 
 	private void OnPeizhuangClick()
 	{
-		EquipSeparatorMainUITask.StartUITask(OperationalActivityType.OperationalActivityType_CTriditionalStyle, m_currIntent, (bool flag) =>
+		EquipSeparatorMainUITask.StartUITask(OperationalActivityType.OperationalActivityType_CTriditionalStyle, m_currIntent, (bool p1) =>
 		{
-			if (flag)
+			if (p1)
 			{
 				Pause();
 			}
@@ -201,39 +201,39 @@ public sealed class CTriditionalStyleMainUITask(string _1) : UITask(typeof(CTrid
 		m_rankCtrl.HideCompletedLevelInfo();
 		m_rankCtrl.CloseUI(() =>
 		{
-			ShowOrHideLayer(_1: false, m_layerArray[1]);
+			ShowOrHideLayer(p1: false, m_layerArray[1]);
 		});
 	}
 
-	private void OnLevelClick(int _1)
+	private void OnLevelClick(int p1)
 	{
-		int num = 0;
-		if (!GameStaticVar.gamePlayer._0024dlD(m_entryInfo.Id, _1, num, out var _2))
+		int p2 = 0;
+		if (!GameStaticVar.gamePlayer._0024fmD(m_entryInfo.Id, p1, p2, out var p3))
 		{
-			TipWindowUITask.ShowTipWindow(_2, TipWindowUITask.TipType.Normal);
+			TipWindowUITask.ShowTipWindow(p3, TipWindowUITask.TipType.Normal);
 			return;
 		}
-		new CTriditionalStyleStartBattleNetTask(m_entryInfo.Id, _1).Send((CTriditionalStyleStartBattleNetTask cTriditionalStyleStartBattleNetTask) =>
+		new CTriditionalStyleStartBattleNetTask(m_entryInfo.Id, p1).Send((CTriditionalStyleStartBattleNetTask cTriditionalStyleStartBattleNetTask) =>
 		{
 			if (cTriditionalStyleStartBattleNetTask.Result == 0)
 			{
-				ConfigDataCTriditionalStyleLevelInfo configDataCTriditionalStyleLevelInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleLevelInfo(_1);
+				ConfigDataCTriditionalStyleLevelInfo configDataCTriditionalStyleLevelInfo = ConfigDataLoader.Instance.GetConfigDataCTriditionalStyleLevelInfo(p1);
 				Singleton<BattleManager>.Instance.StartBattle(configDataCTriditionalStyleLevelInfo.BattleSceneId);
 				BattleStaticVar.PreIntent = CurrentIntent;
 			}
 		});
 	}
 
-	private void OnRankItemPlayerImgBtnClick(int _1)
+	private void OnRankItemPlayerImgBtnClick(int p1)
 	{
-		UserSummary playerSummaryInfo = RankingListUIUtil.GetPlayerSummaryInfo(RankingListType.RankingListType_CTriditionalStyleInfinityDamage, _1, m_entryInfo.Id);
+		UserSummary playerSummaryInfo = RankingListUIUtil.GetPlayerSummaryInfo(RankingListType.RankingListType_CTriditionalStyleInfinityDamage, p1, m_entryInfo.Id);
 		if (playerSummaryInfo == null)
 		{
-			Debug.LogError($"CTriditionalStyleRankUIController {RankingListType.RankingListType_CTriditionalStyleInfinityDamage} PlayerClick userSummary Error index={_1}");
+			Debug.LogError($"CTriditionalStyleRankUIController {RankingListType.RankingListType_CTriditionalStyleInfinityDamage} PlayerClick userSummary Error index={p1}");
 		}
 		else
 		{
-			if (playerSummaryInfo.UserId == GameStaticVar.gamePlayer._0024ojD())
+			if (playerSummaryInfo.UserId == GameStaticVar.gamePlayer._0024qkD())
 			{
 				return;
 			}
@@ -248,34 +248,34 @@ public sealed class CTriditionalStyleMainUITask(string _1) : UITask(typeof(CTrid
 		}
 	}
 
-	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask _1)
+	private void PlayerSimpleInfoUITask_OnClose(PlayerSimpleInfoUITask p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			_1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
-			_1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
+			p1.EventOnClose -= PlayerSimpleInfoUITask_OnClose;
+			p1.EventOnBusinessCard -= PlayerSimpleInfoUITask_GetBusinessCard;
 		}
 	}
 
-	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask _1, UserSummary _1)
+	private void PlayerSimpleInfoUITask_GetBusinessCard(PlayerSimpleInfoUITask p1, UserSummary p2)
 	{
-		PlayerCardUITask.GetBussinessCardAndStartUITask(m_currIntent, _1.UserId);
+		PlayerCardUITask.GetBussinessCardAndStartUITask(m_currIntent, p2.UserId);
 	}
 
-	private void OnQueryCompletedInfo(RankingListPlayerInfo _1)
+	private void OnQueryCompletedInfo(RankingListPlayerInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_AbyssChallengeCompletedInfoQueryNullTip);
 			return;
 		}
-		if (_1.Score == 0)
+		if (p1.Score == 0)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_AbyssChallengeCompletedInfoQueryNullTip);
 			return;
 		}
-		CTriditionalStyleCompletedInfoQueryNetTask queryNetTask = new CTriditionalStyleCompletedInfoQueryNetTask(_1.UserSummary.UserId, m_entryInfo.Id);
-		queryNetTask.Send(delegate
+		CTriditionalStyleCompletedInfoQueryNetTask queryNetTask = new CTriditionalStyleCompletedInfoQueryNetTask(p1.UserSummary.UserId, m_entryInfo.Id);
+		queryNetTask.Send((CTriditionalStyleCompletedInfoQueryNetTask cTriditionalStyleCompletedInfoQueryNetTask) =>
 		{
 			if (queryNetTask.Result != 0)
 			{

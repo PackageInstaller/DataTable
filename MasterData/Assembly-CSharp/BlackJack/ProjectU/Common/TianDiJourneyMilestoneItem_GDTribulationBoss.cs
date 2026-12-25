@@ -6,25 +6,25 @@ namespace BlackJack.ProjectU.Common;
 public class TianDiJourneyMilestoneItem_GDTribulationBoss : TianDiJourneyMilestoneItem
 {
 	[CompilerGenerated]
-	private int _0024SuA;
+	private int _0024LUA;
 
 	[CompilerGenerated]
-	private int _0024tuA;
+	private int _0024mUA;
 
 	[CompilerGenerated]
-	private DateTime _0024TuA;
+	private DateTime _0024MUA;
 
 	public int Rank
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024SuA;
+			return _0024LUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024SuA = value;
+			_0024LUA = value;
 		}
 	}
 
@@ -33,12 +33,12 @@ public class TianDiJourneyMilestoneItem_GDTribulationBoss : TianDiJourneyMilesto
 		[CompilerGenerated]
 		get
 		{
-			return _0024tuA;
+			return _0024mUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024tuA = value;
+			_0024mUA = value;
 		}
 	}
 
@@ -47,19 +47,19 @@ public class TianDiJourneyMilestoneItem_GDTribulationBoss : TianDiJourneyMilesto
 		[CompilerGenerated]
 		get
 		{
-			return _0024TuA;
+			return _0024MUA;
 		}
 		[CompilerGenerated]
 		set
 		{
-			_0024TuA = value;
+			_0024MUA = value;
 		}
 	}
 
-	public override void _0024rid(TianDiJourneyMilestoneItem _1)
+	public override void _0024tjd(TianDiJourneyMilestoneItem p1)
 	{
-		base._0024rid(_1);
-		if (_1 is TianDiJourneyMilestoneItem_GDTribulationBoss tianDiJourneyMilestoneItem_GDTribulationBoss)
+		base._0024tjd(p1);
+		if (p1 is TianDiJourneyMilestoneItem_GDTribulationBoss tianDiJourneyMilestoneItem_GDTribulationBoss)
 		{
 			Rank = tianDiJourneyMilestoneItem_GDTribulationBoss.Rank;
 			Score = tianDiJourneyMilestoneItem_GDTribulationBoss.Score;

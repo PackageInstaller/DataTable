@@ -2,5 +2,5 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerCompDiceBase : IGamePlayerDiceBase, IGamePlayerComp
 {
-	void _0024JQD();
+	void _0024LRD();
 }

@@ -50,24 +50,24 @@ public class UpgradeCountSliderCtrl : UIControllerBase
 		});
 	}
 
-	public void UpdateSliderInfo(int _1, int _1, int _1 = 1)
+	public void UpdateSliderInfo(int p1, int p2, int p3 = 1)
 	{
-		m_minAllowCount = _1;
-		m_countSlider.maxValue = _1;
-		m_countSlider.minValue = (_1.Equals(_1) ? Math.Max(0, _1 - 1) : _1);
-		m_countSlider.value = Math.Max(_1, m_minAllowCount);
-		m_countSlider.interactable = !_1.Equals(_1);
-		m_maxCount.SetTextSafely(_1.ToString("F0"));
-		m_minCount.SetTextSafely(_1.ToString("F0"));
+		m_minAllowCount = p3;
+		m_countSlider.maxValue = p2;
+		m_countSlider.minValue = (p3.Equals(p2) ? Math.Max(0, p3 - 1) : p3);
+		m_countSlider.value = Math.Max(p1, m_minAllowCount);
+		m_countSlider.interactable = !p3.Equals(p2);
+		m_maxCount.SetTextSafely(p2.ToString("F0"));
+		m_minCount.SetTextSafely(p3.ToString("F0"));
 		m_upgradeCount.SetTextSafely(UpgradeCount.ToString());
 	}
 
-	private void OnSliderValueChanged(float _1)
+	private void OnSliderValueChanged(float p1)
 	{
-		m_upgradeCount.SetTextSafely(_1.ToString("F0"));
+		m_upgradeCount.SetTextSafely(p1.ToString("F0"));
 		if (ActionOnUpgradeCountChange != null)
 		{
-			ActionOnUpgradeCountChange((int)_1);
+			ActionOnUpgradeCountChange((int)p1);
 		}
 	}
 }

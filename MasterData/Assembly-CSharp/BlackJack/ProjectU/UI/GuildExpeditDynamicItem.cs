@@ -40,28 +40,28 @@ public class GuildExpeditDynamicItem : MonoBehaviour
 		m_headImgs[2] = m_headImg3;
 	}
 
-	private void OnScrollCellIndex(int _1)
+	private void OnScrollCellIndex(int p1)
 	{
-		ItemIndex = _1;
+		ItemIndex = p1;
 		if (EventOnScrollCellIndex != null)
 		{
 			EventOnScrollCellIndex(this);
 		}
 	}
 
-	public void ShowDynamicInfo(GuildExpeditionFightInfo _1)
+	public void ShowDynamicInfo(GuildExpeditionFightInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			m_fightTxt.text = _1.Fight.ToString();
+			m_fightTxt.text = p1.Fight.ToString();
 			for (int i = 0; i < m_headImgs.Length; i++)
 			{
-				m_headImgs[i].SetActiveSafely(_1.Characters.Count > i);
-				m_headImgs[i].sprite = AssetUtility.GetSprite(GuildUIUtil.GetCircleHeadPath(_1.Characters.get_Item(i)));
+				m_headImgs[i].SetActiveSafely(p1.Characters.Count > i);
+				m_headImgs[i].sprite = AssetUtility.GetSprite(GuildUIUtil.GetCircleHeadPath(p1.Characters.get_Item(i)));
 			}
-			GuildMemberInfo guildMemeberInfoByUserId = GuildUIUtil.GetGuildMemeberInfoByUserId(_1.UserId);
-			string arg = ((guildMemeberInfoByUserId != null && guildMemeberInfoByUserId.Summary != null) ? guildMemeberInfoByUserId.Summary.Name : ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditNotMember));
-			m_nameTxt.text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_GuildExpeditFightCharacter), arg);
+			GuildMemberInfo guildMemeberInfoByUserId = GuildUIUtil.GetGuildMemeberInfoByUserId(p1.UserId);
+			string arg = ((guildMemeberInfoByUserId != null && guildMemeberInfoByUserId.Summary != null) ? guildMemeberInfoByUserId.Summary.Name : ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildExpeditNotMember));
+			m_nameTxt.text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_GuildExpeditFightCharacter), arg);
 		}
 	}
 }

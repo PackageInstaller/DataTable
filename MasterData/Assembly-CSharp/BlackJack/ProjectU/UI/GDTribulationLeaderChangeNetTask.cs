@@ -6,10 +6,10 @@ public class GDTribulationLeaderChangeNetTask : NetWorkTaskBase<GDTribulationLea
 
 	private int m_charId;
 
-	public GDTribulationLeaderChangeNetTask(int _1, int _1)
+	public GDTribulationLeaderChangeNetTask(int p1, int p2)
 	{
-		m_entryId = _1;
-		m_charId = _1;
+		m_entryId = p1;
+		m_charId = p2;
 	}
 
 	protected override bool StartNetWorking()
@@ -29,9 +29,9 @@ public class GDTribulationLeaderChangeNetTask : NetWorkTaskBase<GDTribulationLea
 		m_playerContext.EventOnGDTribulationChangeLeaderAck -= OnAck;
 	}
 
-	private void OnAck(int _1)
+	private void OnAck(int p1)
 	{
-		Result = _1;
+		Result = p1;
 		OnTransactionComplete();
 	}
 }

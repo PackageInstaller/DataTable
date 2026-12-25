@@ -42,7 +42,7 @@ public class BattleHistoryUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		m_objPool.EventOnPoolObjectCreated += OnRecordItemCreate;
 		m_objPool.CreatePools();
-		m_recordPrefab.SetActiveSafely(_1: false);
+		m_recordPrefab.SetActiveSafely(p2: false);
 	}
 
 	public override void Clear()
@@ -52,51 +52,51 @@ public class BattleHistoryUIController : UIControllerBase
 		m_recordDatas = null;
 	}
 
-	public UIProcess GetUIProcess(bool _1)
+	public UIProcess GetUIProcess(bool p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_rootStateCtrl, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, uIPlayingEffectInfo);
 	}
 
-	public void RefreshView(List<BattleHistoryUITask.RecordUIData> _1, bool _1)
+	public void RefreshView(List<BattleHistoryUITask.RecordUIData> p1, bool p2)
 	{
-		m_recordDatas = _1;
-		RefreshListView(_1);
+		m_recordDatas = p1;
+		RefreshListView(p2);
 	}
 
-	private void RefreshListView(bool _1)
+	private void RefreshListView(bool p1)
 	{
 		m_scrollRect.totalCount = ((m_recordDatas != null) ? m_recordDatas.Count : 0);
-		m_scrollRect.RefillCells((!_1) ? m_scrollRect.StartItemIndex : 0, _1);
+		m_scrollRect.RefillCells((!p1) ? m_scrollRect.StartItemIndex : 0, p1);
 		m_emptyGroup.SetActiveSafely(m_recordDatas == null || m_recordDatas.Count < 1);
 	}
 
-	private void OnRecordItemCreate(string _1, GameObject _1)
+	private void OnRecordItemCreate(string p1, GameObject p2)
 	{
-		BattleHistoryListItemUIController battleHistoryListItemUIController = GameObjectUtility.AddControllerToGameObject<BattleHistoryListItemUIController>(_1);
+		BattleHistoryListItemUIController battleHistoryListItemUIController = GameObjectUtility.AddControllerToGameObject<BattleHistoryListItemUIController>(p2);
 		battleHistoryListItemUIController.EventOnItemUpdate += OnRecordItemUpdate;
 		battleHistoryListItemUIController.EventOnItemClick += OnRecordItemClick;
 		battleHistoryListItemUIController.EventOnReplayBtnClick += OnRecordReplayClick;
 	}
 
-	private void OnRecordItemUpdate(BattleHistoryListItemUIController _1)
+	private void OnRecordItemUpdate(BattleHistoryListItemUIController p1)
 	{
-		if ((bool)_1)
+		if ((bool)p1)
 		{
-			_1.RefreshView(m_recordDatas.GetValueSafely(_1.ItemIndex));
+			p1.RefreshView(m_recordDatas.GetValueSafely(p1.ItemIndex));
 		}
 	}
 
-	private void OnRecordItemClick(BattleHistoryListItemUIController _1)
+	private void OnRecordItemClick(BattleHistoryListItemUIController p1)
 	{
-		_ = _1 == null;
+		_ = p1 == null;
 	}
 
-	private void OnRecordReplayClick(BattleHistoryListItemUIController _1)
+	private void OnRecordReplayClick(BattleHistoryListItemUIController p1)
 	{
-		if (!(_1 == null) && _1.Data != null)
+		if (!(p1 == null) && p1.Data != null)
 		{
-			PassLevelRecordSummaryInfo info = _1.Data.info;
+			PassLevelRecordSummaryInfo info = p1.Data.info;
 			if (EventOnReplayRecord != null)
 			{
 				EventOnReplayRecord(info);

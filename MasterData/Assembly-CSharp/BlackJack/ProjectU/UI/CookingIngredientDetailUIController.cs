@@ -58,18 +58,18 @@ public class CookingIngredientDetailUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		m_getPathCtrlPool.Setup(m_gainWayTemplate, m_gainWayParent);
-		m_gainWayTemplate.SetActiveSafely(_1: false);
+		m_gainWayTemplate.SetActiveSafely(p2: false);
 	}
 
-	public UIProcess CreateUIProcess(string _1)
+	public UIProcess CreateUIProcess(string p1)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_state, _1);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_state, p1);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public void UpdateView(ConfigDataItemInfo _1)
+	public void UpdateView(ConfigDataItemInfo p1)
 	{
-		int num = GameStaticVar.gamePlayer._0024rtd(_1.ItemType, _1.ID);
+		int num = GameStaticVar.gamePlayer._0024tud(p1.ItemType, p1.ID);
 		if (num == 0)
 		{
 			m_subState.SetToUIStateExtra("Notacquired");
@@ -78,37 +78,37 @@ public class CookingIngredientDetailUIController : UIControllerBase
 		{
 			m_subState.SetToUIStateExtra("Get");
 		}
-		string itemFrame = UIUtility.GetItemFrame(_1.Rarity);
-		m_titleText.text = ConfigDataUtils._0024MGb(_1.ItemNameStrKey);
-		m_getGroupIconImage.sprite = AssetUtility.GetSprite(_1.ItemIcon);
+		string itemFrame = UIUtility.GetItemFrame(p1.Rarity);
+		m_titleText.text = ConfigDataUtils._0024Shb(p1.ItemNameStrKey);
+		m_getGroupIconImage.sprite = AssetUtility.GetSprite(p1.ItemIcon);
 		m_getGroupRarityBg.sprite = AssetUtility.GetSprite(itemFrame);
-		m_notAcquiredGroupIconImage.sprite = AssetUtility.GetSprite(_1.ItemIcon);
+		m_notAcquiredGroupIconImage.sprite = AssetUtility.GetSprite(p1.ItemIcon);
 		m_notAcquiredRarityBg.sprite = AssetUtility.GetSprite(itemFrame);
-		m_getItemDesc.text = ConfigDataUtils._0024MGb(_1.ItemDescStrKey);
-		m_notAcquireditemDesc.text = ConfigDataUtils._0024MGb(_1.ItemDescStrKey);
+		m_getItemDesc.text = ConfigDataUtils._0024Shb(p1.ItemDescStrKey);
+		m_notAcquireditemDesc.text = ConfigDataUtils._0024Shb(p1.ItemDescStrKey);
 		m_possessCountText.text = num.ToString();
-		GeneratePathList(_1);
+		GeneratePathList(p1);
 	}
 
-	private void GeneratePathList(ConfigDataItemInfo _1)
+	private void GeneratePathList(ConfigDataItemInfo p1)
 	{
 		m_getPathCtrlPool.Deactive();
-		foreach (GetPathData getPath in _1.GetPathList)
+		foreach (GetPathData getPath in p1.GetPathList)
 		{
-			CookingGetPathItemUIController cookingGetPathItemUIController = m_getPathCtrlPool.Allocate(out var _2);
+			CookingGetPathItemUIController cookingGetPathItemUIController = m_getPathCtrlPool.Allocate(out var p2);
 			cookingGetPathItemUIController.UpdateView(getPath);
-			if (_2)
+			if (p2)
 			{
 				cookingGetPathItemUIController.EventOnJumpToAnotherFunction += OnJumpToAnothWindowCb;
 			}
 		}
 	}
 
-	private void OnJumpToAnothWindowCb(GetPathData _1)
+	private void OnJumpToAnothWindowCb(GetPathData p1)
 	{
 		if (EventOnGoToButtonClicked != null)
 		{
-			EventOnGoToButtonClicked(_1);
+			EventOnGoToButtonClicked(p1);
 		}
 	}
 }

@@ -17,11 +17,11 @@ public abstract class LockableToggleUIController : ToggleUIController
 		}
 	}
 
-	protected abstract void OnViewChanged(bool _1, bool _1);
+	protected abstract void OnViewChanged(bool p1, bool p2);
 
-	protected sealed override void OnToggleViewChanged(bool _1)
+	protected sealed override void OnToggleViewChanged(bool p1)
 	{
-		OnViewChanged(_1, m_isLocked);
+		OnViewChanged(p1, m_isLocked);
 	}
 
 	protected override void OnClicked()

@@ -4,41 +4,41 @@ namespace BlackJack.ProjectU.Common.Components.Base;
 
 public interface IGamePlayerGuildBattleBase
 {
-	int _0024PAe();
+	int _0024RBe();
 
-	bool _0024qAe(GuildBattleSetDefFormationInfo _1, out int _1);
+	bool _0024sBe(GuildBattleSetDefFormationInfo p1, out int p2);
 
-	bool _0024QAe(GuildBattleAttackBattleInfo _1, out int _1);
+	bool _0024SBe(GuildBattleAttackBattleInfo p1, out int p2);
 
-	void _0024rAe(int _1, GuildBattleAttackBattleInfo _1);
+	void _0024tBe(int p1, GuildBattleAttackBattleInfo p2);
 
-	bool _0024RAe(GuildBattleAttackBattleInfo _1, out int _1);
+	bool _0024TBe(GuildBattleAttackBattleInfo p1, out int p2);
 
-	void _0024sAe(int _1, GuildBattleAttackBattleInfo _1);
+	void _0024uBe(int p1, GuildBattleAttackBattleInfo p2);
 
-	void _0024SAe(ulong _1, bool _1, List<int> _1, int _1);
+	void _0024UBe(ulong p1, bool p2, List<int> p3, int p4);
 
-	GuildBattleAttackBattleInfo _0024tAe();
+	GuildBattleAttackBattleInfo _0024vBe();
 
-	bool _0024TAe(GuildBattlePVEBattleInfo _1, out int _1);
+	bool _0024VBe(GuildBattlePVEBattleInfo p1, out int p2);
 
-	void _0024uAe(int _1, GuildBattlePVEBattleInfo _1);
+	void _0024wBe(int p1, GuildBattlePVEBattleInfo p2);
 
-	void _0024UAe(bool _1, int _1, int _1, List<int> _1);
+	void _0024WBe(bool p1, int p2, int p3, List<int> p4);
 
-	GuildBattlePVEBattleInfo _0024vAe();
+	GuildBattlePVEBattleInfo _0024xBe();
 
-	void _0024VAe(GuildBattleSetDefFormationInfo _1);
+	void _0024XBe(GuildBattleSetDefFormationInfo p1);
 
-	GuildBattleSetDefFormationInfo _0024wAe();
+	GuildBattleSetDefFormationInfo _0024yBe();
 
-	int _0024WAe();
+	int _0024YBe();
 
-	int _0024xAe();
+	int _0024zBe();
 
-	int _0024XAe(int _1);
+	int _0024ZBe(int p1);
 
-	void _0024yAe();
+	void _0024ace();
 
-	bool _0024YAe(int _1, out int _1, out int _1, out int _1);
+	bool _0024Ace(int p1, out int p2, out int p3, out int p4);
 }

@@ -15,7 +15,7 @@ using UnityEngine;
 
 namespace BlackJack.ProjectU.UI;
 
-public sealed class FestivalUITask(string _1) : UITask(typeof(FestivalUITask).Name)
+public sealed class FestivalUITask(string p1) : UITask(typeof(FestivalUITask).Name)
 {
 	private FestivalUIController m_mainCtrl;
 
@@ -58,19 +58,19 @@ public sealed class FestivalUITask(string _1) : UITask(typeof(FestivalUITask).Na
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartUITaskWithLevel(Action _1 = null)
+	public static void StartUITaskWithLevel(Action p1 = null)
 	{
 		StartUITaskWithNet(null, () =>
 		{
-			UIIntentCustom uIIntentCustom = new UIIntentCustom(typeof(FestivalUITask).Name);
-			FestivalLevelUITask.StartUITask(FestivalUtility.GetFestivalLevelInfo()._0024pIe(), uIIntentCustom);
+			UIIntentCustom p2 = new UIIntentCustom(typeof(FestivalUITask).Name);
+			FestivalLevelUITask.StartUITask(FestivalUtility.GetFestivalLevelInfo()._0024eke(), p2);
 		});
 	}
 
-	public static void StartUITaskWithNet(UIIntent _1, Action _1 = null, Action _1 = null)
+	public static void StartUITaskWithNet(UIIntent p1, Action p2 = null, Action p3 = null)
 	{
 		List<string> list = new List<string>();
-		foreach (ReceiveWordInfo item in GameStaticVar.gamePlayer._0024RuD())
+		foreach (ReceiveWordInfo item in GameStaticVar.gamePlayer._0024TvD())
 		{
 			if (item.m_source == ReceiveWordSource.Friend)
 			{
@@ -87,14 +87,14 @@ public sealed class FestivalUITask(string _1) : UITask(typeof(FestivalUITask).Na
 				LoadingUITask.StartLoadingUITask(LoadingType.Normal, () =>
 				{
 					AudioPlayUtility.ClearMusicStack();
-					WorldMapUtil.DestroyScene(false, false);
+					WorldMapUtil.DestroyScene(p1: false, p2: false);
 					CommonUITask.Instance.StartUnLoadUnUseAssetWithoutBundle(() =>
 					{
-						LoadEndAction(_1, _1);
+						LoadEndAction(p1, p3);
 					});
-					if (_1 != null)
+					if (p2 != null)
 					{
-						_1();
+						p2();
 					}
 				});
 			}
@@ -106,50 +106,50 @@ public sealed class FestivalUITask(string _1) : UITask(typeof(FestivalUITask).Na
 		getUserSummaryNetTask.Start();
 	}
 
-	private static void LoadEndAction(UIIntent _1, Action _1)
+	private static void LoadEndAction(UIIntent p1, Action p2)
 	{
-		StartUITask(_1, () =>
+		StartUITask(p1, () =>
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
 			LoadingUITask.StopLoadingUITask();
 			UIUtility.UITaskLoadAllResCompleted(typeof(FestivalUITask));
 		});
 	}
 
-	public static FestivalUITask StartUITask(UIIntent _1, Action _1)
+	public static FestivalUITask StartUITask(UIIntent p1, Action p2)
 	{
-		UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, typeof(FestivalUITask).Name);
-		if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, _1) is FestivalUITask result))
+		UIIntentReturnable p3 = new UIIntentReturnable(p1, typeof(FestivalUITask).Name);
+		if (!(UIManager.Instance.StartUITask(p3, p2: true, p3: false, p2) is FestivalUITask result))
 		{
 			Debug.LogError("start FestivalUITask error! ");
 			return null;
 		}
 		if (CampMapTask.Instance != null)
 		{
-			CampMapTask.Instance.SetCameraEnable(_1: true);
+			CampMapTask.Instance.SetCameraEnable(p1: true);
 		}
 		return result;
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
+		InitIntent(p1 as UIIntentCustom);
 		PlayBGM();
 		if (CommonUITask.Instance != null)
 		{
 			CommonUITask.Instance.LockTeamInvite(ETeamInviteLockType.SpringFestival);
 		}
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		InitIntent(_1 as UIIntentCustom);
+		InitIntent(p1 as UIIntentCustom);
 		PlayBGM();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
 	private void PlayBGM()
@@ -243,12 +243,12 @@ public sealed class FestivalUITask(string _1) : UITask(typeof(FestivalUITask).Na
 				m_sceneCtrl = GameObjectUtility.AddControllerToGameObject<FestivalSceneController>(m_unitySceneLayer.gameObject);
 				m_sceneCtrl.Init(m_unitySceneLayer);
 			}
-			Singleton<EventManager>.Instance._0024qNb(EventID.SpringFestival_RedPointUpdate, OnRedPointUpdate);
+			Singleton<EventManager>.Instance._0024wob(EventID.SpringFestival_RedPointUpdate, OnRedPointUpdate);
 			UpdateTitlePos(0f);
 		}
 	}
 
-	private void PlayerContextOnEventOnWordsAuspiciousReceiveWordNtf(List<ReceiveWordInfo> _1)
+	private void PlayerContextOnEventOnWordsAuspiciousReceiveWordNtf(List<ReceiveWordInfo> p1)
 	{
 	}
 
@@ -256,15 +256,15 @@ public sealed class FestivalUITask(string _1) : UITask(typeof(FestivalUITask).Na
 	{
 		base.ClearAllContextAndRes();
 		m_mainCtrl.EventFunType -= MainCtrlOnEventFunType;
-		Singleton<EventManager>.Instance._0024SNb(EventID.SpringFestival_RedPointUpdate, OnRedPointUpdate);
+		Singleton<EventManager>.Instance._0024Yob(EventID.SpringFestival_RedPointUpdate, OnRedPointUpdate);
 	}
 
-	private void MainCtrlOnEventFunType(FestivalUIItemBaseController _1)
+	private void MainCtrlOnEventFunType(FestivalUIItemBaseController p1)
 	{
-		FestivalSpUtils.JumpFestivalSubEntry(_1.EntryParam, this);
+		FestivalSpUtils.JumpFestivalSubEntry(p1.EntryParam, this);
 	}
 
-	private void Festival_EventOnClose(UIControllerBase _1)
+	private void Festival_EventOnClose(UIControllerBase p1)
 	{
 		Stop();
 		UIIntent retIntent = (m_currIntent as UIIntentReturnable)?.PrevTaskIntent;
@@ -278,7 +278,7 @@ public sealed class FestivalUITask(string _1) : UITask(typeof(FestivalUITask).Na
 		}, !flag, !flag);
 	}
 
-	private void OnGetBtnCb(UIControllerBase _1)
+	private void OnGetBtnCb(UIControllerBase p1)
 	{
 		if (FestivalUtility.CanReceiveReward(out var _))
 		{
@@ -291,8 +291,8 @@ public sealed class FestivalUITask(string _1) : UITask(typeof(FestivalUITask).Na
 		ILBSpringFestivalOperationalBase festivalInfo = FestivalUtility.GetFestivalInfo();
 		if (festivalInfo != null)
 		{
-			int num = festivalInfo._0024sje();
-			int maxLevel = ConfigDataFestiveValueInfo.GetMaxLevel(festivalInfo._0024rje());
+			int num = festivalInfo._0024hKe();
+			int maxLevel = ConfigDataFestiveValueInfo.GetMaxLevel(festivalInfo._0024gKe());
 			if (num < maxLevel)
 			{
 				StartSpringFestivalFestiveLevelRewardNetTask();
@@ -304,12 +304,12 @@ public sealed class FestivalUITask(string _1) : UITask(typeof(FestivalUITask).Na
 		}
 	}
 
-	private void OnEnvelopeCb(UIControllerBase _1)
+	private void OnEnvelopeCb(UIControllerBase p1)
 	{
 		FestivalSpUtils.JumpFestivalSubEntry(FestivalSubEntryParamInstance.WordsAuspiciousV1, this);
 	}
 
-	private void OnPreviewCb(UIControllerBase _1)
+	private void OnPreviewCb(UIControllerBase p1)
 	{
 		if (FestivalUtility.CanReceiveReward(out var _))
 		{
@@ -328,14 +328,14 @@ public sealed class FestivalUITask(string _1) : UITask(typeof(FestivalUITask).Na
 		{
 			return;
 		}
-		int num = festivalInfo._0024sje();
-		Dictionary<int, ConfigDataFestiveValueInfo> allConfig = ConfigDataFestiveValueInfo.GetAllConfig(festivalInfo._0024rje());
+		int num = festivalInfo._0024hKe();
+		Dictionary<int, ConfigDataFestiveValueInfo> allConfig = ConfigDataFestiveValueInfo.GetAllConfig(festivalInfo._0024gKe());
 		List<ShowRewardListInfo> list = new List<ShowRewardListInfo>();
 		foreach (KeyValuePair<int, ConfigDataFestiveValueInfo> item2 in allConfig)
 		{
-			List<BagItem>  = new List<BagItem>();
+			List<BagItem> p = new List<BagItem>();
 			int num2 = 0;
-			string text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_SpringFestivalTip6), item2.Key);
+			string p2 = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_SpringFestivalTip6), item2.Key);
 			bool flag = false;
 			if (item2.Value.FestiveValueRewards != 0)
 			{
@@ -344,12 +344,12 @@ public sealed class FestivalUITask(string _1) : UITask(typeof(FestivalUITask).Na
 			}
 			else
 			{
-				num2 = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(festivalInfo._0024rje()).DecorateBox;
-				text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_SpringFestivalTip9);
+				num2 = ConfigDataLoader.Instance.GetConfigDataSpringFestivalInfo(festivalInfo._0024gKe()).DecorateBox;
+				p2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_SpringFestivalTip9);
 				flag = false;
 			}
-			CommonLogicUtil.ConvertDropIdToBagItemBase(num2, out );
-			ShowRewardListInfo item = new ShowRewardListInfo(, text, flag, 0);
+			CommonLogicUtil.ConvertDropIdToBagItemBase(num2, out p);
+			ShowRewardListInfo item = new ShowRewardListInfo(p, p2, flag, 0);
 			list.Add(item);
 		}
 		ShowRewardListUITask.StartUITask(list);
@@ -387,19 +387,19 @@ public sealed class FestivalUITask(string _1) : UITask(typeof(FestivalUITask).Na
 	{
 	}
 
-	private void InitIntent(UIIntentCustom _1)
+	private void InitIntent(UIIntentCustom p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
 			ILBSpringFestivalOperationalBase festivalInfo = FestivalUtility.GetFestivalInfo();
 			if (festivalInfo != null)
 			{
-				m_festiveValueConf = ConfigDataFestiveValueInfo.GetConfig(festivalInfo._0024rje(), festivalInfo._0024sje());
+				m_festiveValueConf = ConfigDataFestiveValueInfo.GetConfig(festivalInfo._0024gKe(), festivalInfo._0024hKe());
 			}
 		}
 	}
 
-	public void UpdateTitlePos(float _1)
+	public void UpdateTitlePos(float p1)
 	{
 		if (m_sceneCtrl == null)
 		{
@@ -416,7 +416,7 @@ public sealed class FestivalUITask(string _1) : UITask(typeof(FestivalUITask).Na
 			{
 				if (item.Equals(itemUICtrl.EntryParam))
 				{
-					itemUICtrl.UpdateItemPos(_1, m_sceneCtrl.CampCamera, item.gameObject, 0f);
+					itemUICtrl.UpdateItemPos(p1, m_sceneCtrl.CampCamera, item.gameObject, 0f);
 					break;
 				}
 			}
@@ -426,10 +426,10 @@ public sealed class FestivalUITask(string _1) : UITask(typeof(FestivalUITask).Na
 		for (int i = 0; i < list.Count && i < dummysTra.Count; i++)
 		{
 			FestivalUIItemCharNameController festivalUIItemCharNameController = list.get_Item(i);
-			GameObject gameObject = dummysTra.get_Item(i);
+			GameObject p2 = dummysTra.get_Item(i);
 			if (festivalUIItemCharNameController.gameObject.activeInHierarchy)
 			{
-				festivalUIItemCharNameController.UpdateItemPos(_1, m_sceneCtrl.CampCamera, gameObject, 0f);
+				festivalUIItemCharNameController.UpdateItemPos(p1, m_sceneCtrl.CampCamera, p2, 0f);
 			}
 		}
 	}
@@ -439,7 +439,7 @@ public sealed class FestivalUITask(string _1) : UITask(typeof(FestivalUITask).Na
 		return m_sceneCtrl.CampCamera;
 	}
 
-	public bool PlayTimeLine(Action _1)
+	public bool PlayTimeLine(Action p1)
 	{
 		if (!CanPlayTimeLine())
 		{
@@ -453,14 +453,14 @@ public sealed class FestivalUITask(string _1) : UITask(typeof(FestivalUITask).Na
 		GameObject asset = AssetUtility.GetAsset<GameObject>(startTimeline);
 		if (asset != null)
 		{
-			GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset);
-			m_mainCtrl.SetActiveSafely(_1: false);
-			m_timeLinePlayer.PlayTimeLine(gameObject, _1: true, m_sceneCtrl.CampCamera.GetComponent<CinemachineBrain>(), () =>
+			GameObject p2 = GameObjectInstanteUtil.Instantiate(asset);
+			m_mainCtrl.SetActiveSafely(p2: false);
+			m_timeLinePlayer.PlayTimeLine(p2, p2: true, m_sceneCtrl.CampCamera.GetComponent<CinemachineBrain>(), () =>
 			{
-				m_mainCtrl.SetActiveSafely(_1: true);
-				if (_1 != null)
+				m_mainCtrl.SetActiveSafely(p2: true);
+				if (p1 != null)
 				{
-					_1();
+					p1();
 				}
 			}, null);
 			return true;
@@ -484,13 +484,13 @@ public sealed class FestivalUITask(string _1) : UITask(typeof(FestivalUITask).Na
 	private void StartSpringFestivalFestiveLevelRewardNetTask()
 	{
 		GetSpringFestivalFestiveLevelRewardNetTask getSpringFestivalFestiveLevelRewardNetTask = new GetSpringFestivalFestiveLevelRewardNetTask();
-		getSpringFestivalFestiveLevelRewardNetTask.EventOnStop += (Task task) =>
+		getSpringFestivalFestiveLevelRewardNetTask.EventOnStop += (Task p1) =>
 		{
-			if (task is GetSpringFestivalFestiveLevelRewardNetTask { IsNetworkError: false } getSpringFestivalFestiveLevelRewardNetTask2)
+			if (p1 is GetSpringFestivalFestiveLevelRewardNetTask { IsNetworkError: false } getSpringFestivalFestiveLevelRewardNetTask2)
 			{
 				if (getSpringFestivalFestiveLevelRewardNetTask2.Result == 0)
 				{
-					ShowRewardUITask.StartUITask(getSpringFestivalFestiveLevelRewardNetTask2.m_rewardItems, _1: false, () =>
+					ShowRewardUITask.StartUITask(getSpringFestivalFestiveLevelRewardNetTask2.m_rewardItems, p2: false, () =>
 					{
 						Stop();
 						LoadingUITask.StartLoadingUITask(LoadingType.Normal, () =>
@@ -519,9 +519,9 @@ public sealed class FestivalUITask(string _1) : UITask(typeof(FestivalUITask).Na
 	private void StartSpringFestivalDecorateBoxNetTask()
 	{
 		GetSpringFestivalDecorateBoxNetTask getSpringFestivalDecorateBoxNetTask = new GetSpringFestivalDecorateBoxNetTask();
-		getSpringFestivalDecorateBoxNetTask.EventOnStop += (Task task) =>
+		getSpringFestivalDecorateBoxNetTask.EventOnStop += (Task p1) =>
 		{
-			if (task is GetSpringFestivalDecorateBoxNetTask { IsNetworkError: false } getSpringFestivalDecorateBoxNetTask2)
+			if (p1 is GetSpringFestivalDecorateBoxNetTask { IsNetworkError: false } getSpringFestivalDecorateBoxNetTask2)
 			{
 				if (getSpringFestivalDecorateBoxNetTask2.Result == 0)
 				{

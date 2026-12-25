@@ -19,13 +19,13 @@ public class BattleResultCollectionPool
 		return new BattleResultDataCollection();
 	}
 
-	private void OnGet(BattleResultDataCollection _1)
+	private void OnGet(BattleResultDataCollection p1)
 	{
-		_1.CollectFromGamePlayer();
+		p1.CollectFromGamePlayer();
 	}
 
-	private void OnRelease(BattleResultDataCollection _1)
+	private void OnRelease(BattleResultDataCollection p1)
 	{
-		_1.Init();
+		p1.Init();
 	}
 }

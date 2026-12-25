@@ -82,16 +82,16 @@ public sealed class ProHomeBuildingTravelInfo : IMessage<ProHomeBuildingTravelIn
 	}
 
 	[DebuggerNonUserCode]
-	public ProHomeBuildingTravelInfo(ProHomeBuildingTravelInfo _1)
+	public ProHomeBuildingTravelInfo(ProHomeBuildingTravelInfo p1)
 		: this()
 	{
-		Travels_ = _1.Travels_.Clone();
-		Characters_ = _1.Characters_.Clone();
-		Citys_ = _1.Citys_.Clone();
-		Notes_ = _1.Notes_.Clone();
-		AchievementInfos_ = _1.AchievementInfos_.Clone();
-		TravelHistorys_ = _1.TravelHistorys_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		Travels_ = p1.Travels_.Clone();
+		Characters_ = p1.Characters_.Clone();
+		Citys_ = p1.Citys_.Clone();
+		Notes_ = p1.Notes_.Clone();
+		AchievementInfos_ = p1.AchievementInfos_.Clone();
+		TravelHistorys_ = p1.TravelHistorys_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -101,47 +101,47 @@ public sealed class ProHomeBuildingTravelInfo : IMessage<ProHomeBuildingTravelIn
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ProHomeBuildingTravelInfo);
+		return Equals(p1 as ProHomeBuildingTravelInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ProHomeBuildingTravelInfo _1)
+	public bool Equals(ProHomeBuildingTravelInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (!Travels_.Equals(_1.Travels_))
+		if (!Travels_.Equals(p1.Travels_))
 		{
 			return false;
 		}
-		if (!Characters_.Equals(_1.Characters_))
+		if (!Characters_.Equals(p1.Characters_))
 		{
 			return false;
 		}
-		if (!Citys_.Equals(_1.Citys_))
+		if (!Citys_.Equals(p1.Citys_))
 		{
 			return false;
 		}
-		if (!Notes_.Equals(_1.Notes_))
+		if (!Notes_.Equals(p1.Notes_))
 		{
 			return false;
 		}
-		if (!AchievementInfos_.Equals(_1.AchievementInfos_))
+		if (!AchievementInfos_.Equals(p1.AchievementInfos_))
 		{
 			return false;
 		}
-		if (!TravelHistorys_.Equals(_1.TravelHistorys_))
+		if (!TravelHistorys_.Equals(p1.TravelHistorys_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -168,17 +168,17 @@ public sealed class ProHomeBuildingTravelInfo : IMessage<ProHomeBuildingTravelIn
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
-		Travels_.WriteTo(_1, _repeated_Travels_codec);
-		Characters_.WriteTo(_1, _repeated_Characters_codec);
-		Citys_.WriteTo(_1, _repeated_Citys_codec);
-		Notes_.WriteTo(_1, _repeated_Notes_codec);
-		AchievementInfos_.WriteTo(_1, _repeated_AchievementInfos_codec);
-		TravelHistorys_.WriteTo(_1, _repeated_TravelHistorys_codec);
+		Travels_.WriteTo(p1, _repeated_Travels_codec);
+		Characters_.WriteTo(p1, _repeated_Characters_codec);
+		Citys_.WriteTo(p1, _repeated_Citys_codec);
+		Notes_.WriteTo(p1, _repeated_Notes_codec);
+		AchievementInfos_.WriteTo(p1, _repeated_AchievementInfos_codec);
+		TravelHistorys_.WriteTo(p1, _repeated_TravelHistorys_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -200,48 +200,48 @@ public sealed class ProHomeBuildingTravelInfo : IMessage<ProHomeBuildingTravelIn
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ProHomeBuildingTravelInfo _1)
+	public void MergeFrom(ProHomeBuildingTravelInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			Travels_.Add(_1.Travels_);
-			Characters_.Add(_1.Characters_);
-			Citys_.Add(_1.Citys_);
-			Notes_.Add(_1.Notes_);
-			AchievementInfos_.Add(_1.AchievementInfos_);
-			TravelHistorys_.Add(_1.TravelHistorys_);
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			Travels_.Add(p1.Travels_);
+			Characters_.Add(p1.Characters_);
+			Citys_.Add(p1.Citys_);
+			Notes_.Add(p1.Notes_);
+			AchievementInfos_.Add(p1.AchievementInfos_);
+			TravelHistorys_.Add(p1.TravelHistorys_);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 10u:
-				Travels_.AddEntriesFrom(_1, _repeated_Travels_codec);
+				Travels_.AddEntriesFrom(p1, _repeated_Travels_codec);
 				break;
 			case 18u:
-				Characters_.AddEntriesFrom(_1, _repeated_Characters_codec);
+				Characters_.AddEntriesFrom(p1, _repeated_Characters_codec);
 				break;
 			case 26u:
-				Citys_.AddEntriesFrom(_1, _repeated_Citys_codec);
+				Citys_.AddEntriesFrom(p1, _repeated_Citys_codec);
 				break;
 			case 34u:
-				Notes_.AddEntriesFrom(_1, _repeated_Notes_codec);
+				Notes_.AddEntriesFrom(p1, _repeated_Notes_codec);
 				break;
 			case 42u:
-				AchievementInfos_.AddEntriesFrom(_1, _repeated_AchievementInfos_codec);
+				AchievementInfos_.AddEntriesFrom(p1, _repeated_AchievementInfos_codec);
 				break;
 			case 50u:
-				TravelHistorys_.AddEntriesFrom(_1, _repeated_TravelHistorys_codec);
+				TravelHistorys_.AddEntriesFrom(p1, _repeated_TravelHistorys_codec);
 				break;
 			}
 		}

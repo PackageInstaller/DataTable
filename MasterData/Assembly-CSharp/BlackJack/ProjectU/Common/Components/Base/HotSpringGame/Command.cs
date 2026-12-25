@@ -9,10 +9,10 @@ public abstract class Command
 {
 	public int FrameIndex;
 
-	public abstract void _0024anE(GameInstance _1);
+	public abstract void _0024RoE(GameInstance p1);
 
-	public void _0024wwc(GameInstance _1)
+	public void _0024rxc(GameInstance p1)
 	{
-		_1._0024aWc(this);
+		p1._0024vxc(this);
 	}
 }

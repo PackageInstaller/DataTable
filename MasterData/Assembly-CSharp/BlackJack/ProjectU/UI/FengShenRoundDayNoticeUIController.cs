@@ -40,9 +40,9 @@ public class FengShenRoundDayNoticeUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 	}
 
-	public UIProcess GetShowOrCloseUIProcess(bool _1)
+	public UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, _1 ? "ShowWhole" : "Show"), new UIPlayingEffectInfo(m_aniState, _1 ? "ShowWhole" : "Show"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_mainStateController, p1 ? "ShowWhole" : "Show"), new UIPlayingEffectInfo(m_aniState, p1 ? "ShowWhole" : "Show"));
 	}
 
 	public void UpdatePanel()
@@ -58,21 +58,21 @@ public class FengShenRoundDayNoticeUIController : UIControllerBase
 		m_heroState.SetToUIStateExtra(flag ? "NeZha" : "YangJian");
 		int num = Mathf.Max(FengShenGameUtil.GetServerTotalDay(), 0);
 		bool flag2 = FengShenGameUtil.IsNextDayBattleDay();
-		string text = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FengShenTip7), UIUtility.GetSingleChineseNumber(FengShenGameUtil.GetClientLoop(1)));
-		string text2 = string.Format(ConfigDataUtils._0024nGb(StringTableId.StringTableId_FengShenTip3), FengShenGameUtil.GetBattleDayTimer(1), UIUtility.GetSingleChineseNumber(FengShenGameUtil.GetClientLoop(1)));
+		string text = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_FengShenTip7), UIUtility.GetSingleChineseNumber(FengShenGameUtil.GetClientLoop(1)));
+		string text2 = string.Format(ConfigDataUtils._0024thb(StringTableId.StringTableId_FengShenTip3), FengShenGameUtil.GetBattleDayTimer(1), UIUtility.GetSingleChineseNumber(FengShenGameUtil.GetClientLoop(1)));
 		m_timeTxt.text = (flag2 ? text : text2);
 		int totalDayOfRound = GetTotalDayOfRound(roundInfo.Round);
 		CommonUIStateController progressStateCtrl = m_progressStateCtrl;
-		string text3;
+		string p;
 		if (totalDayOfRound > 10)
 		{
-			text3 = "15";
+			p = "15";
 		}
 		else
 		{
-			text3 = ((totalDayOfRound > 5) ? "10" : "5");
+			p = ((totalDayOfRound > 5) ? "10" : "5");
 		}
-		progressStateCtrl.SetToUIStateExtra(text3);
+		progressStateCtrl.SetToUIStateExtra(p);
 		m_slider.value = Mathf.Max((float)(num - 1) * 1f / (float)(totalDayOfRound - 1), 0f);
 		for (int i = 1; i <= totalDayOfRound; i++)
 		{
@@ -88,24 +88,24 @@ public class FengShenRoundDayNoticeUIController : UIControllerBase
 		float num2 = ((num > 0f) ? 0.3f : 0f);
 		if (num2 < float.Epsilon)
 		{
-			m_iconGroup.transform.GetChild(targetDay).GetComponent<CommonUIStateController>().SetToUIStateExtra("Now", true);
+			m_iconGroup.transform.GetChild(targetDay).GetComponent<CommonUIStateController>().SetToUIStateExtra("Now", p2: true);
 			return;
 		}
-		DOTween.To(() => m_slider.value, (float value) =>
+		DOTween.To(() => m_slider.value, (float p1) =>
 		{
-			m_slider.value = value;
+			m_slider.value = p1;
 		}, num, num2).OnComplete(() =>
 		{
 			if (targetDay < m_iconGroup.transform.childCount)
 			{
-				m_iconGroup.transform.GetChild(targetDay).GetComponent<CommonUIStateController>().SetToUIStateExtra("Now", true);
+				m_iconGroup.transform.GetChild(targetDay).GetComponent<CommonUIStateController>().SetToUIStateExtra("Now", p2: true);
 			}
 		});
 	}
 
-	private int GetTotalDayOfRound(int _1)
+	private int GetTotalDayOfRound(int p1)
 	{
 		int count = ConfigDataLoader.Instance.GetAllConfigDataFengShenScheduleInfo().Count;
-		return ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(_1).MaxLoopCount * count;
+		return ConfigDataLoader.Instance.GetConfigDataFengShenRoundInfo(p1).MaxLoopCount * count;
 	}
 }

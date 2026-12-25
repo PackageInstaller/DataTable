@@ -8,8 +8,8 @@ public class ActionProcessBattleActorSignChange : ActionProcess
 
 	public ActorSign? m_changeedSign;
 
-	public ActionProcessBattleActorSignChange(int _1)
-		: base(_1)
+	public ActionProcessBattleActorSignChange(int p1)
+		: base(p1)
 	{
 		m_type = ProcessType.ProcessType_BattleActorSignChange;
 	}

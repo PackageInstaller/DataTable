@@ -98,20 +98,20 @@ public sealed class ConfigDataWuDaoCupEntryInfo : IMessage<ConfigDataWuDaoCupEnt
 		m_difficultySet = new HashSet<int>(Difficulties ?? new List<int>());
 	}
 
-	public bool HasSect(int _1)
+	public bool HasSect(int p1)
 	{
 		if (m_sectIdSet != null)
 		{
-			return m_sectIdSet.Contains(_1);
+			return m_sectIdSet.Contains(p1);
 		}
 		return false;
 	}
 
-	public bool HasDifficulty(int _1)
+	public bool HasDifficulty(int p1)
 	{
 		if (m_difficultySet != null)
 		{
-			return m_difficultySet.Contains(_1);
+			return m_difficultySet.Contains(p1);
 		}
 		return false;
 	}
@@ -127,15 +127,15 @@ public sealed class ConfigDataWuDaoCupEntryInfo : IMessage<ConfigDataWuDaoCupEnt
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataWuDaoCupEntryInfo(ConfigDataWuDaoCupEntryInfo _1)
+	public ConfigDataWuDaoCupEntryInfo(ConfigDataWuDaoCupEntryInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActivityId_ = _1.ActivityId_;
-		SectIds_ = _1.SectIds_.Clone();
-		ProsperityIds_ = _1.ProsperityIds_.Clone();
-		Difficulties_ = _1.Difficulties_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActivityId_ = p1.ActivityId_;
+		SectIds_ = p1.SectIds_.Clone();
+		ProsperityIds_ = p1.ProsperityIds_.Clone();
+		Difficulties_ = p1.Difficulties_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -145,43 +145,43 @@ public sealed class ConfigDataWuDaoCupEntryInfo : IMessage<ConfigDataWuDaoCupEnt
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataWuDaoCupEntryInfo);
+		return Equals(p1 as ConfigDataWuDaoCupEntryInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataWuDaoCupEntryInfo _1)
+	public bool Equals(ConfigDataWuDaoCupEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		if (!SectIds_.Equals(_1.SectIds_))
+		if (!SectIds_.Equals(p1.SectIds_))
 		{
 			return false;
 		}
-		if (!ProsperityIds_.Equals(_1.ProsperityIds_))
+		if (!ProsperityIds_.Equals(p1.ProsperityIds_))
 		{
 			return false;
 		}
-		if (!Difficulties_.Equals(_1.Difficulties_))
+		if (!Difficulties_.Equals(p1.Difficulties_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -213,24 +213,24 @@ public sealed class ConfigDataWuDaoCupEntryInfo : IMessage<ConfigDataWuDaoCupEnt
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ActivityId);
 		}
-		SectIds_.WriteTo(_1, _repeated_SectIds_codec);
-		ProsperityIds_.WriteTo(_1, _repeated_ProsperityIds_codec);
-		Difficulties_.WriteTo(_1, _repeated_Difficulties_codec);
+		SectIds_.WriteTo(p1, _repeated_SectIds_codec);
+		ProsperityIds_.WriteTo(p1, _repeated_ProsperityIds_codec);
+		Difficulties_.WriteTo(p1, _repeated_Difficulties_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -257,24 +257,24 @@ public sealed class ConfigDataWuDaoCupEntryInfo : IMessage<ConfigDataWuDaoCupEnt
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataWuDaoCupEntryInfo _1)
+	public void MergeFrom(ConfigDataWuDaoCupEntryInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ActivityId != 0)
+		if (p1.ActivityId != 0)
 		{
-			ActivityId = _1.ActivityId;
+			ActivityId = p1.ActivityId;
 		}
 		if (SectIds_ == CommonFields.DefaultInts)
 		{
 			SectIds_ = CommonFields.TempInts;
-			SectIds_.Add(_1.SectIds_);
+			SectIds_.Add(p1.SectIds_);
 			if (SectIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -286,12 +286,12 @@ public sealed class ConfigDataWuDaoCupEntryInfo : IMessage<ConfigDataWuDaoCupEnt
 		}
 		else
 		{
-			SectIds_.Add(_1.SectIds_);
+			SectIds_.Add(p1.SectIds_);
 		}
 		if (ProsperityIds_ == CommonFields.DefaultInts)
 		{
 			ProsperityIds_ = CommonFields.TempInts;
-			ProsperityIds_.Add(_1.ProsperityIds_);
+			ProsperityIds_.Add(p1.ProsperityIds_);
 			if (ProsperityIds_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -303,12 +303,12 @@ public sealed class ConfigDataWuDaoCupEntryInfo : IMessage<ConfigDataWuDaoCupEnt
 		}
 		else
 		{
-			ProsperityIds_.Add(_1.ProsperityIds_);
+			ProsperityIds_.Add(p1.ProsperityIds_);
 		}
 		if (Difficulties_ == CommonFields.DefaultInts)
 		{
 			Difficulties_ = CommonFields.TempInts;
-			Difficulties_.Add(_1.Difficulties_);
+			Difficulties_.Add(p1.Difficulties_);
 			if (Difficulties_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -320,34 +320,34 @@ public sealed class ConfigDataWuDaoCupEntryInfo : IMessage<ConfigDataWuDaoCupEnt
 		}
 		else
 		{
-			Difficulties_.Add(_1.Difficulties_);
+			Difficulties_.Add(p1.Difficulties_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			case 32u:
 			case 34u:
 				if (SectIds_ == CommonFields.DefaultInts)
 				{
 					SectIds_ = CommonFields.TempInts;
-					SectIds_.AddEntriesFrom(_1, _repeated_SectIds_codec);
+					SectIds_.AddEntriesFrom(p1, _repeated_SectIds_codec);
 					if (SectIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -359,7 +359,7 @@ public sealed class ConfigDataWuDaoCupEntryInfo : IMessage<ConfigDataWuDaoCupEnt
 				}
 				else
 				{
-					SectIds_.AddEntriesFrom(_1, _repeated_SectIds_codec);
+					SectIds_.AddEntriesFrom(p1, _repeated_SectIds_codec);
 				}
 				break;
 			case 40u:
@@ -367,7 +367,7 @@ public sealed class ConfigDataWuDaoCupEntryInfo : IMessage<ConfigDataWuDaoCupEnt
 				if (ProsperityIds_ == CommonFields.DefaultInts)
 				{
 					ProsperityIds_ = CommonFields.TempInts;
-					ProsperityIds_.AddEntriesFrom(_1, _repeated_ProsperityIds_codec);
+					ProsperityIds_.AddEntriesFrom(p1, _repeated_ProsperityIds_codec);
 					if (ProsperityIds_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -379,7 +379,7 @@ public sealed class ConfigDataWuDaoCupEntryInfo : IMessage<ConfigDataWuDaoCupEnt
 				}
 				else
 				{
-					ProsperityIds_.AddEntriesFrom(_1, _repeated_ProsperityIds_codec);
+					ProsperityIds_.AddEntriesFrom(p1, _repeated_ProsperityIds_codec);
 				}
 				break;
 			case 48u:
@@ -387,7 +387,7 @@ public sealed class ConfigDataWuDaoCupEntryInfo : IMessage<ConfigDataWuDaoCupEnt
 				if (Difficulties_ == CommonFields.DefaultInts)
 				{
 					Difficulties_ = CommonFields.TempInts;
-					Difficulties_.AddEntriesFrom(_1, _repeated_Difficulties_codec);
+					Difficulties_.AddEntriesFrom(p1, _repeated_Difficulties_codec);
 					if (Difficulties_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -399,7 +399,7 @@ public sealed class ConfigDataWuDaoCupEntryInfo : IMessage<ConfigDataWuDaoCupEnt
 				}
 				else
 				{
-					Difficulties_.AddEntriesFrom(_1, _repeated_Difficulties_codec);
+					Difficulties_.AddEntriesFrom(p1, _repeated_Difficulties_codec);
 				}
 				break;
 			}

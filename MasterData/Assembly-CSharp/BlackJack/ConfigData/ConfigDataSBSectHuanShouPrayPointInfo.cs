@@ -122,17 +122,17 @@ public sealed class ConfigDataSBSectHuanShouPrayPointInfo : IMessage<ConfigDataS
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
-	public static List<ConfigDataSBSectHuanShouPrayPointInfo> GetSeasonAllHuanShouPrayPointInfo(int _1)
+	public static List<ConfigDataSBSectHuanShouPrayPointInfo> GetSeasonAllHuanShouPrayPointInfo(int p1)
 	{
 		if (!AllHasInit)
 		{
 			ConfigDataLoader.Instance.GetAllConfigDataSBSectHuanShouPrayPointInfo();
 		}
-		if (s_SeasonHuanShouPrayPoinList.ContainsKey(_1))
+		if (s_SeasonHuanShouPrayPoinList.ContainsKey(p1))
 		{
-			return s_SeasonHuanShouPrayPoinList.get_Item(_1);
+			return s_SeasonHuanShouPrayPoinList.get_Item(p1);
 		}
 		return null;
 	}
@@ -143,16 +143,16 @@ public sealed class ConfigDataSBSectHuanShouPrayPointInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataSBSectHuanShouPrayPointInfo(ConfigDataSBSectHuanShouPrayPointInfo _1)
+	public ConfigDataSBSectHuanShouPrayPointInfo(ConfigDataSBSectHuanShouPrayPointInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		SeasonId_ = _1.SeasonId_;
-		Image_ = _1.Image_;
-		ProduceItems_ = _1.ProduceItems_.Clone();
-		UnlockSectLevel_ = _1.UnlockSectLevel_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		SeasonId_ = p1.SeasonId_;
+		Image_ = p1.Image_;
+		ProduceItems_ = p1.ProduceItems_.Clone();
+		UnlockSectLevel_ = p1.UnlockSectLevel_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -162,47 +162,47 @@ public sealed class ConfigDataSBSectHuanShouPrayPointInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataSBSectHuanShouPrayPointInfo);
+		return Equals(p1 as ConfigDataSBSectHuanShouPrayPointInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataSBSectHuanShouPrayPointInfo _1)
+	public bool Equals(ConfigDataSBSectHuanShouPrayPointInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (SeasonId != _1.SeasonId)
+		if (SeasonId != p1.SeasonId)
 		{
 			return false;
 		}
-		if (Image != _1.Image)
+		if (Image != p1.Image)
 		{
 			return false;
 		}
-		if (!ProduceItems_.Equals(_1.ProduceItems_))
+		if (!ProduceItems_.Equals(p1.ProduceItems_))
 		{
 			return false;
 		}
-		if (UnlockSectLevel != _1.UnlockSectLevel)
+		if (UnlockSectLevel != p1.UnlockSectLevel)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -244,37 +244,37 @@ public sealed class ConfigDataSBSectHuanShouPrayPointInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (SeasonId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(SeasonId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(SeasonId);
 		}
 		if (Image.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(Image);
+			p1.WriteRawTag(34);
+			p1.WriteString(Image);
 		}
-		ProduceItems_.WriteTo(_1, _repeated_ProduceItems_codec);
+		ProduceItems_.WriteTo(p1, _repeated_ProduceItems_codec);
 		if (UnlockSectLevel != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(UnlockSectLevel);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(UnlockSectLevel);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -311,28 +311,28 @@ public sealed class ConfigDataSBSectHuanShouPrayPointInfo : IMessage<ConfigDataS
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataSBSectHuanShouPrayPointInfo _1)
+	public void MergeFrom(ConfigDataSBSectHuanShouPrayPointInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.SeasonId != 0)
+		if (p1.SeasonId != 0)
 		{
-			SeasonId = _1.SeasonId;
+			SeasonId = p1.SeasonId;
 		}
-		if (_1.Image.Length != 0)
+		if (p1.Image.Length != 0)
 		{
-			Image = _1.Image;
+			Image = p1.Image;
 		}
 		if (ProduceItems_ == CommonFields.DefaultItemInfos)
 		{
 			ProduceItems_ = CommonFields.TempItemInfos;
-			ProduceItems_.Add(_1.ProduceItems_);
+			ProduceItems_.Add(p1.ProduceItems_);
 			if (ProduceItems_.Count != 0)
 			{
 				CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -344,44 +344,44 @@ public sealed class ConfigDataSBSectHuanShouPrayPointInfo : IMessage<ConfigDataS
 		}
 		else
 		{
-			ProduceItems_.Add(_1.ProduceItems_);
+			ProduceItems_.Add(p1.ProduceItems_);
 		}
-		if (_1.UnlockSectLevel != 0)
+		if (p1.UnlockSectLevel != 0)
 		{
-			UnlockSectLevel = _1.UnlockSectLevel;
+			UnlockSectLevel = p1.UnlockSectLevel;
 		}
-		if (_1.NameStrKey.Length != 0)
+		if (p1.NameStrKey.Length != 0)
 		{
-			NameStrKey = _1.NameStrKey;
+			NameStrKey = p1.NameStrKey;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				SeasonId = _1.ReadInt32();
+				SeasonId = p1.ReadInt32();
 				break;
 			case 34u:
-				Image = string.Intern(_1.ReadString());
+				Image = string.Intern(p1.ReadString());
 				break;
 			case 42u:
 				if (ProduceItems_ == CommonFields.DefaultItemInfos)
 				{
 					ProduceItems_ = CommonFields.TempItemInfos;
-					ProduceItems_.AddEntriesFrom(_1, _repeated_ProduceItems_codec);
+					ProduceItems_.AddEntriesFrom(p1, _repeated_ProduceItems_codec);
 					if (ProduceItems_.Count != 0)
 					{
 						CommonFields.TempItemInfos = new RepeatedField<ItemInfo>();
@@ -393,14 +393,14 @@ public sealed class ConfigDataSBSectHuanShouPrayPointInfo : IMessage<ConfigDataS
 				}
 				else
 				{
-					ProduceItems_.AddEntriesFrom(_1, _repeated_ProduceItems_codec);
+					ProduceItems_.AddEntriesFrom(p1, _repeated_ProduceItems_codec);
 				}
 				break;
 			case 48u:
-				UnlockSectLevel = _1.ReadInt32();
+				UnlockSectLevel = p1.ReadInt32();
 				break;
 			case 58u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

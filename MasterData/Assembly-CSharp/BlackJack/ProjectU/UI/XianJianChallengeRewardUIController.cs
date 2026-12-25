@@ -51,9 +51,9 @@ public class XianJianChallengeRewardUIController : UIControllerBase
 
 	public event Action<XJChallengeRewardItemUIController> EventOnRewardCb;
 
-	public UIProcess CreateUIProcess(bool _1 = true)
+	public UIProcess CreateUIProcess(bool p1 = true)
 	{
-		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, _1 ? "Show" : "Close", false, true);
+		UIPlayingEffectInfo uIPlayingEffectInfo = new UIPlayingEffectInfo(m_panelState, p1 ? "Show" : "Close", p3: false, p4: true);
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
@@ -67,18 +67,18 @@ public class XianJianChallengeRewardUIController : UIControllerBase
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
-		m_rewardItem.SetActiveSafely(_1: false);
+		m_rewardItem.SetActiveSafely(p2: false);
 		m_itemPool.Setup(m_rewardItem, m_content);
 	}
 
 	private void ShowHeadPanel()
 	{
-		string text = GameStaticVar.gamePlayer._0024uiD().ToString();
+		string text = GameStaticVar.gamePlayer._0024wjD().ToString();
 		m_levelText.text = text;
 		m_scoreValueText.text = m_maxScore.ToString();
-		int headPortrait = HeadIconTools.GetHeadPortrait(GameStaticVar.gamePlayer._0024wiD());
+		int headPortrait = HeadIconTools.GetHeadPortrait(GameStaticVar.gamePlayer._0024yjD());
 		UIUtility.SetSmallHeadIcon(m_charImage, m_rarityImage, headPortrait);
-		UIUtility.SetSelfPlayerHeadFrame(m_headFrameDummy.transform, GameStaticVar.gamePlayer._0024xiD());
+		UIUtility.SetSelfPlayerHeadFrame(m_headFrameDummy.transform, GameStaticVar.gamePlayer._0024zjD());
 	}
 
 	private void ShowList()
@@ -87,8 +87,8 @@ public class XianJianChallengeRewardUIController : UIControllerBase
 		XianJianChallengeUtils.GetRewardInfos(ref m_rewardInfos);
 		foreach (ConfigDataBossChallengeRewardInfo rewardInfo in m_rewardInfos)
 		{
-			bool  = false;
-			m_itemPool.Allocate(out ).ShowItem(rewardInfo, m_maxScore);
+			bool p = false;
+			m_itemPool.Allocate(out p).ShowItem(rewardInfo, m_maxScore);
 		}
 	}
 }

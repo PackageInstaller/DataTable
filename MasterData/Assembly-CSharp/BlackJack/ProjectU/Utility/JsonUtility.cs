@@ -5,24 +5,24 @@ namespace BlackJack.ProjectU.Utility;
 
 public class JsonUtility
 {
-	public static string Serialize(object _1)
+	public static string Serialize(object p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return string.Empty;
 		}
-		return global::SimpleJson.SimpleJson.SerializeObject(_1);
+		return global::SimpleJson.SimpleJson.SerializeObject(p1);
 	}
 
-	public static object Deserialize(string _1)
+	public static object Deserialize(string p1)
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return null;
 		}
 		try
 		{
-			return global::SimpleJson.SimpleJson.DeserializeObject(_1);
+			return global::SimpleJson.SimpleJson.DeserializeObject(p1);
 		}
 		catch (Exception)
 		{
@@ -30,103 +30,103 @@ public class JsonUtility
 		}
 	}
 
-	public static T Deserialize<T>(string _1) where T : class
+	public static T Deserialize<T>(string p1) where T : class
 	{
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p1))
 		{
 			return null;
 		}
 		try
 		{
-			return global::SimpleJson.SimpleJson.DeserializeObject<T>(_1);
+			return global::SimpleJson.SimpleJson.DeserializeObject<T>(p1);
 		}
 		catch (Exception ex)
 		{
-			Debug.LogError($"SimpleJson.DeserializeObject from {_1} failed, error: {ex.Message}");
+			Debug.LogError($"SimpleJson.DeserializeObject from {p1} failed, error: {ex.Message}");
 			return null;
 		}
 	}
 
-	public static string SerializeObject(JsonObject _1)
+	public static string SerializeObject(JsonObject p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return string.Empty;
 		}
-		return global::SimpleJson.SimpleJson.SerializeObject(_1);
+		return global::SimpleJson.SimpleJson.SerializeObject(p1);
 	}
 
-	public static string SerializeArray(JsonArray _1)
+	public static string SerializeArray(JsonArray p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return string.Empty;
 		}
-		return global::SimpleJson.SimpleJson.SerializeObject(_1);
+		return global::SimpleJson.SimpleJson.SerializeObject(p1);
 	}
 
-	public static JsonObject DeserializeObject(string _1)
+	public static JsonObject DeserializeObject(string p1)
 	{
-		return Deserialize(_1) as JsonObject;
+		return Deserialize(p1) as JsonObject;
 	}
 
-	public static JsonArray DeserializeArray(string _1)
+	public static JsonArray DeserializeArray(string p1)
 	{
-		return Deserialize(_1) as JsonArray;
+		return Deserialize(p1) as JsonArray;
 	}
 
-	public static JsonArray AddArray(JsonObject _1, string _1)
+	public static JsonArray AddArray(JsonObject p1, string p2)
 	{
-		return (JsonArray)(_1[_1] = new JsonArray());
+		return (JsonArray)(p1[p2] = new JsonArray());
 	}
 
-	public static JsonObject AddObject(JsonObject _1, string _1)
+	public static JsonObject AddObject(JsonObject p1, string p2)
 	{
-		return (JsonObject)(_1[_1] = new JsonObject());
+		return (JsonObject)(p1[p2] = new JsonObject());
 	}
 
-	public static JsonObject AddObject(JsonArray _1)
+	public static JsonObject AddObject(JsonArray p1)
 	{
 		JsonObject jsonObject = new JsonObject();
-		_1.Add(jsonObject);
+		p1.Add(jsonObject);
 		return jsonObject;
 	}
 
-	public static JsonObject GetObject(JsonObject _1, string _1)
+	public static JsonObject GetObject(JsonObject p1, string p2)
 	{
-		return GetObj(_1, _1) as JsonObject;
+		return GetObj(p1, p2) as JsonObject;
 	}
 
-	public static JsonArray GetArray(JsonObject _1, string _1)
+	public static JsonArray GetArray(JsonObject p1, string p2)
 	{
-		return GetObj(_1, _1) as JsonArray;
+		return GetObj(p1, p2) as JsonArray;
 	}
 
-	private static object GetObj(JsonObject _1, string _1)
+	private static object GetObj(JsonObject p1, string p2)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (string.IsNullOrEmpty(_1))
+		if (string.IsNullOrEmpty(p2))
 		{
 			return false;
 		}
-		if (!_1.TryGetValue(_1, out var _2))
+		if (!p1.TryGetValue(p2, out var p3))
 		{
 			return null;
 		}
-		return _2;
+		return p3;
 	}
 
-	public static void Set(JsonObject _1, string _1, long _1)
+	public static void Set(JsonObject p1, string p2, long p3)
 	{
-		_1[_1] = _1;
+		p1[p2] = p3;
 	}
 
-	public static bool Get(JsonObject _1, string _1, ref long _1)
+	public static bool Get(JsonObject p1, string p2, ref long p3)
 	{
-		object obj = GetObj(_1, _1);
+		object obj = GetObj(p1, p2);
 		if (obj == null)
 		{
 			return false;
@@ -135,18 +135,18 @@ public class JsonUtility
 		{
 			return false;
 		}
-		_1 = (long)obj;
+		p3 = (long)obj;
 		return true;
 	}
 
-	public static void Set(JsonObject _1, string _1, int _1)
+	public static void Set(JsonObject p1, string p2, int p3)
 	{
-		_1[_1] = _1;
+		p1[p2] = p3;
 	}
 
-	public static bool Get(JsonObject _1, string _1, ref int _1)
+	public static bool Get(JsonObject p1, string p2, ref int p3)
 	{
-		object obj = GetObj(_1, _1);
+		object obj = GetObj(p1, p2);
 		if (obj == null)
 		{
 			return false;
@@ -155,18 +155,18 @@ public class JsonUtility
 		{
 			return false;
 		}
-		_1 = (int)(long)obj;
+		p3 = (int)(long)obj;
 		return true;
 	}
 
-	public static void Set(JsonObject _1, string _1, uint _1)
+	public static void Set(JsonObject p1, string p2, uint p3)
 	{
-		_1[_1] = _1;
+		p1[p2] = p3;
 	}
 
-	public static bool Get(JsonObject _1, string _1, ref uint _1)
+	public static bool Get(JsonObject p1, string p2, ref uint p3)
 	{
-		object obj = GetObj(_1, _1);
+		object obj = GetObj(p1, p2);
 		if (obj == null)
 		{
 			return false;
@@ -175,18 +175,18 @@ public class JsonUtility
 		{
 			return false;
 		}
-		_1 = (uint)(long)obj;
+		p3 = (uint)(long)obj;
 		return true;
 	}
 
-	public static void Set(JsonObject _1, string _1, short _1)
+	public static void Set(JsonObject p1, string p2, short p3)
 	{
-		_1[_1] = _1;
+		p1[p2] = p3;
 	}
 
-	public static bool Get(JsonObject _1, string _1, ref short _1)
+	public static bool Get(JsonObject p1, string p2, ref short p3)
 	{
-		object obj = GetObj(_1, _1);
+		object obj = GetObj(p1, p2);
 		if (obj == null)
 		{
 			return false;
@@ -195,18 +195,18 @@ public class JsonUtility
 		{
 			return false;
 		}
-		_1 = (short)(long)obj;
+		p3 = (short)(long)obj;
 		return true;
 	}
 
-	public static void Set(JsonObject _1, string _1, ushort _1)
+	public static void Set(JsonObject p1, string p2, ushort p3)
 	{
-		_1[_1] = _1;
+		p1[p2] = p3;
 	}
 
-	public static bool Get(JsonObject _1, string _1, ref ushort _1)
+	public static bool Get(JsonObject p1, string p2, ref ushort p3)
 	{
-		object obj = GetObj(_1, _1);
+		object obj = GetObj(p1, p2);
 		if (obj == null)
 		{
 			return false;
@@ -215,18 +215,18 @@ public class JsonUtility
 		{
 			return false;
 		}
-		_1 = (ushort)(long)obj;
+		p3 = (ushort)(long)obj;
 		return true;
 	}
 
-	public static void Set(JsonObject _1, string _1, sbyte _1)
+	public static void Set(JsonObject p1, string p2, sbyte p3)
 	{
-		_1[_1] = _1;
+		p1[p2] = p3;
 	}
 
-	public static bool Get(JsonObject _1, string _1, ref sbyte _1)
+	public static bool Get(JsonObject p1, string p2, ref sbyte p3)
 	{
-		object obj = GetObj(_1, _1);
+		object obj = GetObj(p1, p2);
 		if (obj == null)
 		{
 			return false;
@@ -235,18 +235,18 @@ public class JsonUtility
 		{
 			return false;
 		}
-		_1 = (sbyte)(long)obj;
+		p3 = (sbyte)(long)obj;
 		return true;
 	}
 
-	public static void Set(JsonObject _1, string _1, byte _1)
+	public static void Set(JsonObject p1, string p2, byte p3)
 	{
-		_1[_1] = _1;
+		p1[p2] = p3;
 	}
 
-	public static bool Get(JsonObject _1, string _1, ref byte _1)
+	public static bool Get(JsonObject p1, string p2, ref byte p3)
 	{
-		object obj = GetObj(_1, _1);
+		object obj = GetObj(p1, p2);
 		if (obj == null)
 		{
 			return false;
@@ -255,18 +255,18 @@ public class JsonUtility
 		{
 			return false;
 		}
-		_1 = (byte)(long)obj;
+		p3 = (byte)(long)obj;
 		return true;
 	}
 
-	public static void Set(JsonObject _1, string _1, double _1)
+	public static void Set(JsonObject p1, string p2, double p3)
 	{
-		_1[_1] = _1;
+		p1[p2] = p3;
 	}
 
-	public static bool Get(JsonObject _1, string _1, ref double _1)
+	public static bool Get(JsonObject p1, string p2, ref double p3)
 	{
-		object obj = GetObj(_1, _1);
+		object obj = GetObj(p1, p2);
 		if (obj == null)
 		{
 			return false;
@@ -275,18 +275,18 @@ public class JsonUtility
 		{
 			return false;
 		}
-		_1 = (double)obj;
+		p3 = (double)obj;
 		return true;
 	}
 
-	public static void Set(JsonObject _1, string _1, float _1)
+	public static void Set(JsonObject p1, string p2, float p3)
 	{
-		_1[_1] = _1;
+		p1[p2] = p3;
 	}
 
-	public static bool Get(JsonObject _1, string _1, ref float _1)
+	public static bool Get(JsonObject p1, string p2, ref float p3)
 	{
-		object obj = GetObj(_1, _1);
+		object obj = GetObj(p1, p2);
 		if (obj == null)
 		{
 			return false;
@@ -295,18 +295,18 @@ public class JsonUtility
 		{
 			return false;
 		}
-		_1 = (float)(double)obj;
+		p3 = (float)(double)obj;
 		return true;
 	}
 
-	public static void Set(JsonObject _1, string _1, bool _1)
+	public static void Set(JsonObject p1, string p2, bool p3)
 	{
-		_1[_1] = _1;
+		p1[p2] = p3;
 	}
 
-	public static bool Get(JsonObject _1, string _1, ref bool _1)
+	public static bool Get(JsonObject p1, string p2, ref bool p3)
 	{
-		object obj = GetObj(_1, _1);
+		object obj = GetObj(p1, p2);
 		if (obj == null)
 		{
 			return false;
@@ -315,18 +315,18 @@ public class JsonUtility
 		{
 			return false;
 		}
-		_1 = (bool)obj;
+		p3 = (bool)obj;
 		return true;
 	}
 
-	public static void Set(JsonObject _1, string _1, string _1)
+	public static void Set(JsonObject p1, string p2, string p3)
 	{
-		_1[_1] = _1;
+		p1[p2] = p3;
 	}
 
-	public static bool Get(JsonObject _1, string _1, ref string _1)
+	public static bool Get(JsonObject p1, string p2, ref string p3)
 	{
-		object obj = GetObj(_1, _1);
+		object obj = GetObj(p1, p2);
 		if (obj == null)
 		{
 			return false;
@@ -335,18 +335,18 @@ public class JsonUtility
 		{
 			return false;
 		}
-		_1 = (string)obj;
+		p3 = (string)obj;
 		return true;
 	}
 
-	public static void Set(JsonObject _1, string _1, DateTime _1)
+	public static void Set(JsonObject p1, string p2, DateTime p3)
 	{
-		_1[_1] = _1.ToBinary();
+		p1[p2] = p3.ToBinary();
 	}
 
-	public static bool Get(JsonObject _1, string _1, ref DateTime _1)
+	public static bool Get(JsonObject p1, string p2, ref DateTime p3)
 	{
-		object obj = GetObj(_1, _1);
+		object obj = GetObj(p1, p2);
 		if (obj == null)
 		{
 			return false;
@@ -355,7 +355,7 @@ public class JsonUtility
 		{
 			return false;
 		}
-		_1 = DateTime.FromBinary((long)obj);
+		p3 = DateTime.FromBinary((long)obj);
 		return true;
 	}
 }

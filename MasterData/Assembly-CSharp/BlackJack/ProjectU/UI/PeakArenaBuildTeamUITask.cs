@@ -76,46 +76,46 @@ public class PeakArenaBuildTeamUITask : UITask
 
 	protected override UIControllerDesc[] UICtrlDescArray => m_uiCtrlDescArray;
 
-	public static void StartTask(UIIntent _1, Action _1 = null)
+	public static void StartTask(UIIntent p1, Action p2 = null)
 	{
-		PeakArenaBuildTeamUIController.TeamType teamType = GetTeamTypeFromIntent(_1);
+		PeakArenaBuildTeamUIController.TeamType teamType = GetTeamTypeFromIntent(p1);
 		EquipSeparatorType equipSeparatorType = GetEquipSeparatorType(teamType);
-		if (GameStaticVar.gamePlayer._0024FVd(equipSeparatorType))
+		if (GameStaticVar.gamePlayer._0024HWd(equipSeparatorType))
 		{
-			StartTaskInternal(_1, _1, teamType);
+			StartTaskInternal(p1, p2, teamType);
 			return;
 		}
 		new EquipSeparatorEnterReqNetTask(equipSeparatorType).Send((EquipSeparatorEnterReqNetTask equipSeparatorEnterReqNetTask) =>
 		{
 			if (equipSeparatorEnterReqNetTask.Result == 0)
 			{
-				StartTaskInternal(_1, _1, teamType);
+				StartTaskInternal(p1, p2, teamType);
 			}
 		});
 	}
 
-	private static PeakArenaBuildTeamUIController.TeamType GetTeamTypeFromIntent(UIIntent _1)
+	private static PeakArenaBuildTeamUIController.TeamType GetTeamTypeFromIntent(UIIntent p1)
 	{
 		PeakArenaBuildTeamUIController.TeamType result = PeakArenaBuildTeamUIController.TeamType.Normal;
-		if (_1 is UIIntentCustom uIIntentCustom && uIIntentCustom.TryGetParam("TeamType", out var _2))
+		if (p1 is UIIntentCustom uIIntentCustom && uIIntentCustom.TryGetParam("TeamType", out var p2))
 		{
-			result = (PeakArenaBuildTeamUIController.TeamType)_2;
+			result = (PeakArenaBuildTeamUIController.TeamType)p2;
 		}
 		return result;
 	}
 
-	private static void StartTaskInternal(UIIntent _1, Action _1, PeakArenaBuildTeamUIController.TeamType _1)
+	private static void StartTaskInternal(UIIntent p1, Action p2, PeakArenaBuildTeamUIController.TeamType p3)
 	{
 		CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 		{
-			if (_1 != null)
+			if (p2 != null)
 			{
-				_1();
+				p2();
 			}
-			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(_1, "PeakArenaBuildTeamUITask");
-			uIIntentReturnable.SetParam("TeamType", _1);
+			UIIntentReturnable uIIntentReturnable = new UIIntentReturnable(p1, "PeakArenaBuildTeamUITask");
+			uIIntentReturnable.SetParam("TeamType", p3);
 			uIIntentReturnable.SetParam("isTaskReOpen", true);
-			if (!(UIManager.Instance.StartUITask(uIIntentReturnable, _1: true, _1: false, () =>
+			if (!(UIManager.Instance.StartUITask(uIIntentReturnable, p2: true, p3: false, () =>
 			{
 				UIUtility.UITaskLoadAllResCompleted(typeof(PeakArenaBuildTeamUITask));
 			}) is PeakArenaBuildTeamUITask))
@@ -125,33 +125,33 @@ public class PeakArenaBuildTeamUITask : UITask
 		}, FadeStyle.Black, 0.05f, 0.05f);
 	}
 
-	public PeakArenaBuildTeamUITask(string _1)
-		: base(_1)
+	public PeakArenaBuildTeamUITask(string p1)
+		: base(p1)
 	{
 	}
 
-	protected override bool OnStart(UIIntent _1, Action<bool> _1)
+	protected override bool OnStart(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnStart(_1, _1);
+		return base.OnStart(p1, p2);
 	}
 
-	protected override bool OnResume(UIIntent _1, Action<bool> _1)
+	protected override bool OnResume(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnResume(_1, _1);
+		return base.OnResume(p1, p2);
 	}
 
-	public override bool OnNewIntent(UIIntent _1, Action<bool> _1)
+	public override bool OnNewIntent(UIIntent p1, Action<bool> p2)
 	{
-		AnalyseIntent(_1);
+		AnalyseIntent(p1);
 		HandleUIAudio();
-		return base.OnNewIntent(_1, _1);
+		return base.OnNewIntent(p1, p2);
 	}
 
-	private void AnalyseIntent(UIIntent _1)
+	private void AnalyseIntent(UIIntent p1)
 	{
 	}
 
@@ -264,33 +264,33 @@ public class PeakArenaBuildTeamUITask : UITask
 
 	protected override void UpdateView()
 	{
-		PeakArenaBuildTeamUIController.TeamType teamType = m_mainCtrl.currTeamType;
+		PeakArenaBuildTeamUIController.TeamType p = m_mainCtrl.currTeamType;
 		UIIntentCustom uIIntentCustom = m_currIntent as UIIntentCustom;
-		if (uIIntentCustom != null && uIIntentCustom.TryGetParam("TeamType", out var ))
+		if (uIIntentCustom != null && uIIntentCustom.TryGetParam("TeamType", out var p2))
 		{
-			teamType = (PeakArenaBuildTeamUIController.TeamType);
+			p = (PeakArenaBuildTeamUIController.TeamType)p2;
 		}
-		EquipSeparatorWrapper.EnterEquipSeparator(typeof(PeakArenaBuildTeamUITask).Name, GetEquipSeparatorType(teamType), true);
+		EquipSeparatorWrapper.EnterEquipSeparator(typeof(PeakArenaBuildTeamUITask).Name, GetEquipSeparatorType(p), p3: true);
 		bool num = m_currPipeLineCtx.m_isInitPipeLine || m_currPipeLineCtx.m_isTaskResume;
-		bool flag = false;
-		UTuple<bool, bool> uTuple = new UTuple<bool, bool>(false, false);
+		bool p3 = false;
+		UTuple<bool, bool> p4 = new UTuple<bool, bool>(p1: false, p2: false);
 		if (uIIntentCustom != null)
 		{
-			flag = uIIntentCustom.GetStructParam<bool>("isTaskReOpen");
+			p3 = uIIntentCustom.GetStructParam<bool>("isTaskReOpen");
 			uIIntentCustom.RemoveParam("isTaskReOpen");
-			uTuple = uIIntentCustom.GetClassParam<UTuple<bool, bool>>("teamIsModify") ?? new UTuple<bool, bool>(false, false);
+			p4 = uIIntentCustom.GetClassParam<UTuple<bool, bool>>("teamIsModify") ?? new UTuple<bool, bool>(p1: false, p2: false);
 			uIIntentCustom.RemoveParam("teamIsModify");
 		}
-		m_mainCtrl.RefreshView(m_currIntent as UIIntentCustom, uTuple, _1: false, flag);
+		m_mainCtrl.RefreshView(m_currIntent as UIIntentCustom, p4, p3: false, p3);
 		if (num)
 		{
-			PlayUIProcess(m_mainCtrl.GetUIProcess(_1: true));
+			PlayUIProcess(m_mainCtrl.GetUIProcess(p1: true));
 			m_mainCtrl.RefreshTeamTab();
-			if (uIIntentCustom.TryGetParam("LastHeroId", out var _2))
+			if (uIIntentCustom.TryGetParam("LastHeroId", out var p5))
 			{
-				int num2 = (int)_2;
+				int p6 = (int)p5;
 				uIIntentCustom.RemoveParam("LastHeroId");
-				OnEventCheckHeroDetails(num2, _1: false);
+				OnEventCheckHeroDetails(p6, p2: false);
 			}
 		}
 	}
@@ -301,7 +301,7 @@ public class PeakArenaBuildTeamUITask : UITask
 		{
 			return;
 		}
-		MessageBox.Show(ConfigDataUtils._0024nGb(StringTableId.StringTableId_MercenaryHasUpdate), () =>
+		MessageBox.Show(ConfigDataUtils._0024thb(StringTableId.StringTableId_MercenaryHasUpdate), () =>
 		{
 			if ((bool)m_mainCtrl && m_mainCtrl.currTeamType == PeakArenaBuildTeamUIController.TeamType.Normal)
 			{
@@ -320,9 +320,9 @@ public class PeakArenaBuildTeamUITask : UITask
 		});
 	}
 
-	private void OnCloseBtnClick(UIControllerBase _1)
+	private void OnCloseBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_mainCtrl.GetUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_mainCtrl.GetUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			CommonUITask.Instance.StartShowFadeOutLoadingFadeIn(() =>
 			{
@@ -334,29 +334,29 @@ public class PeakArenaBuildTeamUITask : UITask
 		});
 	}
 
-	private void OnExplainBtnClick(UIControllerBase _1)
+	private void OnExplainBtnClick(UIControllerBase p1)
 	{
 		FunctionDescUITask.StartTask(GameFunctionType.GameFunctionType_PeakArenaTeam);
 	}
 
-	private void OnEventCheckHeroDetails(int _1, bool _1)
+	private void OnEventCheckHeroDetails(int p1, bool p2)
 	{
-		Debug.Log("查看角色详情： " + _1);
-		if (_1 == 0)
+		Debug.Log("查看角色详情： " + p1);
+		if (p1 == 0)
 		{
 			return;
 		}
 		if (m_mainCtrl.IsReinforceTab(m_mainCtrl.currTeamTab))
 		{
-			IStaticActor staticActor = GameStaticVar.gamePlayer._0024qmD(_1);
-			CommonReinforceSkillDescUITask.StartUITask(ReinforceHelper._0024Mvb(staticActor), _1, staticActor._0024NIC(), staticActor._0024BFC());
+			IStaticActor staticActor = GameStaticVar.gamePlayer._0024snD(p1);
+			CommonReinforceSkillDescUITask.StartUITask(ReinforceHelper._0024uVb(staticActor), p1, staticActor._0024JJC(), staticActor._0024xgC());
 			return;
 		}
-		if (_1)
+		if (p2)
 		{
 			SceneManager.Instance.PushLayer(m_layerArray[1]);
-			m_heroDetailsCtrl.RefreshView(_1, _1, CharacterDetailDataType.Pvp);
-			PlayUIProcess(m_heroDetailsCtrl.GetUIProcess(_1: true));
+			m_heroDetailsCtrl.RefreshView(p1, p2, CharacterDetailDataType.Pvp);
+			PlayUIProcess(m_heroDetailsCtrl.GetUIProcess(p1: true));
 			return;
 		}
 		SaveDataIntoIntent();
@@ -366,35 +366,35 @@ public class PeakArenaBuildTeamUITask : UITask
 			{
 				Pause();
 			}
-		}, GetCharacterSortType(), _1, GetPvpTeamData());
+		}, GetCharacterSortType(), p1, GetPvpTeamData());
 	}
 
-	private void OnHeroDetailsCloseBtnClick(UIControllerBase _1)
+	private void OnHeroDetailsCloseBtnClick(UIControllerBase p1)
 	{
-		PlayUIProcess(m_heroDetailsCtrl.GetUIProcess(_1: false), _1: true, delegate
+		PlayUIProcess(m_heroDetailsCtrl.GetUIProcess(p1: false), p2: true, (UIProcess uIProcess, bool flag) =>
 		{
 			SceneManager.Instance.PopLayer(m_layerArray[1]);
 		});
 	}
 
-	private void OnEventHeroDetailsChangeSkill(int _1, bool _1)
+	private void OnEventHeroDetailsChangeSkill(int p1, bool p2)
 	{
-		m_isMercenaryChangeSkill = _1;
-		if (_1)
+		m_isMercenaryChangeSkill = p2;
+		if (p2)
 		{
-			if (_1 != 0 && m_playerContext.GamePlayer._0024YZD(_1) is StaticActor staticActor)
+			if (p1 != 0 && m_playerContext.GamePlayer._0024Abe(p1) is StaticActor p3)
 			{
 				SceneManager.Instance.PushLayer(m_layerArray[2]);
-				m_characterSelectSkillUICtrl.UpdateCharacterView(new CharacterShowInfo(staticActor, _1: true), CharacterSelectChgType.ByYourSelf);
+				m_characterSelectSkillUICtrl.UpdateCharacterView(new CharacterShowInfo(p3, p2: true), CharacterSelectChgType.ByYourSelf);
 			}
 		}
-		else if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_ChangeSkillInUI) && _1 != 0)
+		else if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_ChangeSkillInUI) && p1 != 0)
 		{
 			EquipSeparatorType currentEquipSeparatorType = GetCurrentEquipSeparatorType();
-			if (m_playerContext.GamePlayer._0024GsD(currentEquipSeparatorType, _1) is StaticActor staticActor2)
+			if (m_playerContext.GamePlayer._0024ItD(currentEquipSeparatorType, p1) is StaticActor p4)
 			{
 				SceneManager.Instance.PushLayer(m_layerArray[2]);
-				m_characterSelectSkillUICtrl.UpdateCharacterView(new CharacterShowInfo(staticActor2, _1: true), CharacterSelectChgType.EquipSeparator, null, currentEquipSeparatorType);
+				m_characterSelectSkillUICtrl.UpdateCharacterView(new CharacterShowInfo(p4, p2: true), CharacterSelectChgType.EquipSeparator, null, currentEquipSeparatorType);
 			}
 		}
 	}
@@ -409,7 +409,7 @@ public class PeakArenaBuildTeamUITask : UITask
 		m_isAnyHeroPowerChanged = false;
 	}
 
-	private void OnEventCharacterSkillSelect(int _1, int _1, bool _1, bool _1, string _1)
+	private void OnEventCharacterSkillSelect(int p1, int p2, bool p3, bool p4, string p5)
 	{
 		if (m_isMercenaryChangeSkill)
 		{
@@ -417,14 +417,14 @@ public class PeakArenaBuildTeamUITask : UITask
 			{
 				m_isAnyHeroPowerChanged = true;
 				m_heroDetailsCtrl.RefreshOnPropertyChanged();
-				if (m_playerContext.GamePlayer._0024YZD(_1) is StaticActor staticActor2)
+				if (m_playerContext.GamePlayer._0024Abe(p1) is StaticActor p7)
 				{
-					m_characterSelectSkillUICtrl.UpdateCharacterView(new CharacterShowInfo(staticActor2, _1: true), CharacterSelectChgType.ByYourSelf);
+					m_characterSelectSkillUICtrl.UpdateCharacterView(new CharacterShowInfo(p7, p2: true), CharacterSelectChgType.ByYourSelf);
 				}
 			};
-			if (_1)
+			if (p4)
 			{
-				new PeakArenaMercenaryEquipSkillReqNetTask(_1, _1, _1).Send((PeakArenaMercenaryEquipSkillReqNetTask peakArenaMercenaryEquipSkillReqNetTask) =>
+				new PeakArenaMercenaryEquipSkillReqNetTask(p1, p2, p3).Send((PeakArenaMercenaryEquipSkillReqNetTask peakArenaMercenaryEquipSkillReqNetTask) =>
 				{
 					if (peakArenaMercenaryEquipSkillReqNetTask.Result == 0)
 					{
@@ -433,7 +433,7 @@ public class PeakArenaBuildTeamUITask : UITask
 				});
 				return;
 			}
-			new PeakArenaMercenaryUnequipSkillReqNetTask(_1, _1, _1).Send((PeakArenaMercenaryUnequipSkillReqNetTask peakArenaMercenaryUnequipSkillReqNetTask) =>
+			new PeakArenaMercenaryUnequipSkillReqNetTask(p1, p2, p3).Send((PeakArenaMercenaryUnequipSkillReqNetTask peakArenaMercenaryUnequipSkillReqNetTask) =>
 			{
 				if (peakArenaMercenaryUnequipSkillReqNetTask.Result == 0)
 				{
@@ -446,46 +446,46 @@ public class PeakArenaBuildTeamUITask : UITask
 			m_isAnyHeroPowerChanged = true;
 			m_heroDetailsCtrl.RefreshOnPropertyChanged();
 			EquipSeparatorType currentEquipSeparatorType = GetCurrentEquipSeparatorType();
-			if (m_playerContext.GamePlayer._0024GsD(currentEquipSeparatorType, _1) is StaticActor staticActor)
+			if (m_playerContext.GamePlayer._0024ItD(currentEquipSeparatorType, p1) is StaticActor p6)
 			{
-				m_characterSelectSkillUICtrl.UpdateCharacterView(new CharacterShowInfo(staticActor, _1: true), CharacterSelectChgType.EquipSeparator, null, currentEquipSeparatorType);
+				m_characterSelectSkillUICtrl.UpdateCharacterView(new CharacterShowInfo(p6, p2: true), CharacterSelectChgType.EquipSeparator, null, currentEquipSeparatorType);
 			}
 		}
 	}
 
-	private void OnEventHeroDetailsChangeWeapon(int _1, bool _1)
+	private void OnEventHeroDetailsChangeWeapon(int p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_MercenaryCanntChangeSoulStone);
 		}
-		else if (_1 != 0)
+		else if (p1 != 0)
 		{
 			EquipSeparatorType currentEquipSeparatorType = GetCurrentEquipSeparatorType();
-			if (GameStaticVar.gamePlayer._0024GsD(currentEquipSeparatorType, _1) is StaticActor staticActor)
+			if (GameStaticVar.gamePlayer._0024ItD(currentEquipSeparatorType, p1) is StaticActor staticActor)
 			{
-				SaveDataIntoIntent(_1);
+				SaveDataIntoIntent(p1);
 				Pause();
-				SoulInsertUITask.StartTask(staticActor._0024HMd(), 0, m_currIntent, _1: false, CharacterDetailDataType.EquipSeparator, null, currentEquipSeparatorType);
+				SoulInsertUITask.StartTask(staticActor._0024JNd(), 0, m_currIntent, p4: false, CharacterDetailDataType.EquipSeparator, null, currentEquipSeparatorType);
 			}
 		}
 	}
 
-	private void OnEventHeroDetailsChangeEquipment(int _1, bool _1)
+	private void OnEventHeroDetailsChangeEquipment(int p1, bool p2)
 	{
-		if (_1)
+		if (p2)
 		{
 			TipWindowUITask.ShowTipWindow(StringTableId.StringTableId_MercenaryCanntChangeEquipment);
 		}
-		else if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_EquipEnhance) && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_EquipEnhantment) && _1 != 0)
+		else if (UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_EquipEnhance) && UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_EquipEnhantment) && p1 != 0)
 		{
 			EquipSeparatorType currentEquipSeparatorType = GetCurrentEquipSeparatorType();
-			CharacterEquipInfo characterEquipInfo = ((GameStaticVar.gamePlayer._0024GsD(currentEquipSeparatorType, _1) is StaticActor staticActor) ? staticActor._0024DLd(CharacterEquipType.CharacterEquipType_Cuirass) : null);
+			CharacterEquipInfo characterEquipInfo = ((GameStaticVar.gamePlayer._0024ItD(currentEquipSeparatorType, p1) is StaticActor staticActor) ? staticActor._0024FMd(CharacterEquipType.CharacterEquipType_Cuirass) : null);
 			if (characterEquipInfo != null)
 			{
-				SaveDataIntoIntent(_1);
+				SaveDataIntoIntent(p1);
 				Pause();
-				CharacterEquipForgeUITask.StartTask(_1, characterEquipInfo, m_currIntent, CharacterEquipForgeUITask.ForgePanelMode.Enchante, _1: false, CharacterDetailDataType.EquipSeparator, currentEquipSeparatorType);
+				CharacterEquipForgeUITask.StartTask(p1, characterEquipInfo, m_currIntent, CharacterEquipForgeUITask.ForgePanelMode.Enchante, p5: false, CharacterDetailDataType.EquipSeparator, currentEquipSeparatorType);
 			}
 		}
 	}
@@ -517,20 +517,20 @@ public class PeakArenaBuildTeamUITask : UITask
 		{
 			if (myTeam.source == PeakArenaBuildTeamUIController.HeroTab.MyHero)
 			{
-				pvpTeamData.m_myTeamList.Add(myTeam.sActor._0024MIC());
+				pvpTeamData.m_myTeamList.Add(myTeam.sActor._0024IJC());
 			}
 		}
 		foreach (PeakArenaBuildTeamUIController.TeamHeroUIData spareTeam in m_mainCtrl.m_spareTeamList)
 		{
 			if (spareTeam.source == PeakArenaBuildTeamUIController.HeroTab.MyHero)
 			{
-				pvpTeamData.m_spareTeamList.Add(spareTeam.sActor._0024MIC());
+				pvpTeamData.m_spareTeamList.Add(spareTeam.sActor._0024IJC());
 			}
 		}
 		return pvpTeamData;
 	}
 
-	private void OnEquipBtnClick(UIControllerBase _1)
+	private void OnEquipBtnClick(UIControllerBase p1)
 	{
 		SaveDataIntoIntent();
 		EquipSeparatorMainUITask.StartUITask(GetCurrentEquipSeparatorType(), m_currIntent, (bool flag) =>
@@ -557,21 +557,21 @@ public class PeakArenaBuildTeamUITask : UITask
 		return GetEquipSeparatorType(m_mainCtrl.currTeamType);
 	}
 
-	private static EquipSeparatorType GetEquipSeparatorType(PeakArenaBuildTeamUIController.TeamType _1)
+	private static EquipSeparatorType GetEquipSeparatorType(PeakArenaBuildTeamUIController.TeamType p1)
 	{
-		return PeakArenaUtils.GetPeakArenaEquipSeparatorType(_1 == PeakArenaBuildTeamUIController.TeamType.OldWorld);
+		return PeakArenaUtils.GetPeakArenaEquipSeparatorType(p1 == PeakArenaBuildTeamUIController.TeamType.OldWorld);
 	}
 
-	private void OnEventTeamTypeChange(PeakArenaBuildTeamUIController.TeamType _1)
+	private void OnEventTeamTypeChange(PeakArenaBuildTeamUIController.TeamType p1)
 	{
 		if (m_isSwitchingEquipSeparator)
 		{
 			return;
 		}
-		EquipSeparatorType equipSeparatorType = GetEquipSeparatorType(_1);
-		if (GameStaticVar.gamePlayer._0024FVd(equipSeparatorType))
+		EquipSeparatorType equipSeparatorType = GetEquipSeparatorType(p1);
+		if (GameStaticVar.gamePlayer._0024HWd(equipSeparatorType))
 		{
-			SwitchEquipSeparatorAndRefresh(_1, equipSeparatorType);
+			SwitchEquipSeparatorAndRefresh(p1, equipSeparatorType);
 			return;
 		}
 		m_isSwitchingEquipSeparator = true;
@@ -584,40 +584,40 @@ public class PeakArenaBuildTeamUITask : UITask
 			}
 			else
 			{
-				SwitchEquipSeparatorAndRefresh(_1, equipSeparatorType);
+				SwitchEquipSeparatorAndRefresh(p1, equipSeparatorType);
 			}
 		});
 	}
 
-	private void SwitchEquipSeparatorAndRefresh(PeakArenaBuildTeamUIController.TeamType _1, EquipSeparatorType _1)
+	private void SwitchEquipSeparatorAndRefresh(PeakArenaBuildTeamUIController.TeamType p1, EquipSeparatorType p2)
 	{
-		EquipSeparatorWrapper.EnterEquipSeparator(typeof(PeakArenaBuildTeamUITask).Name, _1, true);
+		EquipSeparatorWrapper.EnterEquipSeparator(typeof(PeakArenaBuildTeamUITask).Name, p2, p3: true);
 		if (m_mainCtrl != null)
 		{
-			m_mainCtrl.UpdateTeamTypeTab(_1);
+			m_mainCtrl.UpdateTeamTypeTab(p1);
 		}
 	}
 
-	private void RequestNewestMercenaryInfo(Action _1)
+	private void RequestNewestMercenaryInfo(Action p1)
 	{
-		List<PeakArenaSelectedPublicBoxCharacterInfo> list = m_playerContext.GamePlayer._0024GYd();
+		List<PeakArenaSelectedPublicBoxCharacterInfo> list = m_playerContext.GamePlayer._0024IZd();
 		if (list == null || list.Count <= 0)
 		{
-			new PeakArenaPublicMercenaryInfoReqNetTask().Send(delegate
+			new PeakArenaPublicMercenaryInfoReqNetTask().Send((PeakArenaPublicMercenaryInfoReqNetTask peakArenaPublicMercenaryInfoReqNetTask) =>
 			{
-				if (_1 != null)
+				if (p1 != null)
 				{
-					_1();
+					p1();
 				}
 			});
 		}
-		else if (_1 != null)
+		else if (p1 != null)
 		{
-			_1();
+			p1();
 		}
 	}
 
-	private void SaveDataIntoIntent(int _1 = 0)
+	private void SaveDataIntoIntent(int p1 = 0)
 	{
 		if (m_currIntent is UIIntentCustom uIIntentCustom)
 		{
@@ -626,9 +626,9 @@ public class PeakArenaBuildTeamUITask : UITask
 			uIIntentCustom.SetParam("SortType", m_mainCtrl.currSortType);
 			uIIntentCustom.SetParam("TeamType", m_mainCtrl.currTeamType);
 			uIIntentCustom.SetParam("teamIsModify", m_mainCtrl.TeamIsModify);
-			if (_1 > 0)
+			if (p1 > 0)
 			{
-				uIIntentCustom.SetParam("LastHeroId", _1);
+				uIIntentCustom.SetParam("LastHeroId", p1);
 			}
 			else
 			{

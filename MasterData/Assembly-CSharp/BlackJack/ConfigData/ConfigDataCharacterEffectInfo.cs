@@ -181,19 +181,19 @@ public sealed class ConfigDataCharacterEffectInfo : IMessage<ConfigDataCharacter
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataCharacterEffectInfo(ConfigDataCharacterEffectInfo _1)
+	public ConfigDataCharacterEffectInfo(ConfigDataCharacterEffectInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ResPath_ = _1.ResPath_;
-		CharacterSocketType_ = _1.CharacterSocketType_;
-		IsFollow_ = _1.IsFollow_;
-		IsLoop_ = _1.IsLoop_;
-		IsLockRotation_ = _1.IsLockRotation_;
-		IsBScale_ = _1.IsBScale_;
-		IsPreload_ = _1.IsPreload_;
-		HoldTime_ = _1.HoldTime_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ResPath_ = p1.ResPath_;
+		CharacterSocketType_ = p1.CharacterSocketType_;
+		IsFollow_ = p1.IsFollow_;
+		IsLoop_ = p1.IsLoop_;
+		IsLockRotation_ = p1.IsLockRotation_;
+		IsBScale_ = p1.IsBScale_;
+		IsPreload_ = p1.IsPreload_;
+		HoldTime_ = p1.HoldTime_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -203,59 +203,59 @@ public sealed class ConfigDataCharacterEffectInfo : IMessage<ConfigDataCharacter
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataCharacterEffectInfo);
+		return Equals(p1 as ConfigDataCharacterEffectInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataCharacterEffectInfo _1)
+	public bool Equals(ConfigDataCharacterEffectInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ResPath != _1.ResPath)
+		if (ResPath != p1.ResPath)
 		{
 			return false;
 		}
-		if (CharacterSocketType != _1.CharacterSocketType)
+		if (CharacterSocketType != p1.CharacterSocketType)
 		{
 			return false;
 		}
-		if (IsFollow != _1.IsFollow)
+		if (IsFollow != p1.IsFollow)
 		{
 			return false;
 		}
-		if (IsLoop != _1.IsLoop)
+		if (IsLoop != p1.IsLoop)
 		{
 			return false;
 		}
-		if (IsLockRotation != _1.IsLockRotation)
+		if (IsLockRotation != p1.IsLockRotation)
 		{
 			return false;
 		}
-		if (IsBScale != _1.IsBScale)
+		if (IsBScale != p1.IsBScale)
 		{
 			return false;
 		}
-		if (IsPreload != _1.IsPreload)
+		if (IsPreload != p1.IsPreload)
 		{
 			return false;
 		}
-		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(HoldTime, _1.HoldTime))
+		if (!ProtobufEqualityComparers.BitwiseSingleEqualityComparer.Equals(HoldTime, p1.HoldTime))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -312,56 +312,56 @@ public sealed class ConfigDataCharacterEffectInfo : IMessage<ConfigDataCharacter
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ResPath.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(ResPath);
+			p1.WriteRawTag(26);
+			p1.WriteString(ResPath);
 		}
 		if (CharacterSocketType != CharacterSocketType.CharacterSocketType_None)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)CharacterSocketType);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)CharacterSocketType);
 		}
 		if (IsFollow)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(IsFollow);
+			p1.WriteRawTag(40);
+			p1.WriteBool(IsFollow);
 		}
 		if (IsLoop)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteBool(IsLoop);
+			p1.WriteRawTag(48);
+			p1.WriteBool(IsLoop);
 		}
 		if (IsLockRotation)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteBool(IsLockRotation);
+			p1.WriteRawTag(56);
+			p1.WriteBool(IsLockRotation);
 		}
 		if (IsBScale)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteBool(IsBScale);
+			p1.WriteRawTag(64);
+			p1.WriteBool(IsBScale);
 		}
 		if (IsPreload)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteBool(IsPreload);
+			p1.WriteRawTag(72);
+			p1.WriteBool(IsPreload);
 		}
 		if (HoldTime != 0f)
 		{
-			_1.WriteRawTag(85);
-			_1.WriteFloat(HoldTime);
+			p1.WriteRawTag(85);
+			p1.WriteFloat(HoldTime);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -413,87 +413,87 @@ public sealed class ConfigDataCharacterEffectInfo : IMessage<ConfigDataCharacter
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataCharacterEffectInfo _1)
+	public void MergeFrom(ConfigDataCharacterEffectInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.ResPath.Length != 0)
+			if (p1.ResPath.Length != 0)
 			{
-				ResPath = _1.ResPath;
+				ResPath = p1.ResPath;
 			}
-			if (_1.CharacterSocketType != CharacterSocketType.CharacterSocketType_None)
+			if (p1.CharacterSocketType != CharacterSocketType.CharacterSocketType_None)
 			{
-				CharacterSocketType = _1.CharacterSocketType;
+				CharacterSocketType = p1.CharacterSocketType;
 			}
-			if (_1.IsFollow)
+			if (p1.IsFollow)
 			{
-				IsFollow = _1.IsFollow;
+				IsFollow = p1.IsFollow;
 			}
-			if (_1.IsLoop)
+			if (p1.IsLoop)
 			{
-				IsLoop = _1.IsLoop;
+				IsLoop = p1.IsLoop;
 			}
-			if (_1.IsLockRotation)
+			if (p1.IsLockRotation)
 			{
-				IsLockRotation = _1.IsLockRotation;
+				IsLockRotation = p1.IsLockRotation;
 			}
-			if (_1.IsBScale)
+			if (p1.IsBScale)
 			{
-				IsBScale = _1.IsBScale;
+				IsBScale = p1.IsBScale;
 			}
-			if (_1.IsPreload)
+			if (p1.IsPreload)
 			{
-				IsPreload = _1.IsPreload;
+				IsPreload = p1.IsPreload;
 			}
-			if (_1.HoldTime != 0f)
+			if (p1.HoldTime != 0f)
 			{
-				HoldTime = _1.HoldTime;
+				HoldTime = p1.HoldTime;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				ResPath = string.Intern(_1.ReadString());
+				ResPath = string.Intern(p1.ReadString());
 				break;
 			case 32u:
-				CharacterSocketType_ = (CharacterSocketType)_1.ReadEnum();
+				CharacterSocketType_ = (CharacterSocketType)p1.ReadEnum();
 				break;
 			case 40u:
-				IsFollow = _1.ReadBool();
+				IsFollow = p1.ReadBool();
 				break;
 			case 48u:
-				IsLoop = _1.ReadBool();
+				IsLoop = p1.ReadBool();
 				break;
 			case 56u:
-				IsLockRotation = _1.ReadBool();
+				IsLockRotation = p1.ReadBool();
 				break;
 			case 64u:
-				IsBScale = _1.ReadBool();
+				IsBScale = p1.ReadBool();
 				break;
 			case 72u:
-				IsPreload = _1.ReadBool();
+				IsPreload = p1.ReadBool();
 				break;
 			case 85u:
-				HoldTime = _1.ReadFloat();
+				HoldTime = p1.ReadFloat();
 				break;
 			}
 		}

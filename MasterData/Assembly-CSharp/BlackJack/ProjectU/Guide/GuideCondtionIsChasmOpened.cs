@@ -9,6 +9,6 @@ public class GuideCondtionIsChasmOpened : GuideCondition
 	protected override bool OnCheck()
 	{
 		bool param = GetParam<bool>(0);
-		return ChasmUIUtil.CanOpen(_1: false) == param;
+		return ChasmUIUtil.CanOpen(p1: false) == param;
 	}
 }

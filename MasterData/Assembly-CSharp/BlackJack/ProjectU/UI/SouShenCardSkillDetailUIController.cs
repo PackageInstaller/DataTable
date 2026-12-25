@@ -100,43 +100,43 @@ public class SouShenCardSkillDetailUIController : UIControllerBase
 
 	public event Action EventOnLearnSkill;
 
-	public void ShowSkillDesc(int _1, SkillTypeEnum _1, bool _1 = true)
+	public void ShowSkillDesc(int p1, SkillTypeEnum p2, bool p3 = true)
 	{
-		m_showCost = _1;
-		m_skillId = _1;
-		m_skillType = _1;
-		m_mainSkillDescCtrl.ShowSkillDesc(_1, _1, m_showCost);
-		m_mainSkillDescCtrl.SetActiveSafely(_1: true);
-		m_rightSkillDescCtrl.SetActiveSafely(_1: false);
-		m_bufDescCtrl.SetActiveSafely(_1: false);
-		ShowOrHidePanel(_1: true);
-		gameObject.SetActiveSafely(_1: true);
-		ShowEquiptOrRemobeBtn(false, false);
+		m_showCost = p3;
+		m_skillId = p1;
+		m_skillType = p2;
+		m_mainSkillDescCtrl.ShowSkillDesc(p1, p2, m_showCost);
+		m_mainSkillDescCtrl.SetActiveSafely(p2: true);
+		m_rightSkillDescCtrl.SetActiveSafely(p2: false);
+		m_bufDescCtrl.SetActiveSafely(p2: false);
+		ShowOrHidePanel(p1: true);
+		gameObject.SetActiveSafely(p2: true);
+		ShowEquiptOrRemobeBtn(p1: false, p2: false);
 		InitLearnGroup();
 		m_quitBtn.enabled = false;
 		UpdateDetailPos();
 	}
 
-	public void ShowSingleBufDesc(int _1)
+	public void ShowSingleBufDesc(int p1)
 	{
-		ShowOrHidePanel(_1: true);
-		m_mainSkillDescCtrl.SetActiveSafely(_1: false);
-		m_rightSkillDescCtrl.SetActiveSafely(_1: false);
-		m_bufDescCtrl.ShowView(_1);
+		ShowOrHidePanel(p1: true);
+		m_mainSkillDescCtrl.SetActiveSafely(p2: false);
+		m_rightSkillDescCtrl.SetActiveSafely(p2: false);
+		m_bufDescCtrl.ShowView(p1);
 	}
 
 	protected override void OnBindFiledsCompleted()
 	{
 		base.OnBindFiledsCompleted();
 		PointDescComponent pointDescComponent = GameObjectUtility.AddControllerToGameObject<PointDescComponent>(gameObject);
-		pointDescComponent.SetGameObject(gameObject, _1: true, null, m_detail);
+		pointDescComponent.SetGameObject(gameObject, p2: true, null, m_detail);
 		pointDescComponent.EventOnClose += () =>
 		{
 			if (EventOnClose != null)
 			{
 				EventOnClose();
 			}
-			ShowOrHidePanel(_1: false);
+			ShowOrHidePanel(p1: false);
 		};
 		m_equiptBtn.onClick.AddListener(OnEquiptBtnCb);
 		m_removeBtn.onClick.AddListener(OnRemoveBtnCb);
@@ -146,68 +146,68 @@ public class SouShenCardSkillDetailUIController : UIControllerBase
 		m_mainSkillDescCtrl.EventOnBufLinkCb = OnEventBufLinkCb;
 		m_rightSkillDescCtrl = GameObjectUtility.AddControllerToGameObject<SouShenSkillDescInternalUIControllder>(m_skillDescPanelRight);
 		m_bufDescCtrl = GameObjectUtility.AddControllerToGameObject<BufDescInternalUIController>(m_buffDescPanel);
-		m_bufDescCtrl.SetActiveSafely(_1: false);
-		m_carry2Button.SetActiveSafely(_1: false);
+		m_bufDescCtrl.SetActiveSafely(p2: false);
+		m_carry2Button.SetActiveSafely(p2: false);
 		m_bindPos = m_detail.transform.position;
 	}
 
-	public void SetNeedExcuteEvent(bool _1)
+	public void SetNeedExcuteEvent(bool p1)
 	{
-		gameObject.GetComponent<PointDescComponent>().IsNeedExcuteEvent = _1;
+		gameObject.GetComponent<PointDescComponent>().IsNeedExcuteEvent = p1;
 	}
 
-	public void ShowEquiptBtnGroup(bool _1)
+	public void ShowEquiptBtnGroup(bool p1)
 	{
-		ShowEquiptOrRemobeBtn(!_1, _1);
+		ShowEquiptOrRemobeBtn(!p1, p1);
 	}
 
-	private void ShowEquiptOrRemobeBtn(bool _1, bool _1)
+	private void ShowEquiptOrRemobeBtn(bool p1, bool p2)
 	{
-		m_equiptBtn.SetActiveSafely(_1);
-		m_removeBtn.SetActiveSafely(_1);
+		m_equiptBtn.SetActiveSafely(p1);
+		m_removeBtn.SetActiveSafely(p2);
 	}
 
-	private void ShowLearnGroup(SkillStatus _1, int _1, string _1)
+	private void ShowLearnGroup(SkillStatus p1, int p2, string p3)
 	{
 		InitLearnGroup();
-		switch (_1)
+		switch (p1)
 		{
 		case SkillStatus.Learned:
-			m_learned.SetActiveSafely(_1: true);
+			m_learned.SetActiveSafely(p2: true);
 			break;
 		case SkillStatus.Unlocked:
-			m_learnGroup.SetActiveSafely(_1: true);
-			m_learnEnengyText.text = _1.ToString();
+			m_learnGroup.SetActiveSafely(p2: true);
+			m_learnEnengyText.text = p2.ToString();
 			break;
 		case SkillStatus.Locked:
-			m_learnCondition.SetActiveSafely(_1: true);
-			m_learnConditionText.text = _1;
+			m_learnCondition.SetActiveSafely(p2: true);
+			m_learnConditionText.text = p3;
 			break;
 		}
 	}
 
 	private void InitLearnGroup()
 	{
-		m_learnGroup.SetActiveSafely(_1: false);
-		m_learned.SetActiveSafely(_1: false);
-		m_learnCondition.SetActiveSafely(_1: false);
+		m_learnGroup.SetActiveSafely(p2: false);
+		m_learned.SetActiveSafely(p2: false);
+		m_learnCondition.SetActiveSafely(p2: false);
 	}
 
-	private void OnEventMainLinkCb(string _1)
+	private void OnEventMainLinkCb(string p1)
 	{
-		if (int.TryParse(_1, out var result))
+		if (int.TryParse(p1, out var result))
 		{
 			m_rightSkillDescCtrl.ShowSkillDesc(result, SkillTypeEnum.PositiveSkill, m_showCost);
-			m_bufDescCtrl.SetActiveSafely(_1: false);
+			m_bufDescCtrl.SetActiveSafely(p2: false);
 			UpdateDetailPos();
 		}
 	}
 
-	private void OnEventBufLinkCb(string _1)
+	private void OnEventBufLinkCb(string p1)
 	{
-		if (int.TryParse(_1, out var result))
+		if (int.TryParse(p1, out var result))
 		{
-			m_rightSkillDescCtrl.SetActiveSafely(_1: false);
+			m_rightSkillDescCtrl.SetActiveSafely(p2: false);
 			m_bufDescCtrl.ShowView(result);
 			UpdateDetailPos();
 		}
@@ -236,13 +236,13 @@ public class SouShenCardSkillDetailUIController : UIControllerBase
 		}
 	}
 
-	private void AdjustPosWhenActive(GameObject _1)
+	private void AdjustPosWhenActive(GameObject p1)
 	{
 		Camera uiSceneGroup1Camera = SceneManager.Instance.m_uiSceneGroup1Camera;
 		RectTransform rectTransform = CommonUITask.Instance.m_mainCtrl.transform as RectTransform;
 		Vector2 vector = UIUtility.WorldToLocalPosition(m_detail.transform.position, uiSceneGroup1Camera, rectTransform, uiSceneGroup1Camera);
 		_ = m_detail.transform;
-		RectTransform rectTransform2 = _1.transform as RectTransform;
+		RectTransform rectTransform2 = p1.transform as RectTransform;
 		if (!(rectTransform2 == null) && (double)(Math.Abs(vector.x) + rectTransform2.rect.width) > (double)rectTransform.rect.width * 0.5)
 		{
 			int num = (int)((double)rectTransform.rect.width * 0.5 - (double)rectTransform2.rect.width) + 60;
@@ -250,9 +250,9 @@ public class SouShenCardSkillDetailUIController : UIControllerBase
 		}
 	}
 
-	private void ShowOrHidePanel(bool _1)
+	private void ShowOrHidePanel(bool p1)
 	{
-		gameObject.SetActiveSafely(_1);
+		gameObject.SetActiveSafely(p1);
 	}
 
 	private void OnEquiptBtnCb()

@@ -29,10 +29,10 @@ public class GuildChangeNameUIController : UIControllerBase
 
 	public void UpdateView()
 	{
-		IGuild guild = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024mxd() : null);
+		IGuild guild = ((GameManager.Instance.PlayerContext is ProjectUPlayerContext { GamePlayer: not null } projectUPlayerContext) ? projectUPlayerContext.GamePlayer._0024oyd() : null);
 		if (guild != null)
 		{
-			m_nameTxt.text = guild._0024WAC();
+			m_nameTxt.text = guild._0024RBC();
 		}
 	}
 }

@@ -9,10 +9,10 @@ public sealed class CharacterInnerForceRefinedUnitLightNetTask : NetWorkTaskBase
 
 	public int SlotId { get; private set; }
 
-	public CharacterInnerForceRefinedUnitLightNetTask(int _1, int _1)
+	public CharacterInnerForceRefinedUnitLightNetTask(int p1, int p2)
 	{
-		CharId = _1;
-		SlotId = _1;
+		CharId = p1;
+		SlotId = p2;
 		m_autoRetry = false;
 	}
 
@@ -34,9 +34,9 @@ public sealed class CharacterInnerForceRefinedUnitLightNetTask : NetWorkTaskBase
 		}
 	}
 
-	private void OnInnerForceRefinedUnitLight(int _1, int _1, int _1, bool _1)
+	private void OnInnerForceRefinedUnitLight(int p1, int p2, int p3, bool p4)
 	{
-		Result = _1;
+		Result = p1;
 		Stop();
 	}
 

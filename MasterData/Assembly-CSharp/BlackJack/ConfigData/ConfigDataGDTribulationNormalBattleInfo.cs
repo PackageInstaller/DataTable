@@ -124,7 +124,7 @@ public sealed class ConfigDataGDTribulationNormalBattleInfo : IMessage<ConfigDat
 		}
 	}
 
-	public string SceneDesc => ConfigDataUtils._0024MGb(SceneDescStrKey);
+	public string SceneDesc => ConfigDataUtils._0024Shb(SceneDescStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataGDTribulationNormalBattleInfo()
@@ -132,16 +132,16 @@ public sealed class ConfigDataGDTribulationNormalBattleInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataGDTribulationNormalBattleInfo(ConfigDataGDTribulationNormalBattleInfo _1)
+	public ConfigDataGDTribulationNormalBattleInfo(ConfigDataGDTribulationNormalBattleInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		BattleSceneID_ = _1.BattleSceneID_;
-		FirstPassDropId_ = _1.FirstPassDropId_;
-		DeforeDialogueId_ = _1.DeforeDialogueId_;
-		AfterDialogueId_ = _1.AfterDialogueId_;
-		SceneDescStrKey_ = _1.SceneDescStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		BattleSceneID_ = p1.BattleSceneID_;
+		FirstPassDropId_ = p1.FirstPassDropId_;
+		DeforeDialogueId_ = p1.DeforeDialogueId_;
+		AfterDialogueId_ = p1.AfterDialogueId_;
+		SceneDescStrKey_ = p1.SceneDescStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -151,47 +151,47 @@ public sealed class ConfigDataGDTribulationNormalBattleInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataGDTribulationNormalBattleInfo);
+		return Equals(p1 as ConfigDataGDTribulationNormalBattleInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataGDTribulationNormalBattleInfo _1)
+	public bool Equals(ConfigDataGDTribulationNormalBattleInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (BattleSceneID != _1.BattleSceneID)
+		if (BattleSceneID != p1.BattleSceneID)
 		{
 			return false;
 		}
-		if (FirstPassDropId != _1.FirstPassDropId)
+		if (FirstPassDropId != p1.FirstPassDropId)
 		{
 			return false;
 		}
-		if (DeforeDialogueId != _1.DeforeDialogueId)
+		if (DeforeDialogueId != p1.DeforeDialogueId)
 		{
 			return false;
 		}
-		if (AfterDialogueId != _1.AfterDialogueId)
+		if (AfterDialogueId != p1.AfterDialogueId)
 		{
 			return false;
 		}
-		if (SceneDescStrKey != _1.SceneDescStrKey)
+		if (SceneDescStrKey != p1.SceneDescStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -236,41 +236,41 @@ public sealed class ConfigDataGDTribulationNormalBattleInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (BattleSceneID != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(BattleSceneID);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(BattleSceneID);
 		}
 		if (FirstPassDropId != 0)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteInt32(FirstPassDropId);
+			p1.WriteRawTag(32);
+			p1.WriteInt32(FirstPassDropId);
 		}
 		if (DeforeDialogueId != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(DeforeDialogueId);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(DeforeDialogueId);
 		}
 		if (AfterDialogueId != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(AfterDialogueId);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(AfterDialogueId);
 		}
 		if (SceneDescStrKey.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(SceneDescStrKey);
+			p1.WriteRawTag(58);
+			p1.WriteString(SceneDescStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -310,66 +310,66 @@ public sealed class ConfigDataGDTribulationNormalBattleInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataGDTribulationNormalBattleInfo _1)
+	public void MergeFrom(ConfigDataGDTribulationNormalBattleInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.BattleSceneID != 0)
+			if (p1.BattleSceneID != 0)
 			{
-				BattleSceneID = _1.BattleSceneID;
+				BattleSceneID = p1.BattleSceneID;
 			}
-			if (_1.FirstPassDropId != 0)
+			if (p1.FirstPassDropId != 0)
 			{
-				FirstPassDropId = _1.FirstPassDropId;
+				FirstPassDropId = p1.FirstPassDropId;
 			}
-			if (_1.DeforeDialogueId != 0)
+			if (p1.DeforeDialogueId != 0)
 			{
-				DeforeDialogueId = _1.DeforeDialogueId;
+				DeforeDialogueId = p1.DeforeDialogueId;
 			}
-			if (_1.AfterDialogueId != 0)
+			if (p1.AfterDialogueId != 0)
 			{
-				AfterDialogueId = _1.AfterDialogueId;
+				AfterDialogueId = p1.AfterDialogueId;
 			}
-			if (_1.SceneDescStrKey.Length != 0)
+			if (p1.SceneDescStrKey.Length != 0)
 			{
-				SceneDescStrKey = _1.SceneDescStrKey;
+				SceneDescStrKey = p1.SceneDescStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				BattleSceneID = _1.ReadInt32();
+				BattleSceneID = p1.ReadInt32();
 				break;
 			case 32u:
-				FirstPassDropId = _1.ReadInt32();
+				FirstPassDropId = p1.ReadInt32();
 				break;
 			case 40u:
-				DeforeDialogueId = _1.ReadInt32();
+				DeforeDialogueId = p1.ReadInt32();
 				break;
 			case 48u:
-				AfterDialogueId = _1.ReadInt32();
+				AfterDialogueId = p1.ReadInt32();
 				break;
 			case 58u:
-				SceneDescStrKey = string.Intern(_1.ReadString());
+				SceneDescStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

@@ -177,7 +177,7 @@ public sealed class ConfigDataPropertiesInfo : IMessage<ConfigDataPropertiesInfo
 		}
 	}
 
-	public string Name => ConfigDataUtils._0024MGb(NameStrKey);
+	public string Name => ConfigDataUtils._0024Shb(NameStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataPropertiesInfo()
@@ -185,19 +185,19 @@ public sealed class ConfigDataPropertiesInfo : IMessage<ConfigDataPropertiesInfo
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPropertiesInfo(ConfigDataPropertiesInfo _1)
+	public ConfigDataPropertiesInfo(ConfigDataPropertiesInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		Group_ = _1.Group_;
-		Algorithm_ = _1.Algorithm_;
-		Visiable_ = _1.Visiable_;
-		SortPriority_ = _1.SortPriority_;
-		SmallIconImage_ = _1.SmallIconImage_;
-		PropertyActivate_ = _1.PropertyActivate_;
-		ShowType_ = _1.ShowType_;
-		NameStrKey_ = _1.NameStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		Group_ = p1.Group_;
+		Algorithm_ = p1.Algorithm_;
+		Visiable_ = p1.Visiable_;
+		SortPriority_ = p1.SortPriority_;
+		SmallIconImage_ = p1.SmallIconImage_;
+		PropertyActivate_ = p1.PropertyActivate_;
+		ShowType_ = p1.ShowType_;
+		NameStrKey_ = p1.NameStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -207,59 +207,59 @@ public sealed class ConfigDataPropertiesInfo : IMessage<ConfigDataPropertiesInfo
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPropertiesInfo);
+		return Equals(p1 as ConfigDataPropertiesInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPropertiesInfo _1)
+	public bool Equals(ConfigDataPropertiesInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (Group != _1.Group)
+		if (Group != p1.Group)
 		{
 			return false;
 		}
-		if (Algorithm != _1.Algorithm)
+		if (Algorithm != p1.Algorithm)
 		{
 			return false;
 		}
-		if (Visiable != _1.Visiable)
+		if (Visiable != p1.Visiable)
 		{
 			return false;
 		}
-		if (SortPriority != _1.SortPriority)
+		if (SortPriority != p1.SortPriority)
 		{
 			return false;
 		}
-		if (SmallIconImage != _1.SmallIconImage)
+		if (SmallIconImage != p1.SmallIconImage)
 		{
 			return false;
 		}
-		if (PropertyActivate != _1.PropertyActivate)
+		if (PropertyActivate != p1.PropertyActivate)
 		{
 			return false;
 		}
-		if (ShowType != _1.ShowType)
+		if (ShowType != p1.ShowType)
 		{
 			return false;
 		}
-		if (NameStrKey != _1.NameStrKey)
+		if (NameStrKey != p1.NameStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -316,56 +316,56 @@ public sealed class ConfigDataPropertiesInfo : IMessage<ConfigDataPropertiesInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (Group != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(Group);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(Group);
 		}
 		if (Algorithm != PropertiesALG.PropertiesALG_Unknow)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)Algorithm);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)Algorithm);
 		}
 		if (Visiable)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteBool(Visiable);
+			p1.WriteRawTag(40);
+			p1.WriteBool(Visiable);
 		}
 		if (SortPriority != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(SortPriority);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(SortPriority);
 		}
 		if (SmallIconImage.Length != 0)
 		{
-			_1.WriteRawTag(58);
-			_1.WriteString(SmallIconImage);
+			p1.WriteRawTag(58);
+			p1.WriteString(SmallIconImage);
 		}
 		if (PropertyActivate)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteBool(PropertyActivate);
+			p1.WriteRawTag(64);
+			p1.WriteBool(PropertyActivate);
 		}
 		if (ShowType != PropertyShowType.PropertyShowType_ShowNum)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteEnum((int)ShowType);
+			p1.WriteRawTag(72);
+			p1.WriteEnum((int)ShowType);
 		}
 		if (NameStrKey.Length != 0)
 		{
-			_1.WriteRawTag(82);
-			_1.WriteString(NameStrKey);
+			p1.WriteRawTag(82);
+			p1.WriteString(NameStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -417,87 +417,87 @@ public sealed class ConfigDataPropertiesInfo : IMessage<ConfigDataPropertiesInfo
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPropertiesInfo _1)
+	public void MergeFrom(ConfigDataPropertiesInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.Group != 0)
+			if (p1.Group != 0)
 			{
-				Group = _1.Group;
+				Group = p1.Group;
 			}
-			if (_1.Algorithm != PropertiesALG.PropertiesALG_Unknow)
+			if (p1.Algorithm != PropertiesALG.PropertiesALG_Unknow)
 			{
-				Algorithm = _1.Algorithm;
+				Algorithm = p1.Algorithm;
 			}
-			if (_1.Visiable)
+			if (p1.Visiable)
 			{
-				Visiable = _1.Visiable;
+				Visiable = p1.Visiable;
 			}
-			if (_1.SortPriority != 0)
+			if (p1.SortPriority != 0)
 			{
-				SortPriority = _1.SortPriority;
+				SortPriority = p1.SortPriority;
 			}
-			if (_1.SmallIconImage.Length != 0)
+			if (p1.SmallIconImage.Length != 0)
 			{
-				SmallIconImage = _1.SmallIconImage;
+				SmallIconImage = p1.SmallIconImage;
 			}
-			if (_1.PropertyActivate)
+			if (p1.PropertyActivate)
 			{
-				PropertyActivate = _1.PropertyActivate;
+				PropertyActivate = p1.PropertyActivate;
 			}
-			if (_1.ShowType != PropertyShowType.PropertyShowType_ShowNum)
+			if (p1.ShowType != PropertyShowType.PropertyShowType_ShowNum)
 			{
-				ShowType = _1.ShowType;
+				ShowType = p1.ShowType;
 			}
-			if (_1.NameStrKey.Length != 0)
+			if (p1.NameStrKey.Length != 0)
 			{
-				NameStrKey = _1.NameStrKey;
+				NameStrKey = p1.NameStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				Group = _1.ReadInt32();
+				Group = p1.ReadInt32();
 				break;
 			case 32u:
-				Algorithm_ = (PropertiesALG)_1.ReadEnum();
+				Algorithm_ = (PropertiesALG)p1.ReadEnum();
 				break;
 			case 40u:
-				Visiable = _1.ReadBool();
+				Visiable = p1.ReadBool();
 				break;
 			case 48u:
-				SortPriority = _1.ReadInt32();
+				SortPriority = p1.ReadInt32();
 				break;
 			case 58u:
-				SmallIconImage = string.Intern(_1.ReadString());
+				SmallIconImage = string.Intern(p1.ReadString());
 				break;
 			case 64u:
-				PropertyActivate = _1.ReadBool();
+				PropertyActivate = p1.ReadBool();
 				break;
 			case 72u:
-				ShowType_ = (PropertyShowType)_1.ReadEnum();
+				ShowType_ = (PropertyShowType)p1.ReadEnum();
 				break;
 			case 82u:
-				NameStrKey = string.Intern(_1.ReadString());
+				NameStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

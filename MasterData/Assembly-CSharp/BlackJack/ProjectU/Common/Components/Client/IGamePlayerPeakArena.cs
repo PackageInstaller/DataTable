@@ -5,79 +5,79 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public interface IGamePlayerPeakArena : IGamePlayerPeakArenaBase
 {
-	void _0024Azd(int _1, List<int> _1, List<int> _1);
+	void _0024CaD(int p1, List<int> p2, List<int> p3);
 
-	List<ChatInfo> _0024bzd(int _1);
+	List<ChatInfo> _0024daD(int p1);
 
-	void _0024Bzd(int _1, ChatInfo _1);
+	void _0024DaD(int p1, ChatInfo p2);
 
-	void _0024CYd(int _1);
+	void _0024EZd(int p1);
 
-	void _0024dYd(int _1);
+	void _0024fZd(int p1);
 
-	void _0024DYd(int _1);
+	void _0024FZd(int p1);
 
-	void _0024eYd(int _1);
+	void _0024gZd(int p1);
 
-	void _0024EYd(int _1, int _1);
+	void _0024GZd(int p1, int p2);
 
-	void _0024fYd(List<PeakArenaBattleReportInfo> _1, int _1);
+	void _0024hZd(List<PeakArenaBattleReportInfo> p1, int p2);
 
-	int _0024FYd();
+	int _0024HZd();
 
-	void _0024gYd(List<PeakArenaSelectedPublicBoxCharacterInfo> _1);
+	void _0024iZd(List<PeakArenaSelectedPublicBoxCharacterInfo> p1);
 
-	List<PeakArenaSelectedPublicBoxCharacterInfo> _0024GYd();
+	List<PeakArenaSelectedPublicBoxCharacterInfo> _0024IZd();
 
-	bool _0024hYd(string _1, List<CharInstanceInfo> _1, List<CharInstanceInfo> _1, List<CharInstanceInfo> _1);
+	bool _0024jZd(string p1, List<CharInstanceInfo> p2, List<CharInstanceInfo> p3, List<CharInstanceInfo> p4);
 
-	bool _0024HYd(string _1, List<int> _1, List<int> _1, List<int> _1);
+	bool _0024JZd(string p1, List<int> p2, List<int> p3, List<int> p4);
 
-	long _0024iYd();
+	long _0024kZd();
 
-	void _0024IYd(PeakArenaGlobalSeasonInfo _1, long _1);
+	void _0024KZd(PeakArenaGlobalSeasonInfo p1, long p2);
 
-	List<PeakArenaPlayOffMatchupInfo> _0024jYd(ArenaKnockoutsGroupType _1);
+	List<PeakArenaPlayOffMatchupInfo> _0024lZd(ArenaKnockoutsGroupType p1);
 
-	List<PeakArenaPlayOffMatchupInfo> _0024JYd(int _1);
+	List<PeakArenaPlayOffMatchupInfo> _0024LZd(int p1);
 
-	ArenaKnockoutsMatchState _0024kYd(int _1);
+	ArenaKnockoutsMatchState _0024mZd(int p1);
 
-	ArenaKnockoutsPlayerState _0024KYd(int _1, string _1);
+	ArenaKnockoutsPlayerState _0024MZd(int p1, string p2);
 
-	void _0024lYd(List<UserSummary> _1);
+	void _0024nZd(List<UserSummary> p1);
 
-	UserSummary _0024LYd(ArenaKnockoutsGroupType _1, int _1, int _1);
+	UserSummary _0024NZd(ArenaKnockoutsGroupType p1, int p2, int p3);
 
-	UserSummary _0024mYd(string _1);
+	UserSummary _0024oZd(string p1);
 
-	bool _0024MYd(ArenaKnockoutsGroupType _1, int _1);
+	bool _0024OZd(ArenaKnockoutsGroupType p1, int p2);
 
-	int _0024nYd(int _1, string _1);
+	int _0024pZd(int p1, string p2);
 
-	void _0024NYd(bool _1);
+	void _0024PZd(bool p1);
 
-	ArenaKnockoutsGroupType _0024oYd();
+	ArenaKnockoutsGroupType _0024qZd();
 
-	ArenaKnockoutsGroupType _0024OYd(string _1, bool _1);
+	ArenaKnockoutsGroupType _0024QZd(string p1, bool p2);
 
-	bool _0024pYd(string _1);
+	bool _0024rZd(string p1);
 
-	void _0024PYd(int _1);
+	void _0024RZd(int p1);
 
-	long _0024qYd(int _1, string _1);
+	long _0024sZd(int p1, string p2);
 
-	int _0024QYd();
+	int _0024SZd();
 
-	int _0024rYd();
+	int _0024tZd();
 
-	int _0024RYd();
+	int _0024TZd();
 
-	void _0024sYd(PeakArenaBattleDataInfo _1);
+	void _0024uZd(PeakArenaBattleDataInfo p1);
 
-	void _0024SYd(int _1, int _1);
+	void _0024UZd(int p1, int p2);
 
-	void _0024tYd(List<int> _1);
+	void _0024vZd(List<int> p1);
 
-	IEnumerable<int> _0024TYd(string _1);
+	IEnumerable<int> _0024VZd(string p1);
 }

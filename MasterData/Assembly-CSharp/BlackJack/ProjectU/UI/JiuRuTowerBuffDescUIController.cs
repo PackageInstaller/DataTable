@@ -30,26 +30,26 @@ public class JiuRuTowerBuffDescUIController : UIControllerBase
 		base.OnBindFiledsCompleted();
 		GameObjectUtility.AddControllerToGameObject<JiuRuTowerAffixInfoItemUIController>(m_descPrefab);
 		m_descItemPool.Setup(m_descPrefab, m_descRoot);
-		m_descPrefab.SetActiveSafely(_1: false);
+		m_descPrefab.SetActiveSafely(p2: false);
 	}
 
-	public virtual UIProcess GetShowOrCloseUIProcess(bool _1)
+	public virtual UIProcess GetShowOrCloseUIProcess(bool p1)
 	{
-		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_stateCtrl, _1 ? "Show" : "Close"));
+		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Parallel, new UIPlayingEffectInfo(m_stateCtrl, p1 ? "Show" : "Close"));
 	}
 
-	public void UpdatePanel(List<int> _1, GameObject _1)
+	public void UpdatePanel(List<int> p1, GameObject p2)
 	{
 		m_descItemPool.Deactive();
-		foreach (int item in _1)
+		foreach (int item in p1)
 		{
 			m_descItemPool.Allocate(out var _).UpdateItem(item);
 		}
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return;
 		}
-		Transform transform = _1.transform;
+		Transform transform = p2.transform;
 		if (!(transform == null))
 		{
 			Vector3 position = transform.position;

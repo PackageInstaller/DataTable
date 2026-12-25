@@ -33,9 +33,9 @@ public class BattleCardYokaiInfoUI : BattleCardCharDetailInfoUIBase
 
 	public const string m_resPath = "Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/SearchGodBattlePrefab/SearchGodFormationActorInfoPrefab_02.prefab";
 
-	public static BattleCardYokaiInfoUI Create(Transform _1)
+	public static BattleCardYokaiInfoUI Create(Transform p1)
 	{
-		return GameObjectUtility.AddControllerToGameObject<BattleCardYokaiInfoUI>(Object.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/SearchGodBattlePrefab/SearchGodFormationActorInfoPrefab_02.prefab"), _1));
+		return GameObjectUtility.AddControllerToGameObject<BattleCardYokaiInfoUI>(Object.Instantiate(AssetUtility.GetAsset<GameObject>("Assets/GameProject/RuntimeAssets/UI/UIPrefab/BattlePrefab_ABS/SearchGodBattlePrefab/SearchGodFormationActorInfoPrefab_02.prefab"), p1));
 	}
 
 	protected override void OnBindFiledsCompleted()
@@ -44,43 +44,43 @@ public class BattleCardYokaiInfoUI : BattleCardCharDetailInfoUIBase
 		m_cardEffectDescText.OnLinkClick.RemoveAllListeners();
 		m_cardEffectDescText.OnLinkClick.AddListener(OnClickLinkText);
 		m_skillDetailUIController = BattleSkillDescItemUIController.Create(m_dummy1.transform);
-		m_skillDetailUIController.SetActiveSafely(_1: false);
+		m_skillDetailUIController.SetActiveSafely(p2: false);
 		m_buffDetailUIController = BuffDescItemUIController.Create(m_dummy1.transform);
-		m_buffDetailUIController.SetActiveSafely(_1: false);
+		m_buffDetailUIController.SetActiveSafely(p2: false);
 		m_closeSelfUIWhenClickOut.m_selfUIObjs.Add(m_skillDetailUIController.gameObject);
 		m_closeSelfUIWhenClickOut.m_selfUIObjs.Add(m_buffDetailUIController.gameObject);
 		m_closeSelfUIWhenClickOut.m_selfUIObjs.Add(m_bGImage2.gameObject);
 	}
 
-	public override UIProcess ShowMainUI(bool _1)
+	public override UIProcess ShowMainUI(bool p1)
 	{
-		if (_1)
+		if (p1)
 		{
 			m_closeSelfUIWhenClickOut.OpenUI();
 		}
 		UIPlayingEffectInfo uIPlayingEffectInfo = null;
-		uIPlayingEffectInfo = ((!string.IsNullOrEmpty(m_cardInstanceInfo.MonsterCardConfig.CardEffectDesc)) ? new UIPlayingEffectInfo(m_mainUIState, _1 ? "Show" : "Close", false, true) : new UIPlayingEffectInfo(m_mainUIState, _1 ? "Show1" : "Close1", false, true));
+		uIPlayingEffectInfo = ((!string.IsNullOrEmpty(m_cardInstanceInfo.MonsterCardConfig.CardEffectDesc)) ? new UIPlayingEffectInfo(m_mainUIState, p1 ? "Show" : "Close", p3: false, p4: true) : new UIPlayingEffectInfo(m_mainUIState, p1 ? "Show1" : "Close1", p3: false, p4: true));
 		return UIProcessFactory.CreateCommonUIStateEffectProcess(UIProcess.ProcessExecMode.Serial, uIPlayingEffectInfo);
 	}
 
-	public override void RefreshUI(BattleCardInstanceInfo _1, bool _1)
+	public override void RefreshUI(BattleCardInstanceInfo p1, bool p2)
 	{
-		base.RefreshUI(_1, _1);
-		m_cardEffectNameText.text = _1.MonsterCardConfig.CardEffectName;
-		m_cardEffectDescText.text = _1.MonsterCardConfig.CardEffectDesc;
+		base.RefreshUI(p1, p2);
+		m_cardEffectNameText.text = p1.MonsterCardConfig.CardEffectName;
+		m_cardEffectDescText.text = p1.MonsterCardConfig.CardEffectDesc;
 		UpdateLinkUIDummy();
 		m_cardEffectScrollRect.ScrollToTop();
 	}
 
-	private void OnClickLinkText(string _1, string _1)
+	private void OnClickLinkText(string p1, string p2)
 	{
-		if (int.TryParse(_1, out var result))
+		if (int.TryParse(p2, out var result))
 		{
-			if (_1 == "skill")
+			if (p1 == "skill")
 			{
-				m_skillDetailUIController.UpdateSkillInfoWithId(result, SkillTypeEnum.PositiveSkill, _1: false);
+				m_skillDetailUIController.UpdateSkillInfoWithId(result, SkillTypeEnum.PositiveSkill, p3: false);
 			}
-			else if (_1 == "buff")
+			else if (p1 == "buff")
 			{
 				m_buffDetailUIController.UpdateAndShow(result);
 			}

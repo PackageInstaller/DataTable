@@ -39,30 +39,30 @@ public class DishOutputTipItemController : UIControllerBase
 	[AutoBind("./OutPutSpeed/Text", AutoBindAttribute.InitState.NotInit, false)]
 	public Text m_outputText;
 
-	public void UpdateInfo(int _1, int _1, int _1)
+	public void UpdateInfo(int p1, int p2, int p3)
 	{
-		m_mainUIStateController.SetToUIStateExtra((_1 == _1) ? "InUse" : "Normal", true);
-		ConfigDataHomeAutoProductFoodRate configDataHomeAutoProductFoodRate = ConfigDataLoader.Instance.GetConfigDataHomeAutoProductFoodRate(_1);
+		m_mainUIStateController.SetToUIStateExtra((p1 == p2) ? "InUse" : "Normal", p2: true);
+		ConfigDataHomeAutoProductFoodRate configDataHomeAutoProductFoodRate = ConfigDataLoader.Instance.GetConfigDataHomeAutoProductFoodRate(p1);
 		if (configDataHomeAutoProductFoodRate == null)
 		{
-			Debug.LogWarning("菜肴自动产出效率表 id为: " + _1 + " 的数据为空");
+			Debug.LogWarning("菜肴自动产出效率表 id为: " + p1 + " 的数据为空");
 			return;
 		}
 		int cookLevel = configDataHomeAutoProductFoodRate.CookLevel;
-		string buildingIconPath = GameStaticVar.gamePlayer._0024zAe<IPlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant).GetConfig().GetLevelConfInfo(_1)
+		string buildingIconPath = GameStaticVar.gamePlayer._0024bce<IPlantHomeBuilding>(HomeBuildingType.HomeBuildingType_Plant).GetConfig().GetLevelConfInfo(p1)
 			.BuildingIconPath;
 		m_plantBuildingImage.sprite = AssetUtility.GetSprite(buildingIconPath);
-		string buildingIconPath2 = GameStaticVar.gamePlayer._0024zAe<ICookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook).GetConfig().GetLevelConfInfo(cookLevel)
+		string buildingIconPath2 = GameStaticVar.gamePlayer._0024bce<ICookingHomeBuilding>(HomeBuildingType.HomeBuildingType_Cook).GetConfig().GetLevelConfInfo(cookLevel)
 			.BuildingIconPath;
 		m_cookingBuildingImage.sprite = AssetUtility.GetSprite(buildingIconPath2);
 		ItemInfo itemInfo = configDataHomeAutoProductFoodRate.RateProduct.get_Item(0);
 		Sprite sprite = AssetUtility.GetSprite(ConfigDataLoader.Instance.GetConfigDataItemInfo(itemInfo.ItemId).ItemIcon);
 		int num = itemInfo.Count * 3600 / configDataHomeAutoProductFoodRate.ProductIntervalTime;
-		string text = ((_1 > 10) ? (ConfigDataUtils._0024nGb(StringTableId.StringTableId_InnerPower11) + ConfigDataUtils._0024nGb((StringTableId)(114 + _1 - 10))) : ConfigDataUtils._0024nGb((StringTableId)(114 + _1)));
-		string text2 = ConfigDataUtils._0024nGb((StringTableId)(114 + cookLevel));
-		m_plantLevelText.SetTextSafely(text);
-		m_cookingLevelText.SetTextSafely(text2);
+		string p4 = ((p1 > 10) ? (ConfigDataUtils._0024thb(StringTableId.StringTableId_InnerPower11) + ConfigDataUtils._0024thb((StringTableId)(114 + p1 - 10))) : ConfigDataUtils._0024thb((StringTableId)(114 + p1)));
+		string p5 = ConfigDataUtils._0024thb((StringTableId)(114 + cookLevel));
+		m_plantLevelText.SetTextSafely(p4);
+		m_cookingLevelText.SetTextSafely(p5);
 		m_outputIcon.sprite = sprite;
-		m_outputText.SetTextSafely("+" + num + "/" + ConfigDataUtils._0024nGb(StringTableId.StringTableId_Time_Hour));
+		m_outputText.SetTextSafely("+" + num + "/" + ConfigDataUtils._0024thb(StringTableId.StringTableId_Time_Hour));
 	}
 }

@@ -8,41 +8,41 @@ public interface IPointNode : IEventOwner
 {
 	ConfigDataWayPointInfo Config { get; }
 
-	WayPointInfo _0024QME();
+	WayPointInfo _0024ioE();
 
-	WayPointState _0024rME();
+	WayPointState _0024IoE();
 
-	bool _0024RME();
+	bool _0024joE();
 
-	bool _0024sME();
+	bool _0024JoE();
 
-	void _0024SME(bool _1);
+	void _0024koE(bool p1);
 
-	IPointNode _0024tME();
+	IPointNode _0024KoE();
 
-	void _0024TME(IPointNode _1);
+	void _0024loE(IPointNode p1);
 
-	HashSet<IPointNode> _0024uME();
+	HashSet<IPointNode> _0024LoE();
 
-	void _0024UME(IPointNode _1);
+	void _0024moE(IPointNode p1);
 
-	void _0024vME(IPointEvent _1);
+	void _0024MoE(IPointEvent p1);
 
-	bool _0024VME();
+	bool _0024noE();
 
-	HashSet<IPointEvent> _0024wME();
+	HashSet<IPointEvent> _0024NoE();
 
-	IPointEvent _0024WME(int _1);
+	IPointEvent _0024ooE(int p1);
 
-	void _0024xME(int _1);
+	void _0024OoE(int p1);
 
-	void _0024XME();
+	void _0024poE();
 
-	void _0024yME();
+	void _0024PoE();
 
-	void _0024YME();
+	void _0024qoE();
 
-	void _0024zME(Action<IPointEvent> _1, int _1);
+	void _0024QoE(Action<IPointEvent> p1, int p2);
 
-	void _0024ZME(Action<IPointEvent> _1, int _1);
+	void _0024roE(Action<IPointEvent> p1, int p2);
 }

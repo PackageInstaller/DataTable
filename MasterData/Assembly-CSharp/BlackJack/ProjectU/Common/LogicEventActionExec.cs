@@ -5,26 +5,26 @@ namespace BlackJack.ProjectU.Common;
 public class LogicEventActionExec : LogicEvent
 {
 	[CompilerGenerated]
-	private bool _0024mK;
+	private bool _0024MK;
 
 	public bool IsWait
 	{
 		[CompilerGenerated]
 		get
 		{
-			return _0024mK;
+			return _0024MK;
 		}
 		[CompilerGenerated]
 		private set
 		{
-			_0024mK = value;
+			_0024MK = value;
 		}
 	}
 
-	public LogicEventActionExec(bool _1)
+	public LogicEventActionExec(bool p1)
 	{
 		m_eventCategory = LogicEventCategory.LogicEventCategory_SkillAndBattle;
 		m_eventId = LogicEventIDDefine.LogicEventIDDefine_ActionExec;
-		IsWait = _1;
+		IsWait = p1;
 	}
 }

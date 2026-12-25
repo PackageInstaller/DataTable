@@ -18,7 +18,7 @@ public static class DelegateSoulScrollQuickUseUtility
 		foreach (int quickUseItemId in GetQuickUseItemIds())
 		{
 			ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(quickUseItemId);
-			if (configDataItemInfo != null && GameStaticVar.gamePlayer._0024Qtd(quickUseItemId, configDataItemInfo.ItemType) > 0)
+			if (configDataItemInfo != null && GameStaticVar.gamePlayer._0024Sud(quickUseItemId, configDataItemInfo.ItemType) > 0)
 			{
 				return true;
 			}
@@ -26,40 +26,40 @@ public static class DelegateSoulScrollQuickUseUtility
 		return false;
 	}
 
-	public static bool TryGetMissionIdByItemId(int _1, out int _1)
+	public static bool TryGetMissionIdByItemId(int p1, out int p2)
 	{
-		_1 = 0;
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		p2 = 0;
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (configDataItemInfo == null || configDataItemInfo.FunParams == null || configDataItemInfo.FunParams.Count != 1)
 		{
 			return false;
 		}
-		_1 = configDataItemInfo.FunParams.get_Item(0);
-		return ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(_1) != null;
+		p2 = configDataItemInfo.FunParams.get_Item(0);
+		return ConfigDataLoader.Instance.GetConfigDataDelegateMissionInfo(p2) != null;
 	}
 
-	public static bool IsMissionOpened(int _1)
+	public static bool IsMissionOpened(int p1)
 	{
-		if (!GameStaticVar.gamePlayer._0024AqD(_1) && GameStaticVar.gamePlayer._0024WPD(_1) == null && GameStaticVar.gamePlayer._0024xPD(_1) == null)
+		if (!GameStaticVar.gamePlayer._0024CrD(p1) && GameStaticVar.gamePlayer._0024YQD(p1) == null && GameStaticVar.gamePlayer._0024zQD(p1) == null)
 		{
-			return GameStaticVar.gamePlayer._0024gqD(_1) != null;
+			return GameStaticVar.gamePlayer._0024irD(p1) != null;
 		}
 		return true;
 	}
 
-	public static bool CanQuickOpen(int _1, out int _1, out int _1)
+	public static bool CanQuickOpen(int p1, out int p2, out int p3)
 	{
-		if (!TryGetMissionIdByItemId(_1, out _1))
+		if (!TryGetMissionIdByItemId(p1, out p2))
 		{
-			_1 = 3101;
+			p3 = 3101;
 			return false;
 		}
-		return GameStaticVar.gamePlayer._0024dFD(_1, 1, out _1);
+		return GameStaticVar.gamePlayer._0024fGD(p1, 1, out p3);
 	}
 
-	public static string GetItemName(int _1)
+	public static string GetItemName(int p1)
 	{
-		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(_1);
+		ConfigDataItemInfo configDataItemInfo = ConfigDataLoader.Instance.GetConfigDataItemInfo(p1);
 		if (configDataItemInfo == null)
 		{
 			return string.Empty;

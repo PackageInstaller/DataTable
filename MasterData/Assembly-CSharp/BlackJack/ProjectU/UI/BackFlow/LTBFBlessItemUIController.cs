@@ -11,7 +11,7 @@ public class LTBFBlessItemUIController : UIControllerBase
 	[AutoBind("./BGGroup/BannerDummy/BannerDummy1", AutoBindAttribute.InitState.NotInit, false)]
 	public GameObject m_bannerDummy;
 
-	public void FillInfo(ConfigDataBackFlowBlessItemInfo _1)
+	public void FillInfo(ConfigDataBackFlowBlessItemInfo p1)
 	{
 		if (m_bannerDummy.transform.childCount > 0)
 		{
@@ -21,7 +21,7 @@ public class LTBFBlessItemUIController : UIControllerBase
 				Object.Destroy(child.gameObject);
 			}
 		}
-		GameObject asset = AssetUtility.GetAsset<GameObject>(_1.BG);
+		GameObject asset = AssetUtility.GetAsset<GameObject>(p1.BG);
 		if ((bool)asset)
 		{
 			GameObjectUtility.CreateObject(asset, m_bannerDummy.transform);

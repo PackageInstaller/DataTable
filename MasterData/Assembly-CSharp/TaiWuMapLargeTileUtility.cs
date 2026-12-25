@@ -27,244 +27,244 @@ public static class TaiWuMapLargeTileUtility
 
 	private const string LargeTilePrefix = "Large_R";
 
-	public static bool TryGetFootprint(string _1, out int _1, out int _1)
+	public static bool TryGetFootprint(string p1, out int p2, out int p3)
 	{
-		_1 = 1;
-		_1 = 1;
-		if (string.IsNullOrEmpty(_1))
+		p2 = 1;
+		p3 = 1;
+		if (string.IsNullOrEmpty(p1))
 		{
 			return false;
 		}
-		Match match = FootprintPattern.Match(_1);
+		Match match = FootprintPattern.Match(p1);
 		if (!match.Success || !int.TryParse(match.Groups.get_Item(1).Value, out var result) || !int.TryParse(match.Groups.get_Item(2).Value, out var result2) || (result2 <= 1 && result <= 1))
 		{
 			return false;
 		}
-		_1 = Mathf.Max(1, result2);
-		_1 = Mathf.Max(1, result);
+		p2 = Mathf.Max(1, result2);
+		p3 = Mathf.Max(1, result);
 		return true;
 	}
 
-	public static bool IsLargeTileCandidate(Image _1)
+	public static bool IsLargeTileCandidate(Image p1)
 	{
-		int _2;
-		int _3;
-		if (_1 != null && _1.sprite != null)
+		int p2;
+		int p3;
+		if (p1 != null && p1.sprite != null)
 		{
-			return TryGetFootprint(_1.sprite.name, out _2, out _3);
+			return TryGetFootprint(p1.sprite.name, out p2, out p3);
 		}
 		return false;
 	}
 
-	public static bool TryGetRegularTileCoordinates(string _1, out int _1, out int _1)
+	public static bool TryGetRegularTileCoordinates(string p1, out int p2, out int p3)
 	{
-		_1 = -1;
-		_1 = -1;
-		if (string.IsNullOrEmpty(_1) || !_1.StartsWith("Tile_R", StringComparison.Ordinal))
+		p2 = -1;
+		p3 = -1;
+		if (string.IsNullOrEmpty(p1) || !p1.StartsWith("Tile_R", StringComparison.Ordinal))
 		{
 			return false;
 		}
-		int num = _1.IndexOf("_C", "Tile_R".Length, StringComparison.Ordinal);
+		int num = p1.IndexOf("_C", "Tile_R".Length, StringComparison.Ordinal);
 		if (num < 0)
 		{
 			return false;
 		}
-		int num2 = _1.IndexOf('_', num + 2);
+		int num2 = p1.IndexOf('_', num + 2);
 		if (num2 < 0)
 		{
-			num2 = _1.Length;
+			num2 = p1.Length;
 		}
-		string s = _1.Substring("Tile_R".Length, num - "Tile_R".Length);
-		string s2 = _1.Substring(num + 2, num2 - num - 2);
-		if (int.TryParse(s, out _1))
+		string s = p1.Substring("Tile_R".Length, num - "Tile_R".Length);
+		string s2 = p1.Substring(num + 2, num2 - num - 2);
+		if (int.TryParse(s, out p2))
 		{
-			return int.TryParse(s2, out _1);
+			return int.TryParse(s2, out p3);
 		}
 		return false;
 	}
 
-	public static Vector2 CalculateGridPosition(float _1, float _1, float _1, float _1)
+	public static Vector2 CalculateGridPosition(float p1, float p2, float p3, float p4)
 	{
-		return new Vector2((_1 - _1) * _1, (0f - (_1 + _1)) * _1);
+		return new Vector2((p2 - p1) * p3, (0f - (p2 + p1)) * p4);
 	}
 
-	public static Vector2 GetGridOriginOffset(RectTransform _1, float _1, float _1)
+	public static Vector2 GetGridOriginOffset(RectTransform p1, float p2, float p3)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return Vector2.zero;
 		}
-		for (int i = 0; i < _1.childCount; i++)
+		for (int i = 0; i < p1.childCount; i++)
 		{
-			RectTransform rectTransform = _1.GetChild(i) as RectTransform;
-			if (!(rectTransform == null) && TryGetRegularTileCoordinates(rectTransform.name, out var _2, out var _3))
+			RectTransform rectTransform = p1.GetChild(i) as RectTransform;
+			if (!(rectTransform == null) && TryGetRegularTileCoordinates(rectTransform.name, out var p4, out var p5))
 			{
-				return rectTransform.anchoredPosition - CalculateGridPosition(_2, _3, _1, _1);
+				return rectTransform.anchoredPosition - CalculateGridPosition(p4, p5, p2, p3);
 			}
 		}
 		return Vector2.zero;
 	}
 
-	public static Vector2 CalculateLargeTilePosition(RectTransform _1, int _1, int _1, int _1, int _1, float _1, float _1)
+	public static Vector2 CalculateLargeTilePosition(RectTransform p1, int p2, int p3, int p4, int p5, float p6, float p7)
 	{
-		float num = (float)_1 + (float)(Mathf.Max(1, _1) - 1) * 0.5f;
-		float num2 = (float)_1 + (float)(Mathf.Max(1, _1) - 1) * 0.5f;
-		return GetGridOriginOffset(_1, _1, _1) + CalculateGridPosition(num, num2, _1, _1);
+		float p8 = (float)p2 + (float)(Mathf.Max(1, p4) - 1) * 0.5f;
+		float p9 = (float)p3 + (float)(Mathf.Max(1, p5) - 1) * 0.5f;
+		return GetGridOriginOffset(p1, p6, p7) + CalculateGridPosition(p8, p9, p6, p7);
 	}
 
-	public static void FindNearestAnchor(RectTransform _1, Vector2 _1, int _1, int _1, int _1, int _1, float _1, float _1, out int _1, out int _1)
+	public static void FindNearestAnchor(RectTransform p1, Vector2 p2, int p3, int p4, int p5, int p6, float p7, float p8, out int p9, out int p10)
 	{
-		_1 = 0;
-		_1 = 0;
+		p9 = 0;
+		p10 = 0;
 		float num = float.PositiveInfinity;
-		int num2 = Mathf.Max(0, _1 - Mathf.Max(1, _1));
-		int num3 = Mathf.Max(0, _1 - Mathf.Max(1, _1));
+		int num2 = Mathf.Max(0, p3 - Mathf.Max(1, p5));
+		int num3 = Mathf.Max(0, p4 - Mathf.Max(1, p6));
 		for (int i = 0; i <= num2; i++)
 		{
 			for (int j = 0; j <= num3; j++)
 			{
-				float sqrMagnitude = (CalculateLargeTilePosition(_1, i, j, _1, _1, _1, _1) - _1).sqrMagnitude;
+				float sqrMagnitude = (CalculateLargeTilePosition(p1, i, j, p5, p6, p7, p8) - p2).sqrMagnitude;
 				if (!(sqrMagnitude >= num))
 				{
 					num = sqrMagnitude;
-					_1 = i;
-					_1 = j;
+					p9 = i;
+					p10 = j;
 				}
 			}
 		}
 	}
 
-	public static TaiWuMapLargeTile Adopt(Image _1, RectTransform _1, int _1, int _1, float _1, float _1, bool _1)
+	public static TaiWuMapLargeTile Adopt(Image p1, RectTransform p2, int p3, int p4, float p5, float p6, bool p7)
 	{
-		if (_1 == null || _1 == null || !IsLargeTileCandidate(_1))
+		if (p1 == null || p2 == null || !IsLargeTileCandidate(p1))
 		{
 			return null;
 		}
-		RectTransform rectTransform = _1.rectTransform;
+		RectTransform rectTransform = p1.rectTransform;
 		Vector3 position = rectTransform.position;
-		rectTransform.SetParent(_1, worldPositionStays: true);
+		rectTransform.SetParent(p2, worldPositionStays: true);
 		rectTransform.position = position;
-		TaiWuMapLargeTile taiWuMapLargeTile = _1.GetComponent<TaiWuMapLargeTile>();
+		TaiWuMapLargeTile taiWuMapLargeTile = p1.GetComponent<TaiWuMapLargeTile>();
 		if (taiWuMapLargeTile == null)
 		{
-			taiWuMapLargeTile = _1.gameObject.AddComponent<TaiWuMapLargeTile>();
+			taiWuMapLargeTile = p1.gameObject.AddComponent<TaiWuMapLargeTile>();
 		}
-		TryGetFootprint(_1.sprite.name, out var _2, out var _3);
-		int _4 = taiWuMapLargeTile.AnchorRow;
-		int _5 = taiWuMapLargeTile.AnchorColumn;
+		TryGetFootprint(p1.sprite.name, out var p8, out var p9);
+		int p10 = taiWuMapLargeTile.AnchorRow;
+		int p11 = taiWuMapLargeTile.AnchorColumn;
 		Vector2 anchoredPosition = rectTransform.anchoredPosition;
-		if (_1)
+		if (p7)
 		{
-			FindNearestAnchor(_1, rectTransform.anchoredPosition, _1, _1, _2, _3, _1, _1, out _4, out _5);
+			FindNearestAnchor(p2, rectTransform.anchoredPosition, p3, p4, p8, p9, p5, p6, out p10, out p11);
 		}
-		taiWuMapLargeTile.Configure(_4, _5, _2, _3, taiWuMapLargeTile.SiblingOffset, taiWuMapLargeTile.ReserveCoveredCells);
-		taiWuMapLargeTile.PositionOffset = (_1 ? Vector2.zero : (anchoredPosition - CalculateLargeTilePosition(_1, _4, _5, _2, _3, _1, _1)));
-		ApplyLayout(taiWuMapLargeTile, _1, _1, _1, _1, _1);
+		taiWuMapLargeTile.Configure(p10, p11, p8, p9, taiWuMapLargeTile.SiblingOffset, taiWuMapLargeTile.ReserveCoveredCells);
+		taiWuMapLargeTile.PositionOffset = (p7 ? Vector2.zero : (anchoredPosition - CalculateLargeTilePosition(p2, p10, p11, p8, p9, p5, p6)));
+		ApplyLayout(taiWuMapLargeTile, p2, p3, p4, p5, p6);
 		return taiWuMapLargeTile;
 	}
 
-	public static Vector2 GetCurrentPositionOffset(TaiWuMapLargeTile _1, RectTransform _1, float _1, float _1)
+	public static Vector2 GetCurrentPositionOffset(TaiWuMapLargeTile p1, RectTransform p2, float p3, float p4)
 	{
-		if (_1 == null || _1 == null || _1.RectTransform == null)
+		if (p1 == null || p2 == null || p1.RectTransform == null)
 		{
 			return Vector2.zero;
 		}
-		Vector2 vector = CalculateLargeTilePosition(_1, _1.AnchorRow, _1.AnchorColumn, _1.FootprintRows, _1.FootprintColumns, _1, _1);
-		return _1.RectTransform.anchoredPosition - vector;
+		Vector2 vector = CalculateLargeTilePosition(p2, p1.AnchorRow, p1.AnchorColumn, p1.FootprintRows, p1.FootprintColumns, p3, p4);
+		return p1.RectTransform.anchoredPosition - vector;
 	}
 
-	public static void CapturePositionOffset(TaiWuMapLargeTile _1, RectTransform _1, float _1, float _1)
+	public static void CapturePositionOffset(TaiWuMapLargeTile p1, RectTransform p2, float p3, float p4)
 	{
-		if (!(_1 == null) && !(_1 == null))
+		if (!(p1 == null) && !(p2 == null))
 		{
-			_1.PositionOffset = GetCurrentPositionOffset(_1, _1, _1, _1);
+			p1.PositionOffset = GetCurrentPositionOffset(p1, p2, p3, p4);
 		}
 	}
 
-	public static void CapturePositionOffsets(RectTransform _1, float _1, float _1)
+	public static void CapturePositionOffsets(RectTransform p1, float p2, float p3)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		for (int i = 0; i < _1.childCount; i++)
+		for (int i = 0; i < p1.childCount; i++)
 		{
-			TaiWuMapLargeTile component = _1.GetChild(i).GetComponent<TaiWuMapLargeTile>();
+			TaiWuMapLargeTile component = p1.GetChild(i).GetComponent<TaiWuMapLargeTile>();
 			if (component != null)
 			{
-				CapturePositionOffset(component, _1, _1, _1);
+				CapturePositionOffset(component, p1, p2, p3);
 			}
 		}
 	}
 
-	public static void ApplyLayout(TaiWuMapLargeTile _1, RectTransform _1, int _1, int _1, float _1, float _1)
+	public static void ApplyLayout(TaiWuMapLargeTile p1, RectTransform p2, int p3, int p4, float p5, float p6)
 	{
-		if (_1 == null || _1 == null)
+		if (p1 == null || p2 == null)
 		{
 			return;
 		}
-		Image tileImage = _1.TileImage;
-		RectTransform rectTransform = _1.RectTransform;
+		Image tileImage = p1.TileImage;
+		RectTransform rectTransform = p1.RectTransform;
 		if (!(tileImage == null) && !(tileImage.sprite == null) && !(rectTransform == null))
 		{
-			_1.FootprintRows = Mathf.Clamp(_1.FootprintRows, 1, Mathf.Max(1, _1));
-			_1.FootprintColumns = Mathf.Clamp(_1.FootprintColumns, 1, Mathf.Max(1, _1));
-			_1.AnchorRow = Mathf.Clamp(_1.AnchorRow, 0, Mathf.Max(0, _1 - _1.FootprintRows));
-			_1.AnchorColumn = Mathf.Clamp(_1.AnchorColumn, 0, Mathf.Max(0, _1 - _1.FootprintColumns));
-			if (rectTransform.parent != _1)
+			p1.FootprintRows = Mathf.Clamp(p1.FootprintRows, 1, Mathf.Max(1, p3));
+			p1.FootprintColumns = Mathf.Clamp(p1.FootprintColumns, 1, Mathf.Max(1, p4));
+			p1.AnchorRow = Mathf.Clamp(p1.AnchorRow, 0, Mathf.Max(0, p3 - p1.FootprintRows));
+			p1.AnchorColumn = Mathf.Clamp(p1.AnchorColumn, 0, Mathf.Max(0, p4 - p1.FootprintColumns));
+			if (rectTransform.parent != p2)
 			{
-				rectTransform.SetParent(_1, worldPositionStays: false);
+				rectTransform.SetParent(p2, worldPositionStays: false);
 			}
-			Vector2 anchorMax = (rectTransform.anchorMin = FindRegularTileAnchor(_1));
+			Vector2 anchorMax = (rectTransform.anchorMin = FindRegularTileAnchor(p2));
 			rectTransform.anchorMax = anchorMax;
 			rectTransform.pivot = new Vector2(0.5f, 0.5f);
-			rectTransform.anchoredPosition = CalculateLargeTilePosition(_1, _1.AnchorRow, _1.AnchorColumn, _1.FootprintRows, _1.FootprintColumns, _1, _1) + _1.PositionOffset;
+			rectTransform.anchoredPosition = CalculateLargeTilePosition(p2, p1.AnchorRow, p1.AnchorColumn, p1.FootprintRows, p1.FootprintColumns, p5, p6) + p1.PositionOffset;
 			rectTransform.sizeDelta = new Vector2(tileImage.sprite.rect.width, tileImage.sprite.rect.height);
 			rectTransform.localScale = Vector3.one;
 			rectTransform.localRotation = Quaternion.identity;
 			tileImage.type = Image.Type.Simple;
 			tileImage.preserveAspect = false;
 			tileImage.raycastTarget = false;
-			_1.gameObject.name = string.Format("{0}{1:D2}_C{2:D2}_{3}X{4}_{5}", "Large_R", _1.AnchorRow, _1.AnchorColumn, _1.FootprintColumns, _1.FootprintRows, tileImage.sprite.name);
+			p1.gameObject.name = string.Format("{0}{1:D2}_C{2:D2}_{3}X{4}_{5}", "Large_R", p1.AnchorRow, p1.AnchorColumn, p1.FootprintColumns, p1.FootprintRows, tileImage.sprite.name);
 		}
 	}
 
-	public static void RefreshAndSort(RectTransform _1, int _1, int _1, float _1, float _1)
+	public static void RefreshAndSort(RectTransform p1, int p2, int p3, float p4, float p5)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		TaiWuMapLargeTile[] componentsInChildren = _1.GetComponentsInChildren<TaiWuMapLargeTile>(includeInactive: true);
+		TaiWuMapLargeTile[] componentsInChildren = p1.GetComponentsInChildren<TaiWuMapLargeTile>(includeInactive: true);
 		foreach (TaiWuMapLargeTile taiWuMapLargeTile in componentsInChildren)
 		{
-			if (!(taiWuMapLargeTile.transform.parent != _1))
+			if (!(taiWuMapLargeTile.transform.parent != p1))
 			{
-				ApplyLayout(taiWuMapLargeTile, _1, _1, _1, _1, _1);
+				ApplyLayout(taiWuMapLargeTile, p1, p2, p3, p4, p5);
 			}
 		}
-		SortChildren(_1);
+		SortChildren(p1);
 	}
 
-	public static void SortChildren(RectTransform _1)
+	public static void SortChildren(RectTransform p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
 		Dictionary<RectTransform, Vector3> dictionary = new Dictionary<RectTransform, Vector3>();
 		List<SortEntry> list = new List<SortEntry>();
-		for (int i = 0; i < _1.childCount; i++)
+		for (int i = 0; i < p1.childCount; i++)
 		{
-			Transform child = _1.GetChild(i);
+			Transform child = p1.GetChild(i);
 			RectTransform rectTransform = child as RectTransform;
 			if (rectTransform != null)
 			{
 				dictionary.set_Item(rectTransform, rectTransform.anchoredPosition3D);
 			}
 			TaiWuMapLargeTile component = child.GetComponent<TaiWuMapLargeTile>();
-			int _2;
-			int _3;
+			int p2;
+			int p3;
 			if (component != null)
 			{
 				int num = component.AnchorRow + component.FootprintRows - 1;
@@ -279,14 +279,14 @@ public static class TaiWuMapLargeTileUtility
 					isLarge = true
 				});
 			}
-			else if (TryGetRegularTileCoordinates(child.name, out _2, out _3))
+			else if (TryGetRegularTileCoordinates(child.name, out p2, out p3))
 			{
 				TaiWuMapTileLayerOffset component2 = child.GetComponent<TaiWuMapTileLayerOffset>();
 				list.Add(new SortEntry
 				{
 					transform = child,
-					depth = _2 + _3,
-					column = _3,
+					depth = p2 + p3,
+					column = p3,
 					originalIndex = i,
 					siblingOffset = ((component2 != null) ? component2.SiblingOffset : 0)
 				});
@@ -321,7 +321,7 @@ public static class TaiWuMapLargeTileUtility
 			SortEntry sortEntry = list.get_Item(num4);
 			if (sortEntry.siblingOffset != 0)
 			{
-				int siblingIndex = Mathf.Clamp(sortEntry.transform.GetSiblingIndex() + sortEntry.siblingOffset, 0, _1.childCount - 1);
+				int siblingIndex = Mathf.Clamp(sortEntry.transform.GetSiblingIndex() + sortEntry.siblingOffset, 0, p1.childCount - 1);
 				sortEntry.transform.SetSiblingIndex(siblingIndex);
 			}
 		}
@@ -335,16 +335,16 @@ public static class TaiWuMapLargeTileUtility
 		}
 	}
 
-	private static Vector2 FindRegularTileAnchor(RectTransform _1)
+	private static Vector2 FindRegularTileAnchor(RectTransform p1)
 	{
-		for (int i = 0; i < _1.childCount; i++)
+		for (int i = 0; i < p1.childCount; i++)
 		{
-			RectTransform rectTransform = _1.GetChild(i) as RectTransform;
+			RectTransform rectTransform = p1.GetChild(i) as RectTransform;
 			if (rectTransform != null && TryGetRegularTileCoordinates(rectTransform.name, out var _, out var _))
 			{
 				return rectTransform.anchorMin;
 			}
 		}
-		return _1.pivot;
+		return p1.pivot;
 	}
 }

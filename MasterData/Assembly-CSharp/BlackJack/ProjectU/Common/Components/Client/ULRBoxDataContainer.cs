@@ -4,11 +4,11 @@ namespace BlackJack.ProjectU.Common.Components.Client;
 
 public sealed class ULRBoxDataContainer : ULRBoxDataContainerBase, IULRBoxDataContainer, IULRBoxDataContainerBase
 {
-	private ULRBoxDataSection _0024Pgb;
+	private ULRBoxDataSection _0024nGb;
 
-	public override void _0024qfD(ULRBoxDataSectionBase _1)
+	public override void _0024sgD(ULRBoxDataSectionBase p1)
 	{
-		base._0024qfD(_1);
-		_0024Pgb = _1 as ULRBoxDataSection;
+		base._0024sgD(p1);
+		_0024nGb = p1 as ULRBoxDataSection;
 	}
 }

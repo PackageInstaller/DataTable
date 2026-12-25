@@ -31,36 +31,36 @@ public class CharacterEvaluateWeaponTipItem : UIControllerBase
 	[AutoBind("./Recommend", AutoBindAttribute.InitState.NotInit, false)]
 	public CommonUIStateController m_stateRec;
 
-	public void Show(CharacterUtil.EvaluateLv _1, Rarity _1, int _1, ConfigDataCharacterEvaluateInfo _1, IStaticActor _1)
+	public void Show(CharacterUtil.EvaluateLv p1, Rarity p2, int p3, ConfigDataCharacterEvaluateInfo p4, IStaticActor p5)
 	{
-		CharacterUtil.EvaluateLv evaluateLv = _1;
-		int num = _1;
-		if (_1 != null && _1.WeaponQuality.Count > 0)
+		CharacterUtil.EvaluateLv p6 = p1;
+		int p7 = p3;
+		if (p4 != null && p4.WeaponQuality.Count > 0)
 		{
-			num = ((_1._0024EFC() != Rarity.Rarity_R) ? _1.WeaponQuality.get_Item(0) : _1.WeaponQualityR.get_Item(0));
-			evaluateLv = CharacterUtil.EvaluateLv.A;
+			p7 = ((p5._0024aGC() != Rarity.Rarity_R) ? p4.WeaponQuality.get_Item(0) : p4.WeaponQualityR.get_Item(0));
+			p6 = CharacterUtil.EvaluateLv.A;
 		}
-		string text = ConfigDataUtils._0024MGb(_1._0024siC().NameStrKey);
-		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = _1._0024SiC(num);
+		string text = ConfigDataUtils._0024Shb(p5._0024ojC().NameStrKey);
+		ConfigDataWeaponGradeInfo configDataWeaponGradeInfo = p5._0024OjC(p7);
 		string text2 = text;
 		if (configDataWeaponGradeInfo != null)
 		{
-			text2 = ConfigDataUtils._0024MGb(configDataWeaponGradeInfo.NameStrKey);
+			text2 = ConfigDataUtils._0024Shb(configDataWeaponGradeInfo.NameStrKey);
 		}
-		UIUtility.SetRareImg(m_imgQualityCur, _1);
+		UIUtility.SetRareImg(m_imgQualityCur, p2);
 		Text txtCur = m_txtCur;
 		string text3 = (m_txtCurRed.text = text);
 		txtCur.text = text3;
-		CharacterEvaluateTipUIController.SetELvState(m_stateCur, _1);
+		CharacterEvaluateTipUIController.SetELvState(m_stateCur, p1);
 		if (configDataWeaponGradeInfo != null)
 		{
 			UIUtility.SetRareImg(m_imgQualityNext, configDataWeaponGradeInfo.Rarity);
 		}
 		else
 		{
-			UIUtility.SetRareImg(m_imgQualityNext, _1);
+			UIUtility.SetRareImg(m_imgQualityNext, p2);
 		}
 		m_txtNext.text = text2;
-		CharacterEvaluateTipUIController.SetELvState(m_stateRec, evaluateLv);
+		CharacterEvaluateTipUIController.SetELvState(m_stateRec, p6);
 	}
 }

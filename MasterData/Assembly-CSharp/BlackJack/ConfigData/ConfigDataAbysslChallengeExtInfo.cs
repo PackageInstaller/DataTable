@@ -255,9 +255,9 @@ public sealed class ConfigDataAbysslChallengeExtInfo : IMessage<ConfigDataAbyssl
 		return SweepGroupInfo;
 	}
 
-	public int GetNextSweepStage(int _1)
+	public int GetNextSweepStage(int p1)
 	{
-		int num = SweepGroupInfo.FindIndex((ConfigDataAbysslChallengeSweepInfo configDataAbysslChallengeSweepInfo) => configDataAbysslChallengeSweepInfo.ID == _1);
+		int num = SweepGroupInfo.FindIndex((ConfigDataAbysslChallengeSweepInfo configDataAbysslChallengeSweepInfo) => configDataAbysslChallengeSweepInfo.ID == p1);
 		if (num <= 0)
 		{
 			return 0;
@@ -265,17 +265,17 @@ public sealed class ConfigDataAbysslChallengeExtInfo : IMessage<ConfigDataAbyssl
 		return SweepGroupInfo.get_Item(num - 1).ID;
 	}
 
-	public void InitDamageGroupInfo(IEnumerable<ConfigDataAbysslChallengeDamageInfo> _1)
+	public void InitDamageGroupInfo(IEnumerable<ConfigDataAbysslChallengeDamageInfo> p1)
 	{
 		DamageGroupInfo.Clear();
-		DamageGroupInfo.AddRange(_1);
+		DamageGroupInfo.AddRange(p1);
 		DamageGroupInfo.Sort((ConfigDataAbysslChallengeDamageInfo configDataAbysslChallengeDamageInfo, ConfigDataAbysslChallengeDamageInfo configDataAbysslChallengeDamageInfo2) => configDataAbysslChallengeDamageInfo.StageIndex.CompareTo(configDataAbysslChallengeDamageInfo2.StageIndex));
 	}
 
-	public void InitSweepGroupInfo(IEnumerable<ConfigDataAbysslChallengeSweepInfo> _1)
+	public void InitSweepGroupInfo(IEnumerable<ConfigDataAbysslChallengeSweepInfo> p1)
 	{
 		SweepGroupInfo.Clear();
-		SweepGroupInfo.AddRange(_1);
+		SweepGroupInfo.AddRange(p1);
 		SweepGroupInfo.Sort((ConfigDataAbysslChallengeSweepInfo configDataAbysslChallengeSweepInfo, ConfigDataAbysslChallengeSweepInfo configDataAbysslChallengeSweepInfo2) => configDataAbysslChallengeSweepInfo.StageDamage.CompareTo(configDataAbysslChallengeSweepInfo2.StageDamage));
 	}
 
@@ -285,24 +285,24 @@ public sealed class ConfigDataAbysslChallengeExtInfo : IMessage<ConfigDataAbyssl
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataAbysslChallengeExtInfo(ConfigDataAbysslChallengeExtInfo _1)
+	public ConfigDataAbysslChallengeExtInfo(ConfigDataAbysslChallengeExtInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		NewHardStartTime_ = _1.NewHardStartTime_;
-		NewHardOpenConds_ = _1.NewHardOpenConds_.Clone();
-		NewHardOpenPeriod_ = _1.NewHardOpenPeriod_;
-		NewHardFirstHalf_ = _1.NewHardFirstHalf_;
-		NewHardSecondHalf_ = _1.NewHardSecondHalf_;
-		FormationMode_ = _1.FormationMode_;
-		NewHardDamageGroupId_ = _1.NewHardDamageGroupId_;
-		NewHardSweepGroupId_ = _1.NewHardSweepGroupId_;
-		NewHardSweepNum_ = _1.NewHardSweepNum_;
-		SweepRewards_ = _1.SweepRewards_.Clone();
-		NewHardRankType_ = _1.NewHardRankType_;
-		NewHardES_ = _1.NewHardES_;
-		DropSoalPreviewList_ = _1.DropSoalPreviewList_.Clone();
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		NewHardStartTime_ = p1.NewHardStartTime_;
+		NewHardOpenConds_ = p1.NewHardOpenConds_.Clone();
+		NewHardOpenPeriod_ = p1.NewHardOpenPeriod_;
+		NewHardFirstHalf_ = p1.NewHardFirstHalf_;
+		NewHardSecondHalf_ = p1.NewHardSecondHalf_;
+		FormationMode_ = p1.FormationMode_;
+		NewHardDamageGroupId_ = p1.NewHardDamageGroupId_;
+		NewHardSweepGroupId_ = p1.NewHardSweepGroupId_;
+		NewHardSweepNum_ = p1.NewHardSweepNum_;
+		SweepRewards_ = p1.SweepRewards_.Clone();
+		NewHardRankType_ = p1.NewHardRankType_;
+		NewHardES_ = p1.NewHardES_;
+		DropSoalPreviewList_ = p1.DropSoalPreviewList_.Clone();
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -312,79 +312,79 @@ public sealed class ConfigDataAbysslChallengeExtInfo : IMessage<ConfigDataAbyssl
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataAbysslChallengeExtInfo);
+		return Equals(p1 as ConfigDataAbysslChallengeExtInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataAbysslChallengeExtInfo _1)
+	public bool Equals(ConfigDataAbysslChallengeExtInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (NewHardStartTime != _1.NewHardStartTime)
+		if (NewHardStartTime != p1.NewHardStartTime)
 		{
 			return false;
 		}
-		if (!NewHardOpenConds_.Equals(_1.NewHardOpenConds_))
+		if (!NewHardOpenConds_.Equals(p1.NewHardOpenConds_))
 		{
 			return false;
 		}
-		if (NewHardOpenPeriod != _1.NewHardOpenPeriod)
+		if (NewHardOpenPeriod != p1.NewHardOpenPeriod)
 		{
 			return false;
 		}
-		if (NewHardFirstHalf != _1.NewHardFirstHalf)
+		if (NewHardFirstHalf != p1.NewHardFirstHalf)
 		{
 			return false;
 		}
-		if (NewHardSecondHalf != _1.NewHardSecondHalf)
+		if (NewHardSecondHalf != p1.NewHardSecondHalf)
 		{
 			return false;
 		}
-		if (FormationMode != _1.FormationMode)
+		if (FormationMode != p1.FormationMode)
 		{
 			return false;
 		}
-		if (NewHardDamageGroupId != _1.NewHardDamageGroupId)
+		if (NewHardDamageGroupId != p1.NewHardDamageGroupId)
 		{
 			return false;
 		}
-		if (NewHardSweepGroupId != _1.NewHardSweepGroupId)
+		if (NewHardSweepGroupId != p1.NewHardSweepGroupId)
 		{
 			return false;
 		}
-		if (NewHardSweepNum != _1.NewHardSweepNum)
+		if (NewHardSweepNum != p1.NewHardSweepNum)
 		{
 			return false;
 		}
-		if (!SweepRewards_.Equals(_1.SweepRewards_))
+		if (!SweepRewards_.Equals(p1.SweepRewards_))
 		{
 			return false;
 		}
-		if (NewHardRankType != _1.NewHardRankType)
+		if (NewHardRankType != p1.NewHardRankType)
 		{
 			return false;
 		}
-		if (NewHardES != _1.NewHardES)
+		if (NewHardES != p1.NewHardES)
 		{
 			return false;
 		}
-		if (!DropSoalPreviewList_.Equals(_1.DropSoalPreviewList_))
+		if (!DropSoalPreviewList_.Equals(p1.DropSoalPreviewList_))
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -452,69 +452,69 @@ public sealed class ConfigDataAbysslChallengeExtInfo : IMessage<ConfigDataAbyssl
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (NewHardStartTime.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(NewHardStartTime);
+			p1.WriteRawTag(26);
+			p1.WriteString(NewHardStartTime);
 		}
-		NewHardOpenConds_.WriteTo(_1, _repeated_NewHardOpenConds_codec);
+		NewHardOpenConds_.WriteTo(p1, _repeated_NewHardOpenConds_codec);
 		if (NewHardOpenPeriod != 0)
 		{
-			_1.WriteRawTag(40);
-			_1.WriteInt32(NewHardOpenPeriod);
+			p1.WriteRawTag(40);
+			p1.WriteInt32(NewHardOpenPeriod);
 		}
 		if (NewHardFirstHalf != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(NewHardFirstHalf);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(NewHardFirstHalf);
 		}
 		if (NewHardSecondHalf != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(NewHardSecondHalf);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(NewHardSecondHalf);
 		}
 		if (FormationMode != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(FormationMode);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(FormationMode);
 		}
 		if (NewHardDamageGroupId != 0)
 		{
-			_1.WriteRawTag(72);
-			_1.WriteInt32(NewHardDamageGroupId);
+			p1.WriteRawTag(72);
+			p1.WriteInt32(NewHardDamageGroupId);
 		}
 		if (NewHardSweepGroupId != 0)
 		{
-			_1.WriteRawTag(80);
-			_1.WriteInt32(NewHardSweepGroupId);
+			p1.WriteRawTag(80);
+			p1.WriteInt32(NewHardSweepGroupId);
 		}
 		if (NewHardSweepNum != 0)
 		{
-			_1.WriteRawTag(88);
-			_1.WriteInt32(NewHardSweepNum);
+			p1.WriteRawTag(88);
+			p1.WriteInt32(NewHardSweepNum);
 		}
-		SweepRewards_.WriteTo(_1, _repeated_SweepRewards_codec);
+		SweepRewards_.WriteTo(p1, _repeated_SweepRewards_codec);
 		if (NewHardRankType != RankingListType.RankingListType_None)
 		{
-			_1.WriteRawTag(104);
-			_1.WriteEnum((int)NewHardRankType);
+			p1.WriteRawTag(104);
+			p1.WriteEnum((int)NewHardRankType);
 		}
 		if (NewHardES != EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			_1.WriteRawTag(112);
-			_1.WriteEnum((int)NewHardES);
+			p1.WriteRawTag(112);
+			p1.WriteEnum((int)NewHardES);
 		}
-		DropSoalPreviewList_.WriteTo(_1, _repeated_DropSoalPreviewList_codec);
+		DropSoalPreviewList_.WriteTo(p1, _repeated_DropSoalPreviewList_codec);
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -577,24 +577,24 @@ public sealed class ConfigDataAbysslChallengeExtInfo : IMessage<ConfigDataAbyssl
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataAbysslChallengeExtInfo _1)
+	public void MergeFrom(ConfigDataAbysslChallengeExtInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.NewHardStartTime.Length != 0)
+		if (p1.NewHardStartTime.Length != 0)
 		{
-			NewHardStartTime = _1.NewHardStartTime;
+			NewHardStartTime = p1.NewHardStartTime;
 		}
 		if (NewHardOpenConds_ == CommonFields.DefaultConditionInfos)
 		{
 			NewHardOpenConds_ = CommonFields.TempConditionInfos;
-			NewHardOpenConds_.Add(_1.NewHardOpenConds_);
+			NewHardOpenConds_.Add(p1.NewHardOpenConds_);
 			if (NewHardOpenConds_.Count != 0)
 			{
 				CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -606,40 +606,40 @@ public sealed class ConfigDataAbysslChallengeExtInfo : IMessage<ConfigDataAbyssl
 		}
 		else
 		{
-			NewHardOpenConds_.Add(_1.NewHardOpenConds_);
+			NewHardOpenConds_.Add(p1.NewHardOpenConds_);
 		}
-		if (_1.NewHardOpenPeriod != 0)
+		if (p1.NewHardOpenPeriod != 0)
 		{
-			NewHardOpenPeriod = _1.NewHardOpenPeriod;
+			NewHardOpenPeriod = p1.NewHardOpenPeriod;
 		}
-		if (_1.NewHardFirstHalf != 0)
+		if (p1.NewHardFirstHalf != 0)
 		{
-			NewHardFirstHalf = _1.NewHardFirstHalf;
+			NewHardFirstHalf = p1.NewHardFirstHalf;
 		}
-		if (_1.NewHardSecondHalf != 0)
+		if (p1.NewHardSecondHalf != 0)
 		{
-			NewHardSecondHalf = _1.NewHardSecondHalf;
+			NewHardSecondHalf = p1.NewHardSecondHalf;
 		}
-		if (_1.FormationMode != 0)
+		if (p1.FormationMode != 0)
 		{
-			FormationMode = _1.FormationMode;
+			FormationMode = p1.FormationMode;
 		}
-		if (_1.NewHardDamageGroupId != 0)
+		if (p1.NewHardDamageGroupId != 0)
 		{
-			NewHardDamageGroupId = _1.NewHardDamageGroupId;
+			NewHardDamageGroupId = p1.NewHardDamageGroupId;
 		}
-		if (_1.NewHardSweepGroupId != 0)
+		if (p1.NewHardSweepGroupId != 0)
 		{
-			NewHardSweepGroupId = _1.NewHardSweepGroupId;
+			NewHardSweepGroupId = p1.NewHardSweepGroupId;
 		}
-		if (_1.NewHardSweepNum != 0)
+		if (p1.NewHardSweepNum != 0)
 		{
-			NewHardSweepNum = _1.NewHardSweepNum;
+			NewHardSweepNum = p1.NewHardSweepNum;
 		}
 		if (SweepRewards_ == CommonFields.DefaultSweepRewardInfos)
 		{
 			SweepRewards_ = CommonFields.TempSweepRewardInfos;
-			SweepRewards_.Add(_1.SweepRewards_);
+			SweepRewards_.Add(p1.SweepRewards_);
 			if (SweepRewards_.Count != 0)
 			{
 				CommonFields.TempSweepRewardInfos = new RepeatedField<SweepRewardInfo>();
@@ -651,20 +651,20 @@ public sealed class ConfigDataAbysslChallengeExtInfo : IMessage<ConfigDataAbyssl
 		}
 		else
 		{
-			SweepRewards_.Add(_1.SweepRewards_);
+			SweepRewards_.Add(p1.SweepRewards_);
 		}
-		if (_1.NewHardRankType != RankingListType.RankingListType_None)
+		if (p1.NewHardRankType != RankingListType.RankingListType_None)
 		{
-			NewHardRankType = _1.NewHardRankType;
+			NewHardRankType = p1.NewHardRankType;
 		}
-		if (_1.NewHardES != EquipSeparatorType.EquipSeparatorType_Unknow)
+		if (p1.NewHardES != EquipSeparatorType.EquipSeparatorType_Unknow)
 		{
-			NewHardES = _1.NewHardES;
+			NewHardES = p1.NewHardES;
 		}
 		if (DropSoalPreviewList_ == CommonFields.DefaultACNHDropSoalPreInfos)
 		{
 			DropSoalPreviewList_ = CommonFields.TempACNHDropSoalPreInfos;
-			DropSoalPreviewList_.Add(_1.DropSoalPreviewList_);
+			DropSoalPreviewList_.Add(p1.DropSoalPreviewList_);
 			if (DropSoalPreviewList_.Count != 0)
 			{
 				CommonFields.TempACNHDropSoalPreInfos = new RepeatedField<ACNHDropSoalPreInfo>();
@@ -676,33 +676,33 @@ public sealed class ConfigDataAbysslChallengeExtInfo : IMessage<ConfigDataAbyssl
 		}
 		else
 		{
-			DropSoalPreviewList_.Add(_1.DropSoalPreviewList_);
+			DropSoalPreviewList_.Add(p1.DropSoalPreviewList_);
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				NewHardStartTime = string.Intern(_1.ReadString());
+				NewHardStartTime = string.Intern(p1.ReadString());
 				break;
 			case 34u:
 				if (NewHardOpenConds_ == CommonFields.DefaultConditionInfos)
 				{
 					NewHardOpenConds_ = CommonFields.TempConditionInfos;
-					NewHardOpenConds_.AddEntriesFrom(_1, _repeated_NewHardOpenConds_codec);
+					NewHardOpenConds_.AddEntriesFrom(p1, _repeated_NewHardOpenConds_codec);
 					if (NewHardOpenConds_.Count != 0)
 					{
 						CommonFields.TempConditionInfos = new RepeatedField<ConditionInfo>();
@@ -714,35 +714,35 @@ public sealed class ConfigDataAbysslChallengeExtInfo : IMessage<ConfigDataAbyssl
 				}
 				else
 				{
-					NewHardOpenConds_.AddEntriesFrom(_1, _repeated_NewHardOpenConds_codec);
+					NewHardOpenConds_.AddEntriesFrom(p1, _repeated_NewHardOpenConds_codec);
 				}
 				break;
 			case 40u:
-				NewHardOpenPeriod = _1.ReadInt32();
+				NewHardOpenPeriod = p1.ReadInt32();
 				break;
 			case 48u:
-				NewHardFirstHalf = _1.ReadInt32();
+				NewHardFirstHalf = p1.ReadInt32();
 				break;
 			case 56u:
-				NewHardSecondHalf = _1.ReadInt32();
+				NewHardSecondHalf = p1.ReadInt32();
 				break;
 			case 64u:
-				FormationMode = _1.ReadInt32();
+				FormationMode = p1.ReadInt32();
 				break;
 			case 72u:
-				NewHardDamageGroupId = _1.ReadInt32();
+				NewHardDamageGroupId = p1.ReadInt32();
 				break;
 			case 80u:
-				NewHardSweepGroupId = _1.ReadInt32();
+				NewHardSweepGroupId = p1.ReadInt32();
 				break;
 			case 88u:
-				NewHardSweepNum = _1.ReadInt32();
+				NewHardSweepNum = p1.ReadInt32();
 				break;
 			case 98u:
 				if (SweepRewards_ == CommonFields.DefaultSweepRewardInfos)
 				{
 					SweepRewards_ = CommonFields.TempSweepRewardInfos;
-					SweepRewards_.AddEntriesFrom(_1, _repeated_SweepRewards_codec);
+					SweepRewards_.AddEntriesFrom(p1, _repeated_SweepRewards_codec);
 					if (SweepRewards_.Count != 0)
 					{
 						CommonFields.TempSweepRewardInfos = new RepeatedField<SweepRewardInfo>();
@@ -754,20 +754,20 @@ public sealed class ConfigDataAbysslChallengeExtInfo : IMessage<ConfigDataAbyssl
 				}
 				else
 				{
-					SweepRewards_.AddEntriesFrom(_1, _repeated_SweepRewards_codec);
+					SweepRewards_.AddEntriesFrom(p1, _repeated_SweepRewards_codec);
 				}
 				break;
 			case 104u:
-				NewHardRankType_ = (RankingListType)_1.ReadEnum();
+				NewHardRankType_ = (RankingListType)p1.ReadEnum();
 				break;
 			case 112u:
-				NewHardES_ = (EquipSeparatorType)_1.ReadEnum();
+				NewHardES_ = (EquipSeparatorType)p1.ReadEnum();
 				break;
 			case 122u:
 				if (DropSoalPreviewList_ == CommonFields.DefaultACNHDropSoalPreInfos)
 				{
 					DropSoalPreviewList_ = CommonFields.TempACNHDropSoalPreInfos;
-					DropSoalPreviewList_.AddEntriesFrom(_1, _repeated_DropSoalPreviewList_codec);
+					DropSoalPreviewList_.AddEntriesFrom(p1, _repeated_DropSoalPreviewList_codec);
 					if (DropSoalPreviewList_.Count != 0)
 					{
 						CommonFields.TempACNHDropSoalPreInfos = new RepeatedField<ACNHDropSoalPreInfo>();
@@ -779,7 +779,7 @@ public sealed class ConfigDataAbysslChallengeExtInfo : IMessage<ConfigDataAbyssl
 				}
 				else
 				{
-					DropSoalPreviewList_.AddEntriesFrom(_1, _repeated_DropSoalPreviewList_codec);
+					DropSoalPreviewList_.AddEntriesFrom(p1, _repeated_DropSoalPreviewList_codec);
 				}
 				break;
 			}

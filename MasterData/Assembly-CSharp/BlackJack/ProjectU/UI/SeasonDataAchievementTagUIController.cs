@@ -37,19 +37,19 @@ public class SeasonDataAchievementTagUIController : UIControllerBase
 		m_btn.AddClickListener(OnBtnClick);
 	}
 
-	public void UpdateInfo(int _1, bool _1)
+	public void UpdateInfo(int p1, bool p2)
 	{
-		TagId = _1;
-		IsSelected = _1;
-		ConfigDataPeakArenaAchieveTagInfo configDataPeakArenaAchieveTagInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaAchieveTagInfo(_1);
+		TagId = p1;
+		IsSelected = p2;
+		ConfigDataPeakArenaAchieveTagInfo configDataPeakArenaAchieveTagInfo = ConfigDataLoader.Instance.GetConfigDataPeakArenaAchieveTagInfo(p1);
 		if (!string.IsNullOrEmpty(configDataPeakArenaAchieveTagInfo.TagImage))
 		{
 			m_tagImg.SetSpriteSafely(AssetUtility.GetSprite(configDataPeakArenaAchieveTagInfo.TagImage));
 		}
 		m_tagText.SetTextSafely(configDataPeakArenaAchieveTagInfo.TagContent);
 		m_tagText.SetOutlinesColor(configDataPeakArenaAchieveTagInfo.OutlineColor);
-		m_showingGo.SetActiveSafely(_1);
-		m_selectedGo.SetActiveSafely(_1);
+		m_showingGo.SetActiveSafely(p2);
+		m_selectedGo.SetActiveSafely(p2);
 	}
 
 	private void OnBtnClick()

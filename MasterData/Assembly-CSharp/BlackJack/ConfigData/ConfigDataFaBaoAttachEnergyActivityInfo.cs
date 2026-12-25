@@ -139,17 +139,17 @@ public sealed class ConfigDataFaBaoAttachEnergyActivityInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataFaBaoAttachEnergyActivityInfo(ConfigDataFaBaoAttachEnergyActivityInfo _1)
+	public ConfigDataFaBaoAttachEnergyActivityInfo(ConfigDataFaBaoAttachEnergyActivityInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		ActivityId_ = _1.ActivityId_;
-		ActivityMode_ = _1.ActivityMode_;
-		Params_ = _1.Params_.Clone();
-		StartHours_ = _1.StartHours_;
-		EndHours_ = _1.EndHours_;
-		AttachEnergyId_ = _1.AttachEnergyId_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		ActivityId_ = p1.ActivityId_;
+		ActivityMode_ = p1.ActivityMode_;
+		Params_ = p1.Params_.Clone();
+		StartHours_ = p1.StartHours_;
+		EndHours_ = p1.EndHours_;
+		AttachEnergyId_ = p1.AttachEnergyId_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -159,51 +159,51 @@ public sealed class ConfigDataFaBaoAttachEnergyActivityInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataFaBaoAttachEnergyActivityInfo);
+		return Equals(p1 as ConfigDataFaBaoAttachEnergyActivityInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataFaBaoAttachEnergyActivityInfo _1)
+	public bool Equals(ConfigDataFaBaoAttachEnergyActivityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (ActivityId != _1.ActivityId)
+		if (ActivityId != p1.ActivityId)
 		{
 			return false;
 		}
-		if (ActivityMode != _1.ActivityMode)
+		if (ActivityMode != p1.ActivityMode)
 		{
 			return false;
 		}
-		if (!Params_.Equals(_1.Params_))
+		if (!Params_.Equals(p1.Params_))
 		{
 			return false;
 		}
-		if (StartHours != _1.StartHours)
+		if (StartHours != p1.StartHours)
 		{
 			return false;
 		}
-		if (EndHours != _1.EndHours)
+		if (EndHours != p1.EndHours)
 		{
 			return false;
 		}
-		if (AttachEnergyId != _1.AttachEnergyId)
+		if (AttachEnergyId != p1.AttachEnergyId)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -249,42 +249,42 @@ public sealed class ConfigDataFaBaoAttachEnergyActivityInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (ActivityId != 0)
 		{
-			_1.WriteRawTag(24);
-			_1.WriteInt32(ActivityId);
+			p1.WriteRawTag(24);
+			p1.WriteInt32(ActivityId);
 		}
 		if (ActivityMode != FaBaoActivityModeType.FaBaoActivityModeType_Unknow)
 		{
-			_1.WriteRawTag(32);
-			_1.WriteEnum((int)ActivityMode);
+			p1.WriteRawTag(32);
+			p1.WriteEnum((int)ActivityMode);
 		}
-		Params_.WriteTo(_1, _repeated_Params_codec);
+		Params_.WriteTo(p1, _repeated_Params_codec);
 		if (StartHours != 0)
 		{
-			_1.WriteRawTag(48);
-			_1.WriteInt32(StartHours);
+			p1.WriteRawTag(48);
+			p1.WriteInt32(StartHours);
 		}
 		if (EndHours != 0)
 		{
-			_1.WriteRawTag(56);
-			_1.WriteInt32(EndHours);
+			p1.WriteRawTag(56);
+			p1.WriteInt32(EndHours);
 		}
 		if (AttachEnergyId != 0)
 		{
-			_1.WriteRawTag(64);
-			_1.WriteInt32(AttachEnergyId);
+			p1.WriteRawTag(64);
+			p1.WriteInt32(AttachEnergyId);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -325,28 +325,28 @@ public sealed class ConfigDataFaBaoAttachEnergyActivityInfo : IMessage<ConfigDat
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataFaBaoAttachEnergyActivityInfo _1)
+	public void MergeFrom(ConfigDataFaBaoAttachEnergyActivityInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return;
 		}
-		if (_1.ID != 0)
+		if (p1.ID != 0)
 		{
-			ID = _1.ID;
+			ID = p1.ID;
 		}
-		if (_1.ActivityId != 0)
+		if (p1.ActivityId != 0)
 		{
-			ActivityId = _1.ActivityId;
+			ActivityId = p1.ActivityId;
 		}
-		if (_1.ActivityMode != FaBaoActivityModeType.FaBaoActivityModeType_Unknow)
+		if (p1.ActivityMode != FaBaoActivityModeType.FaBaoActivityModeType_Unknow)
 		{
-			ActivityMode = _1.ActivityMode;
+			ActivityMode = p1.ActivityMode;
 		}
 		if (Params_ == CommonFields.DefaultInts)
 		{
 			Params_ = CommonFields.TempInts;
-			Params_.Add(_1.Params_);
+			Params_.Add(p1.Params_);
 			if (Params_.Count != 0)
 			{
 				CommonFields.TempInts = new RepeatedField<int>();
@@ -358,49 +358,49 @@ public sealed class ConfigDataFaBaoAttachEnergyActivityInfo : IMessage<ConfigDat
 		}
 		else
 		{
-			Params_.Add(_1.Params_);
+			Params_.Add(p1.Params_);
 		}
-		if (_1.StartHours != 0)
+		if (p1.StartHours != 0)
 		{
-			StartHours = _1.StartHours;
+			StartHours = p1.StartHours;
 		}
-		if (_1.EndHours != 0)
+		if (p1.EndHours != 0)
 		{
-			EndHours = _1.EndHours;
+			EndHours = p1.EndHours;
 		}
-		if (_1.AttachEnergyId != 0)
+		if (p1.AttachEnergyId != 0)
 		{
-			AttachEnergyId = _1.AttachEnergyId;
+			AttachEnergyId = p1.AttachEnergyId;
 		}
-		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+		_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 24u:
-				ActivityId = _1.ReadInt32();
+				ActivityId = p1.ReadInt32();
 				break;
 			case 32u:
-				ActivityMode_ = (FaBaoActivityModeType)_1.ReadEnum();
+				ActivityMode_ = (FaBaoActivityModeType)p1.ReadEnum();
 				break;
 			case 40u:
 			case 42u:
 				if (Params_ == CommonFields.DefaultInts)
 				{
 					Params_ = CommonFields.TempInts;
-					Params_.AddEntriesFrom(_1, _repeated_Params_codec);
+					Params_.AddEntriesFrom(p1, _repeated_Params_codec);
 					if (Params_.Count != 0)
 					{
 						CommonFields.TempInts = new RepeatedField<int>();
@@ -412,17 +412,17 @@ public sealed class ConfigDataFaBaoAttachEnergyActivityInfo : IMessage<ConfigDat
 				}
 				else
 				{
-					Params_.AddEntriesFrom(_1, _repeated_Params_codec);
+					Params_.AddEntriesFrom(p1, _repeated_Params_codec);
 				}
 				break;
 			case 48u:
-				StartHours = _1.ReadInt32();
+				StartHours = p1.ReadInt32();
 				break;
 			case 56u:
-				EndHours = _1.ReadInt32();
+				EndHours = p1.ReadInt32();
 				break;
 			case 64u:
-				AttachEnergyId = _1.ReadInt32();
+				AttachEnergyId = p1.ReadInt32();
 				break;
 			}
 		}

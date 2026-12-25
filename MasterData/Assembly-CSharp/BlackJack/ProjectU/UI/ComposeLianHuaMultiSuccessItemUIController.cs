@@ -27,28 +27,28 @@ public class ComposeLianHuaMultiSuccessItemUIController : UIControllerBase
 		m_rewardItemCtrl = m_composeSuccessItemDummy.GetComponentInChildren<CommonItemIconUIController>();
 		if (m_rewardItemCtrl == null)
 		{
-			m_rewardItemCtrl = CommonItemIconUIController.CreateItemIcon(m_composeSuccessItemDummy, null, true, true);
+			m_rewardItemCtrl = CommonItemIconUIController.CreateItemIcon(m_composeSuccessItemDummy, null, p3: true, p4: true);
 		}
 	}
 
-	public void SetItemInfo(BagItem _1 = null, ConfigDataWeaponGradeInfo _1 = null)
+	public void SetItemInfo(BagItem p1 = null, ConfigDataWeaponGradeInfo p2 = null)
 	{
-		m_rewardItemCtrl.SetActiveSafely(_1: false);
-		m_weaponImage.SetActiveSafely(_1: false);
-		if (_1 != null)
+		m_rewardItemCtrl.SetActiveSafely(p2: false);
+		m_weaponImage.SetActiveSafely(p2: false);
+		if (p1 != null)
 		{
-			m_rewardItemCtrl.SetItemInfo(_1);
-			m_composeSuccessItemText.SetTextSafely(UIUtility.GetItemName(_1.m_itemId, _1.m_type));
-			m_rewardItemCtrl.SetActiveSafely(_1: true);
+			m_rewardItemCtrl.SetItemInfo(p1);
+			m_composeSuccessItemText.SetTextSafely(UIUtility.GetItemName(p1.m_itemId, p1.m_type));
+			m_rewardItemCtrl.SetActiveSafely(p2: true);
 		}
-		else if (_1 != null)
+		else if (p2 != null)
 		{
-			if (!string.IsNullOrEmpty(_1.Image))
+			if (!string.IsNullOrEmpty(p2.Image))
 			{
-				m_weaponImage.SetSpriteSafely(AssetUtility.GetSprite(_1.Image));
-				m_weaponImage.SetActiveSafely(_1: true);
+				m_weaponImage.SetSpriteSafely(AssetUtility.GetSprite(p2.Image));
+				m_weaponImage.SetActiveSafely(p2: true);
 			}
-			m_composeSuccessItemText.SetTextSafely(_1.Name);
+			m_composeSuccessItemText.SetTextSafely(p2.Name);
 		}
 	}
 }

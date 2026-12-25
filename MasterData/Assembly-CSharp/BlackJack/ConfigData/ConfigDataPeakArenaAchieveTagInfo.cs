@@ -90,7 +90,7 @@ public sealed class ConfigDataPeakArenaAchieveTagInfo : IMessage<ConfigDataPeakA
 		}
 	}
 
-	public string TagContent => ConfigDataUtils._0024MGb(TagContentStrKey);
+	public string TagContent => ConfigDataUtils._0024Shb(TagContentStrKey);
 
 	[DebuggerNonUserCode]
 	public ConfigDataPeakArenaAchieveTagInfo()
@@ -98,14 +98,14 @@ public sealed class ConfigDataPeakArenaAchieveTagInfo : IMessage<ConfigDataPeakA
 	}
 
 	[DebuggerNonUserCode]
-	public ConfigDataPeakArenaAchieveTagInfo(ConfigDataPeakArenaAchieveTagInfo _1)
+	public ConfigDataPeakArenaAchieveTagInfo(ConfigDataPeakArenaAchieveTagInfo p1)
 		: this()
 	{
-		ID_ = _1.ID_;
-		TagImage_ = _1.TagImage_;
-		OutlineColor_ = _1.OutlineColor_;
-		TagContentStrKey_ = _1.TagContentStrKey_;
-		_unknownFields = UnknownFieldSet.Clone(_1._unknownFields);
+		ID_ = p1.ID_;
+		TagImage_ = p1.TagImage_;
+		OutlineColor_ = p1.OutlineColor_;
+		TagContentStrKey_ = p1.TagContentStrKey_;
+		_unknownFields = UnknownFieldSet.Clone(p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -115,39 +115,39 @@ public sealed class ConfigDataPeakArenaAchieveTagInfo : IMessage<ConfigDataPeakA
 	}
 
 	[DebuggerNonUserCode]
-	public override bool Equals(object _1)
+	public override bool Equals(object p1)
 	{
-		return Equals(_1 as ConfigDataPeakArenaAchieveTagInfo);
+		return Equals(p1 as ConfigDataPeakArenaAchieveTagInfo);
 	}
 
 	[DebuggerNonUserCode]
-	public bool Equals(ConfigDataPeakArenaAchieveTagInfo _1)
+	public bool Equals(ConfigDataPeakArenaAchieveTagInfo p1)
 	{
-		if (_1 == null)
+		if (p1 == null)
 		{
 			return false;
 		}
-		if (_1 == this)
+		if (p1 == this)
 		{
 			return true;
 		}
-		if (ID != _1.ID)
+		if (ID != p1.ID)
 		{
 			return false;
 		}
-		if (TagImage != _1.TagImage)
+		if (TagImage != p1.TagImage)
 		{
 			return false;
 		}
-		if (OutlineColor != _1.OutlineColor)
+		if (OutlineColor != p1.OutlineColor)
 		{
 			return false;
 		}
-		if (TagContentStrKey != _1.TagContentStrKey)
+		if (TagContentStrKey != p1.TagContentStrKey)
 		{
 			return false;
 		}
-		return object.Equals(_unknownFields, _1._unknownFields);
+		return object.Equals(_unknownFields, p1._unknownFields);
 	}
 
 	[DebuggerNonUserCode]
@@ -184,31 +184,31 @@ public sealed class ConfigDataPeakArenaAchieveTagInfo : IMessage<ConfigDataPeakA
 	}
 
 	[DebuggerNonUserCode]
-	public void WriteTo(CodedOutputStream _1)
+	public void WriteTo(CodedOutputStream p1)
 	{
 		if (ID != 0)
 		{
-			_1.WriteRawTag(16);
-			_1.WriteInt32(ID);
+			p1.WriteRawTag(16);
+			p1.WriteInt32(ID);
 		}
 		if (TagImage.Length != 0)
 		{
-			_1.WriteRawTag(26);
-			_1.WriteString(TagImage);
+			p1.WriteRawTag(26);
+			p1.WriteString(TagImage);
 		}
 		if (OutlineColor.Length != 0)
 		{
-			_1.WriteRawTag(34);
-			_1.WriteString(OutlineColor);
+			p1.WriteRawTag(34);
+			p1.WriteString(OutlineColor);
 		}
 		if (TagContentStrKey.Length != 0)
 		{
-			_1.WriteRawTag(42);
-			_1.WriteString(TagContentStrKey);
+			p1.WriteRawTag(42);
+			p1.WriteString(TagContentStrKey);
 		}
 		if (_unknownFields != null)
 		{
-			_unknownFields.WriteTo(_1);
+			_unknownFields.WriteTo(p1);
 		}
 	}
 
@@ -240,52 +240,52 @@ public sealed class ConfigDataPeakArenaAchieveTagInfo : IMessage<ConfigDataPeakA
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(ConfigDataPeakArenaAchieveTagInfo _1)
+	public void MergeFrom(ConfigDataPeakArenaAchieveTagInfo p1)
 	{
-		if (_1 != null)
+		if (p1 != null)
 		{
-			if (_1.ID != 0)
+			if (p1.ID != 0)
 			{
-				ID = _1.ID;
+				ID = p1.ID;
 			}
-			if (_1.TagImage.Length != 0)
+			if (p1.TagImage.Length != 0)
 			{
-				TagImage = _1.TagImage;
+				TagImage = p1.TagImage;
 			}
-			if (_1.OutlineColor.Length != 0)
+			if (p1.OutlineColor.Length != 0)
 			{
-				OutlineColor = _1.OutlineColor;
+				OutlineColor = p1.OutlineColor;
 			}
-			if (_1.TagContentStrKey.Length != 0)
+			if (p1.TagContentStrKey.Length != 0)
 			{
-				TagContentStrKey = _1.TagContentStrKey;
+				TagContentStrKey = p1.TagContentStrKey;
 			}
-			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, _1._unknownFields);
+			_unknownFields = UnknownFieldSet.MergeFrom(_unknownFields, p1._unknownFields);
 		}
 	}
 
 	[DebuggerNonUserCode]
-	public void MergeFrom(CodedInputStream _1)
+	public void MergeFrom(CodedInputStream p1)
 	{
 		uint num;
-		while ((num = _1.ReadTag()) != 0)
+		while ((num = p1.ReadTag()) != 0)
 		{
 			switch (num)
 			{
 			default:
-				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, _1);
+				_unknownFields = UnknownFieldSet.MergeFieldFrom(_unknownFields, p1);
 				break;
 			case 16u:
-				ID = _1.ReadInt32();
+				ID = p1.ReadInt32();
 				break;
 			case 26u:
-				TagImage = string.Intern(_1.ReadString());
+				TagImage = string.Intern(p1.ReadString());
 				break;
 			case 34u:
-				OutlineColor = string.Intern(_1.ReadString());
+				OutlineColor = string.Intern(p1.ReadString());
 				break;
 			case 42u:
-				TagContentStrKey = string.Intern(_1.ReadString());
+				TagContentStrKey = string.Intern(p1.ReadString());
 				break;
 			}
 		}

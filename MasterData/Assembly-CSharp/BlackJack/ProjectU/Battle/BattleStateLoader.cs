@@ -27,9 +27,9 @@ public abstract class BattleStateLoader
 
 	public ELoadState loadState => m_loadState;
 
-	public void Init(BattleStateBase _1)
+	public void Init(BattleStateBase p1)
 	{
-		m_battleState = _1;
+		m_battleState = p1;
 	}
 
 	public void Uninit()
@@ -37,18 +37,18 @@ public abstract class BattleStateLoader
 		OnUninit();
 	}
 
-	public void StartLoad(object[] _1, Action _1)
+	public void StartLoad(object[] p1, Action p2)
 	{
 		m_loadState = ELoadState.LoadStart;
-		m_actionOnLoadEnd = _1;
-		OnStartLoad(_1);
+		m_actionOnLoadEnd = p2;
+		OnStartLoad(p1);
 	}
 
-	public void StartUnload(object[] _1, Action _1)
+	public void StartUnload(object[] p1, Action p2)
 	{
 		m_loadState = ELoadState.UnloadStart;
-		m_actionOnUnloadEnd = _1;
-		OnStartUnload(_1);
+		m_actionOnUnloadEnd = p2;
+		OnStartUnload(p1);
 	}
 
 	public void Reset()
@@ -59,7 +59,7 @@ public abstract class BattleStateLoader
 
 	protected void LoadEnd()
 	{
-		Singleton<EventManager>.Instance._0024VNb(EventID.BattleStateTypeChange, m_battleState.battleStateType);
+		Singleton<EventManager>.Instance._0024BOb(EventID.BattleStateTypeChange, m_battleState.battleStateType);
 		m_loadState = ELoadState.LoadEnd;
 		if (m_actionOnLoadEnd != null)
 		{
@@ -97,12 +97,12 @@ public abstract class BattleStateLoader
 	{
 	}
 
-	protected virtual void OnStartLoad(object[] _1)
+	protected virtual void OnStartLoad(object[] p1)
 	{
 		LoadEnd();
 	}
 
-	protected virtual void OnStartUnload(object[] _1)
+	protected virtual void OnStartUnload(object[] p1)
 	{
 		UnloadEnd();
 	}
@@ -112,7 +112,7 @@ public abstract class BattleStateLoader
 		m_loadState = ELoadState.None;
 	}
 
-	public virtual void OnTick(float _1)
+	public virtual void OnTick(float p1)
 	{
 	}
 }

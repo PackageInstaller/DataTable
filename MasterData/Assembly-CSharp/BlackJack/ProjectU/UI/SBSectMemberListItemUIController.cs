@@ -74,8 +74,8 @@ public class SBSectMemberListItemUIController : UIControllerBase, IDropHandler, 
 
 	public void Init()
 	{
-		GameObject gameObject = GameObjectInstanteUtil.Instantiate(ResourceManager.Instance.LoadAssetSync<GameObject>(ConstDefine.m_characterItemResPath), m_heroItemDummy);
-		m_actorCtrl = GameObjectUtility.AddControllerToGameObject<CharacterListItemUIController>(gameObject);
+		GameObject p = GameObjectInstanteUtil.Instantiate(ResourceManager.Instance.LoadAssetSync<GameObject>(ConstDefine.m_characterItemResPath), m_heroItemDummy);
+		m_actorCtrl = GameObjectUtility.AddControllerToGameObject<CharacterListItemUIController>(p);
 		CharacterListItemUIController actorCtrl = m_actorCtrl;
 		actorCtrl.EventOnHeroItemClick = (Action<CharacterListItemUIController>)Delegate.Combine(actorCtrl.EventOnHeroItemClick, new Action<CharacterListItemUIController>(OnClickHeroItem));
 		CharacterListItemUIController actorCtrl2 = m_actorCtrl;
@@ -85,49 +85,49 @@ public class SBSectMemberListItemUIController : UIControllerBase, IDropHandler, 
 		m_shinyList = m_emptyGroup.GetComponentsInChildren<UIShiny>(includeInactive: true);
 	}
 
-	public void SetParentScrollRect(ScrollRect _1)
+	public void SetParentScrollRect(ScrollRect p1)
 	{
-		m_parentScrollRect = _1;
+		m_parentScrollRect = p1;
 	}
 
-	public void UpdateView(ConfigDataSelfBuildSectShiFuInfo _1, int _1, bool _1)
+	public void UpdateView(ConfigDataSelfBuildSectShiFuInfo p1, int p2, bool p3)
 	{
 		IsShiFu = true;
-		SlotId = _1.ID;
-		UpdateViewInternal(_1.ShiFuType, _1, _1);
+		SlotId = p1.ID;
+		UpdateViewInternal(p1.ShiFuType, p2, p3);
 	}
 
-	public void UpdateView(ConfigDataSelfBuildSectTuDiInfo _1, int _1, bool _1)
+	public void UpdateView(ConfigDataSelfBuildSectTuDiInfo p1, int p2, bool p3)
 	{
 		IsShiFu = false;
-		SlotId = _1.ID;
-		TuDiInfo = _1;
-		UpdateViewInternal(_1.ShiFuType, _1, _1);
+		SlotId = p1.ID;
+		TuDiInfo = p1;
+		UpdateViewInternal(p1.ShiFuType, p2, p3);
 	}
 
-	public void SetStateOnDrag(bool _1)
+	public void SetStateOnDrag(bool p1)
 	{
-		m_actorCtrl.SetActiveSafely(!_1);
+		m_actorCtrl.SetActiveSafely(!p1);
 	}
 
-	private void UpdateViewInternal(SBSectShiTuType _1, int _1, bool _1)
+	private void UpdateViewInternal(SBSectShiTuType p1, int p2, bool p3)
 	{
-		SlotType = _1;
-		CharId = _1;
-		IsUnlock = _1;
+		SlotType = p1;
+		CharId = p2;
+		IsUnlock = p3;
 		switch (SlotType)
 		{
 		case SBSectShiTuType.SBSectShiTuType_Chief:
-			m_tagStateCtrl.SetToUIStateExtra("Chairman", false, false);
+			m_tagStateCtrl.SetToUIStateExtra("Chairman", p2: false, p3: false);
 			break;
 		case SBSectShiTuType.SBSectShiTuType_Elder:
-			m_tagStateCtrl.SetToUIStateExtra("Elder", false, false);
+			m_tagStateCtrl.SetToUIStateExtra("Elder", p2: false, p3: false);
 			break;
 		case SBSectShiTuType.SBSectShiTuType_FirstDisciple:
-			m_tagStateCtrl.SetToUIStateExtra("BigSideKick", false, false);
+			m_tagStateCtrl.SetToUIStateExtra("BigSideKick", p2: false, p3: false);
 			break;
 		default:
-			m_tagStateCtrl.SetToUIStateExtra("NormalSideKick", false, false);
+			m_tagStateCtrl.SetToUIStateExtra("NormalSideKick", p2: false, p3: false);
 			break;
 		}
 		m_redMark.SetActiveSafely(!IsShiFu && IsUnlock && CharId <= 0 && SBSectHomeUIUtil.HasMemberListSlotRedMark(SlotId));
@@ -138,14 +138,14 @@ public class SBSectMemberListItemUIController : UIControllerBase, IDropHandler, 
 		else if (CharId > 0)
 		{
 			m_stateCtrl.SetToUIStateExtra("Normal");
-			Actor = GameStaticVar.gamePlayer._0024yde(CharId) as StaticActor;
+			Actor = GameStaticVar.gamePlayer._0024GEe(CharId) as StaticActor;
 			if (m_characterShowInfo == null)
 			{
-				m_characterShowInfo = new CharacterShowInfo(Actor, _1: true);
+				m_characterShowInfo = new CharacterShowInfo(Actor, p2: true);
 			}
 			else
 			{
-				m_characterShowInfo._0024YSb(Actor);
+				m_characterShowInfo._0024gTb(Actor);
 			}
 			m_actorCtrl.Initialize(m_characterShowInfo, 0, CharacterListItemUIController.CharacterListItemType.MonterRiver);
 		}
@@ -155,20 +155,20 @@ public class SBSectMemberListItemUIController : UIControllerBase, IDropHandler, 
 		}
 	}
 
-	public void SetCheckBtnActive(bool _1)
+	public void SetCheckBtnActive(bool p1)
 	{
-		m_actorCtrl.SetCheckBtnActive(_1);
+		m_actorCtrl.SetCheckBtnActive(p1);
 	}
 
-	public void SetShinyActive(bool _1)
+	public void SetShinyActive(bool p1)
 	{
-		_1 = _1 && IsUnlock && CharId <= 0;
+		p1 = p1 && IsUnlock && CharId <= 0;
 		UIShiny[] shinyList = m_shinyList;
 		foreach (UIShiny uIShiny in shinyList)
 		{
 			if (uIShiny != null)
 			{
-				if (_1)
+				if (p1)
 				{
 					uIShiny.Play();
 				}
@@ -180,7 +180,7 @@ public class SBSectMemberListItemUIController : UIControllerBase, IDropHandler, 
 		}
 	}
 
-	private void OnClickHeroItem(CharacterListItemUIController _1)
+	private void OnClickHeroItem(CharacterListItemUIController p1)
 	{
 		if (EventOnItemClick != null)
 		{
@@ -188,7 +188,7 @@ public class SBSectMemberListItemUIController : UIControllerBase, IDropHandler, 
 		}
 	}
 
-	private void OnClickHeroCheckBtn(CharacterListItemUIController _1)
+	private void OnClickHeroCheckBtn(CharacterListItemUIController p1)
 	{
 		if (EventOnHeroCheckClick != null)
 		{
@@ -204,7 +204,7 @@ public class SBSectMemberListItemUIController : UIControllerBase, IDropHandler, 
 		}
 	}
 
-	public void OnDrop(PointerEventData _1)
+	public void OnDrop(PointerEventData p1)
 	{
 		if (EventOnDrop != null)
 		{
@@ -212,9 +212,9 @@ public class SBSectMemberListItemUIController : UIControllerBase, IDropHandler, 
 		}
 	}
 
-	public void OnBeginDrag(PointerEventData _1)
+	public void OnBeginDrag(PointerEventData p1)
 	{
-		if (EventOnDragBegin != null && Actor != null && (m_parentScrollRect == null || Vector2.Angle(Vector2.right, _1.position - _1.pressPosition) < 60f || Vector2.Angle(Vector2.left, _1.position - _1.pressPosition) < 60f))
+		if (EventOnDragBegin != null && Actor != null && (m_parentScrollRect == null || Vector2.Angle(Vector2.right, p1.position - p1.pressPosition) < 60f || Vector2.Angle(Vector2.left, p1.position - p1.pressPosition) < 60f))
 		{
 			m_isDraggingSelf = true;
 			EventOnDragBegin(this);
@@ -223,26 +223,26 @@ public class SBSectMemberListItemUIController : UIControllerBase, IDropHandler, 
 		m_isDraggingSelf = false;
 		if (m_parentScrollRect != null)
 		{
-			m_parentScrollRect.OnBeginDrag(_1);
+			m_parentScrollRect.OnBeginDrag(p1);
 		}
 	}
 
-	public void OnDrag(PointerEventData _1)
+	public void OnDrag(PointerEventData p1)
 	{
 		if (m_isDraggingSelf)
 		{
 			if (EventOnDrag != null && Actor != null)
 			{
-				EventOnDrag(this, _1.position);
+				EventOnDrag(this, p1.position);
 			}
 		}
 		else if (m_parentScrollRect != null)
 		{
-			m_parentScrollRect.OnDrag(_1);
+			m_parentScrollRect.OnDrag(p1);
 		}
 	}
 
-	public void OnEndDrag(PointerEventData _1)
+	public void OnEndDrag(PointerEventData p1)
 	{
 		if (m_isDraggingSelf)
 		{
@@ -253,7 +253,7 @@ public class SBSectMemberListItemUIController : UIControllerBase, IDropHandler, 
 		}
 		else if (m_parentScrollRect != null)
 		{
-			m_parentScrollRect.OnEndDrag(_1);
+			m_parentScrollRect.OnEndDrag(p1);
 		}
 	}
 }

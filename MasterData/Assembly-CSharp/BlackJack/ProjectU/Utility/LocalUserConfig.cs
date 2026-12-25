@@ -60,8 +60,8 @@ public class LocalUserConfig
 		{
 			return false;
 		}
-		string text = JsonConvert.SerializeObject(m_data);
-		return FileUtility.WriteText(m_savePathFormat, text);
+		string p = JsonConvert.SerializeObject(m_data);
+		return FileUtility.WriteText(m_savePathFormat, p);
 	}
 
 	public static bool IsNeedShowCombatDamagePreview()
@@ -94,9 +94,9 @@ public class LocalUserConfig
 		Data.ChallengeNewHardFormationRecord.Clear();
 	}
 
-	public void SetFileName(string _1)
+	public void SetFileName(string p1)
 	{
-		m_savePathFormat = _1 + "UserId_{0}.txt";
+		m_savePathFormat = p1 + "UserId_{0}.txt";
 	}
 
 	public bool Load()
@@ -133,36 +133,36 @@ public class LocalUserConfig
 		return true;
 	}
 
-	public void AddComposeReceiptId(int _1)
+	public void AddComposeReceiptId(int p1)
 	{
 		List<int> list = ((Data.ComposeEnhantReceiptIds == null) ? new List<int>() : new List<int>(Data.ComposeEnhantReceiptIds));
-		if (!list.Contains(_1))
+		if (!list.Contains(p1))
 		{
-			list.Add(_1);
+			list.Add(p1);
 		}
 		Data.ComposeEnhantReceiptIds = list.ToArray();
 		Save();
 	}
 
-	public void AddComposeReceiptSelectId(int _1)
+	public void AddComposeReceiptSelectId(int p1)
 	{
 		List<int> list = ((Data.ComposeEnhantReceiptSelectIds == null) ? new List<int>() : new List<int>(Data.ComposeEnhantReceiptSelectIds));
-		if (!list.Contains(_1))
+		if (!list.Contains(p1))
 		{
-			list.Add(_1);
+			list.Add(p1);
 		}
 		Data.ComposeEnhantReceiptSelectIds = list.ToArray();
 		Save();
 	}
 
-	public void AddCharacterSearchKey(string _1)
+	public void AddCharacterSearchKey(string p1)
 	{
 		if (Data.m_characterSearchKeyList == null)
 		{
 			Data.m_characterSearchKeyList = new List<string>();
 		}
-		Data.m_characterSearchKeyList.Remove(_1);
-		Data.m_characterSearchKeyList.Add(_1);
+		Data.m_characterSearchKeyList.Remove(p1);
+		Data.m_characterSearchKeyList.Add(p1);
 		if (Data.m_characterSearchKeyList.Count > CommonUtility.GetConstValue(ConfigableConstId.ConfigableConstId_RecentContactsMaxCount))
 		{
 			Data.m_characterSearchKeyList.RemoveAt(0);
@@ -170,22 +170,22 @@ public class LocalUserConfig
 		Save();
 	}
 
-	public void AddComposeWeaponGradeId(int _1)
+	public void AddComposeWeaponGradeId(int p1)
 	{
 		List<int> list = ((Data.ComposeWeaponGradeIds == null) ? new List<int>() : new List<int>(Data.ComposeWeaponGradeIds));
-		if (!list.Contains(_1))
+		if (!list.Contains(p1))
 		{
-			list.Add(_1);
+			list.Add(p1);
 		}
 		Data.ComposeWeaponGradeIds = list.ToArray();
 		Save();
 	}
 
-	public void AddCharIdToRedLst(int _1, bool _1, ref string[] _1)
+	public void AddCharIdToRedLst(int p1, bool p2, ref string[] p3)
 	{
-		List<string> list = ((_1 == null) ? new List<string>() : new List<string>(_1));
+		List<string> list = ((p3 == null) ? new List<string>() : new List<string>(p3));
 		bool flag = false;
-		string text = _1 + "|" + (_1 ? 1 : 0);
+		string text = p1 + "|" + (p2 ? 1 : 0);
 		for (int i = 0; i < list.Count; i++)
 		{
 			string[] array = list.get_Item(i).Split(new string[1] { "|" }, StringSplitOptions.RemoveEmptyEntries);
@@ -193,7 +193,7 @@ public class LocalUserConfig
 			{
 				Debug.LogError("in CharacterUtil, id param is error!");
 			}
-			else if (string.Equals(array[0], _1.ToString()))
+			else if (string.Equals(array[0], p1.ToString()))
 			{
 				flag = true;
 				list.set_Item(i, text);
@@ -203,25 +203,25 @@ public class LocalUserConfig
 		{
 			list.Add(text);
 		}
-		_1 = list.ToArray();
+		p3 = list.ToArray();
 		Save();
 	}
 
-	public int IsCharIdInLocalUserConf(int _1, string[] _1)
+	public int IsCharIdInLocalUserConf(int p1, string[] p2)
 	{
-		if (_1 == null)
+		if (p2 == null)
 		{
 			return -1;
 		}
-		for (int i = 0; i < _1.Length; i++)
+		for (int i = 0; i < p2.Length; i++)
 		{
-			string[] array = _1[i].Split(new string[1] { "|" }, StringSplitOptions.RemoveEmptyEntries);
+			string[] array = p2[i].Split(new string[1] { "|" }, StringSplitOptions.RemoveEmptyEntries);
 			if (array.Length != 2)
 			{
 				Debug.LogError("in CharacterUtil, id param is error!");
 				return -1;
 			}
-			if (string.Equals(array[0], _1.ToString()))
+			if (string.Equals(array[0], p1.ToString()))
 			{
 				return int.Parse(array[1]);
 			}
@@ -229,66 +229,66 @@ public class LocalUserConfig
 		return -1;
 	}
 
-	public void SavePVPLobbyRoomForbidChars(List<int> _1)
+	public void SavePVPLobbyRoomForbidChars(List<int> p1)
 	{
 		if (Data.PVPLobbyRoomForbidChars == null)
 		{
 			Data.PVPLobbyRoomForbidChars = new List<int>();
 		}
 		Data.PVPLobbyRoomForbidChars.Clear();
-		if (_1 != null)
+		if (p1 != null)
 		{
-			Data.PVPLobbyRoomForbidChars.AddRange(_1);
+			Data.PVPLobbyRoomForbidChars.AddRange(p1);
 		}
 		Save();
 	}
 
-	public void ChangeCharacterRedPointAllBtnIgnoreId(int _1, bool _1)
+	public void ChangeCharacterRedPointAllBtnIgnoreId(int p1, bool p2)
 	{
 		if (Data.CharacterRedPointAllBtnIgnoreIds == null)
 		{
 			Data.CharacterRedPointAllBtnIgnoreIds = new List<int>();
 		}
-		if (_1 && !Data.CharacterRedPointAllBtnIgnoreIds.Contains(_1))
+		if (p2 && !Data.CharacterRedPointAllBtnIgnoreIds.Contains(p1))
 		{
-			Data.CharacterRedPointAllBtnIgnoreIds.Add(_1);
+			Data.CharacterRedPointAllBtnIgnoreIds.Add(p1);
 			Save();
 		}
-		else if (!_1 && Data.CharacterRedPointAllBtnIgnoreIds.Contains(_1))
+		else if (!p2 && Data.CharacterRedPointAllBtnIgnoreIds.Contains(p1))
 		{
-			Data.CharacterRedPointAllBtnIgnoreIds.Remove(_1);
+			Data.CharacterRedPointAllBtnIgnoreIds.Remove(p1);
 			Save();
 		}
 	}
 
-	public void ChangeCharacterRedPointCollectNoRedId(int _1, bool _1)
+	public void ChangeCharacterRedPointCollectNoRedId(int p1, bool p2)
 	{
 		if (Data.CharacterRedPointCollectNoRedIds == null)
 		{
 			Data.CharacterRedPointCollectNoRedIds = new List<int>();
 		}
-		if (_1 && !Data.CharacterRedPointCollectNoRedIds.Contains(_1))
+		if (p2 && !Data.CharacterRedPointCollectNoRedIds.Contains(p1))
 		{
-			Data.CharacterRedPointCollectNoRedIds.Add(_1);
+			Data.CharacterRedPointCollectNoRedIds.Add(p1);
 			Save();
 		}
-		else if (!_1 && Data.CharacterRedPointCollectNoRedIds.Contains(_1))
+		else if (!p2 && Data.CharacterRedPointCollectNoRedIds.Contains(p1))
 		{
-			Data.CharacterRedPointCollectNoRedIds.Remove(_1);
+			Data.CharacterRedPointCollectNoRedIds.Remove(p1);
 			Save();
 		}
 	}
 
-	public void ChangeCharacterRedPointAllBtnClose(bool _1)
+	public void ChangeCharacterRedPointAllBtnClose(bool p1)
 	{
-		if (_1 != Data.CharacterRedPointAllBtnClose)
+		if (p1 != Data.CharacterRedPointAllBtnClose)
 		{
-			Data.CharacterRedPointAllBtnClose = _1;
+			Data.CharacterRedPointAllBtnClose = p1;
 			Save();
 		}
 	}
 
-	public void AddDelegateMissionRecord(int _1, IList<int> _1)
+	public void AddDelegateMissionRecord(int p1, IList<int> p2)
 	{
 		if (Data == null)
 		{
@@ -297,7 +297,7 @@ public class LocalUserConfig
 		DelegateMissionRecordConfig delegateMissionRecordConfig = null;
 		foreach (DelegateMissionRecordConfig delegateMissionRecord in Data.DelegateMissionRecordList)
 		{
-			if (delegateMissionRecord.missionId == _1)
+			if (delegateMissionRecord.missionId == p1)
 			{
 				delegateMissionRecordConfig = delegateMissionRecord;
 				break;
@@ -306,22 +306,22 @@ public class LocalUserConfig
 		if (delegateMissionRecordConfig == null)
 		{
 			delegateMissionRecordConfig = new DelegateMissionRecordConfig();
-			delegateMissionRecordConfig.missionId = _1;
+			delegateMissionRecordConfig.missionId = p1;
 			Data.DelegateMissionRecordList.Add(delegateMissionRecordConfig);
 		}
 		delegateMissionRecordConfig.actorIdList.Clear();
-		if (_1 != null)
+		if (p2 != null)
 		{
-			delegateMissionRecordConfig.actorIdList.AddRange(_1);
+			delegateMissionRecordConfig.actorIdList.AddRange(p2);
 		}
 		Save();
 	}
 
-	public List<int> GetDelegateMissionRecordActorList(int _1)
+	public List<int> GetDelegateMissionRecordActorList(int p1)
 	{
 		foreach (DelegateMissionRecordConfig delegateMissionRecord in Data.DelegateMissionRecordList)
 		{
-			if (delegateMissionRecord.missionId == _1)
+			if (delegateMissionRecord.missionId == p1)
 			{
 				return delegateMissionRecord.actorIdList;
 			}
@@ -329,12 +329,12 @@ public class LocalUserConfig
 		return null;
 	}
 
-	public void AddFishId(int _1)
+	public void AddFishId(int p1)
 	{
 		List<int> list = ((Data.FishLevelIds == null) ? new List<int>() : new List<int>(Data.FishLevelIds));
-		if (!list.Contains(_1))
+		if (!list.Contains(p1))
 		{
-			list.Add(_1);
+			list.Add(p1);
 		}
 		Data.FishLevelIds = list.ToArray();
 		Save();
@@ -342,27 +342,27 @@ public class LocalUserConfig
 
 	public void UpdateUserId()
 	{
-		m_userId = ((PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer as GamePlayer)._0024ojD();
+		m_userId = ((PlayerContextBase.GetInstance() as ProjectUPlayerContext).GamePlayer as GamePlayer)._0024qkD();
 		m_savePathFormat = string.Format(m_savePathFormat, m_userId);
 	}
 
-	public void AddAppointLevel(AppointType _1, int _1)
+	public void AddAppointLevel(AppointType p1, int p2)
 	{
 		List<int> list = ((Data.m_appointIdsList == null) ? new List<int>() : new List<int>(Data.m_appointIdsList));
 		foreach (int item in list)
 		{
-			if (ConfigDataLoader.Instance.GetConfigDataAppointInfo(item).AppointType == _1)
+			if (ConfigDataLoader.Instance.GetConfigDataAppointInfo(item).AppointType == p1)
 			{
 				list.Remove(item);
 				break;
 			}
 		}
-		list.Add(_1);
+		list.Add(p2);
 		Data.m_appointIdsList = list.ToArray();
 		Save();
 	}
 
-	public int GetAppointLevel(AppointType _1)
+	public int GetAppointLevel(AppointType p1)
 	{
 		List<int> list = new List<int>();
 		if (Data.m_appointIdsList != null)
@@ -371,7 +371,7 @@ public class LocalUserConfig
 		}
 		foreach (int item in list)
 		{
-			if (ConfigDataLoader.Instance.GetConfigDataAppointInfo(item).AppointType == _1)
+			if (ConfigDataLoader.Instance.GetConfigDataAppointInfo(item).AppointType == p1)
 			{
 				return item;
 			}
@@ -379,19 +379,19 @@ public class LocalUserConfig
 		return 0;
 	}
 
-	public void AddEnteredDunHuangMuralArea(int _1)
+	public void AddEnteredDunHuangMuralArea(int p1)
 	{
-		if (Data.DunHuangEnteredMuralAreaIds == null || !Data.DunHuangEnteredMuralAreaIds.Contains(_1))
+		if (Data.DunHuangEnteredMuralAreaIds == null || !Data.DunHuangEnteredMuralAreaIds.Contains(p1))
 		{
 			int[] dunHuangEnteredMuralAreaIds;
 			if (Data.DunHuangEnteredMuralAreaIds == null)
 			{
-				dunHuangEnteredMuralAreaIds = new int[1] { _1 };
+				dunHuangEnteredMuralAreaIds = new int[1] { p1 };
 			}
 			else
 			{
 				List<int> list = Data.DunHuangEnteredMuralAreaIds.ToList();
-				list.Add(_1);
+				list.Add(p1);
 				dunHuangEnteredMuralAreaIds = list.ToArray();
 			}
 			Data.DunHuangEnteredMuralAreaIds = dunHuangEnteredMuralAreaIds;
@@ -399,17 +399,17 @@ public class LocalUserConfig
 		}
 	}
 
-	public void SaveSuHunData(SoulMergeSuHunPanelData _1, SoulFilterPlanUIData _1, List<int> _1)
+	public void SaveSuHunData(SoulMergeSuHunPanelData p1, SoulFilterPlanUIData p2, List<int> p3)
 	{
 		bool flag = false;
-		if (_1 != null)
+		if (p1 != null)
 		{
-			Data.SuHunData = _1.CopyData();
+			Data.SuHunData = p1.CopyData();
 			flag = true;
 		}
-		if (_1 != null)
+		if (p2 != null)
 		{
-			Data.SuHunFilterData = new SoulFilterPlanUIData(_1.DicFilterValues, _1);
+			Data.SuHunFilterData = new SoulFilterPlanUIData(p2.DicFilterValues, p3);
 			flag = true;
 		}
 		if (flag)

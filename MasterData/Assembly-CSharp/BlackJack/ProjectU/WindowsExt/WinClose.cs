@@ -30,8 +30,8 @@ public class WinClose : Singleton<WinClose>
 		if (!m_calling)
 		{
 			m_calling = true;
-			string text = ConfigDataUtils._0024nGb(StringTableId.StringTableId_WinCloseConfirmTitle);
-			string text2 = ConfigDataUtils._0024nGb(StringTableId.StringTableId_WinCloseConfirmContent);
+			string text = ConfigDataUtils._0024thb(StringTableId.StringTableId_WinCloseConfirmTitle);
+			string text2 = ConfigDataUtils._0024thb(StringTableId.StringTableId_WinCloseConfirmContent);
 			if (string.IsNullOrEmpty(text))
 			{
 				text = "TDJ";

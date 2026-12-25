@@ -200,7 +200,7 @@ public class FormationActorInfoUIController : UIControllerBase
 			}
 			if (m_staticActor != null)
 			{
-				return GodDemonUIUtil.IsGodDemon(m_staticActor._0024cFC());
+				return GodDemonUIUtil.IsGodDemon(m_staticActor._0024XgC());
 			}
 			if (m_charConf != null)
 			{
@@ -219,22 +219,22 @@ public class FormationActorInfoUIController : UIControllerBase
 				return false;
 			}
 			BattleActorInfo battleActor = m_battleActor;
-			int num = battleActor?.CharacterId ?? m_staticActor._0024MIC();
+			int num = battleActor?.CharacterId ?? m_staticActor._0024IJC();
 			bool flag;
-			if (!BattleHelper._0024sUb())
+			if (!BattleHelper._0024Zvb())
 			{
-				flag = BattleHelper._0024TUb() || ((BattleStaticVar.battleType != BattleType.BattleType_SkillEffectPreview) ? (GameStaticVar.gamePlayer._0024qmD(num) != null) : (battleActor != null && TeamUtility.IsHostTeamActor(battleActor)));
+				flag = BattleHelper._0024bVb() || ((BattleStaticVar.battleType != BattleType.BattleType_SkillEffectPreview) ? (GameStaticVar.gamePlayer._0024snD(num) != null) : (battleActor != null && TeamUtility.IsHostTeamActor(battleActor)));
 			}
 			else
 			{
 				int curActivityEntryId = YunShanBigMapUIUtil.GetCurActivityEntryId();
-				flag = GameStaticVar.gamePlayer._0024LeD(curActivityEntryId, num) != null;
+				flag = GameStaticVar.gamePlayer._0024NfD(curActivityEntryId, num) != null;
 			}
 			if (battleActor != null)
 			{
 				flag &= TeamUtility.IsHostTeamActor(battleActor);
 			}
-			bool flag2 = battleActor?._0024ztb() ?? false;
+			bool flag2 = battleActor?._0024Gub() ?? false;
 			if (flag && !flag2)
 			{
 				return !m_isFriendAidActor;
@@ -265,7 +265,7 @@ public class FormationActorInfoUIController : UIControllerBase
 			}
 			BattleActorInfo battleActor = m_battleActor;
 			bool isOwnerActor = IsOwnerActor;
-			bool flag = battleActor?._0024ztb() ?? false;
+			bool flag = battleActor?._0024Gub() ?? false;
 			if (!(isOwnerActor | flag))
 			{
 				return m_isFriendAidActor;
@@ -290,9 +290,9 @@ public class FormationActorInfoUIController : UIControllerBase
 		SetButtonClickListener("m_hunLianRightBtn", OnClickGodDemonDetailButton);
 		SetButtonClickListener("m_hunLianLeftBtn", OnClickGodDemonDetailButton);
 		SetButtonClickListener("m_skillDescButton", OnClickSkillDescButton);
-		m_mainRootUIController.SetToUIStateExtra("Close", true);
+		m_mainRootUIController.SetToUIStateExtra("Close", p2: true);
 		m_isCharShow = false;
-		Singleton<EventManager>.Instance._0024sNb<int, SkillTypeEnum, int, bool>(EventID.Formation_UpdateActorSkill, OnActorSkillChange);
+		Singleton<EventManager>.Instance._0024yob<int, SkillTypeEnum, int, bool>(EventID.Formation_UpdateActorSkill, OnActorSkillChange);
 		m_skillItems.Add(GameObjectUtility.AddControllerToGameObject<SkillUIItem>(m_activeSkill3));
 		m_skillItems.Add(GameObjectUtility.AddControllerToGameObject<SkillUIItem>(m_activeSkill2));
 		m_skillItems.Add(GameObjectUtility.AddControllerToGameObject<SkillUIItem>(m_activeSkill1));
@@ -300,7 +300,7 @@ public class FormationActorInfoUIController : UIControllerBase
 
 	public override void Clear()
 	{
-		Singleton<EventManager>.Instance._0024UNb<int, SkillTypeEnum, int, bool>(EventID.Formation_UpdateActorSkill, OnActorSkillChange);
+		Singleton<EventManager>.Instance._0024AOb<int, SkillTypeEnum, int, bool>(EventID.Formation_UpdateActorSkill, OnActorSkillChange);
 		m_isCharShow = false;
 		m_isEquipShow = false;
 		m_charConf = null;
@@ -324,75 +324,75 @@ public class FormationActorInfoUIController : UIControllerBase
 		}
 	}
 
-	public void ShowAndUpdateInfo(StaticActor _1, Vector2? _1 = null, bool _1 = true, bool _1 = false, CharacterDetailDataType _1 = CharacterDetailDataType.Normal)
+	public void ShowAndUpdateInfo(StaticActor p1, Vector2? p2 = null, bool p3 = true, bool p4 = false, CharacterDetailDataType p5 = CharacterDetailDataType.Normal)
 	{
-		StaticActorSourceFromType staticActorSourceFromType = ((m_staticActor != null) ? m_staticActor._0024oLD() : StaticActorSourceFromType.Character);
+		StaticActorSourceFromType staticActorSourceFromType = ((m_staticActor != null) ? m_staticActor._0024qMD() : StaticActorSourceFromType.Character);
 		m_isCharShow = true;
 		m_battleActor = null;
-		m_staticActor = _1;
-		m_charDataType = _1;
-		m_enablePreBattleQuickChange = _1;
+		m_staticActor = p1;
+		m_charDataType = p5;
+		m_enablePreBattleQuickChange = p3;
 		if (m_staticActor == null)
 		{
 			return;
 		}
-		StaticActorSourceFromType staticActorSourceFromType2 = m_staticActor._0024oLD();
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_staticActor._0024MIC());
+		StaticActorSourceFromType staticActorSourceFromType2 = m_staticActor._0024qMD();
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(m_staticActor._0024IJC());
 		if (configDataCharacterInfo == null)
 		{
 			return;
 		}
-		bool flag = m_charConf == null || m_charConf.ID != m_staticActor._0024MIC() || staticActorSourceFromType != staticActorSourceFromType2;
+		bool p6 = m_charConf == null || m_charConf.ID != m_staticActor._0024IJC() || staticActorSourceFromType != staticActorSourceFromType2;
 		m_charConf = configDataCharacterInfo;
-		m_actorHeadIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(configDataCharacterInfo.GetCharacterHeadIconPath(m_staticActor._0024NIC()));
-		m_bloodText.text = string.Format("{0}/{0}", m_staticActor._0024WoC());
+		m_actorHeadIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(configDataCharacterInfo.GetCharacterHeadIconPath(m_staticActor._0024JJC()));
+		m_bloodText.text = string.Format("{0}/{0}", m_staticActor._0024vpC());
 		m_bloodBar.value = 1f;
-		m_levelText.text = m_staticActor._0024bFC().ToString();
-		m_name.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.NameStrKey);
+		m_levelText.text = m_staticActor._0024WgC().ToString();
+		m_name.text = ConfigDataUtils._0024Shb(configDataCharacterInfo.NameStrKey);
 		m_typeGroup.SetToUIStateExtra("We");
 		if (configDataCharacterInfo.ShieldId != 0)
 		{
-			m_shieldBar.SetActiveSafely(_1: true);
+			m_shieldBar.SetActiveSafely(p2: true);
 			m_shieldBar.value = 0f;
 			BattleUtility.UpdateShieldLifeTime(m_shieldLifeTimeRoot, m_shieldLifeTime, 0, 0);
-			m_shieldText.text = $"0/{m_staticActor._0024XoC()}";
+			m_shieldText.text = $"0/{m_staticActor._0024wpC()}";
 		}
 		else
 		{
-			m_shieldBar.SetActiveSafely(_1: false);
+			m_shieldBar.SetActiveSafely(p2: false);
 		}
-		if (_1._0024eFC() == CareerType.CareerType_Rider)
+		if (p1._0024ZgC() == CareerType.CareerType_Rider)
 		{
-			m_shiBar.SetActiveSafely(_1: true);
+			m_shiBar.SetActiveSafely(p2: true);
 			m_shiBar.value = 0f;
 		}
 		else
 		{
-			m_shiBar.SetActiveSafely(_1: false);
+			m_shiBar.SetActiveSafely(p2: false);
 		}
 		ActorSignCareerCtrl.SetInfo(m_staticActor, m_propertyDummy);
-		ConfigDataSkillRangeInfo configDataSkillRangeInfo = m_staticActor._0024Smd();
+		ConfigDataSkillRangeInfo configDataSkillRangeInfo = m_staticActor._0024Und();
 		if (configDataSkillRangeInfo != null)
 		{
-			string text = (configDataCharacterInfo.IsGiantism ? configDataSkillRangeInfo.BossSkillSelectRangeStrKey : configDataSkillRangeInfo.SkillSelectRangeStrKey);
-			m_attackRangeValue.text = ConfigDataUtils._0024MGb(text);
+			string p7 = (configDataCharacterInfo.IsGiantism ? configDataSkillRangeInfo.BossSkillSelectRangeStrKey : configDataSkillRangeInfo.SkillSelectRangeStrKey);
+			m_attackRangeValue.text = ConfigDataUtils._0024Shb(p7);
 		}
 		else
 		{
 			m_attackRangeValue.text = "Config Error";
 		}
 		m_physicalAttackValue.text = m_staticActor.GetAttack().ToString();
-		m_physicalArmorValue.text = m_staticActor._0024SfC().ToString();
-		m_craftValue.text = m_staticActor._0024BUb().ToString();
-		UIUtility.SetCharMoveTypeInfo(m_staticActor._0024MIC(), (float)(int)(long)m_staticActor._0024WfC() / 1000f, m_movementValue, m_movementDesc, m_movementIcon);
+		m_physicalArmorValue.text = m_staticActor._0024ogC().ToString();
+		m_craftValue.text = m_staticActor._0024jvb().ToString();
+		UIUtility.SetCharMoveTypeInfo(m_staticActor._0024IJC(), (float)(int)(long)m_staticActor._0024sgC() / 1000f, m_movementValue, m_movementDesc, m_movementIcon);
 		m_magicAttackValue.text = m_staticActor.GetSpirit().ToString();
-		m_magicArmorValue.text = m_staticActor._0024TfC().ToString();
+		m_magicArmorValue.text = m_staticActor._0024pgC().ToString();
 		foreach (SkillUIItem skillItem in m_skillItems)
 		{
 			skillItem.Hide();
 		}
 		int num = 0;
-		foreach (int item in m_staticActor._0024khC())
+		foreach (int item in m_staticActor._0024giC())
 		{
 			if (num >= 3)
 			{
@@ -405,7 +405,7 @@ public class FormationActorInfoUIController : UIControllerBase
 				num++;
 			}
 		}
-		foreach (int item2 in m_staticActor._0024NhC())
+		foreach (int item2 in m_staticActor._0024JiC())
 		{
 			if (num >= 3)
 			{
@@ -418,110 +418,110 @@ public class FormationActorInfoUIController : UIControllerBase
 				num++;
 			}
 		}
-		m_talentSkill.SetActiveSafely(_1: false);
-		ConfigDataPassiveSkillInfo configDataPassiveSkillInfo2 = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(m_staticActor._0024YoC());
+		m_talentSkill.SetActiveSafely(p2: false);
+		ConfigDataPassiveSkillInfo configDataPassiveSkillInfo2 = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(m_staticActor._0024xpC());
 		if (configDataPassiveSkillInfo2 != null)
 		{
 			m_talentSkillImage.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(CommonUtility.GetEffectSkinSkillIcon(m_staticActor, configDataPassiveSkillInfo2.Icon));
-			m_talentSkill.SetActiveSafely(_1: true);
+			m_talentSkill.SetActiveSafely(p2: true);
 		}
-		UpdateInfo(flag, _1, _1, _1);
-		UpdateExtraBloodInfo(_1._0024MIC());
-		UpdateGmInfoUI(_1);
+		UpdateInfo(p6, p2, p3, p4);
+		UpdateExtraBloodInfo(p1._0024IJC());
+		UpdateGmInfoUI(p1);
 	}
 
-	public void ShowAndUpdateInfoWithBattleActor(BattleActorInfo _1, Vector2? _1 = null, bool _1 = true, bool _1 = false, StaticActor _1 = null, CharacterDetailDataType _1 = CharacterDetailDataType.Normal)
+	public void ShowAndUpdateInfoWithBattleActor(BattleActorInfo p1, Vector2? p2 = null, bool p3 = true, bool p4 = false, StaticActor p5 = null, CharacterDetailDataType p6 = CharacterDetailDataType.Normal)
 	{
-		StaticActorSourceFromType staticActorSourceFromType = ((m_staticActor != null) ? m_staticActor._0024oLD() : StaticActorSourceFromType.Character);
-		BattleActorInfoManager.Instance.UpdateActorHp(_1.BattleActor);
-		m_enablePreBattleQuickChange = _1;
+		StaticActorSourceFromType staticActorSourceFromType = ((m_staticActor != null) ? m_staticActor._0024qMD() : StaticActorSourceFromType.Character);
+		BattleActorInfoManager.Instance.UpdateActorHp(p1.BattleActor);
+		m_enablePreBattleQuickChange = p3;
 		m_isCharShow = true;
-		m_battleActor = _1;
-		m_staticActor = _1;
-		m_charDataType = _1;
+		m_battleActor = p1;
+		m_staticActor = p5;
+		m_charDataType = p6;
 		if (m_battleActor != null)
 		{
-			StaticActorSourceFromType staticActorSourceFromType2 = ((m_staticActor != null) ? m_staticActor._0024oLD() : StaticActorSourceFromType.Character);
-			bool flag = m_charConf == null || m_charConf.ID != m_battleActor.CharacterId || !_1.BattleActor._0024EIC() || staticActorSourceFromType != staticActorSourceFromType2;
+			StaticActorSourceFromType staticActorSourceFromType2 = ((m_staticActor != null) ? m_staticActor._0024qMD() : StaticActorSourceFromType.Character);
+			bool p7 = m_charConf == null || m_charConf.ID != m_battleActor.CharacterId || !p1.BattleActor._0024AJC() || staticActorSourceFromType != staticActorSourceFromType2;
 			m_charConf = m_battleActor.CharacterInfo;
-			m_actorHeadIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(_1.CharacterShowInfo.Head);
-			m_bloodText.text = $"{_1.Hp}/{_1.MaxHp}";
-			m_bloodBar.value = (float)_1.Hp * 1f / (float)_1.MaxHp;
-			m_levelText.text = _1.Level.ToString();
-			m_name.text = _1.Name;
-			string text;
-			if (CharacterUtil.IsURLCollectionChr(_1.CharacterId))
+			m_actorHeadIcon.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(p1.CharacterShowInfo.Head);
+			m_bloodText.text = $"{p1.Hp}/{p1.MaxHp}";
+			m_bloodBar.value = (float)p1.Hp * 1f / (float)p1.MaxHp;
+			m_levelText.text = p1.Level.ToString();
+			m_name.text = p1.Name;
+			string p8;
+			if (CharacterUtil.IsURLCollectionChr(p1.CharacterId))
 			{
-				text = "DianCang";
+				p8 = "DianCang";
 			}
-			else if (TeamUtility.IsHostTeamActorId(_1.ActorId))
+			else if (TeamUtility.IsHostTeamActorId(p1.ActorId))
 			{
-				text = "We";
+				p8 = "We";
 			}
 			else
 			{
-				text = (TeamUtility.IsFriendTeamActorId(_1.ActorId) ? "Friend" : "Enemy");
+				p8 = (TeamUtility.IsFriendTeamActorId(p1.ActorId) ? "Friend" : "Enemy");
 			}
-			m_typeGroup.SetToUIStateExtra(text);
-			m_shieldBar.SetActiveSafely(_1._0024Rtb());
-			if (_1._0024Rtb())
+			m_typeGroup.SetToUIStateExtra(p8);
+			m_shieldBar.SetActiveSafely(p1._0024zTb());
+			if (p1._0024zTb())
 			{
-				m_shieldBar.value = ((_1.MaxShield == 0) ? 0f : ((float)_1.Shield * 1f / (float)_1.MaxShield));
-				BattleUtility.UpdateShieldLifeTime(m_shieldLifeTimeRoot, m_shieldLifeTime, _1.Shield, _1.ShieldLifeTime);
-				m_shieldText.text = $"{_1.Shield}/{_1.MaxShield}";
+				m_shieldBar.value = ((p1.MaxShield == 0) ? 0f : ((float)p1.Shield * 1f / (float)p1.MaxShield));
+				BattleUtility.UpdateShieldLifeTime(m_shieldLifeTimeRoot, m_shieldLifeTime, p1.Shield, p1.ShieldLifeTime);
+				m_shieldText.text = $"{p1.Shield}/{p1.MaxShield}";
 			}
-			m_shiBar.SetActiveSafely(_1.CareerType == CareerType.CareerType_Rider);
-			if (_1.CareerType == CareerType.CareerType_Rider)
+			m_shiBar.SetActiveSafely(p1.CareerType == CareerType.CareerType_Rider);
+			if (p1.CareerType == CareerType.CareerType_Rider)
 			{
-				m_shiBar.value = (float)_1.RiderShi * 1f / (float)ConfigDataBattleActorRiderInfo.GetCharacterMaxShiLevel(_1.CharacterId);
+				m_shiBar.value = (float)p1.RiderShi * 1f / (float)ConfigDataBattleActorRiderInfo.GetCharacterMaxShiLevel(p1.CharacterId);
 			}
 			ActorSignCareerCtrl.SetInfo(m_battleActor, m_propertyDummy);
-			ActorSkillBase normalSkill = _1.NormalSkill;
-			ConfigDataSkillRangeInfo skillRangeInfoBySkillFormType = SkillRangeInfoHelper.GetSkillRangeInfoBySkillFormType(normalSkill._0024dEA());
+			ActorSkillBase normalSkill = p1.NormalSkill;
+			ConfigDataSkillRangeInfo skillRangeInfoBySkillFormType = SkillRangeInfoHelper.GetSkillRangeInfoBySkillFormType(normalSkill._0024HEA());
 			if (skillRangeInfoBySkillFormType != null)
 			{
-				string text2 = (m_charConf.IsGiantism ? skillRangeInfoBySkillFormType.BossSkillSelectRangeStrKey : skillRangeInfoBySkillFormType.SkillSelectRangeStrKey);
-				m_attackRangeValue.text = ConfigDataUtils._0024MGb(text2);
+				string p9 = (m_charConf.IsGiantism ? skillRangeInfoBySkillFormType.BossSkillSelectRangeStrKey : skillRangeInfoBySkillFormType.SkillSelectRangeStrKey);
+				m_attackRangeValue.text = ConfigDataUtils._0024Shb(p9);
 			}
-			m_physicalAttackValue.text = normalSkill._0024kdA().ToString();
-			m_physicalArmorValue.text = normalSkill._0024mdA().ToString();
-			m_craftValue.text = ((int)(long)normalSkill._0024KdA() / 10).ToString();
-			UIUtility.SetCharMoveTypeInfo(_1.CharacterId, _1._0024Otb(), m_movementValue, m_movementDesc, m_movementIcon);
-			m_magicAttackValue.text = normalSkill._0024LdA().ToString();
-			m_magicArmorValue.text = normalSkill._0024MdA().ToString();
-			m_talentSkill.SetActiveSafely(_1: true);
-			InitializeActorSkills(_1.ActorId);
-			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(_1.TalentPassiveSkillId);
+			m_physicalAttackValue.text = normalSkill._0024pdA().ToString();
+			m_physicalArmorValue.text = normalSkill._0024rdA().ToString();
+			m_craftValue.text = ((int)(long)normalSkill._0024PdA() / 10).ToString();
+			UIUtility.SetCharMoveTypeInfo(p1.CharacterId, p1._0024wTb(), m_movementValue, m_movementDesc, m_movementIcon);
+			m_magicAttackValue.text = normalSkill._0024QdA().ToString();
+			m_magicArmorValue.text = normalSkill._0024RdA().ToString();
+			m_talentSkill.SetActiveSafely(p2: true);
+			InitializeActorSkills(p1.ActorId);
+			ConfigDataPassiveSkillInfo configDataPassiveSkillInfo = ConfigDataLoader.Instance.GetConfigDataPassiveSkillInfo(p1.TalentPassiveSkillId);
 			if (configDataPassiveSkillInfo != null)
 			{
 				m_talentSkillImage.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(CommonUtility.GetEffectSkinSkillIcon(m_staticActor, configDataPassiveSkillInfo.Icon));
-				m_talentSkill.SetActiveSafely(_1: true);
+				m_talentSkill.SetActiveSafely(p2: true);
 			}
 			else
 			{
-				m_talentSkill.SetActiveSafely(_1: false);
+				m_talentSkill.SetActiveSafely(p2: false);
 			}
-			UpdateInfo(flag, _1, _1, _1);
-			UpdateExtraBloodInfo(_1.CharacterId);
+			UpdateInfo(p7, p2, p3, p4);
+			UpdateExtraBloodInfo(p1.CharacterId);
 		}
 	}
 
-	private void UpdateInfo(bool _1, Vector2? _1 = null, bool _1 = true, bool _1 = false)
+	private void UpdateInfo(bool p1, Vector2? p2 = null, bool p3 = true, bool p4 = false)
 	{
-		m_positionUIState.SetActiveSafely(_1: true);
+		m_positionUIState.SetActiveSafely(p2: true);
 		bool positionIsLeft = m_positionIsLeft;
-		if (_1.HasValue)
+		if (p2.HasValue)
 		{
-			m_positionIsLeft = _1.Value.x > (float)Screen.width / 2f;
+			m_positionIsLeft = p2.Value.x > (float)Screen.width / 2f;
 			m_positionUIState.SetToUIStateExtra(m_positionIsLeft ? "Left" : "Right");
 		}
-		m_mainRootUIController.SetToUIStateExtra("Show", !_1 && m_isFriendAidActor == _1);
-		if (_1 || m_isFriendAidActor != _1)
+		m_mainRootUIController.SetToUIStateExtra("Show", !p1 && m_isFriendAidActor == p4);
+		if (p1 || m_isFriendAidActor != p4)
 		{
-			m_isFriendAidActor = _1;
+			m_isFriendAidActor = p4;
 			CloseActorEquip();
 		}
-		SetActorEquipDetailCtrl(_1);
+		SetActorEquipDetailCtrl(p3);
 		bool flag = TryUpdateGodDemonHunLian();
 		bool isPreviewActor = IsPreviewActor;
 		bool flag2 = !flag && isPreviewActor && (m_isEquipShow || IsShowQuickEquipChange());
@@ -533,18 +533,18 @@ public class FormationActorInfoUIController : UIControllerBase
 		m_changeSkillButton.SetActiveSafely(isPreviewActor);
 	}
 
-	public void ShowAndUpdateInfoWithCharId(int _1, int _1 = 0, Vector2? _1 = null, bool _1 = true, bool _1 = false)
+	public void ShowAndUpdateInfoWithCharId(int p1, int p2 = 0, Vector2? p3 = null, bool p4 = true, bool p5 = false)
 	{
 		m_isCharShow = true;
 		m_battleActor = null;
 		m_staticActor = null;
-		m_enablePreBattleQuickChange = _1;
-		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(_1);
+		m_enablePreBattleQuickChange = p4;
+		ConfigDataCharacterInfo configDataCharacterInfo = ConfigDataLoader.Instance.GetConfigDataCharacterInfo(p1);
 		if (configDataCharacterInfo == null)
 		{
 			return;
 		}
-		bool flag = m_charConf == null || m_charConf.ID != _1;
+		bool flag = m_charConf == null || m_charConf.ID != p1;
 		m_charConf = configDataCharacterInfo;
 		ConfigDataCharPropertiesTemplate charPropTemplateInfo = ConfigDataLoader.Instance.GetConfigDataCharPropertiesTemplate(configDataCharacterInfo.PropertiesTemplateGroupIds.get_Item(0));
 		if (charPropTemplateInfo == null)
@@ -562,19 +562,19 @@ public class FormationActorInfoUIController : UIControllerBase
 			}
 			return 0;
 		};
-		if (_1 <= 0)
+		if (p2 <= 0)
 		{
-			_1 = charPropTemplateInfo.StartLevel;
+			p2 = charPropTemplateInfo.StartLevel;
 		}
 		m_actorHeadIcon.sprite = AssetUtility.GetSprite(configDataCharacterInfo.GetCharacterHeadIconPath());
 		m_bloodText.text = string.Format("{0}/{0}", func(PropertiesId.PropertiesId_HpBaseMax));
 		m_bloodBar.value = 1f;
-		m_levelText.text = _1.ToString();
+		m_levelText.text = p2.ToString();
 		m_name.text = configDataCharacterInfo.Name;
 		m_typeGroup.SetToUIStateExtra("We");
 		if (configDataCharacterInfo.ShieldId != 0)
 		{
-			m_shieldBar.SetActiveSafely(_1: true);
+			m_shieldBar.SetActiveSafely(p2: true);
 			int num = func(PropertiesId.PropertiesId_ShieldHpBaseMax);
 			m_shieldBar.value = 1f;
 			BattleUtility.UpdateShieldLifeTime(m_shieldLifeTimeRoot, m_shieldLifeTime, num, 0);
@@ -582,22 +582,22 @@ public class FormationActorInfoUIController : UIControllerBase
 		}
 		else
 		{
-			m_shieldBar.SetActiveSafely(_1: false);
+			m_shieldBar.SetActiveSafely(p2: false);
 		}
 		if (configDataCharacterInfo.Career == CareerType.CareerType_Rider)
 		{
-			m_shiBar.SetActiveSafely(_1: true);
+			m_shiBar.SetActiveSafely(p2: true);
 			m_shiBar.value = 1f;
 		}
 		else
 		{
-			m_shiBar.SetActiveSafely(_1: false);
+			m_shiBar.SetActiveSafely(p2: false);
 		}
-		ActorSignCareerCtrl.SetInfo(_1, m_propertyDummy);
+		ActorSignCareerCtrl.SetInfo(p1, m_propertyDummy);
 		ConfigDataSkillRangeInfo skillRangeInfoBySkillFormType = SkillRangeInfoHelper.GetSkillRangeInfoBySkillFormType(ConfigDataLoader.Instance.GetConfigDataSkillInfo(configDataCharacterInfo.InitNormalSkillId).GridSelectFormType);
 		if (skillRangeInfoBySkillFormType != null)
 		{
-			m_attackRangeValue.text = ConfigDataUtils._0024MGb(configDataCharacterInfo.IsGiantism ? skillRangeInfoBySkillFormType.BossSkillSelectRangeStrKey : skillRangeInfoBySkillFormType.SkillSelectRangeStrKey);
+			m_attackRangeValue.text = ConfigDataUtils._0024Shb(configDataCharacterInfo.IsGiantism ? skillRangeInfoBySkillFormType.BossSkillSelectRangeStrKey : skillRangeInfoBySkillFormType.SkillSelectRangeStrKey);
 		}
 		else
 		{
@@ -606,7 +606,7 @@ public class FormationActorInfoUIController : UIControllerBase
 		m_physicalAttackValue.text = func(PropertiesId.PropertiesId_AttackBase).ToString();
 		m_physicalArmorValue.text = func(PropertiesId.PropertiesId_PhysicDefendBase).ToString();
 		m_craftValue.text = func(PropertiesId.PropertiesId_CriticalBaseAdd).ToString();
-		UIUtility.SetCharMoveTypeInfo(_1, (float)func(PropertiesId.PropertiesId_MovePointBaseMax) / 1000f, m_movementValue, m_movementDesc, m_movementIcon);
+		UIUtility.SetCharMoveTypeInfo(p1, (float)func(PropertiesId.PropertiesId_MovePointBaseMax) / 1000f, m_movementValue, m_movementDesc, m_movementIcon);
 		m_magicAttackValue.text = func(PropertiesId.PropertiesId_SpiritBase).ToString();
 		m_magicArmorValue.text = func(PropertiesId.PropertiesId_MagicDefendBase).ToString();
 		foreach (SkillUIItem skillItem in m_skillItems)
@@ -646,53 +646,53 @@ public class FormationActorInfoUIController : UIControllerBase
 		{
 			m_talentSkillImage.sprite = Singleton<LoaderManager>.Instance.GetResource<Sprite>(configDataPassiveSkillInfo2.Icon);
 		}
-		m_positionUIState.SetActiveSafely(_1: true);
-		if (_1.HasValue)
+		m_positionUIState.SetActiveSafely(p2: true);
+		if (p3.HasValue)
 		{
-			m_positionIsLeft = _1.Value.x < (float)Screen.width / 2f;
+			m_positionIsLeft = p3.Value.x < (float)Screen.width / 2f;
 			m_positionUIState.SetToUIStateExtra(m_positionIsLeft ? "Left" : "Right");
 		}
-		UpdateEquipDetailButtonState(_1: false);
-		m_mainRootUIController.SetToUIStateExtra("Show", !flag && m_isFriendAidActor == _1);
-		if (flag || m_isFriendAidActor != _1)
+		UpdateEquipDetailButtonState(p1: false);
+		m_mainRootUIController.SetToUIStateExtra("Show", !flag && m_isFriendAidActor == p5);
+		if (flag || m_isFriendAidActor != p5)
 		{
-			m_isFriendAidActor = _1;
+			m_isFriendAidActor = p5;
 			CloseActorEquip();
 		}
-		SetActorEquipDetailCtrl(_1: false);
-		UpdateEquipmentsPanel(_1: false);
-		m_changeSkillButton.SetActiveSafely(_1: false);
+		SetActorEquipDetailCtrl(p1: false);
+		UpdateEquipmentsPanel(p1: false);
+		m_changeSkillButton.SetActiveSafely(p2: false);
 	}
 
 	public void HideActorInfoUI()
 	{
 		m_isCharShow = false;
 		m_charConf = null;
-		m_mainRootUIController.SetToUIStateExtra("Close", false, false);
+		m_mainRootUIController.SetToUIStateExtra("Close", p2: false, p3: false);
 		CloseActorEquip();
-		m_gMInfo.SetActiveSafely(_1: false);
+		m_gMInfo.SetActiveSafely(p2: false);
 	}
 
-	private void UpdateEquipDetailButtonState(bool _1)
+	private void UpdateEquipDetailButtonState(bool p1)
 	{
-		if (BattleHelper._0024sUb() || BattleStaticVar.battleType == BattleType.BattleType_SkillEffectPreview)
+		if (BattleHelper._0024Zvb() || BattleStaticVar.battleType == BattleType.BattleType_SkillEffectPreview)
 		{
-			_1 = false;
+			p1 = false;
 		}
-		int num = GameStaticVar.gamePlayer._0024uiD();
-		int num2 = ConfigDataUtils._0024OGb(ConfigableConstId.ConfigableConstId_FormationPlayerLevel_ShowEquipDetail);
+		int num = GameStaticVar.gamePlayer._0024wjD();
+		int num2 = ConfigDataUtils._0024Uhb(ConfigableConstId.ConfigableConstId_FormationPlayerLevel_ShowEquipDetail);
 		bool flag = num >= num2;
-		bool flag2 = (_1 & flag) && IsPreviewActor;
-		bool flag3 = _1 && IsGodDemon;
+		bool flag2 = (p1 & flag) && IsPreviewActor;
+		bool flag3 = p1 && IsGodDemon;
 		m_arrowRight.SetActiveSafely(flag2 && m_positionIsLeft);
 		m_arrowLeft.SetActiveSafely(flag2 && !m_positionIsLeft);
 		m_hunLianRightBtn.SetActiveSafely(flag3 && m_positionIsLeft);
 		m_hunLianLeftBtn.SetActiveSafely(flag3 && !m_positionIsLeft);
 	}
 
-	private void InitializeActorSkills(int _1)
+	private void InitializeActorSkills(int p1)
 	{
-		if (!m_isCharShow || m_battleActor == null || m_battleActor.ActorId != _1)
+		if (!m_isCharShow || m_battleActor == null || m_battleActor.ActorId != p1)
 		{
 			return;
 		}
@@ -735,13 +735,13 @@ public class FormationActorInfoUIController : UIControllerBase
 		}
 	}
 
-	private void InitEquipDetailPanel(GameObject _1)
+	private void InitEquipDetailPanel(GameObject p1)
 	{
-		_1.SetActiveSafely(_1: false);
-		GameObjectUtility.AddControllerToGameObject<FormationActorEquipInfoUIController>(_1).SetButtonClickListener("m_closeArrow", OnCloseButtonClick);
+		p1.SetActiveSafely(p2: false);
+		GameObjectUtility.AddControllerToGameObject<FormationActorEquipInfoUIController>(p1).SetButtonClickListener("m_closeArrow", OnCloseButtonClick);
 	}
 
-	private void SetActorEquipDetailCtrl(bool _1)
+	private void SetActorEquipDetailCtrl(bool p1)
 	{
 		if (m_leftEquipUICtrl != null)
 		{
@@ -753,7 +753,7 @@ public class FormationActorInfoUIController : UIControllerBase
 			m_rightEquipUICtrl.EventOnChangeSoulStonePackBtnClick -= OnChangeSoulStonePack;
 			m_rightEquipUICtrl.EventOnChangeAccessoriesBtnClick -= OnChangeAccessories;
 		}
-		if (_1)
+		if (p1)
 		{
 			m_leftEquipUICtrl = m_equipDetailInfoLeftLong.GetComponent<FormationActorEquipInfoUIController>();
 			m_rightEquipUICtrl = m_equipDetailInfoRightLong.GetComponent<FormationActorEquipInfoUIController>();
@@ -775,29 +775,29 @@ public class FormationActorInfoUIController : UIControllerBase
 		{
 			return false;
 		}
-		bool flag = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SoulSetChange, _1: false);
+		bool flag = UIUtility.CheckFunctionOpen(GameFunctionType.GameFunctionType_SoulSetChange, p2: false);
 		bool showQuickEquipChange = LocalUserConfig.Instance.Data.ShowQuickEquipChange;
 		return flag & showQuickEquipChange;
 	}
 
-	private void UpdateEquipmentsPanel(bool _1)
+	private void UpdateEquipmentsPanel(bool p1)
 	{
-		m_arrowRight.SetActiveSafely(_1: false);
-		m_arrowLeft.SetActiveSafely(_1: false);
-		m_hunLianLeftBtn.SetActiveSafely(_1: false);
-		m_hunLianRightBtn.SetActiveSafely(_1: false);
-		if (BattleHelper._0024sUb() || BattleHelper._0024TUb())
+		m_arrowRight.SetActiveSafely(p2: false);
+		m_arrowLeft.SetActiveSafely(p2: false);
+		m_hunLianLeftBtn.SetActiveSafely(p2: false);
+		m_hunLianRightBtn.SetActiveSafely(p2: false);
+		if (BattleHelper._0024Zvb() || BattleHelper._0024bVb())
 		{
 			return;
 		}
-		if (_1)
+		if (p1)
 		{
-			m_leftEquipUICtrl.CloseActorEquipUI(_1: true);
-			m_rightEquipUICtrl.CloseActorEquipUI(_1: true);
+			m_leftEquipUICtrl.CloseActorEquipUI(p1: true);
+			m_rightEquipUICtrl.CloseActorEquipUI(p1: true);
 		}
 		if (m_battleActor != null)
 		{
-			if (m_battleActor.BattleActor._0024EIC())
+			if (m_battleActor.BattleActor._0024AJC())
 			{
 				if (m_positionIsLeft)
 				{
@@ -809,7 +809,7 @@ public class FormationActorInfoUIController : UIControllerBase
 				}
 			}
 		}
-		else if (m_staticActor != null && m_staticActor._0024oLD() != StaticActorSourceFromType.Mercenary)
+		else if (m_staticActor != null && m_staticActor._0024qMD() != StaticActorSourceFromType.Mercenary)
 		{
 			if (m_positionIsLeft)
 			{
@@ -827,11 +827,11 @@ public class FormationActorInfoUIController : UIControllerBase
 		m_isEquipShow = false;
 		if (m_leftEquipUICtrl != null)
 		{
-			m_leftEquipUICtrl.CloseActorEquipUI(_1: true);
+			m_leftEquipUICtrl.CloseActorEquipUI(p1: true);
 		}
 		if (m_rightEquipUICtrl != null)
 		{
-			m_rightEquipUICtrl.CloseActorEquipUI(_1: true);
+			m_rightEquipUICtrl.CloseActorEquipUI(p1: true);
 		}
 		if (m_leftHunLianUICtrl != null)
 		{
@@ -843,14 +843,14 @@ public class FormationActorInfoUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateExtraBloodInfo(int _1)
+	private void UpdateExtraBloodInfo(int p1)
 	{
-		m_extraCostGroup.SetActiveSafely(_1: false);
+		m_extraCostGroup.SetActiveSafely(p2: false);
 		if (BattleStaticVar.mainBattle == null)
 		{
 			return;
 		}
-		bool flag = BattleStaticVar.mainBattle._0024UwA() == _1;
+		bool flag = BattleStaticVar.mainBattle._0024OWA() == p1;
 		m_extraCostGroup.SetActiveSafely(flag);
 		if (m_extraBloodFill == null)
 		{
@@ -858,8 +858,8 @@ public class FormationActorInfoUIController : UIControllerBase
 		}
 		if (!flag)
 		{
-			uint num = Convert.ToUInt32("65E2A2", 16);
-			m_extraBloodFill.color = UIUtility.HexToColor(num);
+			uint p2 = Convert.ToUInt32("65E2A2", 16);
+			m_extraBloodFill.color = UIUtility.HexToColor(p2);
 		}
 		else
 		{
@@ -867,55 +867,55 @@ public class FormationActorInfoUIController : UIControllerBase
 			{
 				return;
 			}
-			ConfigDataExtraHpBarCharacterInfo configDataExtraHpBarCharacterInfo = ConfigDataLoader.Instance.GetConfigDataExtraHpBarCharacterInfo(_1);
+			ConfigDataExtraHpBarCharacterInfo configDataExtraHpBarCharacterInfo = ConfigDataLoader.Instance.GetConfigDataExtraHpBarCharacterInfo(p1);
 			if (configDataExtraHpBarCharacterInfo != null)
 			{
 				m_extraCostNumText.text = configDataExtraHpBarCharacterInfo.ExtraHpBarList.Count.ToString();
 				if (!configDataExtraHpBarCharacterInfo.ExtraHpBarList.IsNullOrEmpty())
 				{
-					uint num2 = Convert.ToUInt32(ConfigDataLoader.Instance.GetConfigDataExtraHpBarInfo(configDataExtraHpBarCharacterInfo.ExtraHpBarList.get_Item(0)).HpColor, 16);
-					m_extraBloodFill.color = UIUtility.HexToColor(num2);
+					uint p3 = Convert.ToUInt32(ConfigDataLoader.Instance.GetConfigDataExtraHpBarInfo(configDataExtraHpBarCharacterInfo.ExtraHpBarList.get_Item(0)).HpColor, 16);
+					m_extraBloodFill.color = UIUtility.HexToColor(p3);
 				}
 			}
 		}
 	}
 
-	private void OnClickSkillDescButton(UIControllerBase _1)
+	private void OnClickSkillDescButton(UIControllerBase p1)
 	{
 		if (m_descUIController == null)
 		{
-			GameObject asset = base.gameObject.GetComponent<PrefabResourceContainer>().GetAsset<GameObject>("SkillDescUIPrefab");
+			GameObject asset = gameObject.GetComponent<PrefabResourceContainer>().GetAsset<GameObject>("SkillDescUIPrefab");
 			if (asset == null)
 			{
 				Debug.LogError("对象获取失败: SkillDescUIPrefab");
 			}
-			GameObject gameObject = GameObjectInstanteUtil.Instantiate(asset, transform);
-			m_descUIController = GameObjectUtility.AddControllerToGameObject<SkillDescUIController>(gameObject);
+			GameObject p2 = GameObjectInstanteUtil.Instantiate(asset, transform);
+			m_descUIController = GameObjectUtility.AddControllerToGameObject<SkillDescUIController>(p2);
 		}
 		if (m_descUIController != null)
 		{
 			if (m_battleActor != null)
 			{
-				m_descUIController.SkillDescUpdateAndShow(m_battleActor, m_positionIsLeft, _1: true);
+				m_descUIController.SkillDescUpdateAndShow(m_battleActor, m_positionIsLeft, p3: true);
 			}
 			else if (m_staticActor != null)
 			{
-				m_descUIController.SkillDescUpdateAndShow(m_staticActor, m_positionIsLeft, _1: true);
+				m_descUIController.SkillDescUpdateAndShow(m_staticActor, m_positionIsLeft, p3: true);
 			}
 			else if (m_charConf != null)
 			{
-				m_descUIController.SkillDescUpdateAndShow(m_charConf, m_positionIsLeft, _1: true);
+				m_descUIController.SkillDescUpdateAndShow(m_charConf, m_positionIsLeft, p3: true);
 			}
 		}
 	}
 
-	private void OnClickEquipDetailButton(UIControllerBase _1)
+	private void OnClickEquipDetailButton(UIControllerBase p1)
 	{
 		m_isEquipShow = true;
-		UpdateEquipmentsPanel(_1: false);
+		UpdateEquipmentsPanel(p1: false);
 	}
 
-	private void OnClickGodDemonDetailButton(UIControllerBase _1)
+	private void OnClickGodDemonDetailButton(UIControllerBase p1)
 	{
 		if (null == m_leftHunLianUICtrl && m_positionIsLeft)
 		{
@@ -931,7 +931,7 @@ public class FormationActorInfoUIController : UIControllerBase
 			m_rightHunLianUICtrl.EventOnSlotCharChange = OnGodDemonChangeSlotChar;
 			m_rightHunLianUICtrl.EventOnSlotCharChangeClose = OnGodDemonChangeSlotCharClose;
 		}
-		UpdateEquipDetailButtonState(_1: false);
+		UpdateEquipDetailButtonState(p1: false);
 		FormationActorEquipHunLianUIController formationActorEquipHunLianUIController = (m_positionIsLeft ? m_leftHunLianUICtrl : m_rightHunLianUICtrl);
 		bool isEditActor = IsEditActor;
 		if (!IsOwnerActor || m_staticActor == null)
@@ -976,7 +976,7 @@ public class FormationActorInfoUIController : UIControllerBase
 		m_formulationCharIdList.Clear();
 		foreach (FormationStaticActor item in list2)
 		{
-			if (BattleHelper._0024bvb(item) == BattleHelper._0024Bvb(m_staticActor))
+			if (BattleHelper._0024IVb(item) == BattleHelper._0024jVb(m_staticActor))
 			{
 				m_formulationCharIdList.Add(item.CharacterId);
 			}
@@ -984,7 +984,7 @@ public class FormationActorInfoUIController : UIControllerBase
 		return m_formulationCharIdList;
 	}
 
-	private void OnCloseGodDemonBtnClick(UIControllerBase _1)
+	private void OnCloseGodDemonBtnClick(UIControllerBase p1)
 	{
 		if (null != m_leftHunLianUICtrl)
 		{
@@ -994,14 +994,14 @@ public class FormationActorInfoUIController : UIControllerBase
 		{
 			m_rightHunLianUICtrl.Close();
 		}
-		UpdateEquipDetailButtonState(_1: true);
+		UpdateEquipDetailButtonState(p1: true);
 	}
 
-	private void OnGodDemonChangeSlotChar(int _1, int _1, int _1, int _1)
+	private void OnGodDemonChangeSlotChar(int p1, int p2, int p3, int p4)
 	{
 		if (EventOnGodDemonChangeSlotChar != null)
 		{
-			EventOnGodDemonChangeSlotChar(_1, _1, _1, _1);
+			EventOnGodDemonChangeSlotChar(p1, p2, p3, p4);
 		}
 	}
 
@@ -1027,20 +1027,20 @@ public class FormationActorInfoUIController : UIControllerBase
 		return flag;
 	}
 
-	private void OnCloseButtonClick(UIControllerBase _1)
+	private void OnCloseButtonClick(UIControllerBase p1)
 	{
-		if (_1 as FormationActorEquipInfoUIController != null)
+		if (p1 as FormationActorEquipInfoUIController != null)
 		{
 			LocalUserConfig.Instance.Data.ShowQuickEquipChange = false;
 			LocalUserConfig.Instance.Save();
 			CloseActorEquip();
-			UpdateEquipDetailButtonState(_1: true);
+			UpdateEquipDetailButtonState(p1: true);
 		}
 	}
 
-	private void OnActorSkillChange(int _1, SkillTypeEnum _1, int _1, bool _1)
+	private void OnActorSkillChange(int p1, SkillTypeEnum p2, int p3, bool p4)
 	{
-		InitializeActorSkills(_1);
+		InitializeActorSkills(p1);
 	}
 
 	private void OnChangeSoulStonePack()
@@ -1059,8 +1059,8 @@ public class FormationActorInfoUIController : UIControllerBase
 		}
 	}
 
-	private void UpdateGmInfoUI(StaticActor _1)
+	private void UpdateGmInfoUI(StaticActor p1)
 	{
-		m_gMInfo.SetActiveSafely(_1: false);
+		m_gMInfo.SetActiveSafely(p2: false);
 	}
 }

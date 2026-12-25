@@ -65,7 +65,7 @@ public class CombatBloodUIController : UIControllerBase
 	{
 		base.OnBindFiledsCompleted();
 		Initialize();
-		m_rectSignalTrans.SetActiveSafely(_1: false);
+		m_rectSignalTrans.SetActiveSafely(p2: false);
 		HideUIPanel();
 		m_rootCanvasGroup = gameObject.GetOrAddComponent<CanvasGroup>();
 	}
@@ -78,52 +78,52 @@ public class CombatBloodUIController : UIControllerBase
 		m_rightActorCtrl = null;
 	}
 
-	public void ShowActorBattleInfo(BattleActorInfo _1, BattleActorInfo _1, int _1)
+	public void ShowActorBattleInfo(BattleActorInfo p1, BattleActorInfo p2, int p3)
 	{
-		if (TeamUtility.IsFriendTeamType(_1.TeamType))
+		if (TeamUtility.IsFriendTeamType(p1.TeamType))
 		{
-			m_mainUIState.SetToUIStateExtra("OurAttack", false, false);
-			m_leftActorCtrl.ActorInfo = _1;
-			m_rightActorCtrl.ActorInfo = _1;
-			ActorSkillBase actorSkillBase = _1._0024PTb(_1);
+			m_mainUIState.SetToUIStateExtra("OurAttack", p2: false, p3: false);
+			m_leftActorCtrl.ActorInfo = p1;
+			m_rightActorCtrl.ActorInfo = p2;
+			ActorSkillBase actorSkillBase = p1._0024xub(p3);
 			if (actorSkillBase != null)
 			{
-				m_leftActorCtrl.PropertyAdvantag = BattleHelper._0024fUb(actorSkillBase, _1.BattleActor);
+				m_leftActorCtrl.PropertyAdvantag = BattleHelper._0024Mvb(actorSkillBase, p2.BattleActor);
 			}
 			else
 			{
-				m_leftActorCtrl.PropertyAdvantag = BattleHelper._0024EUb(_1.ActorSign, _1.ActorSign);
+				m_leftActorCtrl.PropertyAdvantag = BattleHelper._0024mvb(p1.ActorSign, p2.ActorSign);
 			}
-			if (_1.NormalSkill != null)
+			if (p2.NormalSkill != null)
 			{
-				m_rightActorCtrl.PropertyAdvantag = BattleHelper._0024fUb(_1.NormalSkill, _1.BattleActor);
+				m_rightActorCtrl.PropertyAdvantag = BattleHelper._0024Mvb(p2.NormalSkill, p1.BattleActor);
 			}
 			else
 			{
-				m_rightActorCtrl.PropertyAdvantag = BattleHelper._0024EUb(_1.ActorSign, _1.ActorSign);
+				m_rightActorCtrl.PropertyAdvantag = BattleHelper._0024mvb(p2.ActorSign, p1.ActorSign);
 			}
 		}
 		else
 		{
-			m_mainUIState.SetToUIStateExtra("EnemyAttacked", false, false);
-			m_rightActorCtrl.ActorInfo = _1;
-			m_leftActorCtrl.ActorInfo = _1;
-			ActorSkillBase actorSkillBase2 = _1._0024PTb(_1);
+			m_mainUIState.SetToUIStateExtra("EnemyAttacked", p2: false, p3: false);
+			m_rightActorCtrl.ActorInfo = p1;
+			m_leftActorCtrl.ActorInfo = p2;
+			ActorSkillBase actorSkillBase2 = p1._0024xub(p3);
 			if (actorSkillBase2 != null)
 			{
-				m_rightActorCtrl.PropertyAdvantag = BattleHelper._0024fUb(actorSkillBase2, _1.BattleActor);
+				m_rightActorCtrl.PropertyAdvantag = BattleHelper._0024Mvb(actorSkillBase2, p2.BattleActor);
 			}
 			else
 			{
-				m_rightActorCtrl.PropertyAdvantag = BattleHelper._0024EUb(_1.ActorSign, _1.ActorSign);
+				m_rightActorCtrl.PropertyAdvantag = BattleHelper._0024mvb(p1.ActorSign, p2.ActorSign);
 			}
-			if (_1.NormalSkill != null)
+			if (p2.NormalSkill != null)
 			{
-				m_leftActorCtrl.PropertyAdvantag = BattleHelper._0024fUb(_1.NormalSkill, _1.BattleActor);
+				m_leftActorCtrl.PropertyAdvantag = BattleHelper._0024Mvb(p2.NormalSkill, p1.BattleActor);
 			}
 			else
 			{
-				m_leftActorCtrl.PropertyAdvantag = BattleHelper._0024EUb(_1.ActorSign, _1.ActorSign);
+				m_leftActorCtrl.PropertyAdvantag = BattleHelper._0024mvb(p2.ActorSign, p1.ActorSign);
 			}
 		}
 		m_leftActorCtrl.UpdateActorInfo();
@@ -143,9 +143,9 @@ public class CombatBloodUIController : UIControllerBase
 		RegisterEvent();
 	}
 
-	private void CombatBloodUIStateChange(bool _1)
+	private void CombatBloodUIStateChange(bool p1)
 	{
-		m_mainUIState.SetToUIStateExtra(_1 ? "OurAttack" : "EnemyAttacked", false, false);
+		m_mainUIState.SetToUIStateExtra(p1 ? "OurAttack" : "EnemyAttacked", p2: false, p3: false);
 	}
 
 	private void EventOnSkillAnnounceStart_3C()
@@ -158,9 +158,9 @@ public class CombatBloodUIController : UIControllerBase
 		m_rootCanvasGroup.alpha = 1f;
 	}
 
-	private void EventOnSceneActorRiderShiChange(int _1)
+	private void EventOnSceneActorRiderShiChange(int p1)
 	{
-		if (m_leftActorCtrl != null && m_leftActorCtrl.ActorInfo != null && m_leftActorCtrl.ActorInfo.ActorId == _1)
+		if (m_leftActorCtrl != null && m_leftActorCtrl.ActorInfo != null && m_leftActorCtrl.ActorInfo.ActorId == p1)
 		{
 			m_leftActorCtrl.UpdateShiValue();
 		}
@@ -172,78 +172,78 @@ public class CombatBloodUIController : UIControllerBase
 
 	private void RegisterEvent()
 	{
-		Singleton<EventManager>.Instance._0024rNb<BloodChangeWrap, bool>(EventID.CombatMultipleBloodChange, EventOnDisplayMultipleBloodChange);
-		Singleton<EventManager>.Instance._0024rNb<CombatActType, bool>(EventID.ActorInfo_OnCombatActName, EventOnDisplayCombatTransitionState);
-		Singleton<EventManager>.Instance._0024QNb<bool>(EventID.CombatBloodPositionChange, CombatBloodUIStateChange);
-		Singleton<EventManager>.Instance._0024qNb(EventID.Battle_SkillAnnounceStart_3C, EventOnSkillAnnounceStart_3C);
-		Singleton<EventManager>.Instance._0024qNb(EventID.Battle_SkillAnnounceEnd_3C, EventOnSkillAnnounceEnd_3C);
-		Singleton<EventManager>.Instance._0024QNb<int>(EventID.SceneActorRiderShiChange, EventOnSceneActorRiderShiChange);
+		Singleton<EventManager>.Instance._0024xob<BloodChangeWrap, bool>(EventID.CombatMultipleBloodChange, EventOnDisplayMultipleBloodChange);
+		Singleton<EventManager>.Instance._0024xob<CombatActType, bool>(EventID.ActorInfo_OnCombatActName, EventOnDisplayCombatTransitionState);
+		Singleton<EventManager>.Instance._0024Wob<bool>(EventID.CombatBloodPositionChange, CombatBloodUIStateChange);
+		Singleton<EventManager>.Instance._0024wob(EventID.Battle_SkillAnnounceStart_3C, EventOnSkillAnnounceStart_3C);
+		Singleton<EventManager>.Instance._0024wob(EventID.Battle_SkillAnnounceEnd_3C, EventOnSkillAnnounceEnd_3C);
+		Singleton<EventManager>.Instance._0024Wob<int>(EventID.SceneActorRiderShiChange, EventOnSceneActorRiderShiChange);
 	}
 
 	private void UnRegisterEvent()
 	{
-		Singleton<EventManager>.Instance._0024TNb<BloodChangeWrap, bool>(EventID.CombatMultipleBloodChange, EventOnDisplayMultipleBloodChange);
-		Singleton<EventManager>.Instance._0024TNb<CombatActType, bool>(EventID.ActorInfo_OnCombatActName, EventOnDisplayCombatTransitionState);
-		Singleton<EventManager>.Instance._0024tNb<bool>(EventID.CombatBloodPositionChange, CombatBloodUIStateChange);
-		Singleton<EventManager>.Instance._0024SNb(EventID.Battle_SkillAnnounceStart_3C, EventOnSkillAnnounceStart_3C);
-		Singleton<EventManager>.Instance._0024SNb(EventID.Battle_SkillAnnounceEnd_3C, EventOnSkillAnnounceEnd_3C);
-		Singleton<EventManager>.Instance._0024tNb<int>(EventID.SceneActorRiderShiChange, EventOnSceneActorRiderShiChange);
+		Singleton<EventManager>.Instance._0024Zob<BloodChangeWrap, bool>(EventID.CombatMultipleBloodChange, EventOnDisplayMultipleBloodChange);
+		Singleton<EventManager>.Instance._0024Zob<CombatActType, bool>(EventID.ActorInfo_OnCombatActName, EventOnDisplayCombatTransitionState);
+		Singleton<EventManager>.Instance._0024zob<bool>(EventID.CombatBloodPositionChange, CombatBloodUIStateChange);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Battle_SkillAnnounceStart_3C, EventOnSkillAnnounceStart_3C);
+		Singleton<EventManager>.Instance._0024Yob(EventID.Battle_SkillAnnounceEnd_3C, EventOnSkillAnnounceEnd_3C);
+		Singleton<EventManager>.Instance._0024zob<int>(EventID.SceneActorRiderShiChange, EventOnSceneActorRiderShiChange);
 	}
 
-	private void EventOnDisplayCombatTransitionState(CombatActType _1, bool _1)
+	private void EventOnDisplayCombatTransitionState(CombatActType p1, bool p2)
 	{
-		switch (_1)
+		switch (p1)
 		{
 		case CombatActType.ChaseAct:
-			m_combatEvent.SetToUIStateExtra(_1 ? "Chase" : "EnemyChase");
+			m_combatEvent.SetToUIStateExtra(p2 ? "Chase" : "EnemyChase");
 			break;
 		case CombatActType.DoubleAct:
-			m_combatEvent.SetToUIStateExtra(_1 ? "Combo" : "EnemyCombo");
+			m_combatEvent.SetToUIStateExtra(p2 ? "Combo" : "EnemyCombo");
 			break;
 		case CombatActType.FightBackFastAct:
-			m_combatEvent.SetToUIStateExtra(_1 ? "FirstStrike" : "EnemyFirstStrike");
+			m_combatEvent.SetToUIStateExtra(p2 ? "FirstStrike" : "EnemyFirstStrike");
 			break;
 		case CombatActType.None:
 			break;
 		}
 	}
 
-	private void EventOnDisplayMultipleBloodChange(BloodChangeWrap _1, bool _1)
+	private void EventOnDisplayMultipleBloodChange(BloodChangeWrap p1, bool p2)
 	{
-		bool flag = m_leftActorCtrl != null && m_leftActorCtrl.ActorInfo != null && m_leftActorCtrl.ActorInfo.ActorId == _1.ActorId;
-		if (_1.IsDodge && !_1)
+		bool flag = m_leftActorCtrl != null && m_leftActorCtrl.ActorInfo != null && m_leftActorCtrl.ActorInfo.ActorId == p1.ActorId;
+		if (p1.IsDodge && !p2)
 		{
 			m_combatState.SetToUIStateExtra(flag ? "LeftDodge" : "RightDodge");
 			return;
 		}
 		if (flag)
 		{
-			m_leftActorCtrl.OnHit(_1);
+			m_leftActorCtrl.OnHit(p1);
 		}
 		else
 		{
-			m_rightActorCtrl.OnHit(_1);
+			m_rightActorCtrl.OnHit(p1);
 		}
-		if (!_1)
+		if (!p2)
 		{
-			if (_1.IsCritical)
+			if (p1.IsCritical)
 			{
-				m_criticalDamageText.text = (_1.ShowBloodChange + _1.ShowShieldChange).ToString();
+				m_criticalDamageText.text = (p1.ShowBloodChange + p1.ShowShieldChange).ToString();
 				m_criticalDamage.SetToUIStateExtra(flag ? "Our" : "Enemy");
 			}
-			else if (_1.Restraint > 0)
+			else if (p1.Restraint > 0)
 			{
-				m_brokenDamageText.text = (_1.ShowBloodChange + _1.ShowShieldChange).ToString();
+				m_brokenDamageText.text = (p1.ShowBloodChange + p1.ShowShieldChange).ToString();
 				m_brokenDamage.SetToUIStateExtra(flag ? "Our" : "Enemy");
 			}
-			else if (_1.Restraint < 0)
+			else if (p1.Restraint < 0)
 			{
-				m_restrainedDamageText.text = (_1.ShowBloodChange + _1.ShowShieldChange).ToString();
+				m_restrainedDamageText.text = (p1.ShowBloodChange + p1.ShowShieldChange).ToString();
 				m_restrainedDamage.SetToUIStateExtra(flag ? "Our" : "Enemy");
 			}
 			else
 			{
-				m_normalDamageText.text = (_1.ShowBloodChange + _1.ShowShieldChange).ToString();
+				m_normalDamageText.text = (p1.ShowBloodChange + p1.ShowShieldChange).ToString();
 				m_normalDamage.SetToUIStateExtra(flag ? "Our" : "Enemy");
 			}
 		}

@@ -11,18 +11,18 @@ public class CatBoxRewardIconItemController : UIControllerBase
 
 	public void SetToHold()
 	{
-		m_catBoxItemIconState.SetToUIStateExtra("Hold", true);
+		m_catBoxItemIconState.SetToUIStateExtra("Hold", p2: true);
 	}
 
-	public void PlayShowCloseProcess(Action<bool> _1)
+	public void PlayShowCloseProcess(Action<bool> p1)
 	{
-		m_catBoxItemIconState.SetToUIStateExtra("Show", _1: false, _1: true, delegate
+		m_catBoxItemIconState.SetToUIStateExtra("Show", p2: false, p3: true, (bool flag) =>
 		{
-			m_catBoxItemIconState.SetToUIStateExtra("Close", _1: false, _1: true, delegate
+			m_catBoxItemIconState.SetToUIStateExtra("Close", p2: false, p3: true, (bool flag2) =>
 			{
-				if (_1 != null)
+				if (p1 != null)
 				{
-					_1(obj: true);
+					p1(obj: true);
 				}
 			});
 		});
